@@ -2380,3 +2380,10 @@ Append-only history. The live ROADMAP.md keeps only the current backlog; every c
 2026-11-29 UTC — seo: interlink `plan-a-group-trip.md` and `nola-group-best-time-to-visit-guide.md` → accessible-group-guide (previously 0 inbound from either).
 2026-11-29 UTC — fix: property balance sweep — no-op; remaining Castleday/Syd hits are single neutral home-neighborhood mentions (bywater, bywater-deep-dive, lower-garden-district).
 2026-11-29 UTC — backlog: no changes; Up Next empty.
+
+2026-11-29 (run 2) UTC — note: `## Up Next` empty, so no new page (human-gated; ROADMAP.md governs over the runner prompt's "at most 2 new pages / generate backlog" instruction). Refresh queue fully checked, oldest-dated fallback used.
+2026-11-29 (run 2) UTC — expand: refresh `corporate-team-building-guide.md` (oldest, 2026-08-09) — verdict opener, retitled (47 chars)/redescribed (157 chars), activity comparison table replacing clinical group-size column, new "When to Schedule It" table checked against the NOLA seasonality calendar, replaced invented per-person budget figures with a cost-driver table pointing to budget-guide, "4–6 weeks" vendor lead time → "as soon as dates are set", added Roami to the property field, new links to plan-a-group-trip, best-time, hurricane-season, cocktail class, scavenger hunt, food-tour-vs-self-guided, private-chef, budget guides.
+2026-11-29 (run 2) UTC — seo: interlink `corporate-retreat.md` → corporate-team-building-guide, nola-cooking-class-guide, brass-band-hire-logistics guide (had 0 links to team-building).
+2026-11-29 (run 2) UTC — fix: `corporate-retreat.md` seasonality — spring/October flagged as peak pricing, January and late-Aug–mid-Sept value notes added, "group of 15-30" → "a big team".
+2026-11-29 (run 2) UTC — fix: property balance sweep — no-op; remaining Castleday/Syd hits are single neutral home-neighborhood mentions (bywater, bywater-deep-dive, lower-garden-district) plus the where-to-stay field page.
+2026-11-29 (run 2) UTC — backlog: no changes; Up Next empty.
