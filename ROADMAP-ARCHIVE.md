@@ -2374,3 +2374,9 @@ Append-only history. The live ROADMAP.md keeps only the current backlog; every c
 2026-11-28 (run 2) UTC — seo: interlink `nola-group-new-orleans-vs-memphis-guide.md` → music-history-guide and new-orleans-music-venues-guide.
 2026-11-28 (run 2) UTC — fix: property balance sweep — no-op; remaining Castleday/Syd hits are single neutral home-neighborhood mentions (bywater, bywater-deep-dive, lower-garden-district) plus the where-to-stay field page.
 2026-11-28 (run 2) UTC — backlog: no changes; Up Next empty.
+
+2026-11-29 UTC — note: `## Up Next` empty, so no new page (human-gated; ROADMAP.md governs over the runner prompt's "generate backlog" instruction). Refresh queue fully checked, oldest-dated fallback used.
+2026-11-29 UTC — expand: refresh `accessible-group-guide.md` (oldest, 2026-08-09) — verdict opener, retitled (52 chars, "wheelchair-accessible new orleans")/redescribed, corrected streetcar access (Canal/Riverfront/Rampart cars accessible, St. Charles not; confirm stops with RTA), hedged WAV rideshare, Café Du Monde, Natchez, swamp-tour, cemetery and golf-cart claims, flagged raised-house entry steps, made heat tip seasonality-correct (Oct/Mar–Apr kind but peak; summer cheap but punishing), dropped Otter.ai brand mention, added links to plan-a-group-trip, best-time, steamboat guides.
+2026-11-29 UTC — seo: interlink `plan-a-group-trip.md` and `nola-group-best-time-to-visit-guide.md` → accessible-group-guide (previously 0 inbound from either).
+2026-11-29 UTC — fix: property balance sweep — no-op; remaining Castleday/Syd hits are single neutral home-neighborhood mentions (bywater, bywater-deep-dive, lower-garden-district).
+2026-11-29 UTC — backlog: no changes; Up Next empty.
