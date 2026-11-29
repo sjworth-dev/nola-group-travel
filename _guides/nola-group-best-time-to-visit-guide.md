@@ -100,7 +100,7 @@ October sits inside hurricane season and is simultaneously the most expensive, m
 
 **Group is budget-primary:** Late January or late August through mid-September. Real savings, not marketing-speak savings.
 
-**Group is a multigenerational family:** Pick the month the oldest and youngest travelers can both tolerate, then build around it with the [family reunion playbook](/guides/family-reunion/); holiday-weekend versions live in the [holiday gathering guide](/guides/holiday-gathering/).
+**Group is a multigenerational family:** Pick the month the oldest and youngest travelers can both tolerate, then build around it with the [family reunion playbook](/guides/family-reunion/); holiday-weekend versions live in the [holiday gathering guide](/guides/holiday-gathering/). If anyone has mobility limits, weigh heat hardest — the [accessible New Orleans guide](/guides/accessible-group-guide/) covers why.
 
 **Group wants quiet, walkable streets over festival energy:** Late January. Fewer visitors, full restaurant availability, a city running at its own pace.
 
