@@ -25,14 +25,15 @@ New Orleans offers something different: a city with actual culture, world-class 
 
 ## Best Time to Visit
 
-**Ideal:** March-May (spring) or October-November (fall)
+**Ideal weather:** March-May (spring) or October-November (fall). Know what that costs: spring and October are New Orleans' peak season, with full pricing and competition for space. November varies by weekend.
 
 **Avoid:**
 - **Mardi Gras:** Distracting. Hard to get work done.
-- **July-August:** Too hot. You'll drain your team's energy.
+- **July-August:** Too hot. You'll drain your team's energy — though rates are among the year's lowest if the agenda is mostly indoors.
 
 **Consider:**
-- **January:** Quiet, affordable. Good for focused retreats.
+- **January:** Quiet, the year's lowest rates. Good for focused retreats.
+- **Late August-mid September:** The real value window before October's ramp — still hot, and inside hurricane season, so get clear cancellation terms.
 - **Mid-week any time:** Better rates, less competition for reservations.
 
 ## Hotels and Venues for Corporate Retreats in New Orleans
@@ -146,7 +147,7 @@ The short version: book one experience per day that only exists here. The [team 
 - Cater from local restaurants
 - Cook together (team activity + meal in one)
 
-The [private chef vs. villa cooking guide](/guides/nola-group-private-chef-vs-villa-cooking-guide/) breaks down the real cost difference and what a private chef actually delivers for a group of 15-30.
+The [private chef vs. villa cooking guide](/guides/nola-group-private-chef-vs-villa-cooking-guide/) breaks down the real cost difference and what a private chef actually delivers for a big team.
 
 ## Budget Planning
 
