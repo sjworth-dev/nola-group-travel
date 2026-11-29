@@ -98,9 +98,11 @@ Build the New Orleans experience into the schedule—don't leave it to the margi
 
 ## Team Activities
 
+The short version: book one experience per day that only exists here. The [team building guide](/guides/corporate-team-building-guide/) ranks the options and lays out 3- and 4-day schedules around them.
+
 ### Classic NOLA Experiences
 
-**Cooking class** – New Orleans School of Cooking or private chef. Make gumbo together.
+**Cooking class** – New Orleans School of Cooking or private chef. Make gumbo together. The [cooking class guide](/guides/nola-cooking-class-guide/) covers booking a private session for a whole team.
 
 **Food tour** – Guided walk through the French Quarter or Bywater.
 
@@ -124,7 +126,7 @@ Build the New Orleans experience into the schedule—don't leave it to the margi
 
 **Murder mystery dinner** – Sounds like forced fun, works better than it should in a city this theatrical. The [murder mystery dinner guide](/guides/nola-group-murder-mystery-dinner-guide/) covers the formats, including shows that come to your house.
 
-**Second line parade** – Hire a brass band to lead your group through the streets
+**Second line parade** – Hire a brass band to lead your group through the streets. The [brass band hire logistics guide](/guides/nola-group-brass-band-hire-logistics-guide/) covers what booking one actually involves.
 
 ## Where to Eat (Group-Friendly)
 
