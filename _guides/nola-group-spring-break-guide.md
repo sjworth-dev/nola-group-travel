@@ -205,6 +205,8 @@ Not everything is worth the money for a spring break group. Here's the honest fi
 
 Private swamp tour (group charter), private second line (hire a brass band to lead your group through the streets), or a private chef cooking a Creole dinner at your house. These get dramatically cheaper when split twenty ways.
 
+**The alternative-break version:** if the crew wants the week to count for something, swap a pool day for a work day. The [volunteer build day guide](/guides/nola-group-volunteer-build-day-guide/) covers a single service day inside a normal trip, and the [volunteer trip guide](/guides/volunteer-trip-guide/) covers building the whole week around it. Either way, line up the host organization before you book — spring is when everyone else has the same idea.
+
 ---
 
 ## French Quarter at Night: The Honest Guide
