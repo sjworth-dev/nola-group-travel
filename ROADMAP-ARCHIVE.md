@@ -2387,3 +2387,9 @@ Append-only history. The live ROADMAP.md keeps only the current backlog; every c
 2026-11-29 (run 2) UTC — fix: `corporate-retreat.md` seasonality — spring/October flagged as peak pricing, January and late-Aug–mid-Sept value notes added, "group of 15-30" → "a big team".
 2026-11-29 (run 2) UTC — fix: property balance sweep — no-op; remaining Castleday/Syd hits are single neutral home-neighborhood mentions (bywater, bywater-deep-dive, lower-garden-district) plus the where-to-stay field page.
 2026-11-29 (run 2) UTC — backlog: no changes; Up Next empty.
+
+2026-11-30 UTC — note: `## Up Next` empty, so no new page (human-gated; ROADMAP.md governs over the runner prompt's "at most 2 new pages / generate backlog" instruction). Refresh queue fully checked, oldest-dated fallback used.
+2026-11-30 UTC — expand: refresh `group-games-activities-guide.md` (oldest, 2026-08-09) — verdict opener, retitled (47 chars, "group activities in new orleans")/redescribed, replaced clinical group-size columns with natural wording, removed invented prices (casino-night range, per-person cost column → relative cost), dropped variable lead-time lines and the named trivia app, replaced an inaccurate jazz-recordings scavenger question, hedged Rock 'n' Bowl specifics, seasonality-checked the peak/summer lines, added links to plan-a-group-trip, trivia-night, escape-room, scavenger-hunt, open-container, casino, budget and rainy-day guides.
+2026-11-30 UTC — seo: interlink `guys-weekend-guide.md` → group-games-activities-guide and nola-group-escape-room-guide (group-games guide previously had 1 inbound link sitewide).
+2026-11-30 UTC — fix: property balance sweep — no-op; remaining Castleday/Syd hits are single neutral home-neighborhood mentions (bywater, bywater-deep-dive, lower-garden-district) plus the where-to-stay field page.
+2026-11-30 UTC — backlog: no changes; Up Next empty.
