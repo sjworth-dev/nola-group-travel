@@ -108,6 +108,10 @@ Not officially a bachelor party, but the same energy. Here's what works.
 
 **Bar trivia** — For the night nobody wants to go big. Split into teams, let the grudges form. See the [bar trivia guide](/guides/nola-group-trivia-guide/).
 
+**Rock 'n' Bowl** — A bowling alley with a live band and a dance floor, which settles the argument between the guys who want an activity and the guys who want a bar. It's in the [group activities guide](/guides/group-games-activities-guide/), along with cornhole brackets and the rest of the non-bar options.
+
+**Escape room** — The rainy-afternoon fallback. A big crew splits across rooms and races; the [escape room guide](/guides/nola-group-escape-room-guide/) covers how to book it.
+
 **Poker night at the house** — If you have a big private rental, one night just playing cards and ordering delivery hits different. Not everything needs to be a scheduled activity. If the group wants real stakes, the [casino guide](/guides/nola-casino-guide/) covers the other option.
 
 **Private second line** — Hire a brass band to lead your group through the streets. This is genuinely one of the most fun things you can do in New Orleans with a large group. See the [second line guide](/guides/second-line-guide/) for how to book.
