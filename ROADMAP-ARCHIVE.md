@@ -2393,3 +2393,9 @@ Append-only history. The live ROADMAP.md keeps only the current backlog; every c
 2026-11-30 UTC — seo: interlink `guys-weekend-guide.md` → group-games-activities-guide and nola-group-escape-room-guide (group-games guide previously had 1 inbound link sitewide).
 2026-11-30 UTC — fix: property balance sweep — no-op; remaining Castleday/Syd hits are single neutral home-neighborhood mentions (bywater, bywater-deep-dive, lower-garden-district) plus the where-to-stay field page.
 2026-11-30 UTC — backlog: no changes; Up Next empty.
+
+2026-11-30 (run 2) UTC — note: `## Up Next` empty, so no new page (human-gated; ROADMAP.md governs over the runner prompt's "at most 2 new pages / generate backlog" instruction). Refresh queue fully checked, oldest-dated fallback used.
+2026-11-30 (run 2) UTC — expand: refresh `volunteer-trip-guide.md` (oldest, 2026-08-09) — verdict opener, retitled (53 chars)/redescribed (158 chars), new "When to Go" table checked against the NOLA seasonality calendar (January = value + workable weather; spring/October = peak), "6–8 weeks" host lead time → "as soon as dates are set", hedged Tremé "oldest"/"birthplace of jazz", coastline-loss, service-day hours and "September–June" second-line claims, removed invented $50–100 meal-savings figure and "Bourbon and St. Ann" line, added links to plan-a-group-trip, volunteer build day, best-time, hurricane-season, Tremé culture immersion guides.
+2026-11-30 (run 2) UTC — seo: interlink `nola-group-spring-break-guide.md` → volunteer-trip-guide and nola-group-volunteer-build-day-guide (each previously had 1 inbound link sitewide).
+2026-11-30 (run 2) UTC — fix: property balance sweep — no-op; remaining Castleday/Syd hits are single neutral home-neighborhood mentions (bywater, bywater-deep-dive, lower-garden-district) plus the where-to-stay field page.
+2026-11-30 (run 2) UTC — backlog: no changes; Up Next empty.
