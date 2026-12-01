@@ -248,7 +248,7 @@ Incremental cost for 5 nights vs. 3 nights (per person, additional 2 nights):
 
 **Not accounting for airport transfers.** Two trips for 20 people = significant cost if you're not coordinating.
 
-**Over-paying for activities.** Many of the best things here are free. Don't spend $80/person on something you could do for $15.
+**Over-paying for activities.** Many of the best things here are free. Don't spend $80/person on something you could do for $15. The [budget itinerary](/guides/budget-itinerary-guide/) lays out four days built around the free stuff.
 
 **Festival weekend surprise.** Check the event calendar for your dates. Arriving during Essence Festival, Jazz Fest, or Mardi Gras with no warning about prices is a budget-breaking mistake.
 

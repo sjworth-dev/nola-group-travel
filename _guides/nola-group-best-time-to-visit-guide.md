@@ -98,7 +98,7 @@ October sits inside hurricane season and is simultaneously the most expensive, m
 
 **Group wants a specific festival:** Build the trip around the festival's dates, not the season. Mardi Gras and Jazz Fest both move annually — confirm the current year's dates before you book anything else. Once the dates are locked, the [3-day itinerary](/guides/itinerary-3-day/) shows how to fill a Thursday-to-Sunday stay, and the [5-day itinerary](/guides/itinerary-5-day/) stretches it for a group that wants room to breathe.
 
-**Group is budget-primary:** Late January or late August through mid-September. Real savings, not marketing-speak savings.
+**Group is budget-primary:** Late January or late August through mid-September. Real savings, not marketing-speak savings. Dates are only half of it — the [budget itinerary](/guides/budget-itinerary-guide/) builds the days around what's free, and the [budget guide](/guides/budget-guide/) has the line-item math.
 
 **Group is a multigenerational family:** Pick the month the oldest and youngest travelers can both tolerate, then build around it with the [family reunion playbook](/guides/family-reunion/); holiday-weekend versions live in the [holiday gathering guide](/guides/holiday-gathering/). If anyone has mobility limits, weigh heat hardest — the [accessible New Orleans guide](/guides/accessible-group-guide/) covers why.
 
