@@ -64,7 +64,7 @@ The most efficient morning structure for groups doing a Crescent Park visit is t
 
 **The neighborhood café landscape:**
 
-The blocks immediately adjacent to the Piety Street entrance have several options — small cafés, the Bywater American Bistro, and a handful of neighborhood coffee operations. These are small operations and not designed for groups arriving simultaneously, so the right approach is to send two or three people ahead while the rest of the group walks toward the park entrance, or to do a staggered coffee run rather than attempting to serve 20 people at a small counter at once.
+The blocks immediately adjacent to the Piety Street entrance have a few options: small cafés and a handful of neighborhood coffee operations. These are small operations and not designed for groups arriving simultaneously, so the right approach is to send two or three people ahead while the rest of the group walks toward the park entrance, or to do a staggered coffee run rather than attempting to serve 20 people at a small counter at once.
 
 The practical alternative: set up the villa coffee operation before leaving. The whole crew showing up with an insulated pitcher of good coffee is better than a dozen people milling around a café that seats 18.
 
@@ -125,8 +125,6 @@ For groups walking from the Marigny: the upper entrance on Chartres and Elysian 
 ## What Else Is Near the Park
 
 **Bacchanal Wine:** Poland Avenue, three blocks from the Piety Street entrance. The ideal post-park lunch. Open midday.
-
-**The Bywater American Bistro:** On Chartres near the upper park entrance. More formal than Bacchanal, appropriate for a group brunch.
 
 **The St. Claude Arts District:** From the park, St. Claude Avenue is a 5-10 minute walk inland. The gallery and studio corridor is a natural pairing with a morning park visit for groups interested in the Bywater's creative culture.
 

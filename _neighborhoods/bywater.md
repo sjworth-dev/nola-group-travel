@@ -61,8 +61,6 @@ The Bywater has more purpose-built large-group inventory than most New Orleans n
 
 **Pizza Delicious** – New York-style pizza that New Yorkers respect.
 
-**Bywater American Bistro** – Nina Compton's neighborhood spot. One of the best meals in the city.
-
 ### Breakfast/Brunch
 
 **The Orange Couch** – Cozy coffee shop. Great pastries.

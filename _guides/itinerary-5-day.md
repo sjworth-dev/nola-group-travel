@@ -83,7 +83,7 @@ Rideshare to [Mid-City](/neighborhoods/mid-city/). City Park's Besthoff Sculptur
 
 ### 10:30 AM — Option B: Bywater Exploration
 
-Uber to the [Bywater](/neighborhoods/bywater/). Crescent Park riverfront walk, Euclid Records, coffee at Satsuma or Orange Couch, lunch at Bywater American Bistro or Pizza Delicious. This is the other side of the city from the Garden District — different architecture, different pace, worth knowing either way.
+Uber to the [Bywater](/neighborhoods/bywater/). Crescent Park riverfront walk, Euclid Records, coffee at Satsuma or Orange Couch, lunch at Pizza Delicious or The Joint. This is the other side of the city from the Garden District — different architecture, different pace, worth knowing either way.
 
 ### 2:00 PM — The Marigny
 

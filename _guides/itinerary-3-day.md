@@ -111,7 +111,7 @@ Before you chase the city's big attractions, spend an hour in your home neighbor
 |----------|------------|---------------|
 | French Quarter | Central Grocery | Muffuletta, counter service, great for groups |
 | Magazine Street | Turkey and the Wolf | Counter service, best sandwiches in town |
-| Bywater | Bywater American Bistro | Excellent, call ahead for groups |
+| Bywater | Pizza Delicious | Counter service, easy with a crowd |
 | Mid-City | Parkway Bakery | Roast beef po-boy, counter service |
 
 ### 2:00 PM — Afternoon Activity (Pick One)
