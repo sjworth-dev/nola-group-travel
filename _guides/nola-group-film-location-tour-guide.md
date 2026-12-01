@@ -87,7 +87,7 @@ Pick one neighborhood and go deep. The Garden District is the strongest single-n
 **Structure:**
 - 9:30am: Start at the Magazine Street / Garden District edge
 - Walk north into the neighborhood via Prytania or Coliseum
-- Hit Lafayette Cemetery as a midpoint anchor (free to enter during public hours)
+- Hit Lafayette Cemetery as a midpoint anchor (entry is by guided tour since its fall 2026 reopening; check current access, or shoot it from the gates)
 - Loop back toward Magazine through Washington Avenue
 - Lunch on Magazine Street before heading on
 
@@ -161,7 +161,7 @@ The film location tour is a framing device for neighborhood walking that would b
 
 4. **Take a rideshare between neighborhoods, not at the start.** The impulse is to rideshare to the first stop to save energy. Don't — the walk to the first neighborhood is part of the experience. Take the rideshare between neighborhoods, where saving transit time actually matters.
 
-5. **The cemetery connection is real.** Both Lafayette Cemetery (Garden District) and St. Louis Cemetery No. 1 (French Quarter) appear in film and television productions. Lafayette is free and accessible to the public. St. Louis No. 1 requires a licensed guide. If the group is interested in the cemetery piece of the tour, build it into the schedule with lead time.
+5. **The cemetery connection is real.** Both Lafayette Cemetery (Garden District) and St. Louis Cemetery No. 1 (French Quarter) appear in film and television productions. Lafayette reopened in fall 2026 after a long closure, with entry by guided tour; confirm current rules. St. Louis No. 1 requires a licensed guide. If the group is interested in the cemetery piece of the tour, build it into the schedule with lead time.
 
 6. **Current production activity is visible.** New Orleans has active productions filming regularly. You will occasionally walk past a set or a location scout. This is not a disruption to the tour — it is the tour. The city as a working film location is part of what makes the walk interesting.
 

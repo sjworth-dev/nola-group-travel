@@ -90,7 +90,7 @@ This is a walk, not a tour. If you want the route mapped out, the [Garden Distri
 
 **What to look for:**
 - Greek Revival, Italianate, and Victorian architecture, some of the finest examples in the South
-- The Lafayette Cemetery No. 1 on Washington Avenue — free entry, historically significant, genuinely beautiful
+- The Lafayette Cemetery No. 1 on Washington Avenue — historically significant, genuinely beautiful, and open again by guided tour since fall 2026 (check current access before you go)
 - Street signs indicating which historic district you're in
 - The garden plantings, especially in spring and fall
 

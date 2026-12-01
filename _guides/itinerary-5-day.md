@@ -117,7 +117,7 @@ Royal Street for galleries and street musicians, Jackson Square for the Cathedra
 
 ### 3:00 PM — Garden District
 
-St. Charles Streetcar uptown, off at Washington Avenue. Walk the [Garden District](/neighborhoods/garden-district/): the mansions, the live oak alleys, Lafayette Cemetery No. 1 — the oldest above-ground cemetery in the city, genuinely atmospheric, free during open hours. Streetcar back, or walk Magazine Street on the way.
+St. Charles Streetcar uptown, off at Washington Avenue. Walk the [Garden District](/neighborhoods/garden-district/): the mansions, the live oak alleys, Lafayette Cemetery No. 1, genuinely atmospheric and reported reopened for guided tours in fall 2026 after a long closure (check current access before counting on getting inside). Streetcar back, or walk Magazine Street on the way.
 
 ### 7:00 PM — Dinner
 

@@ -123,7 +123,7 @@ Best done in the afternoon before sunset. Book ahead — see the [swamp tour opt
 No plan, no tour guide. Walk from Canal Street down Royal Street (galleries, architecture, jazz on the street), through Jackson Square (St. Louis Cathedral, the Moonwalk), then Café Du Monde for beignets. 2-3 hours, free.
 
 **Option C: Garden District Walk**
-Take the St. Charles Streetcar to Washington Avenue. Walk the Garden District. St. Charles mansions, Lafayette Cemetery No. 1, Commander's Palace (if you haven't been). 2 hours, free.
+Take the St. Charles Streetcar to Washington Avenue. Walk the Garden District. St. Charles mansions, Commander's Palace (if you haven't been), and Lafayette Cemetery No. 1, which reopened in fall 2026 by guided tour after a long closure, so check access first. 2 hours, and the walk itself is free.
 
 **Option D: Pool Day**
 It's your vacation. If half the group doesn't want to go anywhere, don't make them. Home base with a pool is a legitimate choice. The people who want to explore can go; the people who want to decompress can stay.
