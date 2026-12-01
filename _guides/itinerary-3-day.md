@@ -11,7 +11,7 @@ Three days is the right length for a big group in New Orleans: long enough to fe
 
 Still choosing dates? Start with the [best time to visit](/guides/nola-group-best-time-to-visit-guide/) and the [group trip planning hub](/guides/plan-a-group-trip/) first, then come back here to fill the days.
 
-This itinerary is written for a big group staying together at a large-format villa. It's structured to give your group the essential New Orleans experiences while building in the flexibility that large groups always need. It's a framework, not a schedule — for the version that stretches this into a longer stay, see the [5-day itinerary](/guides/itinerary-5-day/). First time in town? The [first-timer guide](/guides/first-timer-guide/) covers what to know before you land.
+This itinerary is written for a big group staying together at a large-format villa. It's structured to give your group the essential New Orleans experiences while building in the flexibility that large groups always need. It's a framework, not a schedule — for the version that stretches this into a longer stay, see the [5-day itinerary](/guides/itinerary-5-day/), and if the crew can only spare two nights, the [48-hour itinerary](/guides/itinerary-weekend-warrior/) is the compressed cut. First time in town? The [first-timer guide](/guides/first-timer-guide/) covers what to know before you land.
 
 Adjust the activities to match your group's personality. If your group hates museums, skip the ones marked optional and add more pool time. If half your group wakes up early and half doesn't, split and reconvene. The bones of the itinerary hold either way.
 
