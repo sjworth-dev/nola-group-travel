@@ -206,11 +206,11 @@ The weekend before Fat Tuesday (Orpheus Sunday, Lundi Gras Monday) is often the 
 
 October is peak season, not shoulder: best weather of the year, full pricing. The [October group trip guide](/guides/nola-group-october-guide/) has the honest read.
 
-**Voodoo Music + Arts Experience (late October weekend)**
-- Major music festival in City Park
-- National headliners, rock and hip-hop focused
-- Smaller than Jazz Fest but significant for music groups
-- Group impact: Mid-City and City Park area books fast — for the largest selection, book 6+ months out. The [Voodoo Fest guide](/guides/nola-voodoo-fest-guide/) covers tickets, camping-adjacent logistics, and pairing it with Halloween week.
+**Voodoo Music + Arts Experience (on hiatus)**
+- The City Park music festival historically tied to Halloween weekend
+- Last held in October 2019; no return has been announced
+- Resale listings and third-party calendars are not proof of a festival — only the official site counts
+- Group impact: none while it's dark. Plan [Halloween weekend](/guides/halloween-guide/) on its own merits; the [Voodoo Fest status guide](/guides/nola-voodoo-fest-guide/) covers how to verify a return.
 
 **New Orleans Film Festival (late October)**
 - Independent films screened across the city; see the [film festival guide](/guides/nola-group-film-festival-guide/) for how to work it into a group trip
@@ -274,7 +274,6 @@ Every event above carries the same booking advice — for the largest selection,
 | New Year's Eve | Very high |
 | Southern Decadence | High |
 | French Quarter Fest | High |
-| Voodoo Fest | High |
 | Halloween Weekend | High |
 | Bayou Classic | Moderate-high |
 | St. Patrick's Day | Moderate |

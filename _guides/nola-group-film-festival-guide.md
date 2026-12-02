@@ -9,7 +9,7 @@ date: 2026-10-27
 
 **Verdict: worth it as a half-day for the film-minded half of your crew, not as the trip's centerpiece.** Skip it if only two people are excited.
 
-October in New Orleans is loud. Voodoo Fest fills City Park, Halloween takes over the Quarter, and the whole city is running on peak-season energy. The New Orleans Film Festival is the quiet one in the mix — a week of independent film screenings spread across theaters and venues around town, built for sitting in a dark room instead of standing in a crowd.
+October in New Orleans is loud. Halloween takes over the Quarter, Krewe of Boo rolls, and the whole city is running on peak-season energy. The New Orleans Film Festival is the quiet one in the mix — a week of independent film screenings spread across theaters and venues around town, built for sitting in a dark room instead of standing in a crowd.
 
 That contrast is the actual case for it. A big group doing a full October trip burns out fast on nonstop outdoor events in the heat and noise; a film festival slot is a genuine change of pace that still counts as doing something distinctly New Orleans, since the festival programs a real amount of Louisiana-made and Louisiana-set work alongside the wider independent-film slate.
 
@@ -46,9 +46,9 @@ The New Orleans Film Festival runs for about a week in late October (the 2026 ru
 
 ## How It Fits Into an October Trip
 
-October is New Orleans' single busiest month — Voodoo Fest, Halloween in the Quarter, and the year's best weather all land in the same few weeks. A group doing a full October trip is often already running at full throttle by day two. The film festival works as a deliberate change of pace inside that stretch, not a competitor to it.
+October is New Orleans' single busiest month — Halloween in the Quarter, the Krewe of Boo parade, and the year's best weather all land in the same few weeks. A group doing a full October trip is often already running at full throttle by day two. The film festival works as a deliberate change of pace inside that stretch, not a competitor to it.
 
-| Factor | Film Festival slot | Voodoo Fest / Halloween crowds |
+| Factor | Film Festival slot | Halloween street crowds |
 |---|---|---|
 | Setting | Indoor, seated, quiet | Outdoor, standing, loud |
 | Pace | Scheduled screening blocks | All-day wandering/standing |

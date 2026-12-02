@@ -162,7 +162,7 @@ If you go: choose inland-adjacent accommodation with a clear evacuation plan, mo
 
 **The honest picture:** The turnaround month. Early October still carries heat and hurricane risk. By mid-October, the weather starts breaking. Late October brings the city's best weather: 75-80°F, manageable humidity, the first real outdoor-friendly afternoons since April.
 
-**Halloween:** New Orleans does Halloween exceptionally well. The [Krewe of Boo parade](/guides/halloween-guide/), costume culture throughout the city, and Voodoo Fest (usually late October) make this an excellent time for the right kind of group — and one of the most heavily booked.
+**Halloween:** New Orleans does Halloween exceptionally well. The [Krewe of Boo parade](/guides/halloween-guide/), and costume culture throughout the city make this an excellent time for the right kind of group — and one of the most heavily booked.
 
 **For groups:** October is peak season, not a quiet fall alternative to spring — book with the same urgency, especially for late October weekends. For the largest selection, book 6+ months out.
 

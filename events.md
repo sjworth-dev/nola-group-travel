@@ -24,18 +24,6 @@ permalink: /events/
   {
     "@context": "https://schema.org",
     "@type": "Festival",
-    "name": "Voodoo Music + Arts Experience 2026",
-    "startDate": "2026-10-29",
-    "endDate": "2026-11-01",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {"@type": "Place", "name": "City Park", "address": {"@type": "PostalAddress", "addressLocality": "New Orleans", "addressRegion": "LA", "addressCountry": "US"}},
-    "description": "Halloween-weekend music festival in New Orleans.",
-    "url": "https://nolagrouptravel.com/events/"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Festival",
     "name": "Mardi Gras 2027",
     "startDate": "2027-01-29",
     "endDate": "2027-02-09",
@@ -68,7 +56,7 @@ This guide covers every major event with exact dates, what to expect, and how to
 
 ## What's Coming Up in 2026
 
-The first half of 2026 is behind us (Mardi Gras, French Quarter Fest, and Jazz Fest details for those are kept below for reference — see the [2027 calendar](#2027-event-calendar) for the next editions). Here's what's still ahead this year: Essence Fest over July 4th weekend, Satchmo Summerfest in August, Southern Decadence over Labor Day, Voodoo on Halloween weekend, and Saints season. Big-group housing for all of these books out months ahead — if your dates are set, [lock in where you're staying](/where-to-stay/) first.
+The first half of 2026 is behind us (Mardi Gras, French Quarter Fest, and Jazz Fest details for those are kept below for reference — see the [2027 calendar](#2027-event-calendar) for the next editions). Here's what's still ahead this year: Essence Fest over July 4th weekend, Satchmo Summerfest in August, Southern Decadence over Labor Day, Halloween weekend, and Saints season. Big-group housing for all of these books out months ahead — if your dates are set, [lock in where you're staying](/where-to-stay/) first.
 
 ## 2026 Event Calendar
 
@@ -169,17 +157,16 @@ One of the country's largest LGBTQ+ celebrations. Centered in the French Quarter
 
 ---
 
-### Voodoo Music + Arts Experience 2026
+### Voodoo Music + Arts Experience (on hiatus)
 
-**October 29 - November 1, 2026** (Halloween weekend)
+**Not scheduled.** Voodoo Fest last ran in City Park in October 2019 and no return has been announced.
 
-Major rock/electronic festival in City Park. Think Coachella meets New Orleans Halloween.
+Ticket-resale sites and scraped calendars still list dates for it. Ignore them unless the festival's own official channels announce a lineup.
 
 **For Groups:**
-- 3-day passes required
-- City Park location (not in the Quarter)
-- Costumes encouraged—it's Halloween weekend
-- Great for younger groups
+- Plan Halloween weekend on its own merits — Frenchmen Street and the Krewe of Boo parade run regardless
+- The [Halloween guide](/guides/halloween-guide/) covers the weekend
+- The [Voodoo Fest status guide](/guides/nola-voodoo-fest-guide/) covers how to verify a return
 
 ---
 
@@ -249,7 +236,7 @@ Earlier Mardi Gras than 2026—carnival season will be compressed.
 | **July** | Essence Festival, Running of the Bulls (San Fermin) |
 | **August** | Satchmo Summerfest, White Linen Night |
 | **September** | Southern Decadence, Saints season begins |
-| **October** | Voodoo Festival, Boo at the Zoo |
+| **October** | Halloween weekend, Krewe of Boo, Boo at the Zoo |
 | **November** | Po-Boy Festival, Saints games |
 | **December** | Celebration in the Oaks, New Year's Eve |
 
@@ -273,7 +260,7 @@ Expect premium pricing during major events:
 | Jazz Fest | 1.5-2x normal |
 | Essence Festival | 1.5-2x normal |
 | French Quarter Fest | 1.25x normal |
-| Voodoo | 1.5x normal |
+| Halloween weekend | 1.5x normal |
 | Regular weekends | Baseline |
 
 ### Transportation
@@ -315,7 +302,6 @@ During festivals, forget about driving:
 **Music lovers:**
 - Jazz Fest (obvious choice)
 - French Quarter Fest (more intimate)
-- Voodoo (rock/electronic fans)
 
 ---
 

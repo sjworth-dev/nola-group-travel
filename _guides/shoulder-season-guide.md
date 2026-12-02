@@ -57,7 +57,7 @@ October is not a value month. It's peak season — right up there with spring �
 **What October actually offers:**
 - Temperatures in the 60s–80s — the best stretch of weather New Orleans gets all year
 - Halloween with a genuinely local character. The city takes costumes seriously all month long, not just on October 31st.
-- Voodoo Fest (typically around Halloween): a major music festival in City Park. Check the official site for current dates and lineup.
+- Voodoo Fest, the City Park music festival once tied to Halloween weekend, has not run since 2019. The [status guide](/guides/nola-voodoo-fest-guide/) covers how to check for a return.
 - Krewe of Boo: a Halloween parade, expected the last weekend of October (October 24 in 2026; confirm before you plan around it) — parade production without Mardi Gras crowd levels.
 - The city running at full capacity without being overwhelmed.
 
@@ -136,13 +136,13 @@ It's also the most local version of the city you'll experience.
 
 ## Specific Events Worth Building Trips Around
 
-Not everything on this list falls in a genuine value window — Voodoo Fest and Krewe of Boo land in October, which is peak season (see above). They're included because group organizers search for them alongside shoulder events, and the honest pricing context matters either way.
+Not everything on this list falls in a genuine value window — Halloween and Krewe of Boo land in October, which is peak season (see above). They're included because group organizers search for them alongside shoulder events, and the honest pricing context matters either way.
 
 | Event | Typical Timing | What It Is |
 |-------|---------------|-----------|
 | Satchmo SummerFest | Early August | Free festival celebrating Louis Armstrong |
 | Southern Decadence | Labor Day weekend | LGBTQ+ celebration, French Quarter |
-| Voodoo Fest | Around Halloween | Major music festival, City Park |
+| Halloween weekend | October 31 and the days around it | Citywide costume weekend, centered on Frenchmen Street |
 | Krewe of Boo | Late October | Halloween parade, full New Orleans parade experience |
 | Bayou Classic | Thanksgiving weekend | Grambling vs. Southern University football rivalry game |
 | Sugar Bowl | Date varies (January 15 in 2027, per current schedule) | Major college football bowl game |
