@@ -212,6 +212,8 @@ is queue work, not new-page work.
 
 
 
+<!-- PROPOSAL (2026-12-02, for human review — not applied): the "New Orleans Seasonality (Ground Truth)" section lists Voodoo Fest as an October demand driver. Voodoo Music + Arts Experience last ran in October 2019 and has no announced return; it is absent from _data/nola_calendar.yml. Suggest replacing "Voodoo Fest" there with "Krewe of Boo" (October stays peak on weather + Halloween alone), so future refreshes stop re-propagating it. -->
+
 <!-- BLOCKED: nola-group-fqf-vs-jazz-fest-guide.md — on verification, french-quarter-fest.md already has a dedicated "How FQF Differs From Jazz Fest" section (its own comparison table: cost, location, scale, lineup, vibe, food, crowds, logistics, best-for, plus a verdict paragraph) — this covers 70%+ of what a standalone comparison page would say; the Up Next note that flagged this as distinct from jazz-fest-group-guide.md's "vs. Mardi Gras" section didn't check french-quarter-fest.md itself. Revisit only if a genuinely deeper angle emerges (e.g. a doing-both-in-one-trip logistics guide) that isn't just a re-run of the existing table. -->
 
 <!-- BLOCKED: nola-group-guys-weekend-guide.md — 70%+ covered by existing guys-weekend-guide.md (golf, fishing, sports bars, nightlife, itinerary, accommodation) -->
