@@ -107,7 +107,7 @@ Not every parade in the season has the same character. The time of day and the n
 
 ## Parade Watching Positions by Group Size
 
-Not every spot on a parade route works equally for a group of 20.
+Not every spot on a parade route works equally for a group of 20. The table is the short version; the [parade watching guide](/guides/nola-group-parade-watching-guide/) covers picking a side of the route, keeping everyone together, and getting out afterward.
 
 | Position | Best For | Group Size Reality |
 |----------|----------|-------------------|

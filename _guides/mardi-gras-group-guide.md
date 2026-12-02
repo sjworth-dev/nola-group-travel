@@ -62,7 +62,7 @@ The superkrewe weekends — the Saturday and Monday before Fat Tuesday — are w
 
 Most of the large, nationally famous parades run the **Uptown route**: starting near Napoleon Avenue and traveling down St. Charles Avenue, turning onto Canal Street, and ending in the Central Business District.
 
-St. Charles Avenue is the premier viewing spot. Two miles of oak-canopied boulevard, lined with people, floats rolling slowly past at all hours. The avenue is closed to traffic when parades run — which means no cars, no Ubers, and a genuinely pedestrian city for hours at a stretch.
+St. Charles Avenue is the premier viewing spot. Two miles of oak-canopied boulevard, lined with people, floats rolling slowly past at all hours. The avenue is closed to traffic when parades run — which means no cars, no Ubers, and a genuinely pedestrian city for hours at a stretch. Which side of the avenue you stand on, how early to claim it, and where twenty people go to the bathroom are covered in the [parade watching guide](/guides/nola-group-parade-watching-guide/).
 
 ### Best Viewing Spots on St. Charles
 
@@ -71,7 +71,7 @@ St. Charles Avenue is the premier viewing spot. Two miles of oak-canopied boulev
 | Napoleon Ave (parade start) | Floats haven't run out of throws yet | Far Uptown, harder to get to |
 | Louisiana Ave / Magazine intersection | Central, multiple routes nearby | Gets very packed on superkrewe nights |
 | Jackson Ave | Good density, accessible | Still crowded on peak nights |
-| Lee Circle | Near end of route, city view | Parade winds down here |
+| Harmony Circle (formerly Lee Circle) | Near end of route, city view | Parade winds down here |
 | Canal Street | Downtown, classic, energy is high | Most crowded spot on the route |
 
 **The ladder tradition:** Many locals bring or rent custom bleacher ladders with child seats on top — you'll see them all along St. Charles. For a group of adults, they're less necessary, but they're useful for people who want to catch throws more reliably. If your group has its own ambitions of riding a float instead of just catching what comes off one, the [float rider guide](/guides/nola-group-parade-float-rider-guide/) covers what krewe membership and riding actually involve.
@@ -182,7 +182,7 @@ By mid-afternoon, most of the organized parades are done. The city shifts into o
 
 2. **Wear pockets or a bag.** You'll catch beads, doubloons, cups, and stuffed animals. You need somewhere to put them. There's an actual etiquette to the catching — the [bead-throwing etiquette guide](/guides/nola-group-bead-throwing-etiquette-guide/) covers it so your group doesn't look like the out-of-towners.
 
-3. **Eat before the big parades.** Restaurants along the parade routes get overwhelmed before major parades. Either eat early or plan to eat after. Have food at the house.
+3. **Eat before the big parades.** Restaurants along the parade routes get overwhelmed before major parades. Either eat early or plan to eat after. Have food at the house. Drinks on the route go in cans or plastic, never glass — the [open container guide](/guides/nola-group-open-container-law-guide/) has the actual rules.
 
 4. **Bring wet wipes.** The city runs out of hand soap. The streets are not clean.
 

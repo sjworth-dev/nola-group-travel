@@ -68,7 +68,7 @@ Here is why it works when the group is at full headcount:
 
 **When to claim it:** For Zulu, arrive by 8am if you want a solid neutral ground position between Jackson and Napoleon. By 9am, the premium spots are claimed. By 10am, the whole avenue is dense.
 
-**What to bring:** Folding camp chairs, a cooler, water, whatever food the group is carrying. On the neutral ground, you are committed to your spot for at least two to three hours. There are no bars on the neutral ground. Plan accordingly.
+**What to bring:** Folding camp chairs, a cooler, water, whatever food the group is carrying. On the neutral ground, you are committed to your spot for at least two to three hours. There are no bars on the neutral ground. Plan accordingly — the [parade watching guide](/guides/nola-group-parade-watching-guide/) has the full packing list and the bathroom plan.
 
 **The costume situation:** Groups in matching costumes become visible landmarks in a crowd. This is not vanity — it is logistics. A group of 20 in matching purple and gold suits is findable in a crowd of 50,000 in a way that 20 people in street clothes is not. The costume serves a coordination function on Mardi Gras Day.
 
