@@ -11,7 +11,7 @@ date: 2026-10-14
 
 Most group organizers default to spring — Jazz Fest, Mardi Gras, French Quarter Fest. Those trips are excellent. They're also expensive and crowded with every other group that made the same decision.
 
-October runs into the exact same problem, and groups who go in expecting a discount get surprised. The weather breaks in early to mid-October and stays comfortable through the end of the month — it's the best stretch of weather New Orleans gets all year. That's precisely why it isn't a value month: the city fills up on the strength of the weather alone, before Voodoo Fest or Halloween even enter the picture. What October offers instead of a discount is a different kind of peak — no Mardi Gras parade logistics, no Jazz Fest shuttle chaos, just the city at its best-functioning, with locals back out on the street. Then Halloween arrives — not the carved-pumpkin-on-the-porch version, but a full-city event that draws costumed crowds into the French Quarter for days. New Orleans doesn't do Halloween like other cities. It does it like New Orleans does everything: louder, weirder, and with better bars.
+October runs into the exact same problem, and groups who go in expecting a discount get surprised. The weather breaks in early to mid-October and stays comfortable through the end of the month — it's the best stretch of weather New Orleans gets all year. That's precisely why it isn't a value month: the city fills up on the strength of the weather alone, before Halloween even enters the picture. What October offers instead of a discount is a different kind of peak — no Mardi Gras parade logistics, no Jazz Fest shuttle chaos, just the city at its best-functioning, with locals back out on the street. Then Halloween arrives — not the carved-pumpkin-on-the-porch version, but a full-city event that draws costumed crowds into the French Quarter for days. New Orleans doesn't do Halloween like other cities. It does it like New Orleans does everything: louder, weirder, and with better bars.
 
 If you're still sequencing the whole trip, start with the [group trip planning hub](/guides/plan-a-group-trip/).
 
@@ -20,7 +20,7 @@ If you're still sequencing the whole trip, start with the [group trip planning h
 - [ ] Book accommodation 6+ months out for the largest selection of large-group villas
 - [ ] Decide whether your target weekend is Halloween-adjacent or a quieter October weekend — the crowd difference is real, and rates are high either way
 - [ ] Check the Krewe of Boo! Halloween parade date — typically the last Saturday-ish before Halloween, free to watch, confirm on the official krewe site
-- [ ] Check whether Voodoo Fest or other City Park music events are scheduled for your weekend — lineups and dates vary year to year
+- [ ] Don't plan around Voodoo Fest — it hasn't run since 2019, whatever a resale site says (the [status guide](/guides/nola-voodoo-fest-guide/) explains how to check for a return)
 - [ ] Book dinner reservations before you leave home — October is peak season, and Halloween weekend is the tightest of it
 - [ ] Pack layers: early October is warm, late October is jacket weather after dark, and an umbrella never hurts
 - [ ] Budget for at least one evening activity that isn't just bars — ghost tours and haunted history are actually good in October
@@ -77,11 +77,13 @@ If your group is flexible on exact dates, the weekend before Halloween (in 2026,
 
 ---
 
-## Voodoo Fest and City Park Events
+## Voodoo Fest: Don't Plan Around It
 
-Voodoo Music + Arts Experience — historically held in City Park over Halloween weekend — has been an anchor event for late-October trips in past years. The festival's schedule, format, and status have shifted over the years; before committing your trip around it, confirm the current-year status and dates on the official New Orleans tourism site or the festival's own page. When it's running, it's a legitimate large-group event anchor: multi-stage music in a beautiful urban park, walkable from many central neighborhoods, with food vendors and a distinct atmosphere separate from the French Quarter scene.
+Voodoo Music + Arts Experience was the City Park music festival tied to Halloween weekend, and for years it anchored late-October trips. It last ran in 2019. No return has been announced, and the dates you'll find on ticket-resale sites and scraped event calendars are placeholders, not a festival.
 
-If Voodoo Fest is running the year you're traveling, it changes the booking math considerably. Halloween weekend with a major music festival draws peak-level demand for large-group accommodations. Budget accordingly, and plan it like Jazz Fest: same lead time, same crowds, same rideshare math.
+Plan the weekend without it. The [Voodoo Fest status guide](/guides/nola-voodoo-fest-guide/) covers how to verify a real comeback and what to do if one lands after you've booked.
+
+What actually fills an October calendar: Halloween itself, the Krewe of Boo! parade, and the [New Orleans Film Festival](/guides/nola-group-film-festival-guide/) for the part of the crew that wants a dark room and a seat. The [weather guide](/guides/nola-weather-guide/) covers what to pack for all of it.
 
 For a full overview of how NOLA's festival calendar stacks up month by month, the [festival season calendar](/guides/festival-season-calendar/) is the reference.
 
@@ -95,10 +97,9 @@ Here's the part most October write-ups get wrong: this is not a discount month. 
 |-------------|--------|---------------|
 | Early October, no major event | High | Peak-season rates, a little more room to choose |
 | Mid-to-late October weekend | High | Same, plus the Krewe of Boo! and film festival crowds |
-| Voodoo Fest weekend (if running) | Very high | Treat it like a spring festival weekend |
 | Halloween weekend | Very high | The tightest inventory of the month |
 
-Voodoo Fest and Halloween weekends carry the sharpest premium and the tightest large-group inventory — treat them like Jazz Fest from a booking standpoint. A quiet October weekend with no major event attached is the closest thing to relief the month offers, but "closest thing to relief" still means booking 6+ months out for the largest selection.
+Halloween weekend carries the sharpest premium and the tightest large-group inventory — treat it like Jazz Fest from a booking standpoint. A quiet October weekend with no major event attached is the closest thing to relief the month offers, but "closest thing to relief" still means booking 6+ months out for the largest selection.
 
 If your group's real priority is saving money rather than getting the best weather, October isn't the answer. The genuine value windows are January and summer, plus late August into mid-September — the [shoulder season guide](/guides/shoulder-season-guide/) breaks those down. If you're still deciding on timing at all, the [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) ranks every month.
 
