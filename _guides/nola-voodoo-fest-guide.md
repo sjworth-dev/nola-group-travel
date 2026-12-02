@@ -1,253 +1,194 @@
 ---
-title: "Voodoo Fest Group Guide: Music, Halloween, and New Orleans"
-description: "How to do the Voodoo Music + Arts Experience with a large group. Tickets, City Park logistics, costume strategy, the French Quarter Halloween scene, and how to structure a multi-day music and Halloween weekend."
+title: "Is Voodoo Fest Still Happening in New Orleans? Not Lately"
+description: "Voodoo Fest hasn't run in City Park since 2019. Here's the honest status, how to check for a return, and how to do Halloween weekend with a group anyway."
 category: "Festivals & Events"
-card_title: "Voodoo Fest"
-card_description: "Halloween weekend music festival at City Park. Here's how to do it with a large group."
-date: 2026-08-10
+card_title: "Voodoo Fest: Is It Still On?"
+card_description: "It hasn't run since 2019. The status, how to verify a return, and the Halloween weekend that works without it."
+date: 2026-12-02
 ---
 
-New Orleans has a Halloween weekend that no other city can replicate. And the reason it's in its own category is that Halloween in New Orleans isn't one event — it's three or four events happening simultaneously, building on a city that was already strange and theatrical to begin with.
+Verdict: don't plan a trip around Voodoo Fest. The Voodoo Music + Arts Experience last ran in City Park in October 2019, and no edition has happened since. Plan a Halloween weekend instead. If the festival comes back, it's a bonus you bolt onto a trip that already works.
 
-The Voodoo Music + Arts Experience is the spine of it. A major multi-day music festival in the middle of City Park, major headliners across multiple stages, art installations woven through the grounds. And it ends on Halloween — which means the French Quarter is in full costume chaos every night after the festival gates close. It's festival-by-day and Halloween-parade-by-night, and it lasts a full weekend.
+The short history: 2020 and 2021 were cancelled in the pandemic years, 2022 was announced as a "pause," and the pause never ended. No return has been announced as of this writing.
 
-For large groups, this is a high-coordination weekend. There's a lot happening, things fill up fast, and October in New Orleans is already warm. Here's how to do it right.
+That hasn't stopped the internet from pretending otherwise. Ticket-resale pages and scraped event calendars list "Voodoo Fest" dates every year, complete with a buy button. A listing is not a festival. The only thing that counts is an announcement on the festival's own official channels, with a lineup attached.
+
+The good news is that the weekend never needed it. Halloween in New Orleans is a citywide costume event with a parade, three blocks of live music, and more ghost stories than any group can sit through. That part runs every year, on schedule, with or without a main stage.
 
 ## Quick Checklist
 
+- [ ] Check the festival's official site and social accounts before believing any Voodoo Fest date
+- [ ] Ignore resale listings and third-party calendars — they are not proof of anything
 - [ ] Book accommodations early — for the largest selection, book 6+ months out
-- [ ] Buy festival tickets as soon as they go on sale — general admission and VIP both sell through
+- [ ] Build the weekend around Halloween itself: Frenchmen Street, the Krewe of Boo parade, a ghost tour
+- [ ] Confirm the Krewe of Boo date on the krewe's official site before you lock flights
+- [ ] Make dinner reservations before arrival — October is peak season and the city is full
 - [ ] Decide on a group costume vs. individual costumes and coordinate early
-- [ ] Make dinner reservations before arrival — the city fills to capacity Voodoo weekend
-- [ ] Check which days the headliners your group cares about are performing
-- [ ] Plan for heat — late October in New Orleans can be 75-80°F during the day
-- [ ] Establish a festival meet-up point before you enter — cell service at City Park degrades in crowds
-- [ ] Stock the house for post-festival nights — you'll want a home base after long days
+- [ ] Plan for heat — late October afternoons can still reach the upper 70s
 
 ---
 
-## Understanding the Weekend Structure
+## Is Voodoo Fest Happening This Year?
 
-### The Festival
+Assume no until the festival itself says yes.
 
-Voodoo Music + Arts Experience runs across three days, typically Friday through Sunday, in City Park in Mid-City New Orleans. The festival grounds spread through the park's open lawns and under the oak canopy — multiple music stages ranging from the main stage headliners to smaller genre stages, art installations throughout the grounds, and food vendors that are better than what you'd expect from a music festival.
+| Year | What happened |
+|------|---------------|
+| 1999–2019 | Ran most years, in City Park on or around Halloween weekend |
+| 2020 | Cancelled |
+| 2021 | Cancelled |
+| 2022 | Organizers announced a "pause" |
+| Since then | No edition held, no return announced |
 
-The lineup skews toward rock, metal, hip-hop, and alternative — it's a different energy from [Jazz Fest](/guides/jazz-fest-group-guide/), which is roots and heritage. Voodoo books major national acts and typically anchors each day with a different headliner. The smaller stages often feature local and regional acts that are worth your time.
+### How to Verify a Return
 
-The festival is not specifically a Halloween event, but the timing is intentional. It ends on Halloween, and the city builds the entire weekend around that convergence.
+1. **Go to the festival's official site and social accounts.** Nowhere else counts.
+2. **Look for a lineup and an on-sale date.** A real festival announces acts. A placeholder page announces nothing.
+3. **Check the City Park events calendar.** A multi-day festival on the grounds would show up there.
+4. **Distrust the buy button.** Resale marketplaces list speculative tickets for events that don't exist yet, and sometimes for events that never will.
 
-### The City After Dark
+If you find a date on a travel blog and nowhere official, you've found a rumor.
 
-Every night after the festival closes, the action moves downtown. The French Quarter on Halloween weekend — with Voodoo Fest drawing tens of thousands of visitors — is wall-to-wall costumes, open-container street culture, and live music on every corner. Frenchmen Street in the Marigny has the better music and a higher costume-per-capita ratio than Bourbon Street. Bourbon Street has the volume and the chaos.
+### Should You Wait for It?
 
-For large groups, this means your evening plans don't compete with the festival. The festival fills the day. The city fills the night. You have two full experiences layered on top of each other.
-
-### The Halloween Overlay
-
-If your trip lands on actual Halloween (October 31st), the city reaches maximum costume saturation. Locals take Halloween seriously here — this isn't a novelty or a tourist event, it's an actual annual cultural moment. The above-ground cemeteries, the Voodoo history, the ghost tours: New Orleans earned this holiday in a way other cities haven't. Your group will fit right in, no matter how elaborate the costumes. See the [Halloween in New Orleans guide](/guides/halloween-guide/) for the city-wide picture beyond the festival grounds.
-
----
-
-## Tickets and Entry
-
-Voodoo Fest tickets are available through the official festival website. Options typically include:
-
-| Ticket Type | What It Gets You |
-|-------------|------------------|
-| General Admission (single day) | Access to all stages that day, festival grounds |
-| General Admission (full weekend) | All three days, usually a better per-day rate |
-| VIP | Elevated viewing areas, dedicated bars, shorter lines, covered areas |
-| Layaway / payment plans | Often available early in the on-sale window |
-
-**For large groups:** Buy tickets individually — there's typically no group discount, and coordinating a bulk purchase adds friction without benefit. The exception is VIP upgrades, where some festivals offer group rates. Check the official site at on-sale time.
-
-**Wristband entry:** Festival entry uses wristbands. Attach them before you leave your accommodation. Lost wristband = lost day. Not recoverable.
+No. Big-group lodging for Halloween weekend goes early, long before any festival announcement would land. Book the weekend on its own merits. If the festival returns, you already have beds. If it doesn't, you've lost nothing.
 
 ---
 
-## Getting to City Park
+## What Halloween Weekend Is Without It
 
-City Park is in Mid-City, about 3-4 miles from the French Quarter and downtown. It's a short Uber from most major neighborhoods.
+Still one of the best weekends on the calendar. The [Halloween in New Orleans guide](/guides/halloween-guide/) has the full treatment; this is the short version.
 
-### Transportation Options
+| What | Where | The verdict |
+|------|-------|-------------|
+| Halloween night street party | Frenchmen Street, Marigny | The main event. Go here, in costume |
+| Krewe of Boo parade | French Quarter route | Worth the curb time if your dates line up |
+| Bourbon Street in costume | French Quarter | One walk-through, then leave |
+| Ghost and cemetery tours | French Quarter and beyond | Book ahead; private tours suit a big group |
+| City Park | Mid-City | Lovely, quiet, and festival-free |
 
-| Method | Notes for Large Groups |
-|--------|----------------------|
-| Rideshare (Uber/Lyft) | Works for entry; surges heavily at close — budget 2-3x on departure |
-| Charter bus or van | Best option for the whole crew, door to door, fixed schedule |
-| Biking | Flat city, bike parking at the park, great in the morning coolness |
-| Official festival shuttles | Check the official site each year for current routes and pricing |
-| Driving | Limited parking, not worth the effort — leave the car at the house |
+**Calendar note:** Halloween 2027 falls on a Sunday, so the costume weekend runs Friday through Sunday night. Fly home Monday or leave before the finale.
 
-**The real answer for the whole crew:** A charter van or party bus to and from the festival both days is not excessive. You control the departure time, you don't split up waiting for multiple rideshares, and you're not standing in a post-headliner Uber queue for 45 minutes in a Halloween costume. See the [charter bus guide](/guides/nola-group-charter-bus-guide/) for booking logistics.
+**Krewe of Boo** usually rolls on a Saturday in the back half of October, and not always on Halloween weekend itself. Check the krewe's official site before you book flights around it.
 
----
+### Frenchmen Street Is the Festival Now
 
-## Inside the Festival: Group Strategy
+Three blocks of live music clubs in the Marigny, and on Halloween night the street itself fills with costumes. Blue Nile, d.b.a., and The Maison are the usual anchors, and bands play well past the hour your group planned to go home.
 
-A group of 20+ people cannot move as a single unit through a major music festival. Accept this early and plan around it.
+Start here, not on Bourbon. The crowd is denser with costumes and lighter on chaos. The [live music crawl guide](/guides/nola-group-live-music-crawl-guide/) covers how to move twenty people between clubs without losing six of them.
 
-### The Anchor Model
+### Bourbon Street, Once
 
-1. **Agree on 2-3 must-see acts** the whole group attends together — typically the headliners
-2. **Break into smaller clusters** (4-6 people) for the afternoon hours at smaller stages
-3. **Set a physical meeting point** that doesn't require a cell signal — a specific food vendor area or a distinctive art installation, not a map pin
-4. **Regroup 30-45 minutes before the headliner** at a designated spot near the main stage
+Walk it. It's loud, wall-to-wall, and full of people in extraordinary outfits carrying drinks in plastic cups. The [open container rules](/guides/nola-group-open-container-law-guide/) take two minutes to learn.
 
-This works. Trying to keep 20 people together through three stage transitions and a food vendor stop does not.
+Then leave. Navigating Bourbon with a big group on Halloween is how you end the night with a smaller group.
 
-### City Park Layout Advantages
-
-City Park is not a cramped festival site. It's a large urban park with significant open space. The festival spread means that even when the main stage is packed, the surrounding grounds are breathable. Groups have room to find each other, spread blankets, and operate as a mobile base camp in ways that aren't possible in a converted parking lot or fairgrounds setting.
-
-The oak tree canopy in parts of the park also provides genuine shade, which matters on a warm October afternoon.
-
-### Food and Drink
-
-Festival food at Voodoo is above average. Local vendors rotate and the quality reflects that. Do not skip meals at the festival to save money — the food is part of the experience and eating before a multi-hour set is non-negotiable logistics for a large group.
-
-Budget roughly:
-- Food: $30-50 per person per festival day
-- Drinks: $10-15 per drink inside the festival; most groups pre-game at the house to reduce this
-- VIP upgrade: significantly reduces in-festival drink costs and eliminates bar line waits
-
----
-
-## The French Quarter and Frenchmen Street After Dark
-
-This is where the weekend becomes something that doesn't exist anywhere else.
-
-### The Frenchmen Street Approach
-
-Frenchmen Street in the Marigny (a 10-minute walk or short Uber from the French Quarter) is where the locals go for Halloween. Three blocks of live music clubs, all of them open-air, all of them packed with people in elaborate costumes. The bars are designed for this kind of crowd. The music is live. The street culture is the point.
-
-**For large groups:** Start at Frenchmen. The energy is concentrated and the bars are manageable. Blue Nile for brass bands and dancing. d.b.a. for good live music across genres. Maison for three floors and designed-for-crowds capacity.
-
-### Bourbon Street
-
-You'll want to walk through Bourbon Street on Halloween, probably once. It's wall-to-wall, it's loud, it's walk-around cups and people in extraordinary costumes and nothing that resembles a normal street. It's worth seeing. It's not where you want to spend the whole night with 20 people — navigation becomes difficult and you lose people fast.
-
-Walk from Frenchmen, cut through the Quarter, down Bourbon to see it, then find a courtyard bar or head back to Frenchmen.
-
-### The French Quarter Bar Crawl Structure
+### A Workable Halloween Night
 
 | Time | Move |
 |------|------|
-| 9–10 PM | Frenchmen Street for music warm-up |
-| 10–11 PM | French Quarter, walk Bourbon Street |
-| 11 PM–1 AM | Return to Frenchmen or find a late-night courtyard bar |
-| After 1 AM | Wherever the night takes you — NOLA has no last call |
+| Early evening | Dinner you reserved weeks ago |
+| 9–10 PM | Frenchmen Street for the music warm-up |
+| 10–11 PM | Cut through the Quarter, walk Bourbon once |
+| 11 PM onward | Back to Frenchmen, or a courtyard bar with seats |
+| Late | The debrief at the house |
+
+### The Daytime Slots a Festival Used to Fill
+
+Without gates to get to by noon, the days are yours.
+
+- **Ghosts and history:** the [haunted history guide](/guides/haunted-history-guide/) sorts the real stories from the invented ones, and the [ghost tour booking guide](/guides/nola-group-ghost-tour-booking-guide/) covers private tours for a big group.
+- **City Park anyway:** the oaks, the sculpture garden, and the museum are all still there. The [City Park day guide](/guides/nola-group-mid-city-city-park-full-day-guide/) lays out a full day.
+- **A long lunch:** October is peak season, so reserve it. Walking up with twenty people will not end well.
 
 ---
 
-## Costume Logistics for Large Groups
+## Costume Logistics for the Whole Crew
 
-Group costumes in New Orleans on Halloween are celebrated, not laughed at. A coordinated theme for 20 people will get you noticed, photographed, and occasionally bought drinks. Commit to it. The [festival packing guide](/guides/nola-music-festival-packing-guide/) covers what to bring beyond the costume itself.
+Group costumes are celebrated here, not laughed at. A coordinated theme across twenty people gets noticed, photographed, and occasionally bought a round. Commit.
 
-### Practicalities
-
-- **Shoes matter more than anything else.** Festival days are long (6-8 hours on your feet) plus bar crawls. If your costume requires heels or constraining footwear, have a swap plan.
-- **October heat is real.** Daytime temperatures at the festival can hit 80°F. Heavy mascot costumes, full latex, or multi-layer outfits are brutal in the afternoon sun. Light, clever, or theatrical costumes age better across a full day.
-- **Masks are a festival liability.** Impaired vision, impaired communication, impaired drinking. Plan when to wear the mask (photo moments, walking into bars) vs. when it comes off (standing at a set, eating, talking).
-- **Designate a visual anchor.** One person in your group with a very visible costume element (large hat, LED lighting, bright color) becomes the meet-up signal. "Find the person in the 8-foot inflatable Pegasus" works when cell signal fails.
-- **Pre-festival costume briefing.** Do a group photo at the house before you leave for the festival each day. You'll lose people. These are the photos you keep.
-
-### Costume Transport
-
-Rideshares on Halloween weekend will sometimes decline elaborate costumes. Have a backup plan (charter van means this isn't an issue). Don't show up to an Uber in a costume that requires the driver to move the front seat.
+- **Shoes matter more than anything else.** A Halloween night is hours of standing and walking. If the costume needs heels, pack a swap.
+- **October heat is real.** Full latex and mascot heads are miserable in a warm afternoon. Light and clever ages better than heavy and elaborate.
+- **Masks are a liability.** Impaired vision, impaired conversation, impaired drinking. Wear it for the photos, then take it off.
+- **Designate a visual anchor.** One person with a tall hat or something that lights up becomes the meeting point. "Find the inflatable Pegasus" works when phones don't.
+- **Take the group photo before you leave the house.** You will lose people. That photo is the one you keep.
+- **Think about the ride.** A costume that needs the front seat moved is a costume some drivers will decline.
 
 ---
 
-## Sample Weekend Itinerary
+## If Voodoo Fest Does Come Back
 
-### Thursday: Arrival Night
+Should a real announcement land, the old playbook still applies. Treat every specific below as subject to whatever the returning festival actually publishes.
 
-- Afternoon / evening: arrivals, check in
-- Grocery run, stock the house bar
-- Low-key neighborhood dinner or take-out
-- Early night — the weekend is long
+### How It Ran
 
-### Friday: Day One at the Festival
+It was a multi-day festival in City Park over Halloween weekend, with several stages spread under the oaks. The lineup leaned rock, hip-hop, and electronic, which made it a different animal from [Jazz Fest](/guides/jazz-fest-group-guide/) and its roots-and-heritage focus.
 
-- Morning: slow start, breakfast, costume assembly
-- 11 AM – 12 PM: depart for City Park
-- Full festival day — all stages, all food, smaller acts in the afternoon
-- Headliner set in the evening
-- Return to house, change clothes if needed
-- 9 PM: Frenchmen Street
-- Late night as the group wants
+### Festival Weekend vs. Plain Halloween Weekend
 
-### Saturday: Day Two
+| | Halloween weekend | Halloween + a festival |
+|---|---|---|
+| Daytime plan | Open: tours, long lunches, City Park | Spoken for: gates to headliner |
+| Night plan | Frenchmen, the Quarter | The same, on tired legs |
+| Lodging demand | Peak season, already tight | Tighter |
+| Getting around | Normal rideshare | Surge pricing at festival close |
+| Per-person cost | Lodging, food, drinks | All that, plus passes and festival spending |
+| Coordination load | Moderate | High |
 
-- Possible split: some people at the festival, some doing city activities
-- Festival: same structure as Friday
-- Evening: French Quarter Halloween bar crawl — this is the costume night
-- Frenchmen Street, walk Bourbon, end wherever
+### The Anchor Model for a Big Group
 
-### Sunday / Halloween Day
+Twenty people cannot move through a music festival as one unit. Accept it early.
 
-- Morning: recovery, brunch
-- Afternoon options: a [cemetery walk](/guides/nola-group-cemetery-tour-guide/), Garden District tour, City Park (beautiful without the festival)
-- If Voodoo runs Sunday: attend the final headliner
-- Evening: Halloween proper — full street costumes, Frenchmen at night
-- The city is at maximum activity on actual Halloween night
+1. **Agree on two or three sets everyone attends together.** Usually the headliners.
+2. **Break into small clusters for the afternoon.** Four to six people can actually make decisions.
+3. **Set a physical meeting point.** A specific food stand or art installation, not a map pin. Cell service sags when a park fills up.
+4. **Regroup well before the headliner** at a named spot near the main stage.
 
----
+### Getting to City Park
 
-## Eating Around the Festival
+City Park is in Mid-City, a few miles from the French Quarter.
 
-The festival has good food, but you can't eat all three meals inside the gates every day. Here's how to structure it:
+| Method | The verdict for a big group |
+|--------|-----------------------------|
+| Charter van or bus | Best option: one vehicle, one departure time, no stragglers |
+| Rideshare | Fine going in, slow and surge-priced coming out |
+| Streetcar | The Canal line reaches the park's edge; slow, but it's a real option |
+| Driving | Parking is limited. Leave the car at the house |
 
-| Meal | Strategy |
-|------|----------|
-| Breakfast | At the house — prep groceries in advance |
-| Festival lunch | Budget $25-40, eat well, this is part of the experience |
-| Festival dinner | Eat before the headliner or early in the evening set |
-| Late night | Café Du Monde (beignets), Killer PoBoys, Dat Dog for post-crawl food |
-| Off-festival days | Make reservations for 1-2 real meals at notable restaurants |
-
-**Make dinner reservations before you arrive.** Voodoo Fest weekend fills the city to near-capacity. Walking up to a restaurant with 20 people on Halloween weekend will not end well.
-
----
-
-## Budget Breakdown
-
-| Category | Budget | Mid | Full Commitment |
-|----------|--------|-----|----------------|
-| 3-day GA festival pass | $150-200 | $200-250 | $350+ (VIP) |
-| Accommodations (per night) | $75-100/person | $125-175/person | $200-250/person |
-| Festival food + drinks | $75-100/day | $100-150/day | $150-200/day (VIP) |
-| Evening bar crawl | $50-75/night | $100-150/night | $200+/night |
-| Costumes | $30-50 | $75-150 | $200+ |
-| Transport (Uber/charter) | $20-40/day | $40-75/day | $100+/day (charter) |
-| **4-night total (per person)** | **~$800** | **~$1,400** | **$2,200+** |
+The [charter bus guide](/guides/nola-group-charter-bus-guide/) covers booking, and the [festival exit strategy guide](/guides/nola-group-festival-exit-strategy-guide/) covers the part everyone forgets: getting twenty people out when the headliner ends. The [festival packing guide](/guides/nola-music-festival-packing-guide/) handles what goes in the bag.
 
 ---
 
 ## Pro Tips
 
-1. **Book accommodations the moment you commit to the trip.** For the largest selection, book 6+ months out — big-group properties fill on roughly the same clock all year, and Voodoo Fest weekend is no exception.
+1. **Verify before you promise the group anything.** One person saying "Voodoo Fest is back" in the group chat, sourced from a resale site, will cost you a week of corrections.
 
-2. **Buy festival passes before the lineup is announced.** Prices often increase at each lineup reveal wave. If your group is going regardless of who's playing, buy early. The savings are real.
+2. **Book the weekend, not the festival.** For the largest selection, book 6+ months out. October is peak season here on the strength of the weather alone.
 
-3. **The smaller stages are where the festival is best.** The main stage headliners are spectacular but generic festival experiences. The smaller stages at Voodoo — local acts, genre-specific tents, brass bands — are what make it a New Orleans festival rather than any other major music event.
+3. **Arrive Thursday.** Restaurants are easier to reserve and Frenchmen Street is still navigable. Use the quiet night.
 
-4. **Thursday night is the secret.** If your group arrives Thursday, the city is yours. Pre-Voodoo Fest Thursday in New Orleans — restaurants are reservable, bars are manageable, Frenchmen Street is not insane. Use it.
+4. **Give Halloween night one plan and one fallback.** Frenchmen first, a named courtyard bar second. Decide before the first drink.
 
-5. **Alternate festival days and city days.** Not everyone needs to be at the festival every day. A split day where half the group goes to the festival and half does the Garden District, City Park, or Magazine Street, then everyone reconvenes for dinner and the bar crawl — this is actually the ideal large-group structure.
+5. **Set anchor points, not pins.** A place and a time beat a phone call in any crowd, costumed or otherwise.
 
-6. **The festival grounds are large enough to lose each other.** Set anchor points, not GPS pins. Cell service degrades when tens of thousands of people are in the same park. A designated food vendor and a meet-up time are more reliable than a phone call.
+6. **Pack for three kinds of weather.** Late October can be warm and clear, cool behind a front, or wet. The [weather guide](/guides/nola-weather-guide/) has the detail, and the [October guide](/guides/nola-group-october-guide/) has the month's full picture.
 
-7. **October weather is not guaranteed.** New Orleans in late October can be warm and clear, can be a cool front, or can be rainy. Have a light layer and a rain layer packed — check the [weather guide](/guides/nola-weather-guide/) before you pack. Don't let weather derail the whole weekend.
+7. **Still choosing dates?** The [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) shows where Halloween sits against the rest of the year, and the [planning hub](/guides/plan-a-group-trip/) puts the decisions in order.
 
 ---
 
-## Where to Stay for Voodoo Fest Weekend
+## Where to Stay for Halloween Weekend
 
-This is the single most important logistical decision you'll make. A home base matters more this weekend than most — it's your pre-festival costume staging area, your post-festival decompression zone, and your late-night landing spot after the bars close.
+This is the decision that shapes the weekend. The house is the costume staging area, the meeting point, and the place everyone ends up at 2 AM.
 
-Location relative to Frenchmen Street is the biggest variable. A Bywater villa with a private pool puts you walking distance from the music every night, no rideshare surge required. A Lower Garden District villa with a shared pool and hot tub trades a few blocks of walk for streetcar access into the Quarter and Mid-City. A large-format house with deep inventory across those same neighborhoods is worth checking if the group needs something on short notice. Hotel room blocks work too if the crew wants separate bills and doesn't mind giving up the shared common space.
+The large-group problem is the usual one, sharpened by peak season: there are only so many places in the city that sleep a whole crew, and October fills them. Pick by fit.
 
-For the largest selection, book 6+ months out — this is one of the busier weekends on the calendar and properties fill early.
+- **One house, everyone together:** The Mazant, an 1880s guesthouse in the Bywater that sleeps 18, puts you a short ride from Frenchmen Street. Heirloom's large-format homes in the Lower Garden District and Central City offer the widest choice.
+- **Separate units, separate bills:** Hotel Perle's group suites in the CBD and Warehouse District, The Revelry's apartment-style floors in Central City, or Roami's apartment-hotel units downtown.
+- **Mixed budgets:** a hotel room block. You give up the shared living room and gain everyone paying for their own key.
+
+Whichever way you go, the distance to Frenchmen Street matters more than the distance to City Park. The park only matters if the festival returns. Frenchmen matters every night.
+
+For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
