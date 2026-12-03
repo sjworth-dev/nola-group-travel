@@ -107,8 +107,10 @@ Jazz Fest is held in late April and early May. New Orleans is already hot and hu
 - Sunscreen, applied before you enter, reapplied inside
 - A hat with real coverage
 - Light, breathable clothing
-- Water — buy it inside or bring a hydration pack
+- Water — buy it inside, or bring sealed bottles if the current rules allow them
 - Shade breaks — the racetrack grandstands offer some cover
+
+The gate has rules on bag size, coolers, and chairs, and they catch groups out every year — the [festival packing list](/guides/nola-music-festival-packing-guide/) covers what gets in and what gets turned away.
 
 Heatstroke is real. Look out for each other. Someone who's had too much sun needs shade, water, and to sit down — not another drink.
 

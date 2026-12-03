@@ -116,7 +116,7 @@ The logistics of FQF are actually simpler than most festivals because there are 
 
 - **Splitting up.** It's fine. Better, even. Agree on where you'll be for the act you all want to see, and let people roam freely between. This is not the kind of festival where you need to stay together the entire time.
 
-- **Eating.** Don't try to get the whole group to a sit-down restaurant during peak festival hours without a reservation. Festival vendors are legitimately excellent. Eat vendor food during the festival, save the sit-down dinner for after 8 PM.
+- **Eating.** Don't try to get the whole group to a sit-down restaurant during peak festival hours without a reservation. Festival vendors are legitimately excellent. Eat vendor food during the festival, save the sit-down dinner for after 8 PM. The booths are cashless and coolers aren't welcome — the [festival packing list](/guides/nola-music-festival-packing-guide/) has what to carry and what to leave at the house.
 
 ---
 
