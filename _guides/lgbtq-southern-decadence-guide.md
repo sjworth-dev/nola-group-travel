@@ -1,207 +1,213 @@
 ---
-title: "Southern Decadence: The Large Group LGBTQ+ Planning Guide"
-description: "Plan a large LGBTQ+ group trip to Southern Decadence in New Orleans. Event schedule, neighborhood logistics, accommodation strategy for Labor Day weekend, and how to get the most out of the biggest queer event in the South."
+title: "Southern Decadence 2027: Dates & Group Planning Guide"
+description: "Southern Decadence 2027 runs September 2–6. Go for Sunday's parade, sleep outside the Quarter, and have a hurricane plan. How to do it with a big group."
 category: "Festivals & Events"
 card_title: "Southern Decadence Group Guide"
-card_description: "The biggest queer event in the South. How to plan Southern Decadence for large groups — where to stay, what to expect, and how to not waste the weekend."
-date: 2026-08-11
+card_description: "The biggest queer weekend in the South, September 2–6, 2027. Where to stay, what to ticket, and how to survive the heat with a full crew."
+date: 2026-12-03
 ---
 
-Southern Decadence is one of the biggest LGBTQ+ events in the country. It draws hundreds of thousands of people to New Orleans over Labor Day weekend — five days of street parties, bar events, and one massive Sunday parade through the French Quarter. In 2027, that's **September 2–6**. Still deciding between this and a cooler month? The [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) shows what you're trading.
+Verdict: go, build the weekend around Sunday afternoon, and sleep somewhere with a pool that isn't above a bar. Southern Decadence is the biggest queer weekend in the South, and the street party is free. The two things that wreck it for groups are the heat and a house that's too far to walk home from.
 
-It is also deeply misunderstood by groups planning their first trip. Most groups show up thinking it's just a giant Bourbon Street party with a parade. It's more than that, and if you plan it right, it's one of the best weekends you'll have anywhere.
+**Southern Decadence 2027 runs Thursday, September 2 through Monday, September 6** — Labor Day weekend, as always. It started in 1972 as a going-away party among friends and now fills the French Quarter with crowds well into six figures.
 
-This guide is for the whole crew planning Southern Decadence specifically, or for larger LGBTQ+ groups visiting New Orleans at any time of year. For the year-round picture — which bars, which neighborhoods, which other weekends — see the [LGBTQ+ group guide](/guides/lgbtq-group-guide/), and if the trip is still just an idea, [start with the planning hub](/guides/plan-a-group-trip/).
+This guide covers the Decadence weekend itself. For the year-round picture — which bars, which neighborhoods, which other weekends — see the [LGBTQ+ group guide](/guides/lgbtq-group-guide/). If the trip is still just an idea, [start with the planning hub](/guides/plan-a-group-trip/), and if nobody's sold on September yet, the [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) shows what you're trading.
 
 ## Quick Checklist
 
-- [ ] For the largest selection, book 6+ months out — Labor Day weekend is sold out fast
-- [ ] Confirm your property allows the size of your group (many hotels upcharge for groups during Decadence)
-- [ ] Register for any ticketed events you want 2-3 months out
-- [ ] Plan airport arrival a day before the main events start — Thursday arrival for Friday-Sunday events
-- [ ] Get the Sunday parade time and route in advance — positions near the start fill quickly
-- [ ] Assign a meetup point if your group splits up on Bourbon Street
-- [ ] Bring cash — many street vendors and smaller bars run cash-only during Decadence
-- [ ] Pack more comfortable shoes than you think you need — you will walk
+- [ ] Sort the house first — for the largest selection, book 6+ months out
+- [ ] Buy travel insurance or book refundable flights (it's peak hurricane season; more below)
+- [ ] Arrive Thursday, leave Monday or Tuesday
+- [ ] Pick one or two ticketed events for the whole group and buy them as soon as they're listed
+- [ ] Check the official Southern Decadence site for this year's parade time, route, theme, and colors
+- [ ] Set a meetup corner before anyone has a drink
+- [ ] Carry some cash for street vendors and cover charges
+- [ ] Pack shoes you can stand in for six hours, and something in the official colors
 
 ---
 
-## What Southern Decadence Is
+## Southern Decadence at a Glance
 
-**The official timeline:**
-
-Southern Decadence runs Thursday through Monday of Labor Day weekend — for 2027, that's **September 2 through 6**, with the bulk of activity concentrated Thursday through Sunday. The Sunday afternoon Grand Marshal Parade is the centerpiece — it starts in the French Quarter and winds through the streets with dancing, costumes, brass bands, and crowds that fill the entire neighborhood.
-
-The rest of the weekend is a mix of:
-- Ticketed events at clubs and bars throughout the city
-- Street parties on Bourbon Street and the surrounding French Quarter blocks
-- Themed nights at bars
-- Day parties, pool parties, and brunches
-- Unofficial meetups by community group and interest
-
-There is no single central schedule. The official Southern Decadence website publishes event listings, and the community has built third-party calendars that aggregate everything. For a large group, you'll pick 3-5 organized events and fill in the rest with street time.
-
-**What makes it different from general Mardi Gras energy:**
-
-Southern Decadence is a community event first. It's not just tourists; a significant portion of attendees have been coming for years or decades. The energy on Bourbon Street during Decadence weekend is genuinely different from any other weekend — more celebratory, more intentional, more welcoming. For groups attending with members who've never been to an event like this before, it can feel transformative.
+| | The short version |
+|---|---|
+| **2027 dates** | Thursday, September 2 – Monday, September 6 |
+| **Where** | French Quarter, centered on Bourbon and St. Ann |
+| **Main event** | The walking parade, Sunday afternoon |
+| **Cost** | Street party and parade are free; pool parties and club nights are ticketed |
+| **Weather** | Hot, humid, afternoon storms likely |
+| **The catch** | Peak of hurricane season |
+| **Best for** | Groups that want the full street party and can take the heat |
+| **Skip it if** | Half the group wilts at 85 degrees or hates crowds |
 
 ---
 
-## The Neighborhoods That Matter
+## What Southern Decadence Actually Is
 
-### French Quarter (The Core)
+It is not a festival with a gate. There's no wristband, no main stage, and no single schedule. It's a neighborhood-wide street party anchored by the gay bars of the lower Quarter, with a layer of ticketed parties bolted on.
 
-The French Quarter is the heart of Southern Decadence. Bourbon Street and the surrounding blocks are the main street party zone. The quarter is walkable, there's no last call, and the density of bars means you can move freely for hours without running out of options.
+The weekend breaks into three tiers:
 
-**For large groups:** The French Quarter works well for street party situations because you don't need everyone together at all times. Agree on a meeting point (Jackson Square is the classic choice), check in every hour, and let people explore in pairs or small groups.
+1. **The street (free).** Bourbon Street around St. Ann and the blocks around it. This is where most of the weekend happens, and you can carry your drink between bars — in plastic, per the [open container rules](/guides/nola-group-open-container-law-guide/).
+2. **The bars (free to modest cover).** Themed nights, DJs, drag, balcony crowds. Lines get long at peak hours.
+3. **The ticketed parties.** Pool parties, club nights, and circuit-style events run by various promoters. Prices and quality vary widely.
 
-### Lower Garden District
+Each year has Grand Marshals, an official theme, and official colors. The official Southern Decadence website publishes them along with event listings. Check it rather than trusting last year's blog post, including this one for anything beyond the dates.
 
-The Lower Garden District is one block from the St. Charles Streetcar, which puts you 15 minutes from the French Quarter core. For groups who want space and privacy without being inside the Bourbon Street scrum, staying in the LGD and taking the streetcar in for evening events is the smart move. You get the event without the hotel room above a bar.
-
-### Marigny / Bywater
-
-The Marigny and Bywater have long been LGBTQ+-welcoming neighborhoods with independent bars, Frenchmen Street's music scene, and a lower-key alternative to French Quarter energy. For groups who want Decadence as one part of a fuller New Orleans experience, basing in the Bywater and doing day trips into the Quarter is an excellent structure.
-
-The Bywater also puts you 10-15 minutes on foot from the Marigny, which means Frenchmen Street live music every night without Uber logistics.
+**How it differs from Mardi Gras:** it's concentrated in a few blocks rather than spread across the city, it's a walking parade rather than floats, and a large share of the crowd has been coming for decades. It feels like a reunion that strangers are welcome at.
 
 ---
 
 ## The Sunday Parade
 
-The Grand Marshal Parade is the event that defines Southern Decadence. It typically steps off in the early afternoon (confirm exact time each year on the official event site) and winds through the French Quarter streets.
+The parade is the one fixed point of the weekend. It's a walking parade — costumes, brass, the Grand Marshals and their entourages — through the French Quarter on Sunday afternoon. It traditionally steps off around 2 PM from the lower end of the Quarter; confirm the time and route on the official site, because both get adjusted.
 
-**For large groups, the parade experience depends entirely on where you position:**
+Where you stand decides what you get:
 
-- **At the start:** High energy, costumes, brass bands, the full spectacle. Arrive 45 minutes early to get a good position on the route.
-- **Along the route:** Find a corner with good sight lines. Position your group before the street fills, which happens fast.
-- **At a bar with a balcony:** Several bars along the route have balcony access. Some require advance tickets or reservations for Decadence weekend. Worth researching and booking if your group wants to watch from above.
+| Position | What it's like | Group fit |
+|----------|----------------|-----------|
+| Near the start | Everyone's fresh, costumes intact, most energy | Best if you'll commit to arriving early |
+| Mid-route corner | Good sight lines, room to breathe if you claim it early | The practical choice for a big crew |
+| Bar balcony | Shade, a bathroom, a view from above | Great if you can get one; many are ticketed or reserved for the weekend |
+| Bourbon and St. Ann | The densest crowd of the whole weekend | Fun in pairs, hard at full headcount |
 
-**After the parade:** The party continues on the streets for hours. Bourbon Street peaks Sunday evening. For groups, this is often the best time to move freely because the parade has given everyone a shared experience to feed off of.
+**The honest math:** twenty people cannot stand together on a French Quarter sidewalk. Claim one corner, accept that the group will be two or three deep, and name the meetup spot for afterward.
+
+After the parade, the street party peaks. Sunday evening on Bourbon is the high-water mark of the weekend. Eat before it, because nobody is getting a table for the whole crew at 7 PM.
 
 ---
 
-## Event Planning for Large Groups
+## Where to Base the Group
 
-### How the Ticketed Event Ecosystem Works
+Verdict: stay outside the Quarter, close enough to get home without a negotiation.
 
-Southern Decadence has dozens of ticketed events: pool parties, club nights, themed parties, [drag shows](/guides/nola-group-drag-show-guide/), and outdoor stage events. They range from free to $75+. Quality varies.
+| Base | Getting to the party | Trade-off |
+|------|---------------------|-----------|
+| French Quarter | You're in it | Loud all night, rooms priced for the weekend, few places that sleep a whole crew |
+| Marigny / Bywater | Walk from the Marigny; short ride or long walk from the Bywater | Best all-round fit — queer-friendly, own bar and food scene |
+| CBD / Warehouse District | Walk or short ride across Canal | Hotel-and-suite territory, less neighborhood feel |
+| Lower Garden District / Central City | Streetcar or rideshare | Most space for the money, but you're commuting |
 
-**For a full crew:**
+**French Quarter.** Unbeatable for an hour-long costume change, miserable for sleep. Works for couples splitting off; rarely works for the whole group. The [Bourbon Street guide](/guides/nola-bourbon-street-guide/) covers what the street is like the rest of the year.
 
-Coordinating the whole group to the same ticketed event requires buying tickets in advance, which requires knowing headcount firmly. Many events sell out 4-6 weeks before the weekend.
+**Marigny and Bywater.** Long-standing queer neighborhoods with their own bars, plus [Frenchmen Street](/neighborhoods/marigny/) for the night you need a break from thumping bass. The [Bywater](/neighborhoods/bywater/) is where the bigger houses are.
 
-**The recommended approach:**
-1. Pick 1-2 must-attend ticketed events for the full group
-2. Buy tickets 6-8 weeks out
-3. Let individuals book any additional events they want independently
-4. Keep at least one evening per person unplanned — the best Decadence moments are unscheduled
+**Uptown side.** The St. Charles streetcar is charming and slow, and it's crowded on event weekends. Fine for the trip in. Budget for rideshares home.
 
-### A Sample Southern Decadence Group Weekend
+---
+
+## Ticketed Events: How to Handle Them
+
+Dozens of parties get ticketed over the weekend. You do not need most of them.
+
+1. **Pick one or two for the full group.** A pool party on Friday or Saturday afternoon is the classic choice, because it solves the midday heat.
+2. **Buy as soon as listings go up.** The popular ones sell out ahead of the weekend, and prices tend to climb in tiers.
+3. **One person buys for everyone.** "I'll get my own" ends with someone outside at midnight refreshing a sold-out page.
+4. **Let people add their own extras.** The circuit-party people and the [drag show](/guides/nola-group-drag-show-guide/) people are not always the same people.
+5. **Leave at least one night unplanned.** The street is the event.
+
+### A Sample Decadence Weekend
 
 | Day | Morning | Afternoon | Evening |
 |-----|---------|-----------|---------|
-| Thursday | Arrive, settle in, groceries | Pool, neighborhood explore | Low-key dinner near the house, early night |
-| Friday | French Quarter walk, coffee | Lunch in the Marigny | Ticketed event #1 + Bourbon Street |
-| Saturday | Pool recovery | Mid-City or Garden District explore | Dinner, Frenchmen Street |
-| Sunday | Brunch, get positioned | Grand Marshal Parade | Bourbon Street post-parade |
-| Monday | Slow morning, beignets | Early departures | — |
+| Thursday | Arrive, groceries | Pool at the house | Easy dinner, first lap of Bourbon and St. Ann |
+| Friday | Coffee, Quarter walk | Long lunch somewhere air-conditioned | Bars and street party |
+| Saturday | Sleep | Ticketed pool party | Group dinner, then Frenchmen or back to Bourbon |
+| Sunday | Brunch at the house, costumes | Parade | Street party at its peak |
+| Monday | Slow morning, beignets | Departures | — |
+
+Book the Saturday group dinner well ahead. It's a holiday weekend, and the [restaurant guide](/guides/restaurant-guide/) explains why large tables are the scarce resource in this city.
 
 ---
 
-## Practical Logistics
+## Heat, Storms, and the Hurricane Question
 
-### Getting Around
+This is the part most Decadence guides skip.
 
-Southern Decadence weekend has heavy pedestrian traffic in the French Quarter. Rideshares run but surge pricing is real during peak parade and event times. At full headcount, chartering a [group van or bus](/guides/nola-group-charter-bus-guide/) for airport transport is more reliable and often cheaper than a handful of separate rideshares fighting for availability.
+**The heat.** Early September highs run around 90 with heavy humidity, and afternoon thunderstorms are routine. The parade is outdoors in the hottest part of the day.
 
-**Once you're in the French Quarter:** Walk. Seriously. The Quarter is compact and the street energy is part of the experience. Having everyone within walking distance of the action matters more during Decadence than at any other time of year.
+- Do outdoor things before 11 AM or after 5 PM
+- Spend midday at a pool or indoors, on purpose, every day
+- Alternate drinks with water — this is the weekend people actually faint
+- Hats and sunscreen for Sunday, whatever the costume
+
+The [weather guide](/guides/nola-weather-guide/) has the month-by-month numbers.
+
+**The hurricane risk.** Labor Day weekend sits at the statistical peak of hurricane season. Decadence has been cancelled or disrupted by storms more than once — Hurricane Ida wiped out the 2021 edition a few days before it started.
+
+This is a risk to plan around, not a reason to stay home:
+
+1. Read every cancellation policy before you pay — house, flights, tickets
+2. Buy travel insurance before a storm is named, not after
+3. Book refundable or changeable flights where the price gap is small
+4. Watch the forecast from about a week out and agree in advance who makes the call
+
+The [hurricane season guide](/guides/nola-group-hurricane-season-guide/) walks through the whole decision.
+
+**Is it cheap?** Late August and early September are otherwise the softest stretch of the year for rates. Decadence is the exception inside it: the Quarter and nearby neighborhoods price up for the weekend. Flights and anything far from the party stay comparatively reasonable.
+
+---
+
+## Getting Around
+
+Walk whenever you can. The Quarter is compact, and parts of it are closed to cars during the busiest hours.
+
+- **Rideshares** work but surge hard around the parade and at closing-time peaks. Set pickup points a few blocks outside the crowd.
+- **Airport transfers** at full headcount are easier as one booked van than five separate cars — see the [airport transfer guide](/guides/nola-airport-transfer-guide/).
+- **Sidewalks** in the Quarter are uneven flagstone and broken brick. Platform heels are a personal choice with consequences.
 
 ### What to Wear
 
-Southern Decadence is famous for creative, festive, often minimal costuming. There is no wrong answer — groups in elaborate coordinated outfits and groups in t-shirts and shorts both fit. The culture skews toward more rather than less effort, especially on Sunday.
+More effort than you think. Decadence has a long costume tradition, and Sunday is the day for it. Lean into the year's official colors and nobody will think you overdid it.
 
-**Practical group coordination:**
-- Matching elements (same color, same accessory) help you find each other in crowds
-- Comfortable shoes for cobblestones — the French Quarter streets are not flat
-- Something you can move in — you will dance
-
-### Weather at Labor Day
-
-Labor Day weekend is late August / early September. New Orleans averages highs in the low-to-mid 90s with high humidity. Afternoon heat is real. Plan accordingly.
-
-**Group heat management:**
-- Start outdoor activities early or late; avoid peak heat 1-4 PM
-- The villa pool is your best friend for midday recovery
-- Stay hydrated — the city is dehydrating even before alcohol
-- Indoor air-conditioned venues are the midday move
+- A shared color or accessory helps you find each other in a crowd
+- Breathable beats elaborate by 3 PM
+- Bring a spare outfit; the afternoon storm doesn't check the schedule
 
 ---
 
-## Accommodation Strategy for Decadence Weekend
+## Other LGBTQ+ Weekends Worth Knowing
 
-The accommodation problem at Southern Decadence is real. Labor Day weekend in the French Quarter books out months in advance, and hotels in the core price aggressively for the event. At full headcount, the economics of boutique hotels get punishing fast — the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) runs the actual math on why a villa often wins for a group this size.
+Decadence isn't the only option, and it's the hottest one.
 
-The better move for a large group is a private villa property slightly outside the French Quarter core — close enough that you're 10-20 minutes from the action, private enough that you can recover between events. The property field spans a real range of fits:
-
-**The Revelry** — Central City apartment-style floors (six to nine guests each) with separate billing and a saltwater pool. A floor per crew keeps the group together without sharing one bill, and the pool is where everyone decompresses between events.
-
-**The Mazant** — 1880s Bywater guesthouse that sleeps 18, with a heated pool and spa. The Bywater is a short rideshare from the French Quarter and has a strong LGBTQ+-welcoming community of its own. The pool and spa give you a recovery space no matter how late Saturday night went. For groups who want the full New Orleans experience alongside the Decadence events — Frenchmen Street, Marigny bars, Bywater restaurant scene — the Bywater location covers both.
-
-**Hotel Perle** — CBD/Warehouse District group suites with separate billing per room. Worth a look if your group is mixed on budget and wants everyone under one roof without splitting one shared bill.
-
-None of these is a booking recommendation — pick by fit. For the largest selection, book 6+ months out, and reach out well ahead of the season if you're specifically targeting a September stay.
+| Event | When | What it is |
+|-------|------|------------|
+| Southern Decadence | Labor Day weekend (Sept 2–6, 2027) | The big one |
+| Gay Easter Parade | Easter Sunday (March 28, 2027) | Small, charming, hats and carriages |
+| New Orleans Pride | Typically June — confirm on the official site | Smaller and more local than Decadence |
+| [Mardi Gras](/guides/mardi-gras-group-guide/) | Fat Tuesday is February 9, 2027 | Gay krewes and costume contests in the lower Quarter |
+| [Halloween](/guides/halloween-guide/) | Late October | Costume weekend in peak-season weather, at peak-season prices |
 
 ---
 
-## Beyond Southern Decadence: LGBTQ+ New Orleans Year-Round
+## Pro Tips for Decadence Groups
 
-Southern Decadence is the headline event, but New Orleans is broadly welcoming and has a strong LGBTQ+ community and nightlife scene year-round.
+1. **Thursday in, Monday out.** Groups that land Saturday spend the best day of the weekend tired and behind.
 
-### LGBTQ+ Neighborhoods and Spaces
+2. **Sunday belongs to the parade.** Don't book a late brunch across town. Eat at the house and be on your corner early.
 
-**Bourbon Street (French Quarter):** The concentrated bar scene for LGBTQ+ nightlife, centered around the 700-800 blocks of Bourbon Street. Multiple bars within a short walk. Busier on weekends.
+3. **Two meetup points.** "Bourbon and St. Ann" is the famous one and will be impassable at peak. Pick a second corner a few blocks off and a standing check-in time.
 
-**Marigny:** Lower-key, more local-feeling. Bars like The Country Club (saltwater pool, clothing-optional at times, open to all) and the Frenchmen Street music scene attract a diverse, welcoming crowd.
+4. **Schedule the pool.** A slow afternoon every day is the difference between a group that's dancing Sunday night and one that's asleep by nine.
 
-**Bywater:** Artsy, independent, historically LGBTQ+-friendly neighborhood with local bars, Bacchanal Wine, and a community feel.
+5. **Insure the trip.** It's the one weekend on the New Orleans calendar where a named storm is a realistic reason for everything to be called off.
 
-### Events Beyond Decadence
+6. **Split up without guilt.** Twenty people don't fit in most of these bars. Travel in fours and regroup on the street.
 
-| Event | Season | What It Is |
-|-------|--------|------------|
-| Southern Decadence | Labor Day weekend | The main event — massive LGBTQ+ festival |
-| New Orleans Pride | June | Pride parade and events |
-| [Mardi Gras](/guides/mardi-gras-group-guide/) | Feb/March | Multiple krewe balls with LGBTQ+ origins (Mystic Krewe of Amon-Ra, others) |
-| [Buku Music + Art](/guides/nola-group-buku-music-festival-guide/) | Spring | Festival with broad demographic |
-| [New Year's Eve](/guides/new-years-guide/) | December | Lower key than Mardi Gras but vibrant |
-
----
-
-## Pro Tips for Southern Decadence Groups
-
-1. **Thursday arrival, Monday departure.** Groups that arrive Saturday are always behind. The event builds through the weekend; arriving Thursday gives you time to settle, explore, and enjoy the opening energy without scrambling.
-
-2. **Get your Sunday position before noon.** The parade route fills from the start. Groups who wander over at parade time find themselves five rows back with limited sight lines. Scout your spot an hour early.
-
-3. **Two designated meetup points.** For large groups in the French Quarter during Decadence, one meetup point isn't enough. Have a primary (Jackson Square) and a secondary (corner of Bourbon and St. Ann or similar) and agree on a check-in time each night.
-
-4. **Buy event tickets in one transaction.** For any ticketed events your full group is attending, one person buys all tickets at once. Group "I'll buy my own" decisions result in someone not having their ticket when you're standing outside at midnight.
-
-5. **The parade is the priority; everything else is flexible.** For a first-time Southern Decadence group, getting everything else right but missing the parade is a significant miss. Build your Sunday around it, not around a brunch reservation.
-
-6. **Don't underestimate recovery time.** Southern Decadence is an endurance event. Plan one slow afternoon per day. The groups that push full throttle every day hit a wall by Sunday.
-
-7. **Know the weather and plan for it.** Late August heat in New Orleans is real. The parade is outdoors in the afternoon. Hats, water, sunscreen.
+7. **Keep one dinner sacred.** One sit-down meal with everyone, booked ahead, is what the group remembers alongside the parade.
 
 ---
 
 ## For a Big Group
 
-New Orleans is one of the most welcoming cities in the South for LGBTQ+ travelers. Southern Decadence is the best version of that welcome scaled up to its absolute maximum.
+The accommodation problem is the usual one, amplified: the Quarter's hotels price up for the weekend, and a crew this size across a dozen rooms on different floors isn't really a group trip. The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) runs the math in both directions.
 
-At full headcount, the key is having a home base that works with the energy of the weekend rather than against it — see the property field above for options that fit different budgets and priorities.
+What you want for Decadence specifically is a pool, air conditioning that works, and a realistic way home at 2 AM. A few examples from the field, by fit:
 
-For the largest selection, book 6+ months out.
+- **The Mazant** — 1880s Bywater guesthouse that sleeps 18, with a heated pool and spa. Fits one crew that wants a single house in a queer-friendly neighborhood.
+- **The Revelry** — Central City apartment-style floors, six to nine guests each, with a saltwater pool. Fits a group that wants a floor per friend cluster and separate bills.
+- **Hotel Perle** — CBD/Warehouse District group suites with a rooftop pool. Fits groups that want walkability and their own tab.
+- **Hotel room blocks** — the right call when budgets are mixed or half the group wants their own key.
+
+None of these is a recommendation over the others. Pick by fit, and for the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
