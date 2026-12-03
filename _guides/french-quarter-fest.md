@@ -60,7 +60,7 @@ This comparison matters because many people assume French Quarter Fest is a smal
 | Logistics for groups | Easier (no entrance, no tickets) | More complex (tickets, transportation) |
 | Best for | Local music discovery, easy days | Bucket-list headliners, full festival experience |
 
-Neither is better. They're different experiences. Some people do both — in 2027 they land two weekends apart (Jazz Fest is announced for April 22–25), so a longer trip can cover both. The [festival season calendar](/guides/festival-season-calendar/) shows how they stack. If your group's goal is to see big-name headliners, the [Jazz Fest group guide](/guides/jazz-fest-group-guide/) is the move. If the goal is to absorb the best of New Orleans music in the places where New Orleans music actually lives, FQF wins.
+Neither is better. They're different experiences. Some people do both — in 2027 they land two weekends apart (Jazz Fest's first weekend is April 22–25, its second April 29–May 2), so a longer trip can cover both. The [festival season calendar](/guides/festival-season-calendar/) shows how they stack. If your group's goal is to see big-name headliners, the [Jazz Fest group guide](/guides/jazz-fest-group-guide/) is the move. If the goal is to absorb the best of New Orleans music in the places where New Orleans music actually lives, FQF wins.
 
 ---
 

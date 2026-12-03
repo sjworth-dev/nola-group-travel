@@ -22,7 +22,7 @@ This guide is the logistics brief your group needs before the first day. Read it
 - [ ] Download the official Jazz Fest app — it has the full set schedule, stage maps, and food vendor locations in one place
 - [ ] Designate a group rally point before you enter the grounds each day — a specific landmark, not "near the main stage"
 - [ ] Set a mid-afternoon check-in time for everyone: "3pm at the WWOZ tent" keeps the group aware of each other without constant coordination
-- [ ] Bring cash for food vendors — some accept card but cash moves faster in the lines
+- [ ] Bring a card or phone wallet for food vendors — Jazz Fest has gone cashless, with cash exchange booths on the grounds
 - [ ] Pack sunscreen, a portable fan, and a refillable water bottle — this is not optional at New Orleans in late April/May
 - [ ] Know the rideshare drop-off point before you arrive — the fairgrounds entrance area gets congested and your driver needs a specific target
 - [ ] Eat at the fairgrounds rather than holding out for a "real meal" — Jazz Fest food is genuinely some of the best food in Louisiana and skipping it is a mistake
@@ -186,7 +186,7 @@ Jazz Fest doesn't end when the fairgrounds close. The evening programming in the
 
 3. **The Heritage Tent Gospel Hour on Sunday is one of the most powerful things you will experience.** If your group is there on Sunday, build it into the plan. It has nothing to do with religion and everything to do with music.
 
-4. **The Fair Grounds has an infield ATM.** It charges a fee. Know this before you need it. Better: bring cash from the villa.
+4. **Jazz Fest is cashless.** Booths take cards and phone wallets; cash has to be swapped at an exchange booth first. Make sure everyone has a working card before you leave the house.
 
 5. **One person tracks the hotel/villa key situation.** Nothing ends a Jazz Fest day faster than the group arriving back at the villa and realizing the person with the key is still at the grounds. Designate a key holder and make sure everyone knows who it is.
 

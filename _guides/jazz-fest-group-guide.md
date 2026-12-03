@@ -174,7 +174,7 @@ Neither is better. They're different experiences. If you'd rather skip the ticke
 
 3. **Don't try to see every headliner.** You'll spend your whole day fighting for spots at the main stage. The smaller stage experiences are often more memorable.
 
-4. **Bring cash.** Many food vendors and some merchandise stalls prefer or require it. ATMs inside the festival have lines.
+4. **Bring a card, not cash.** Jazz Fest has gone cashless — booths take cards and phone wallets, and cash gets swapped at exchange booths on the grounds. Confirm on the official site before you go.
 
 5. **Set your group meeting point before you enter.** Something visible and unambiguous — a specific stage entrance, a food tent, a landmark. Don't rely on phones.
 
