@@ -184,7 +184,7 @@ The weekend before Fat Tuesday (Orpheus Sunday, Lundi Gras Monday) is often the 
 
 **Southern Decadence (Labor Day weekend)**
 - One of the largest LGBTQ+ events in the country
-- Anchored to Labor Day, which is always the first Monday of September — in 2026 that puts the event September 3–7, so it lands in September more often than not despite the "late summer" feel
+- Anchored to Labor Day, which is always the first Monday of September — in 2027 that puts the event September 2–6, so it lands in September more often than not despite the "late summer" feel
 - Street festival, parades, parties across multiple days
 - Group impact: French Quarter accommodation books out early; great energy for LGBTQ+ groups or allies — for the largest selection, book 6+ months out. The [Southern Decadence guide](/guides/lgbtq-southern-decadence-guide/) has the full planning rundown.
 

@@ -124,7 +124,7 @@ It's also the most local version of the city you'll experience.
 - The city is running on local energy; tourist infrastructure is still there but not overwhelmed
 - Satchmo SummerFest (early August, just ahead of this window): a free festival celebrating Louis Armstrong's legacy. The [Satchmo SummerFest group guide](/guides/nola-group-satchmo-summerfest-guide/) covers how to build a full trip around it.
 - Red Dress Run (a charity run, typically mid-August): a quirky, very New Orleans tradition.
-- Southern Decadence is Labor Day weekend (September 3–7 in 2026) — a major LGBTQ+ celebration. Rates spike for that weekend. See the [Southern Decadence guide](/guides/lgbtq-southern-decadence-guide/) for group logistics.
+- Southern Decadence is Labor Day weekend (September 2–6 in 2027) — a major LGBTQ+ celebration. Rates spike for that weekend. See the [Southern Decadence guide](/guides/lgbtq-southern-decadence-guide/) for group logistics.
 
 **The risk:** August through October is the statistical peak of hurricane season. That is a planning risk, not a pricing tier; the [hurricane season guide](/guides/nola-group-hurricane-season-guide/) covers it.
 
