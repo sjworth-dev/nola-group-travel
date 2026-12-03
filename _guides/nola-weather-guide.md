@@ -152,7 +152,7 @@ If you go: choose inland-adjacent accommodation with a clear evacuation plan, mo
 
 ### September
 
-**The honest picture:** Still hot (highs in the upper 80s), still very humid, and this is the statistical peak of hurricane season. The probability of a storm affecting your trip is highest in September.
+**The honest picture:** Still hot (highs in the upper 80s), still very humid, and this is the statistical peak of hurricane season. The probability of a storm affecting your trip is highest in September. It's also when [Southern Decadence](/guides/lgbtq-southern-decadence-guide/) takes over the French Quarter for Labor Day weekend, so that guide spends real time on heat and storm planning.
 
 **The one thing September has going for it:** Prices, especially the first half. Early-to-mid September is the tail end of the genuine value window (late August through mid-September) — accommodations that are hard to book in spring are readily available, restaurants have immediate availability, and the city is genuinely local. That value fades as October's demand ramp approaches.
 

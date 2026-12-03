@@ -97,6 +97,7 @@ That stretch is late August through mid-September — not the whole June-through
 - Fewer visitors in the city means restaurants take reservations, bars aren't packed, service is better
 - The same city, same food, same music — without the festival-season crowds
 - Locals are around, not displaced by festival crowds
+- The one exception is Labor Day weekend, when [Southern Decadence](/guides/lgbtq-southern-decadence-guide/) fills the French Quarter and prices it accordingly
 
 **What you're trading off:**
 
