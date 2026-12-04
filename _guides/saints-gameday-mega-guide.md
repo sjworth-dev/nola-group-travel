@@ -18,6 +18,7 @@ Here's how to do it right.
 - Buy tickets 4-8 weeks out for regular season; 3+ months for playoff games
 - Book accommodation with proximity to the CBD/Superdome in mind — the walk matters; the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) runs the math for a big group
 - Establish a single group meeting point before any splitting up
+- Not everyone sold on a ticket? Split the day — the [Saints watch party guide](/guides/saints-watch-party-guide/) covers the couch crew
 - Research the opponent — some matchups fill the Dome louder than others
 - Plan the pre-game route and pick one bar as home base
 - Assign a group "game manager" — someone tracking time and coordinating transitions

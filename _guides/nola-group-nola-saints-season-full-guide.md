@@ -17,7 +17,7 @@ This guide is the full Saints season playbook for large groups — from deciding
 
 ## Quick Checklist
 
-- [ ] Decide early: full stadium experience vs. Saints bar watch party vs. split — see the decision framework below
+- [ ] Decide early: full stadium experience vs. Saints bar watch party vs. split — see the decision framework below (and the [rental watch party guide](/guides/saints-watch-party-guide/) if the couch is in the running)
 - [ ] If going to the game, buy tickets as a block well in advance; the secondary market prices increase significantly on gameday and adjacent seating becomes harder to find as group size grows
 - [ ] Arrange round-trip transport before the trip — Uber surge pricing around the Superdome postgame is significant; coordinate a charter van, rideshare caravan, or streetcar route in advance
 - [ ] Book a pre-game dinner or identify a walk-to option from the Superdome neighborhood; large groups showing up without a plan postgame wait 90 minutes at every restaurant in the CBD
