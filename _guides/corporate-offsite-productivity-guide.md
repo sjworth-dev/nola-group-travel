@@ -1,249 +1,270 @@
 ---
-title: "Running a Productive Corporate Offsite in a New Orleans Villa"
-description: "How to run focused, productive work sessions during a NOLA corporate offsite. WiFi requirements, meeting room setup, agenda design, and the work-experience balance."
+title: "New Orleans Offsite Agenda: How to Actually Get Work Done"
+description: "A New Orleans offsite works if mornings are protected and evenings belong to the city. The 60/40 agenda, WiFi checks, and a sample 2.5-day schedule."
 category: "Corporate Retreats"
 card_title: "Corporate Offsite Productivity"
-card_description: "WiFi requirements, meeting setup, agenda design, and the 60/40 rule for making villa offsites actually productive."
-date: 2026-08-12
+card_description: "Protect the mornings, give the evenings to the city: the 60/40 agenda, WiFi checks, and a 2.5-day schedule that produces decisions."
+date: 2026-12-04
 ---
 
-Moving a company offsite to New Orleans is easy. Making it actually productive is the part nobody plans for.
+Verdict: a New Orleans offsite gets work done if you protect the mornings and hand the evenings to the city. Try to do the reverse — work all day, "experience New Orleans" in whatever scraps remain — and you get the worst of both: tired people in sessions, guilty people at dinner.
 
-The typical offsite failure mode: people book a beautiful villa, assume the work will happen naturally, and then spend three days either stuck in unstructured conversation or failing to make real decisions because nobody planned a proper agenda. Or the opposite: the schedule is so packed with formal sessions that nobody gets to experience New Orleans, and the whole thing feels like a fluorescent conference room that happened to have a pool.
+Moving the company to New Orleans is the easy part. The failure mode is assuming the work will happen on its own. Somebody books a great house, nobody writes a real agenda, and three days later the team flies home with a group photo, a mild hangover, and zero decisions.
 
-The answer is structure — not rigid, but intentional. This guide is about building that structure.
+The opposite failure is just as common: a schedule so packed it could have been a Tuesday in a fluorescent conference room, except the conference room had a pool nobody used.
+
+The fix is structure — not rigid, but intentional. This guide is the agenda side of the trip. For picking the venue, see the [corporate retreat guide](/guides/corporate-retreat/); for hotel ballrooms and day rates, the [meeting space guide](/guides/nola-group-corporate-meeting-space-guide/). If the trip is still just an idea, start with [how to plan a group trip to New Orleans](/guides/plan-a-group-trip/).
+
+---
 
 ## Quick Planning Checklist
 
-- Confirm WiFi speed with the property before booking (minimum 100 Mbps for a team of 15+; 200+ preferred)
-- Identify one "work owner" for the offsite — the person who owns the agenda, not the CEO
-- For the largest selection, book accommodations 6+ months out
-- Make restaurant reservations 3-4 weeks out
-- Send the pre-trip agenda to the team 1 week before departure
-- Assign a note-taker for each session before you arrive
-- Clarify "what does success look like?" before you write the agenda
+- [ ] Write down what the offsite must decide before you write a single agenda line
+- [ ] Name one agenda owner — the person who runs the schedule, ideally not the CEO
+- [ ] Pick dates against the New Orleans calendar, not just the fiscal one (see below)
+- [ ] Get a recent WiFi speed test from the property before signing anything
+- [ ] For the largest selection, book 6+ months out
+- [ ] Reserve group dinners early — big tables go first, especially on weekends
+- [ ] Send the agenda to the team a week before departure
+- [ ] Assign a note-taker for every session before you land
+- [ ] Pack the power strips. Nobody ever has enough outlets.
 
 ---
 
-## Why Villa Offsites Work Better Than Hotel Conferences
+## Pick Dates Before You Pick a Format
 
-The hotel conference room version of a corporate offsite is a waste of everyone's time. You're paying for the experience of New Orleans and spending the actual days in a generic ballroom eating catered sandwiches.
+New Orleans runs on an unusual calendar, and it changes what your offsite costs and how crowded the city is.
 
-A private villa changes the dynamics of the work itself.
+| When | What you're dealing with | Offsite fit |
+|------|--------------------------|-------------|
+| January | The post-holiday lull before Carnival ramps up; the year's lowest rates, occasional cold snaps | Strong — cheap, quiet, good for heads-down work |
+| February–May | Peak: Mardi Gras, French Quarter Fest, crawfish season, Jazz Fest | Great energy, full pricing, tight availability. Avoid Carnival weekends unless the parade *is* the team event |
+| June–August | Soft season: heat, humidity, afternoon storms. Essence Fest spikes Fourth of July weekend | Good value if the schedule keeps people indoors midday |
+| Late August–mid-September | The closest thing to a true value window | Hot, and hurricane season is at its peak — have a contingency plan |
+| October | Peak: the year's best weather and Halloween in the Quarter | Ideal conditions, full pricing |
+| November–December | Holiday calendars and conference season compete for space | Workable; check for big citywide events first |
 
-| Factor | Hotel Conference Room | Private Villa |
+Two notes. Check the [festival calendar](/guides/festival-season-calendar/) before locking dates — accidentally landing on a festival weekend doubles the price of everything. And if you book anywhere in June through November, read the [hurricane season guide](/guides/nola-group-hurricane-season-guide/) and know your cancellation terms. For the month-by-month version, see the [best time to visit New Orleans](/guides/nola-group-best-time-to-visit-guide/).
+
+---
+
+## Villa or Hotel Conference Room?
+
+The hotel ballroom version of an offsite flies the team somewhere interesting and then parks them in a room that could be anywhere. A shared house changes how people work together — but it isn't automatically better.
+
+| Factor | Hotel conference room | Private rental |
 |--------|----------------------|----------------|
-| Informal conversation | Breaks only, lobby or bar afterward | Constant — kitchen, pool, shared meals |
-| Decision-making energy | Formal, hierarchical | More relaxed, more honest |
-| Evening time | People disappear to rooms | Group gravitates to common spaces |
-| Cost for groups | Often higher for the meeting space alone | Lower all-in for most groups of 12+ |
-| Flexibility | Scheduled in advance, rigid | Change the room, change the setup, move outside |
-| Focus | Generic environment, distracting | Your own space, no strangers around |
+| Informal conversation | Breaks and the hotel bar | Constant — kitchen, porch, shared meals |
+| Decision energy | Formal, hierarchical | Looser, often more honest |
+| Evenings | People vanish to their rooms | The group drifts to common spaces |
+| AV and WiFi | Built for it, at a price | Whatever the house has — verify |
+| Billing | Standard corporate invoicing | Varies by property — ask early |
+| Flexibility | Fixed room, fixed schedule | Move the session outside, rearrange the living room |
+| Privacy for introverts | Your own room, always | Depends on the bedroom count |
 
-The villa version of a corporate retreat produces more than the hotel version because people stay in conversation longer, eat together more naturally, and actually decompress during the evenings rather than retreating to separate rooms.
+**Pick the house** when the goal is alignment, trust, and candid conversation for a team that fits under one roof.
+
+**Pick the hotel** when you need serious AV, a large headcount, presentations to a big audience, or people who'd rather have their own key and their own bathroom. The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) covers the full tradeoff.
+
+A common hybrid: room block at a hotel for sleeping, one rented house or private room for the working sessions and the team dinner.
 
 ---
 
 ## The 60/40 Rule
 
-Every good offsite runs on a ratio: 60% structured work time, 40% New Orleans experience.
+Every good offsite runs on a ratio: roughly 60% structured work, 40% New Orleans.
 
-Get this backwards and you waste the trip. Spend 80% of the time in sessions and people resent coming to New Orleans for nothing. Spend 80% of the time eating and drinking and you go home with no decisions made.
+Go 80% sessions and people resent being flown somewhere they never got to see. Go 80% food and music and you come home with no decisions. Both are expensive ways to fail.
 
-### What 60/40 Looks Like in Practice
+### What a Day Looks Like
 
-| Time Block | Content |
-|------------|---------|
-| 8:30–9:30 AM | Breakfast together (at the house or nearby) |
-| 9:30–12:30 PM | Morning work session (most important session of the day) |
-| 12:30–2:00 PM | Lunch out — a real restaurant, not sandwiches in the room |
-| 2:00–4:30 PM | Afternoon session (shorter, more focused) |
-| 4:30–6:00 PM | Free time — pool, neighborhood walk, nap |
-| 6:00 PM+ | Team dinner + evening activity |
+| Time | Block |
+|------|-------|
+| 8:30–9:30 AM | Breakfast together, at the house or nearby |
+| 9:30 AM–12:30 PM | Morning session — the most important work of the day |
+| 12:30–2:00 PM | Lunch out at a real restaurant, not sandwiches in the room |
+| 2:00–4:30 PM | Afternoon session — shorter, execution-focused |
+| 4:30–6:00 PM | Free time: pool, walk, nap |
+| 6:00 PM on | Team dinner and an evening activity |
 
-Two real work sessions per day. Each session has an owner and a deliverable. Lunch is at a restaurant that gives people something to talk about besides work. Evenings are New Orleans.
+Two real sessions a day. Each one has an owner and a deliverable.
 
-### Morning Session vs. Afternoon Session
+### Morning vs. Afternoon
 
-The morning session is for the big stuff. Strategy decisions. Honest conversations about what's not working. Topics where people need to be fresh and sharp.
+**Mornings are for the big stuff:** strategy calls, honest conversations about what isn't working, anything that needs fresh brains.
 
-The afternoon session is for execution. Working in smaller groups. Generating output from the morning conversation. Assigning ownership. Writing the document or the plan.
+**Afternoons are for execution:** smaller groups turning the morning's decision into a plan, owners, and a document.
 
-Don't schedule your most important conversation for 3 PM on Day 2. That's when energy crashes and people are thinking about tonight's dinner.
+Never schedule the most important conversation for 3 PM on Day 2. That's when energy crashes and everyone is mentally at dinner already. In summer, it's also when the afternoon thunderstorm rolls in and the power occasionally blinks.
 
 ---
 
-## WiFi and Technology Requirements
+## WiFi and Tech: Verify, Don't Assume
 
-A villa is not a hotel. It doesn't have a conference WiFi package built for 50 devices. You need to verify the setup before you book.
-
-### Minimum Requirements
-
-| Requirement | Minimum | Preferred |
-|-------------|---------|-----------|
-| Download speed | 100 Mbps | 200–400 Mbps |
-| Upload speed | 50 Mbps | 100 Mbps |
-| Number of devices | 2–3 per person | — |
-| Reliability | Confirmed via recent reviews | Backup hotspot on hand |
+A rental house isn't a conference hotel. Its internet was built for a family streaming movies, not a whole team on video calls at once.
 
 ### What to Ask the Property
 
-Ask these questions before signing a rental agreement:
-- What is the documented WiFi speed? (Ask for a recent speed test result)
-- Is the router mesh-based and does it cover all rooms including outdoor spaces?
-- Is there a backup option if the internet goes down?
-- How many simultaneous devices has it supported?
+- Can you send a recent speed test? (Upload speed matters as much as download for video calls.)
+- Does the WiFi cover every room, the porch, and the pool area?
+- How many devices has it handled at once? Plan on two or three per person.
+- Is there a smart TV or screen in a room big enough for the full group?
+- What happens if the internet goes down — is there a contact who responds same-day?
+
+If the answers are vague, treat that as the answer.
 
 ### Backup Plan
 
-Always bring one:
-- **Mobile hotspot** from a team member's carrier (or rent a dedicated hotspot)
-- **Starlink portable** if you're in an area with coverage — overkill but genuinely reliable
-- Have one person designate their phone as an emergency hotspot before departure
+- Designate two people with strong carrier hotspots before departure
+- Download the key decks and docs locally the night before
+- Have a fallback: a nearby hotel lobby or a coworking day pass if the house fails completely
 
-### Other Technology to Bring
+### Pack List
 
-- Extension cords and power strips (villas rarely have enough outlets for 15 laptops)
-- A portable Bluetooth speaker if you want background music during work sessions
-- HDMI cable and a laptop that outputs HDMI, for presentations
-- Portable projector if you need a display surface and the villa doesn't have a smart TV in the right room
+- Power strips and extension cords — the single most-forgotten item on every offsite
+- HDMI cable plus adapters for every laptop type on the team
+- A portable projector if the house has no usable screen
+- Large sticky pads or butcher paper and painter's tape (check the house rules before taping anything to historic walls)
+- A Bluetooth speaker for breaks, not for sessions
 
 ---
 
-## Meeting Space Setup in a Villa
+## Turning a House Into a Meeting Space
 
-You don't get a conference table in a villa. You adapt.
+There's no conference table. You adapt.
 
-### Room Options and Best Uses
-
-| Space | Best For |
+| Space | Best for |
 |-------|---------|
-| Dining table | All-hands sessions, presentations, formal discussions — seats 15-20 in most villas |
-| Living room | Breakout groups, casual brainstorming, small workshops |
-| Pool/outdoor area | Informal conversations, 1:1s, breaks between sessions |
-| Kitchen island | Small group working sessions, 3-5 people |
-| Upstairs common room | If it exists — ideal for working groups that need quiet |
+| Dining table | All-hands sessions and presentations — count the seats before you book |
+| Living room | Breakouts, brainstorming, small workshops |
+| Porch or pool area | Informal conversations, 1:1s, breaks |
+| Kitchen island | Working sessions for three to five people |
+| Upstairs common room | Quiet working groups, if the house has one |
 
-### Setup for a Full All-Hands Session
+### Running the All-Hands
 
-- Clear the dining table of anything not needed for the session
-- Position a laptop at the end of the table for presentations
-- Mirror to a TV or connect a projector
-- Have a whiteboard or large paper pad for capturing live ideas — tape butcher paper to a wall if needed
-- Designate one seat as the "facilitator's seat" and stick to it
-- Print the agenda. Every person, a physical copy. It forces people to follow it.
+- Clear the table of everything not needed for the session
+- Mirror one laptop to the TV or projector, and test it before people sit down
+- Capture ideas live on a wall pad everyone can see
+- Give the facilitator a fixed seat
+- Print the agenda. A paper copy in front of every person is weirdly effective at keeping a session on track.
 
-### Working in Breakout Groups
+### Breakouts
 
-Some sessions work better in smaller groups of 4-6 people working simultaneously. In a villa, this is natural — one group takes the dining table, one takes the living room, one goes outside. Set a timer. Reconvene.
+Split into small teams — one at the dining table, one in the living room, one on the porch. Rules:
 
-For breakout sessions:
-- Each group has a clear prompt or deliverable — not "discuss this topic" but "write the three-sentence answer to this question"
-- Each group has one note-taker who is responsible for presenting back
-- Reconvene time is fixed. Start the timer when you split.
+1. Every group gets a deliverable, not a topic. "Write the three-sentence answer to this question," not "discuss this."
+2. Every group has a note-taker who presents back.
+3. Reconvene time is fixed. Start a timer when you split.
 
 ---
 
 ## Agenda Design
 
-The offsite agenda is the difference between a productive trip and an expensive vacation with slide decks.
+The agenda is the difference between a productive offsite and an expensive vacation with slide decks.
 
-### The Agenda Failure Modes
+### The Four Failure Modes
 
-**Too much talking, not enough deciding.** Every session should have a deliverable: a decision, a written document, a set of action items. "Discuss the Q3 strategy" is not a session. "Decide: are we expanding to two new markets this year or one?" is.
+**Talking without deciding.** "Discuss Q3 strategy" isn't a session. "Decide: one new market this year or two?" is.
 
-**Saving the hard conversations for Day 3.** Day 3 of a retreat, people are tired, excited to go home, and emotionally flattened from two days of intensity. Do the hardest conversation on Day 1 afternoon or Day 2 morning.
+**Saving the hard conversation for Day 3.** By then people are tired and mentally at the airport. Do it Day 1 afternoon or Day 2 morning.
 
-**No ownership.** Someone needs to run each session. Not "the CEO says something and people respond," but an actual facilitator who manages time, captures decisions, and keeps the conversation from drifting.
+**No owner.** Every session needs a facilitator who manages time, captures decisions, and drags the conversation back when it wanders.
 
-**Fake flexibility.** Blank space on the agenda that nobody fills ends up being dead time. If you want free time, call it free time. If you want working time, call it that and assign it.
+**Fake flexibility.** Unlabeled blank space becomes dead time. If it's free time, call it free time.
 
 ### Sample 2.5-Day Agenda
 
-**Day 1 (Afternoon Arrivals)**
+**Day 1 — Afternoon arrivals**
 
 | Time | Session |
 |------|---------|
-| 3:00 PM | Arrivals, settle in |
-| 4:30 PM | Welcome + framing: "What we're here to decide" (30 min) |
-| 5:00 PM | Context-setting: State of the company, where we are (45 min) |
-| 6:00 PM | Free hour — pool, settle in |
-| 7:00 PM | Team dinner (restaurant, 2 hours) |
-| Evening | Unstructured — Frenchmen Street, early night, wherever it goes |
+| 3:00 PM | Arrive, settle in |
+| 4:30 PM | Welcome and framing: "What we're here to decide" (30 min) |
+| 5:00 PM | Context: where the company actually stands (45 min) |
+| 6:00 PM | Free hour |
+| 7:00 PM | [Welcome dinner](/guides/nola-corporate-welcome-reception-guide/) at a restaurant (about 2 hours) |
+| Later | Unstructured — [Frenchmen Street](/neighborhoods/marigny/) for live music, or an early night |
 
-**Day 2 (Full Work Day)**
+**Day 2 — Full work day**
 
 | Time | Session |
 |------|---------|
 | 8:30 AM | Breakfast together |
-| 9:30 AM | Morning session: [Your biggest topic] — facilitator-led, decision at the end (3 hours) |
-| 12:30 PM | Lunch out — a real restaurant |
-| 2:00 PM | Afternoon breakouts: [3-4 working groups, specific deliverables] (2.5 hours) |
-| 4:30 PM | Breakout reports + synthesis (30 min) |
+| 9:30 AM | Morning session: the biggest topic, facilitator-led, decision at the end (3 hours) |
+| 12:30 PM | Lunch out |
+| 2:00 PM | Breakouts with specific deliverables (2.5 hours) |
+| 4:30 PM | Report-outs and synthesis (30 min) |
 | 5:00 PM | Free time |
-| 6:30 PM | Group activity: cooking class, jazz cruise, second line |
-| 8:30 PM | Team dinner |
+| 6:30 PM | Group activity: cooking class, jazz cruise, or a second line |
+| 8:30 PM | [Team dinner](/guides/nola-corporate-dinner-guide/) |
 
-**Day 3 (Morning Work, Afternoon Departures)**
+**Day 3 — Commit and go**
 
 | Time | Session |
 |------|---------|
 | 8:30 AM | Breakfast |
-| 9:30 AM | Final session: Commitments, owners, next 90 days (90 min) |
-| 11:00 AM | Group brunch — casual, last meal together |
+| 9:30 AM | Final session: commitments, owners, the next 90 days (90 min) |
+| 11:00 AM | Group brunch — last meal together |
 | 12:00 PM | Departures |
 
----
-
-## Making Work Feel Like New Orleans (Not Despite It)
-
-The best offsite moments happen when the city itself becomes part of the work.
-
-**Lunch as a team activity:** A real restaurant where people taste things they've never had, have conversations about the food, laugh, and reset. Not a catered box lunch. The lunch IS part of the offsite.
-
-**The evening activity earns the day:** When people know there's a cooking class or a live music night at the end of a hard work day, they're more focused during sessions. The evening is the reward. Use it.
-
-**Walking meetings for 1:1s:** The [Bywater](/neighborhoods/bywater/), the [Garden District](/neighborhoods/garden-district/), the levee — all excellent for walking and talking. Two people have more honest conversations on a 20-minute walk than in a formal breakout session.
-
-**Use the pool for the informal conversations that change things.** Some of the most important conversations happen by the pool at 6 PM, not in the morning session. Build free time specifically for this. Don't schedule something at 5 PM.
+Leave a buffer before flights. The [arrival and departure guide](/guides/group-arrival-departure-guide/) covers staggering airport runs so the final session doesn't empty out at 10:15.
 
 ---
 
-## What NOLA Specifically Offers Corporate Groups
+## Make the City Part of the Work
 
-| Experience | Why It Works for Offsites |
-|------------|--------------------------|
-| [Private chef dinner](/guides/private-chef-guide/) | The shared meal experience, in your space, at your pace — bonding without logistics |
-| [Cooking class](/guides/nola-cooking-class-guide/) | Team activity + a meal in one; low barrier, high engagement |
-| [Second line parade](/guides/second-line-guide/) | 30 minutes of collective joy — breaks down hierarchy better than any workshop |
-| [Riverboat cruise](/guides/nola-group-riverboat-casino-cruise-guide/) | Dinner on the river, live music, nobody can leave mid-conversation |
-| [Swamp tour](/guides/nola-swamp-tour-guide/) | Inherently fun, levels the playing field — the CFO and the newest analyst are equally wide-eyed at an alligator |
+The best offsite moments happen when New Orleans is woven into the day instead of bolted onto the end of it.
+
+**Lunch is a session, sort of.** A real restaurant, food people haven't tried, a conversation that isn't about the roadmap. People come back sharper.
+
+**The evening earns the day.** When people know there's a cooking class or live music waiting, they focus better at 2 PM. Use it.
+
+**Walk the 1:1s.** The [Garden District](/neighborhoods/garden-district/), the [Bywater](/neighborhoods/bywater/), the riverfront — two people on a 20-minute walk say more than they will in any breakout. In summer, do it early or after 6 PM, or not at all.
+
+**Leave 5 PM empty.** Some of the conversations that actually change things happen on the porch at the end of the work day. Don't schedule over them.
+
+### Team Activities That Earn Their Spot
+
+| Activity | Why it works for an offsite |
+|----------|----------------------------|
+| [Private chef dinner](/guides/private-chef-guide/) | The shared meal, in your space, no logistics |
+| [Cooking class](/guides/nola-cooking-class-guide/) | Team activity and dinner in one; low barrier, high engagement |
+| [Second line](/guides/second-line-guide/) | Flattens hierarchy faster than any trust fall |
+| [Steamboat Natchez jazz cruise](/guides/nola-group-steamboat-natchez-guide/) | Music on the river, and nobody can leave mid-conversation |
+| [Swamp tour](/guides/nola-swamp-tour-guide/) | The CFO and the newest hire are equally wide-eyed at an alligator |
+
+More options, from escape rooms to competitive cooking, are in the [team building guide](/guides/corporate-team-building-guide/).
 
 ---
 
 ## Pro Tips
 
-1. **Send the agenda before departure.** Not the morning of Day 1. A week before. People do their best work in sessions when they've had time to think. A surprise agenda produces surface-level conversation.
+1. **Send the agenda a week out.** People think better in sessions they've had time to think about. A surprise agenda gets surface-level answers.
 
-2. **Protect the morning session.** Don't schedule optional tours or activities before 9:30 AM. Don't let late arrivals from the night before push the session to 11 AM. Morning sessions are where real work happens.
+2. **Protect the morning session.** No optional tours before 9:30. And don't let last night's Frenchmen Street crowd push the session to 11 — set the start time on Day 1 and hold it.
 
-3. **Hire a facilitator if you can.** External facilitators change the dynamic in productive ways — the CEO can participate instead of manage, and no one is second-guessing the agenda because the person who set it is sitting at the table. Worth it for teams of 15+.
+3. **Hire a facilitator if the budget allows.** An outside facilitator lets the CEO participate instead of run the room, and nobody second-guesses an agenda its author isn't defending. The bigger the team, the more it pays off.
 
-4. **Designate a note-taker per session, not one note-taker for the entire offsite.** Rotate the role. The note-taker for the morning session is off the hook for the afternoon — this encourages accurate notes because there's no fear of fatigue.
+4. **Rotate the note-taker.** One person per session, not one for the whole trip. Fresh note-takers write better notes.
 
-5. **Have one rule about phones in sessions.** Either they're in pockets (acceptable but ambient), stacked on the kitchen counter (better), or explicitly out for a specific purpose like looking something up. Decide before Day 1.
+5. **Decide the phone rule before Day 1.** Pockets, a basket on the kitchen counter, or out only for a purpose. Pick one and say it out loud.
 
-6. **End every session with explicit commitments.** Not "let's think about this more" but "Jake owns this by [date], Sara owns this by [date]." If you can't name an owner and a deadline in the room, the conversation didn't produce a decision.
+6. **End every session with names and dates.** "Jake owns this by the 15th." If you can't name an owner in the room, the session didn't produce a decision.
 
-7. **Let the last night be unstructured.** Day 3 evening should have no agenda. If people are still in New Orleans, they'll figure out how to end the trip right. Don't schedule it.
+7. **Leave the last night unscheduled.** If people are still in town, they'll figure out how to end the trip right. Trust them.
 
 ---
 
-## Where to Host Your Offsite
+## The Large-Group Venue Problem
 
-The venue drives everything. The right space makes it easy to hold morning sessions, eat well at lunch, decompress by the pool at 5 PM, and gather naturally in the evenings.
+The agenda only works if the venue does. The trouble with a big team is that most rental houses top out well before a full department fits, and a hotel conference room solves capacity by giving up everything that makes an offsite worth leaving the office for.
 
-**Editorial examples of what fits:** properties like The Mazant (an 1880s Bywater guesthouse sleeping 18, with a heated pool and spa) work well for a smaller all-hands session that needs a private space. The Revelry in Central City rents apartment-style floors with separate billing, which suits a company that wants each team on its own floor. Heirloom's large-format homes are worth comparing for deeper inventory. Hotel room blocks — properties like The Roosevelt or Hotel Peter & Paul — are the fit for a company that wants its own keys and standard corporate billing. None of these is a booking recommendation — confirm invoice format, W-9 availability, and check-in logistics directly with whichever property fits your group, and see the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) for the fuller tradeoff between a shared villa and a room block for a working group.
+Decide which you need first: one roof (alignment, candor, shared meals) or separate keys (headcount, mixed seniority, standard billing).
+
+**Editorial examples by fit:** The Mazant, an 1880s Bywater guesthouse that sleeps 18 with a heated pool and spa, suits a smaller leadership team that wants one private house. The Revelry in Central City rents apartment-style floors with separate billing, which works when each team gets its own floor. Hotel Perle's CBD group suites and rooftop pool suit a walkable downtown base with separate bills. Heirloom's large-format homes are worth comparing for the deepest inventory. And for a company that wants its own keys and corporate invoicing, room blocks at hotels like The Roosevelt or Hotel Peter & Paul are the standard answer.
+
+None of these is a booking recommendation. Whatever fits, confirm invoice format, W-9 availability, WiFi, and check-in logistics directly before you sign.
 
 For the largest selection, book 6+ months out.
 
