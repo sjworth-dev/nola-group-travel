@@ -38,7 +38,7 @@ Before you book anything, be clear on what the reception needs to accomplish.
 
 **Goal 1: Help people connect before the work starts.**
 
-Most corporate retreats include at least some structured work — workshops, presentations, strategy sessions. The welcome reception is the first chance for people to talk without an agenda. For groups where attendees don't work in the same office day-to-day, or where the retreat is bringing together people who've only met on Zoom, this is the hour that makes everything else easier.
+Most corporate retreats include at least some structured work — workshops, presentations, strategy sessions. The welcome reception is the first chance for people to talk without an agenda. For groups where attendees don't work in the same office day-to-day, or where the retreat is bringing together people who've only met on Zoom, this is the hour that makes everything else easier. (For structuring the work sessions themselves, see the [offsite agenda guide](/guides/corporate-offsite-productivity-guide/).)
 
 **Goal 2: Signal that this is not a regular work trip.**
 

@@ -180,7 +180,7 @@ In New Orleans specifically: include at least one classic NOLA cocktail in the c
 
 ## A/V for Corporate Dinners
 
-If your corporate dinner includes presentations, [award recognitions](/guides/nola-group-corporate-awards-night-guide/), or video content, verify the A/V capabilities before you book — the [corporate meeting space guide](/guides/nola-group-corporate-meeting-space-guide/) has the fuller rundown if A/V is a bigger part of the retreat than just dinner.
+If your corporate dinner includes presentations, [award recognitions](/guides/nola-group-corporate-awards-night-guide/), or video content, verify the A/V capabilities before you book — the [corporate meeting space guide](/guides/nola-group-corporate-meeting-space-guide/) has the fuller rundown if A/V is a bigger part of the retreat than just dinner. And if the dinner is the reward at the end of a working day, the [offsite agenda guide](/guides/corporate-offsite-productivity-guide/) shows where it fits in a 2.5-day schedule.
 
 **Minimum requirements for a corporate dinner:**
 - A screen or projection surface visible from all seats

@@ -97,6 +97,8 @@ Build the New Orleans experience into the schedule—don't leave it to the margi
 - 11:30 AM: Brunch together
 - Afternoon: Departures
 
+An agenda is only as good as the sessions inside it. The [offsite agenda guide](/guides/corporate-offsite-productivity-guide/) covers the 60/40 split, giving every session a deliverable, vetting a rental's WiFi, and turning a living room into a working meeting space.
+
 ## Team Activities
 
 The short version: book one experience per day that only exists here. The [team building guide](/guides/corporate-team-building-guide/) ranks the options and lays out 3- and 4-day schedules around them.
