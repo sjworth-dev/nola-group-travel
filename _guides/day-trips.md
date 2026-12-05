@@ -9,7 +9,7 @@ date: 2026-10-28
 
 Verdict: stay in New Orleans unless you have a fourth day. If you do leave, make it Whitney Plantation or a Cajun Country day, and book the transportation before anything else.
 
-The city is enough for most groups. But if you have extra days, or you came specifically to see more of Louisiana, there are some genuinely exceptional day trips within two hours. Not sure the extra day is worth it? The [first-timer guide](/guides/first-timer-guide/) and the [group trip planning hub](/guides/plan-a-group-trip/) help you decide what to cut.
+The city is enough for most groups. But if you have extra days, or you came specifically to see more of Louisiana, there are some genuinely exceptional day trips within two hours. On a long stay, one belongs right in the middle — the [10-day itinerary](/guides/itinerary-10-day/) slots it on Day 6 to reset the group's appetite for the city. Not sure the extra day is worth it? The [first-timer guide](/guides/first-timer-guide/) and the [group trip planning hub](/guides/plan-a-group-trip/) help you decide what to cut.
 
 The key logistics challenge for large groups: you can't just take multiple Ubers on a 90-minute drive. You need a charter bus, a van rental, or a tour company that handles the transportation. Plan this early.
 
