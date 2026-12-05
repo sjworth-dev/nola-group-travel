@@ -1,104 +1,94 @@
 ---
-title: "Cooking for a Big Group in a New Orleans Villa"
-description: "Group grocery shopping strategy, New Orleans ingredient sourcing, recipes that scale, and the private chef vs. DIY decision framework for villa trips."
+title: "Cooking for a Big Group in New Orleans: Groceries to Gumbo"
+description: "Cook one great communal dinner, not every meal. Where to shop in New Orleans, quantities that scale, and when a private chef beats doing it yourself."
 category: "Planning & Logistics"
 card_title: "Group Cooking Guide"
-card_description: "How to grocery shop, cook, and eat well for the whole crew in a villa kitchen. The private chef vs. DIY breakdown."
-date: 2026-08-13
+card_description: "How to grocery shop, cook, and eat well for the whole crew in a rental kitchen. The private chef vs. DIY breakdown."
+date: 2026-12-05
 ---
 
-You've booked a villa with a full kitchen. Now what?
+Verdict: cook breakfast every day, cook one real New Orleans dinner, and eat everything else out. The group that tries to cook every meal ends up with one martyr in the kitchen and everyone else wondering why they flew to the best food city in the country to eat pasta.
 
-Cooking for the whole crew is not the same as cooking for six. The math changes. The logistics change. You need a different approach to grocery shopping, meal planning, and how you use the kitchen.
+A big kitchen is a gift on a group trip. It's also a trap. The math changes when you're feeding the whole crew instead of six: quantities, timing, who cleans up, and whether the "fully equipped kitchen" in the listing owns more than one large pot.
 
-This guide covers all of it—plus where to source the best New Orleans ingredients, what meals actually scale for big groups, and when it makes more sense to hire a private chef instead.
+This guide covers the shopping, the quantities, the dishes that actually scale, and the honest private chef vs. DIY call. If the trip is still just an idea, start with [how to plan a group trip to New Orleans](/guides/plan-a-group-trip/) and come back once you know where you're sleeping.
 
 ## Quick Planning Checklist
 
-- Decide private chef vs. DIY vs. hybrid before grocery shopping
-- Assign a meal coordinator per day (not just one person for the whole trip)
-- Estimate quantities using the tables below before going to the store
-- Identify dietary restrictions before you shop—not after
-- Plan for two grocery runs minimum (arrival and mid-trip)
-- Stock snacks and drinks before the first meal is needed
-- Confirm kitchen equipment at your villa before assuming what's available
-- Fold grocery costs into whatever [expense-tracking system](/guides/group-communication-guide/) you're already using for the trip
+- Decide private chef vs. DIY vs. hybrid before anyone writes a grocery list
+- Name one meal lead per day — not one person for the whole trip
+- Collect dietary restrictions before you shop, not at the table
+- Ask the property what cookware it actually has (big pots, sheet pans, enough plates)
+- Estimate quantities with the tables below before you go to the store
+- Plan two grocery runs: arrival day and mid-trip
+- Stock coffee, water, and snacks before the first morning
+- Fold grocery costs into whatever [expense-tracking system](/guides/group-communication-guide/) the trip already uses
 
 ---
 
-## Private Chef vs. DIY: The Framework
+## Private Chef vs. DIY: The Honest Call
 
-### When to Hire a Private Chef
+### Hire a private chef when
 
-Hire a private chef when:
-- Your group is twenty people or more
-- Nobody in the group genuinely enjoys cooking at scale
-- You want the dinner to feel like a real New Orleans culinary experience
-- The trip has a celebratory occasion (bachelorette, birthday, wedding party)
-- You've calculated that the cost per person is within your budget (it often is)
+- The headcount is pushing twenty and nobody genuinely enjoys cooking at that scale
+- The trip has an occasion — bachelorette, milestone birthday, wedding weekend
+- You want one dinner to feel like a New Orleans meal, not a potluck
+- You've done the per-person math and it lands near what a big restaurant table would cost (it often does, minus the private-room minimum)
 
-**What to expect:** A private chef typically handles everything for one or more meals—groceries, prep, cooking, and sometimes service and cleanup. Cost varies widely by group size; get quotes from local chefs through recommendations from your villa. For the full cost-and-tradeoffs breakdown, see the [private chef vs. villa cooking guide](/guides/nola-group-private-chef-vs-villa-cooking-guide/).
+A chef typically handles shopping, cooking, and often service and cleanup. Pricing varies widely, so get quotes. For the cost-and-tradeoffs breakdown, see the [private chef vs. villa cooking guide](/guides/nola-group-private-chef-vs-villa-cooking-guide/); for how to find and book one, the [private chef guide](/guides/private-chef-guide/).
 
-### When to DIY
+### DIY when
 
-Cook your own meals when:
-- Someone in your group genuinely likes cooking at scale
-- The trip is casual and communal cooking is part of the experience
-- Budget is a real consideration
-- You want to shop the local markets as part of the trip itself
+- Someone in the group actually likes cooking for a crowd (ask; don't volunteer them)
+- The trip is casual and cooking together is part of the point
+- Budget matters
+- You want the market run to be part of the trip
 
-### The Hybrid Approach
+### The hybrid (usually the right answer)
 
-This is often the best answer for multi-day trips:
-- **Day 1 arrival dinner:** DIY or easy delivery—people are tired
-- **Big dinner (Day 2 or 3):** Private chef handles it
-- **Breakfasts:** Always DIY
-- **One lunch:** DIY (easy, communal, low stress)
-- **Other meals:** Restaurants
+| Meal | Who handles it | Why |
+|------|---------------|-----|
+| Arrival-night dinner | DIY or [delivery](/guides/nola-food-delivery-guide/) | Everyone's tired and arriving in waves |
+| Breakfasts | DIY | Cheapest win of the trip; nobody wants to herd twenty people to brunch daily |
+| One big dinner | Chef, or your best cook with helpers | The meal people remember |
+| One lunch | DIY (muffulettas, leftovers) | Low effort, keeps the day loose |
+| Everything else | [Restaurants](/guides/restaurant-guide/) | You came here to eat |
 
 ---
 
-## New Orleans Grocery Options
+## Where to Shop in New Orleans
+
+| Store | What it's good for | Watch out for |
+|-------|-------------------|---------------|
+| Rouses Markets | The one-stop run: basics plus andouille, tasso, Cajun seasoning, local seafood, king cake in season | The downtown store gets busy; neighborhood locations are calmer |
+| Dorignac's (Metairie) | Serious cooking: a strong butcher counter and seafood department | It's a drive from most central neighborhoods |
+| Central Grocery (French Quarter) | Muffulettas and Italian deli staples | Daytime hours only — check before you go |
+| Robért Fresh Market | Local chain with several stores around town | Check which location is closest to your rental |
+| Whole Foods | Produce, prepared foods, familiar brands | Its New Orleans stores are Uptown and Mid-City, not in the Quarter |
 
 ### Rouses Markets
 
-Rouses is the dominant local grocery chain. They carry everything you need, including a strong local/Cajun section with andouille sausage, tasso, Cajun seasoning, local seafood, and king cake (in season).
-
-**Multiple locations:** Several in the metro area. The one in the CBD (701 Baronne St area) is convenient for central neighborhoods. Locations in Mid-City and Uptown are less crowded.
-
-**Best for:** Full shopping run. Stock everything from basics to local ingredients in one stop.
+The local chain, and the default answer. Rouses carries everything from paper towels to boudin, with a real Louisiana section: andouille, tasso, crab boil, Camellia red beans, and king cake during Carnival season. There's a downtown store on Baronne Street in the CBD plus locations across the city.
 
 ### Dorignac's Food Center
 
-A New Orleans institution in Metairie (about 15 minutes from most rental areas). The butcher counter is excellent. The seafood department is one of the best in the city for live crabs, fresh shrimp, and whole fish.
+A Metairie institution worth the drive if you're cooking seriously. The butcher and seafood counters are the draw — ask what came in that day rather than what's on sale.
 
-**Best for:** Serious cooking. If you're doing a crawfish boil or a seafood boil, Dorignac's is worth the drive for the quality.
+### Central Grocery
 
-### Central Grocery and Deli
+The French Quarter deli that claims the original muffuletta. It was closed for years after Hurricane Ida damaged the building in 2021 and reopened in December 2024. A whole muffuletta is big enough to split several ways, which makes it the easiest group lunch in the city. For a large order, call ahead.
 
-This is where the original muffuletta was invented in 1906. For a group trip, it's both a pilgrimage and a practical stop.
+### The rest
 
-**Best for:** Muffulettas (they make them by the round, feeds 3-4 people per round), Italian deli items, olive salad, local provisions.
-
-### Whole Foods (Magazine Street area)
-
-Convenient for groups staying in the Lower Garden District or Garden District. Strong produce, prepared foods, and recognizable brands if you need them.
-
-### Robert's Fresh Market
-
-Local chain. Mid-City location. Good produce, reasonable pricing. Worth knowing if you're in that neighborhood.
+Robért Fresh Market (which absorbed the old Langenstein's stores) and Whole Foods fill gaps depending on where you're staying. For a deeper look at markets, fishmongers, and specialty sourcing, see the [New Orleans food markets sourcing guide](/guides/nola-group-new-orleans-food-markets-sourcing-guide/), and for a weekend-morning version, the [villa morning market run](/guides/nola-group-villa-morning-market-run-guide/).
 
 ---
 
 ## Quantity Planning
 
-### The Math
+Plan quantities before you shop, not while you're standing in the aisle doing math on your phone.
 
-Cooking for large groups means planning quantities before you shop—not while you're in the store.
-
-**General protein rule:**
-- 20 guests × generous portion = plan for ~16-18 portions (not everyone eats the same amount)
-- Buy slightly more than you think you need; leftovers are better than running out
+**The rule:** not everyone eats the same amount. Twenty guests at a generous portion usually works out to sixteen to eighteen portions — then buy a little extra anyway, because leftovers are useful and running out is not.
 
 ### Quantity Reference Table
 
@@ -106,8 +96,8 @@ Cooking for large groups means planning quantities before you shop—not while y
 |------|--------------|--------------|--------------|
 | Pasta (dry) | 2 lbs | 4 lbs | 6 lbs |
 | Ground meat | 3 lbs | 6 lbs | 9 lbs |
-| Chicken thighs | 14-16 pieces | 28-30 pieces | 42-44 pieces |
-| Rice (dry) | 4 cups | 8 cups | 12 cups |
+| Chicken thighs | 14–16 pieces | 28–30 pieces | 42–44 pieces |
+| Rice (dry, as a base) | 5 cups | 10 cups | 15 cups |
 | Eggs (scrambled) | 18 | 36 | 54 |
 | Bread (loaves) | 2 | 4 | 6 |
 | Coffee (grounds) | 1 lb | 2 lbs | 3 lbs |
@@ -116,168 +106,138 @@ Cooking for large groups means planning quantities before you shop—not while y
 
 ### Crawfish Boil Quantities
 
-| Group Size | Crawfish (live) | Corn | Potatoes | Andouille |
-|------------|----------------|------|----------|-----------|
-| 10 people | 30-40 lbs | 10 ears | 5 lbs | 3 lbs |
-| 20 people | 60-80 lbs | 20 ears | 10 lbs | 6 lbs |
-| 30 people | 90-120 lbs | 30 ears | 15 lbs | 9 lbs |
+| Headcount | Crawfish (live) | Corn | Potatoes | Andouille |
+|-----------|----------------|------|----------|-----------|
+| 10 people | 30–40 lbs | 10 ears | 5 lbs | 3 lbs |
+| 20 people | 60–80 lbs | 20 ears | 10 lbs | 6 lbs |
+| 30 people | 90–120 lbs | 30 ears | 15 lbs | 9 lbs |
 
-*Crawfish quantities assume this is the main dish. Reduce by 30% if there are substantial sides.*
+*Assumes crawfish is the main event. Trim by about a third if there are substantial sides.*
 
 ---
 
-## Meals That Scale for Big Groups
+## Meals That Scale
 
 ### Breakfast
 
-**The easiest large-group breakfast:** Build your own egg station.
+**The move:** a self-serve egg station. Scrambled eggs in big batches, bacon or sausage on sheet pans in the oven, toast in waves, fruit, coffee, juice. Nobody plates individual orders. Nobody is a short-order cook on vacation.
 
-Scrambled eggs in large batches, bacon or sausage on sheet pans in the oven, toast in waves, fruit bowl, coffee, juice. Everyone serves themselves. No one is plating individual orders.
-
-**Alternatively:** Biscuits and gravy scales well and feels special without complexity.
+Biscuits and gravy scales well too, and feels like an occasion without being one. The [villa farewell breakfast guide](/guides/nola-group-villa-farewell-breakfast-guide/) covers the last-morning version.
 
 ### Communal Dinners
 
-#### Red Beans and Rice
+| Dish | Effort | Make ahead? | Best for |
+|------|--------|-------------|----------|
+| Red beans and rice | Low | Yes — better the next day | Any group, any budget |
+| Jambalaya | Low–medium | Partly | Feeding a crowd fast |
+| Gumbo | High (the roux) | Yes — best overnight | The group with one real cook |
+| Crawfish étouffée | Medium–high | Sauce, yes | Spring trips with a confident cook |
+| A boil | Medium, mostly setup | No | The whole-day outdoor event |
 
-The Monday tradition of New Orleans. One of the best things you can cook for a large group: deeply flavorful, made in advance, gets better as it sits.
+#### Red beans and rice
 
-**Why it works for groups:** One pot, scales perfectly, traditional NOLA dish, cheap, fills everyone up.
-
-**Core ingredients:** Red kidney beans, andouille sausage, trinity (onion, celery, bell pepper), bay leaves, thyme, hot sauce. Serve over long-grain white rice.
+The Monday tradition, and the best thing you can cook for a big group: one pot, cheap, filling, and better after it sits. Red beans, andouille, the trinity (onion, celery, bell pepper), bay leaf, thyme, hot sauce, over long-grain white rice. The [red beans and rice Monday guide](/guides/nola-group-red-beans-and-rice-monday-guide/) has the full story.
 
 #### Jambalaya
 
-Dirty rice-style one-pot that scales to any size. Can be made in a large stock pot or Dutch oven.
-
-**Two styles:**
-- **Cajun jambalaya:** Tomato-free, darker, smokier, uses more andouille
-- **Creole jambalaya:** With tomatoes, slightly more refined
-
-Either works for a group. Cajun jambalaya is slightly more forgiving in large batches.
-
-#### Crawfish Étouffée
-
-Richer and more labor-intensive than jambalaya, but if you have a good cook in the group, this is a showstopper. Requires a real roux and patience.
-
-**Scales to:** Any size, but needs dedicated attention. Not a dump-and-go dish.
+One pot, any size. **Creole** (red, with tomatoes) or **Cajun** (brown, no tomatoes, smokier). Both work; Cajun is a little more forgiving in a huge batch.
 
 #### Gumbo
 
-The most New Orleans dish you can make. Also the most technical—the roux takes 30-45 minutes of constant stirring and attention.
+The most New Orleans dish you can make, and the most technical. A dark roux takes a long stretch of constant stirring — walk away and you start over. Chicken and andouille is the crowd-pleaser; seafood gumbo is worth it if you can get good shrimp and crab. Make it the day before.
 
-**Two types:**
-- **Chicken and andouille:** More accessible, crowd-pleaser
-- **Seafood gumbo:** Better if you can get fresh shrimp, crab, and oysters
+#### Crawfish étouffée
 
-**For a large group:** Make it the day before. Gumbo is significantly better after it sits overnight.
+Richer and more involved than jambalaya, and a showstopper if your best cook is up for it. Not a dump-and-go dish.
 
-#### The Big Boil (Crawfish, Shrimp, or Crab)
+#### The boil
 
-For groups that want the full Louisiana outdoor feast experience: set up a propane burner in the yard, boil everything at once, dump it on a newspaper-covered table.
+The full Louisiana feast: propane burner in the yard, everything boiled together, dumped on a covered table. It's less a meal than an afternoon. Equipment: a large propane burner, an 80–100 quart pot with a basket, boil seasoning, and a table you don't mind ruining. **Confirm outdoor propane cooking is allowed at your property before you buy anything.**
 
-**Equipment you need:** Large propane burner, 80-100 quart aluminum pot, seasoning (Zatarain's or your own crab boil), colander. Confirm outdoor cooking capability with your property before you buy a burner.
+Crawfish season runs roughly February through June, best March through May. Out of season, do shrimp — Louisiana shrimp is available most of the year, with brown and white shrimp seasons running spring through fall. The [crawfish boil guide](/guides/nola-crawfish-boil-guide/) has the boil-and-soak method, and the [crawfish etiquette guide](/guides/nola-group-crawfish-etiquette-guide/) covers how to actually eat them.
 
-This is social cooking. Everyone stands around the pot, everyone eats at the same table. It's the best group meal format if you're in the right season. For the full sourcing, quantities, and boil-and-soak method, see the [crawfish boil guide](/guides/nola-crawfish-boil-guide/).
+### Easy Lunches
 
-**Crawfish season:** February through May, peak in April.
-**Shrimp boil:** Available year-round, but local Gulf shrimp peaks late summer.
-
-### Easy Large-Group Lunches
-
-**Muffuletta:** Order a large quantity from Central Grocery (call ahead for groups), slice and serve.
-
-**Sandwich spread:** Deli meats, local bread, condiments, chips. Everyone assembles their own. Zero complexity, works for any size.
-
-**Leftover jambalaya or red beans:** The next day's lunch basically makes itself.
+- **Muffulettas:** order a stack from Central Grocery, cut into wedges, done.
+- **Sandwich spread:** deli meats, po-boy French bread or any good loaf, condiments, chips. Zero thinking.
+- **Leftovers:** yesterday's red beans or jambalaya is today's lunch. Plan it that way.
 
 ---
 
-## Equipment Checklist
+## Kitchen Equipment Check
 
-Before your first grocery run, confirm your villa has:
+Ask the property before your first grocery run. "Fully equipped" means different things to different hosts.
 
 **Essential:**
-- [ ] Multiple large pots (at least 8-quart capacity)
-- [ ] Large sheet pans (for oven cooking)
-- [ ] Cutting boards (2-3 minimum for a large group)
-- [ ] Large serving bowls and spoons
-- [ ] Colander
-- [ ] Enough plates, glasses, and utensils for full group
+- [ ] At least two large pots (8 quarts or more)
+- [ ] Sheet pans for oven cooking
+- [ ] Two or three cutting boards and decent knives
+- [ ] Big serving bowls and spoons
+- [ ] A colander
+- [ ] Plates, glasses, and utensils for the full headcount
 
 **For a boil:**
-- [ ] Large propane burner (outdoor use)
-- [ ] 80+ quart aluminum boil pot
-- [ ] Confirm outdoor cooking is permitted at your property
+- [ ] Propane burner and 80+ quart pot (or a plan to buy/rent them)
+- [ ] Written OK for outdoor cooking
 
-**For a serious dinner:**
-- [ ] Dutch oven or large enameled cast iron pot
-- [ ] Good knife set or bring your own
+**For gumbo or étouffée:**
+- [ ] A Dutch oven or heavy enameled pot
+- [ ] Your own good knife, if you're the cook — rental knives are a lottery
 
 ---
 
-## The Grocery Run: How to Do It Right
+## The Grocery Runs
 
-### Arrival Run
+### Arrival run
 
-Do this the same day you arrive, once the [check-in basics](/guides/villa-arrival-setup-guide/) are handled. Hit Rouses or Whole Foods within the first two hours. Buy:
+Do it the same day, once the [check-in basics](/guides/villa-arrival-setup-guide/) are handled. Buy:
 
-- Breakfast supplies for the full trip
-- Snacks (chips, fruit, whatever your group eats)
-- Coffee, filters, cream
-- Drinks (beer, wine, mixers, water, juice—all of it)
-- First dinner if you're cooking that night
+- Breakfast supplies for the whole trip
+- Snacks and fruit
+- Coffee, filters, creamer
+- Drinks — water, juice, beer, wine, mixers (the [villa bar setup guide](/guides/nola-group-villa-bar-setup-guide/) has the math)
+- First dinner, if you're cooking that night
 
-**Don't buy perishables for the whole trip in one run.** Buy fresh proteins 1-2 days out.
+**Don't buy proteins for the whole trip on day one.** Fresh seafood and meat get bought a day or two before you cook them.
 
-### Mid-Trip Run
+### Mid-trip run
 
-Day 2 or 3. After you've cooked once, you'll know what you actually went through and what you missed. This run fills gaps and buys fresh items for the second half of the trip.
+Day two or three. By now you know what the group actually goes through (more coffee than you thought; fewer salads). This run fixes the gaps and buys fresh for the big dinner.
 
-### Shopping Tips
+### Shopping tips
 
-1. **Buy Zatarain's for any boil.** Don't try to recreate the spice blend from scratch—Zatarain's exists for a reason.
-
-2. **Get andouille from Rouses or Dorignac's.** Local andouille has a different smoke profile than national brands.
-
-3. **Ask the seafood counter what's fresh.** Not what's on sale—what's freshest.
-
-4. **Stock hot sauce, Worcestershire, and Crystal.** Everything needs Crystal hot sauce on the table.
-
-5. **Grab Community Coffee.** New Orleans local brand. Everyone ends up preferring it.
+1. **Buy the boil seasoning.** Zatarain's, Louisiana Fish Fry, whatever the store stocks. Don't reinvent it from scratch for thirty people.
+2. **Buy local andouille and tasso.** The smoke is different from national brands, and it's the whole flavor of red beans and gumbo.
+3. **Ask the seafood counter what's freshest**, not what's cheapest.
+4. **Put Crystal on the table.** Louisiana hot sauce is a condiment here, not a garnish.
+5. **Grab Community Coffee.** The local brand. It'll be the bag that empties first.
 
 ---
 
 ## Pro Tips
 
-1. **Designate a kitchen lead per day.** "Whoever wants to cook" results in nobody cooking. One named person per dinner keeps it organized.
-
-2. **Do the roux work early.** If you're making gumbo, start it in the morning. It'll be ready for dinner and will taste better for the wait.
-
-3. **The boil is a group activity, not a meal.** Frame it as an event. Set up outside, have drinks, put on music, let it take two hours. That's the point.
-
-4. **Leftovers are a feature.** Red beans, gumbo, and jambalaya all improve overnight. Plan intentionally to have them for lunch.
-
-5. **Stock basics immediately.** Coffee, water, and snacks available when people wake up changes the morning energy completely.
-
-6. **The second run is your chance to fix everything.** Don't over-buy on day one. Wait until you see what you actually used.
-
-7. **Private chef for one meal is often the right call.** Having one night where someone else cooks gives the cook(s) in your group a break and elevates the trip.
+1. **One named cook per dinner.** "Whoever wants to cook" means nobody cooks. Name a lead and two helpers.
+2. **Start the roux in the morning.** Gumbo made early is ready by dinner and better for the wait.
+3. **The boil is an event, not a meal.** Set it up outside, put on music, let it take the afternoon. That's the point.
+4. **Leftovers are a feature.** Red beans, gumbo, and jambalaya all improve overnight — plan the next day's lunch around them.
+5. **Coffee before anyone wakes up.** A stocked kitchen at 8 a.m. changes the whole group's mood.
+6. **Under-buy on day one.** The second run is where you fix everything.
+7. **Give the cooks a night off.** One chef dinner or one big restaurant night keeps your best cook from becoming the trip's unpaid staff — see the [group dinner night guide](/guides/nola-group-villa-dinner-night-guide/) for running the big meal at home.
 
 ---
 
-## Where to Stay (Kitchens That Work for Real Cooking)
+## Large Groups: Kitchens That Can Handle It
 
-Not every rental has a kitchen that can actually handle breakfast for the whole crew.
+Not every rental kitchen can make breakfast for the whole crew. Plenty are display kitchens: one oven, small burners, four mismatched pans.
 
-Look for a full kitchen built to be used, not a display kitchen with too-small burners and no storage — and outdoor space if a boil is on the agenda. Apartment-style options like The Revelry give each crew its own kitchen, which helps when the group splits meals. Heirloom's large-format homes across LGD and Central City widen the search if your dates or headcount need more options. See the full field, weighed by fit rather than by name, on [where to stay for large groups](/where-to-stay/) — for the largest selection, book 6+ months out.
+What to look for: a working kitchen with real storage and a big fridge (or two), dining space that seats everyone at once, and outdoor space if a boil is on the agenda. Apartment-style options like The Revelry or The Natchez Vacation Rentals give each sub-group its own kitchen, which helps when the group splits meals. Heirloom's large-format homes in the Lower Garden District and Central City widen the search if your dates or headcount need more options. If nobody plans to cook at all, a hotel room block downtown is the honest answer. See the full field, weighed by fit rather than by name, on [where to stay for large groups](/where-to-stay/) — for the largest selection, book 6+ months out.
 
 ---
 
 ## The Verdict
 
-One communal dinner cooked at the villa is often the best single event of a group trip. It's slow, social, and something you can't replicate at a restaurant.
+One communal dinner cooked at the house is often the best single night of a group trip. It's slow, social, and impossible to replicate at a restaurant.
 
-Plan one real cooking event. Stock the kitchen properly before day one. Supplement with [restaurants](/guides/restaurant-guide/). And if anyone suggests a crawfish boil and it's April — do it.
+Cook breakfast. Cook one real dinner. Eat out the rest of the time — this is New Orleans. And if anyone suggests a crawfish boil and it's April, say yes.
 
 [See where to stay for large groups →](/where-to-stay/)
