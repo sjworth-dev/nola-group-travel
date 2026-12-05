@@ -21,7 +21,7 @@ This guide is for groups who want to do it right. Not the dumbed-down version. T
 - [ ] Source live crawfish at least 2 days before — seafood markets and Asian grocery stores carry them in season
 - [ ] Count 4-5 lbs per person for a proper boil (20 people = 80-100 lbs minimum)
 - [ ] Rent or buy a 60-80 quart boil pot and propane burner setup if the villa doesn't have one
-- [ ] Pick up boil seasoning, lemons, garlic, onions, corn, potatoes, andouille sausage
+- [ ] Pick up boil seasoning, lemons, garlic, onions, corn, potatoes, andouille sausage (see the [group grocery guide](/guides/group-grocery-cooking-guide/) for where to shop)
 - [ ] Have multiple coolers on hand for the purge and for cold drinks
 - [ ] Get butcher paper or newspaper to cover the tables
 - [ ] Stock cold beer, especially local Louisiana lagers

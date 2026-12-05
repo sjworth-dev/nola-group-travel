@@ -67,7 +67,7 @@ This is also sometimes accurate. Here's the more complete version.
 
 **What self-catering in a villa actually requires:**
 - Someone who can actually cook, or at least run a kitchen, for the group size
-- A grocery run done correctly — not improvised at 5pm the day of the dinner
+- A grocery run done correctly — not improvised at 5pm the day of the dinner (the [group cooking guide](/guides/group-grocery-cooking-guide/) has where to shop and how much to buy)
 - Clear division of labor before anyone arrives at the villa kitchen
 - A realistic sense of how long prep and cooking actually takes at scale
 - The emotional willingness to spend 3-4 hours in the kitchen on a trip day

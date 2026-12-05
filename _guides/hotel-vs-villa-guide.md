@@ -110,7 +110,7 @@ Let's be fair. Hotels offer real things that villas don't.
 
 **The group stays together.** Fifteen hotel rooms means fifteen separate units with fifteen separate decisions about when to sleep, when to leave, and whether to come back together. One villa means you have a living room, a pool deck, and a kitchen where the group gathers without planning.
 
-**The kitchen changes the trip.** Sunday morning bloody marys while someone cooks eggs. A real breakfast before a long day. Late-night leftovers when everyone gets home from Frenchmen Street. None of this happens in a hotel room. The kitchen is the center of the trip.
+**The kitchen changes the trip.** Sunday morning bloody marys while someone cooks eggs. A real breakfast before a long day ([here's how to shop and cook for the whole crew](/guides/group-grocery-cooking-guide/)). Late-night leftovers when everyone gets home from Frenchmen Street. None of this happens in a hotel room. The kitchen is the center of the trip.
 
 **A private pool.** This is not a hotel pool. There are no chair reservation systems, no strangers in your pool, no enforced pool hours, no poolside service staff asking if you want another drink. You can play music, stay until 2 a.m., and the pool is yours.
 
