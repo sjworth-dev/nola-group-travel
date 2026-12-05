@@ -1,19 +1,48 @@
 ---
-title: "New Orleans 10-Day Group Itinerary"
-description: "A complete 10-day itinerary for large groups visiting New Orleans. All major neighborhoods, a day trip, festival timing guidance, and how to structure a longer stay without running out of great experiences."
+title: "10 Days in New Orleans: A Group Itinerary, Paced Right"
+description: "Ten days is enough to actually live in New Orleans. A day-by-day group plan with a midpoint day trip, a built-in split day, and 2027 festival timing."
 category: "Planning & Logistics"
 card_title: "10-Day Itinerary"
 card_description: "A full 10 days in New Orleans with a group. Neighborhoods, day trips, pacing strategy, and how to keep the whole crew engaged the whole time."
-date: 2026-08-13
+date: 2026-12-05
 ---
 
-Most people visit New Orleans for a long weekend. Three or four days. You see the surface—Frenchmen Street, the French Quarter, one good dinner—and you go home thinking you've seen it.
+Verdict: ten days in New Orleans is not too long — as long as you don't try to run it like a long weekend with six extra days stapled on. Front-load nothing, put a day trip in the middle, and give the group one day off from each other. Do that and day nine feels better than day two.
 
-You haven't.
+Most people visit for three or four days. They see the surface—Frenchmen Street, the French Quarter, one good dinner—and go home thinking they've seen it.
 
-Ten days is enough time to actually understand the city: its neighborhoods, its food culture, its music history, and its rhythms. A group trip of this length rewards you differently than a weekend blitz. You slow down. You find the spots that don't appear on any list. You start to understand why people move here.
+They haven't. Ten days is enough to understand the neighborhoods, the food, the music, and the rhythm of the place. You slow down. You go back to the bar you liked. You stop needing a plan for every hour.
 
-This guide gives you a day-by-day plan for the whole crew over ten days, structured to build energy rather than exhaust it.
+This is the day-by-day version for the whole crew. Shorter trip? Use the [3-day itinerary](/guides/itinerary-3-day/) or the [5-day itinerary](/guides/itinerary-5-day/). Still deciding whether this trip is happening at all? Start with [how to plan a group trip to New Orleans](/guides/plan-a-group-trip/).
+
+---
+
+## Quick Checklist
+
+- [ ] Pick dates against the New Orleans calendar first (table below) — ten days multiplies whatever season you land in
+- [ ] For the largest selection, book 6+ months out
+- [ ] Lock the two or three big-table dinners before you fly — those are the hard reservations
+- [ ] Book any private tour, cooking class, or day-trip transport in advance
+- [ ] Decide the day-trip destination (Day 6) as a group, early
+- [ ] Set up shared expense tracking on day one, not day seven
+- [ ] Assign a different day coordinator for each day so one person doesn't run all ten
+
+---
+
+## When to Go for Ten Days
+
+Ten days means you'll feel the season far more than a weekend crowd does. Price it against the actual New Orleans calendar, not a generic "fall is shoulder season" assumption.
+
+| When | What ten days gets you | Verdict |
+|------|------------------------|---------|
+| January | The year's lowest rates, post-holiday quiet, occasional cold snaps; king cake season starts Jan 6 | Best value for a long stay |
+| February–May | Peak: Carnival (Fat Tuesday is Feb 9, 2027), French Quarter Fest, crawfish season, Jazz Fest | Best energy, full pricing — plan around the festivals below |
+| June–August | Soft season: heat, humidity, afternoon storms; Essence Fest spikes Fourth of July weekend | Cheap, but plan every day around indoor middays |
+| Late August–mid-September | The closest thing to a true value window | Good rates, peak hurricane risk — know your cancellation terms |
+| October | Peak: the year's best weather, Halloween in the Quarter | The best ten days on the calendar, at full price |
+| November–December | Thanksgiving and holiday events; Bayou Classic weekend | Workable; check the calendar for big weekends |
+
+For the month-by-month detail, see the [best time to visit New Orleans](/guides/nola-group-best-time-to-visit-guide/). Booking anywhere June through November? Read the [hurricane season guide](/guides/nola-group-hurricane-season-guide/) before you pay a deposit.
 
 ## How to Use This Itinerary
 
@@ -23,18 +52,21 @@ This guide gives you a day-by-day plan for the whole crew over ten days, structu
 
 **Split days are your friend.** After Day 3 or 4, not everyone will want to do the same thing. Build sub-group days into the plan rather than fighting it.
 
-**Festival timing matters.** This itinerary includes guidance on Jazz Fest (late April–early May) and French Quarter Fest (April). If your trip overlaps with either, adjust accordingly—festival days become the activity.
+**Festival timing matters.** The overlay near the bottom covers Jazz Fest, French Quarter Fest, and Carnival. If your trip overlaps one, the festival becomes the activity. The [split schedule model](/guides/nola-group-split-schedule-guide/) is worth a read too — on a trip this long, the group *will* fragment, and it goes better when you planned for it.
 
 ---
 
 ## Pre-Trip Prep
 
-### 60-90 Days Out
+### As Soon as Dates Are Set
 
-- Book accommodations — see the [hotel-vs-villa breakdown](/guides/hotel-vs-villa-guide/) if you haven't decided which way to go
-- Make reservations for Commander's Palace, Cochon, Pêche (these book 4-6 weeks out during peak season)
+- Book accommodations — for the largest selection, book 6+ months out. See the [hotel-vs-villa breakdown](/guides/hotel-vs-villa-guide/) if you haven't decided which way to go
+- Check the [festival calendar](/guides/festival-season-calendar/) for anything overlapping your dates
+
+### Well Before You Fly
+
+- Reserve the big-table dinners (Commander's Palace, Pêche, and whatever else the group is set on) — large parties get fewer slots than couples, so earlier is better
 - Book any private tours or experiences ([cooking class](/guides/nola-cooking-class-guide/), second line band, [swamp tour charter](/guides/nola-swamp-tour-guide/))
-- Research if any festivals overlap your dates
 
 ### 30 Days Out
 
@@ -46,7 +78,7 @@ This guide gives you a day-by-day plan for the whole crew over ten days, structu
 ### 1 Week Out
 
 - Coordinate arrivals: who's landing when, who needs airport pickups
-- Grocery list for arrival day stocking
+- Grocery list for arrival day stocking (the [group grocery and cooking guide](/guides/group-grocery-cooking-guide/) has the shopping math)
 - Final confirmation on all booked activities
 
 ---
@@ -59,7 +91,7 @@ This guide gives you a day-by-day plan for the whole crew over ten days, structu
 
 - Rolling arrivals throughout the day
 - One person arrives early and handles grocery run (coffee, breakfast supplies, drinks, snacks)
-- Everyone meets at the villa
+- Everyone meets at the rental — the [arrival and departure guide](/guides/group-arrival-departure-guide/) covers staggered flights and airport runs
 
 ### Evening
 
@@ -83,13 +115,13 @@ This guide gives you a day-by-day plan for the whole crew over ten days, structu
 ### Afternoon
 
 - Depending on your neighborhood: Magazine Street, Bywater art galleries, Tremé walking tour, City Park
-- Po-boy lunch at a local shop (Domilise's, Parkway, Dooky Chase for red beans)
+- Po-boy lunch at a local shop (Domilise's Uptown, Parkway in Mid-City)
 
 ### Evening
 
 - First group dinner out: somewhere mid-range with no drama (Pêche, Herbsaint, Bacchanal)
 - Frenchmen Street after dinner: the real introduction to New Orleans [music culture](/guides/live-music-guide/)
-- Three blocks, four or five clubs, live music every night from 9 PM onward
+- A few blocks, a cluster of clubs, live music most nights from early evening until late
 
 ---
 
@@ -121,12 +153,12 @@ The French Quarter is worth doing once—preferably not as your first day. Come 
 
 ## Day 4: Garden District + Uptown
 
-**Tone:** Architecture day, magazine street, slower pace.
+**Tone:** Architecture day, Magazine Street, slower pace.
 
 ### Morning
 
 - St. Charles Streetcar from Canal Street (or from a Lower Garden District rental near the line)
-- Garden District walking tour: Lafayette Cemetery, antebellum mansions, oak-lined streets
+- Garden District walking tour: antebellum mansions, oak-lined streets, and Lafayette Cemetery No. 1 (reported to have reopened for guided tours in fall 2026 after a long closure — check access before promising it). The [Garden District walking tour guide](/guides/nola-group-garden-district-walking-tour-guide/) has the route
 - Two to three hours of walking
 
 ### Afternoon
@@ -137,7 +169,7 @@ The French Quarter is worth doing once—preferably not as your first day. Come 
 
 ### Evening
 
-- Commander's Palace dinner (this is the reservation you made 4 weeks ago)
+- Commander's Palace dinner (the reservation you made before you flew)
 - Post-dinner: Tipitina's for live music (check the calendar—Tip's has real shows, not tourist filler)
 - Or a quiet walk back through the Garden District at night (genuinely beautiful)
 
@@ -155,8 +187,8 @@ The French Quarter is worth doing once—preferably not as your first day. Come 
 
 ### Afternoon
 
-- Lunch in the Warehouse District: Cochon Butcher, New Orleans Cake Café, or Emeril's for something more formal
-- Contemporary Arts Center or gallery walk if anyone wants more
+- Lunch in the Warehouse District: Cochon Butcher for casual, Emeril's for something more formal
+- Contemporary Arts Center or a Julia Street gallery walk if anyone wants more. The [museum day guide](/guides/nola-group-museum-day-guide/) helps if the group splits on which museum
 - Return to villa
 
 ### Evening
@@ -170,17 +202,17 @@ The French Quarter is worth doing once—preferably not as your first day. Come 
 
 **Tone:** Out of the city. Change of scenery.
 
-This is the structural inflection point of a 10-day trip. A day away from the city resets your appetite for it.
+This is the structural inflection point of a 10-day trip. A day away from the city resets your appetite for it. The full menu of options, with drive times and transport for a big group, is in the [day trips guide](/guides/day-trips/).
 
 ### Option A: Bayou Teche / Lafayette (Cajun Country)
 
-Two hours west. Atchafalaya Basin, best boudin in Louisiana, authentic Cajun culture that's genuinely different from New Orleans Creole culture. Lafayette has good restaurants and live Zydeco music. Plan to drive and return by 10 PM.
+Roughly two hours west. Atchafalaya Basin, serious boudin, authentic Cajun culture that's genuinely different from New Orleans Creole culture. Lafayette has good restaurants and live Zydeco music. It's a long day — book a driver or a sprinter van so nobody has to stay sober and drive back in the dark.
 
 **Best for:** Groups interested in Louisiana culture beyond New Orleans.
 
 ### Option B: Plantation Tour (River Road)
 
-45-90 minutes west of New Orleans along the Mississippi. Several plantation homes open for tours. Whitney Plantation is the most thoughtful and serious about the history—it focuses on the lives of enslaved people, not the architecture. Oak Alley is the most photogenic.
+45-90 minutes west of New Orleans along the Mississippi. Several plantation homes open for tours. Whitney Plantation is the most thoughtful and serious about the history—it focuses on the lives of enslaved people, not the architecture. Oak Alley is the most photogenic. The [River Road day trip guide](/guides/nola-group-nola-day-trip-river-road-guide/) has the logistics.
 
 **Best for:** Groups interested in history and willing to engage seriously with it.
 
@@ -204,8 +236,8 @@ If you haven't done a swamp tour yet, a full-day or half-day chartered tour beat
 
 ### Morning
 
-- Tremé neighborhood: America's oldest African American neighborhood
-- Backstreet Cultural Museum: Mardi Gras Indians, second lines, jazz funeral tradition
+- Tremé: one of the oldest Black neighborhoods in America, and the root of a lot of what you've been hearing all week
+- Backstreet Cultural Museum: Mardi Gras Indian suits, second lines, jazz funeral tradition (hours are limited — check before you go). The [Tremé culture guide](/guides/nola-group-treme-culture-immersion-guide/) builds out the morning
 - Congo Square in Louis Armstrong Park: walk and understand the context
 
 ### Midday
@@ -221,7 +253,7 @@ If you haven't done a swamp tour yet, a full-day or half-day chartered tour beat
 ### Evening
 
 - Dinner near Mid-City or back in your neighborhood
-- Optional: check if there's a second line parade this weekend (Sunday second lines are a free local tradition, not a tourist event—look them up before your trip)
+- Optional: if your trip spans a Sunday between fall and late spring, find that week's second line. They're a free neighborhood tradition, not a tourist event, and they thin out in summer. The [second line guide](/guides/second-line-guide/) covers how to follow one respectfully
 
 ---
 
@@ -237,7 +269,7 @@ If you haven't done a [cooking class](/guides/nola-cooking-class-guide/) yet, th
 
 ### Option B: Spa + Recovery Day
 
-Belladonna Day Spa, NOLA Bliss, or float tank options around the city. A legitimate slow day.
+Book a spa morning for whoever wants one — the [spa and wellness guide](/guides/spa-wellness-guide/) covers fitting a big group in. Everyone else gets a pool, a book, and no plans. A legitimate slow day.
 
 ### Option C: Second Time Around
 
@@ -265,13 +297,12 @@ Bike rental across the whole city, kayaking, or a golf morning for that subset o
 ### Afternoon
 
 - Slow wind-down: pool time, packing, a last walk
-- Check if there's a second line parade today (Sunday)
-- Preservation Hall in the afternoon if it's open (small sets, intimate, perfect ending)
+- An early Preservation Hall set (small room, short sets, tickets required — book ahead; a perfect ending)
 
 ### Evening
 
 - Last group dinner. Make it count.
-- Bacchanal Wine if it's a low-key night (wine garden, live music, outdoor seating, the perfect NOLA wind-down)
+- Bacchanal Wine if it's a low-key night (wine garden, live music, outdoor seating, the ideal wind-down)
 - Frenchmen Street one more time if people have energy
 
 ---
@@ -293,21 +324,21 @@ If your trip overlaps with a festival, here's how to adjust:
 
 ### Jazz Fest (Late April – Early May)
 
-Jazz Fest runs two consecutive weekends at Fair Grounds Race Course. The festival itself becomes Days 3-4 (or the second weekend) of your itinerary. See the [Jazz Fest group guide](/guides/jazz-fest-group-guide/) for ticket strategy and logistics specific to a big crew.
+Jazz Fest runs two consecutive weekends at the Fair Grounds Race Course — April 22–25 and April 29–May 2 in 2027 (check the official site for the lineup and daily schedule). A ten-day trip can straddle both weekends, with the weekdays in between doing the city. See the [Jazz Fest group guide](/guides/jazz-fest-group-guide/) for ticket strategy and logistics specific to a big crew.
 
 **Adjust:** Keep Day 2 (neighborhood orientation) and Day 1 (arrival) as written. Then do the festival on weekend days. Weekdays around Jazz Fest are actually less crowded—good time to do museums and neighborhoods.
 
-**Key note:** For the largest selection, book accommodations 6+ months out. This is the highest-demand stretch on the calendar and prices spike accordingly.
+**Key note:** For the largest selection, book 6+ months out. This is one of the highest-demand stretches on the calendar and prices reflect it. Pack to the gate rules — the [festival packing list](/guides/nola-music-festival-packing-guide/) covers what gets through.
 
 ### French Quarter Fest (April)
 
-Four days of free music on multiple stages across the French Quarter, the second weekend of April. Cheaper than Jazz Fest, often better food vendors, and the French Quarter stage setup is genuinely great. Full logistics in the [French Quarter Fest guide](/guides/french-quarter-fest/).
+Four days of free music on stages across the French Quarter — April 8–11, 2027, as announced (confirm on the official site). Free beats Jazz Fest's ticket price, the food is excellent, and the riverfront stages are genuinely great. Full logistics in the [French Quarter Fest guide](/guides/french-quarter-fest/).
 
 **Adjust:** Replace Day 3 (French Quarter exploration day) with French Quarter Fest day(s). The festival becomes the activity.
 
-### Mardi Gras (February/March)
+### Mardi Gras (Fat Tuesday: February 9, 2027)
 
-Mardi Gras changes everything. If your trip is during Mardi Gras season, this guide isn't for you—read the [Mardi Gras Group Guide](/guides/mardi-gras-group-guide/) instead. The city operates on a completely different schedule for six weeks.
+Mardi Gras changes everything. If your ten days include the final parade stretch (the big superkrewe parades run February 3–8, 2027, then Fat Tuesday), this guide isn't for you—read the [Mardi Gras group guide](/guides/mardi-gras-group-guide/) instead. Carnival season officially starts January 6, and in those last two weeks the city runs on parade routes, not dinner reservations.
 
 Check the [full festival calendar](/guides/festival-season-calendar/) for what else might overlap your dates.
 
@@ -322,6 +353,8 @@ Check the [full festival calendar](/guides/festival-season-calendar/) for what e
 | 6 | Day trip resets the energy and appetite for the city |
 | 7-8 | Second wind. More exploratory, more personal to individual interests |
 | 9-10 | Wind-down. Don't try to cram in more. Lean into the slow pace. |
+
+If you want to rearrange the days around your own crew's priorities, the [itinerary builder guide](/guides/group-itinerary-builder-guide/) walks through doing it from scratch.
 
 ---
 
@@ -345,22 +378,20 @@ None of these is the "right" answer for every group—match the property to how 
 
 3. **The day trip at the midpoint is structural.** It's not optional. A change of scene resets the group's appetite for New Orleans better than any other single intervention.
 
-4. **Track shared expenses in real time.** Splitwise or a shared spreadsheet. On a 10-day trip, the pile accumulates fast — the [budget guide](/guides/budget-guide/) has a framework for splitting costs that don't map cleanly to headcount.
+4. **Track shared expenses in real time.** Splitwise or a shared spreadsheet. On a 10-day trip the pile accumulates fast — the [budget guide](/guides/budget-guide/) has a framework for splitting costs that don't map cleanly to headcount.
 
 5. **Rotate meal coordination.** Don't let the same one or two people handle all the logistics for 10 days. Assign coordinators per day.
 
 6. **Don't try to outrun the heat.** May through September, the 11 AM to 3 PM window is brutal. Indoor activities, pool time, or air-conditioned spaces. Save the outdoor walks for morning and evening.
 
-7. **Frenchmen Street is better on weeknights.** Weekend crowds are different. Go on a Tuesday or Wednesday and you'll get a different (better) experience.
-
-8. **The city rewards repeat visits to the same spots.** Going back to Bacchanal Wine on Day 8 is not a failure of imagination. It's how locals live.
+7. **Do Frenchmen on a weeknight, and go back to what you loved.** Weeknight Frenchmen is a different (better) street than Saturday's. And returning to Bacchanal on Day 9 isn't a failure of imagination — on a ten-day trip, a regular spot is the point.
 
 ---
 
 ## The Summary
 
-A 10-day New Orleans trip with a large group is not about checking boxes. It's about finding the rhythm of the city and settling into it.
+A 10-day New Orleans trip with a big group is not a checklist. It's finding the city's rhythm and settling into it.
 
-Week one is the discovery phase. Week two—or the back half—is where you actually live here for a few days. That's the experience that people talk about differently than a long weekend. That's what you're building with this guide.
+The front half is discovery. The back half is where you stop being visitors for a few days — and that's the part people talk about differently than a long weekend.
 
 [See where to stay for large groups →](/where-to-stay/)
