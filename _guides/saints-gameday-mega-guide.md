@@ -1,29 +1,44 @@
 ---
-title: "Saints Gameday Mega-Guide: The Whole Crew at Caesars Superdome"
-description: "Deep Saints gameday logistics for large groups at Caesars Superdome. Ticket strategy, tailgate options, pre-game bar routes, the walk to and from the dome, and how to structure a full gameday for the whole crew."
+title: "Saints Game Day in New Orleans: The Big-Group Playbook"
+description: "Taking the whole crew to a Saints game? Buy seats in clusters, pick one pre-game bar, and plan the exit before kickoff. The full Superdome game-day playbook."
 category: "Festivals & Events"
 card_title: "Saints Gameday Mega-Guide"
-card_description: "Full gameday logistics for large groups: tickets, tailgates, pre-game routes, getting home, and how to structure 8 hours for 20 people."
-date: 2026-08-14
+card_description: "Full gameday logistics for large groups: tickets, Champions Square, pre-game routes, getting home, and how to structure the day for twenty people."
+date: 2026-12-06
 ---
 
-A Saints game at Caesars Superdome is one of the loudest, most electric sporting experiences in America. The crowd noise is legendary — the Superdome decibel records have been broken here multiple times. Who Dat Nation is real.
+Verdict: a Saints game at Caesars Superdome is worth building a trip around, but only if you stop trying to keep twenty people glued together all day. Buy seats in clusters, pick one pre-game home base, and decide how you're getting home before kickoff. Do those three things and the rest takes care of itself.
 
-But getting the whole crew through a gameday without losing anyone, missing the kickoff, or spending half the day in a ticket line requires actual planning.
+The building does the heavy lifting. A closed roof, roughly 73,000 people and a "Who Dat" chant with nowhere to go make it one of the loudest rooms in the league. Your job is just to get everyone into it without losing anyone, missing kickoff, or spending the fourth quarter arguing about Uber.
 
-Here's how to do it right.
+This is the stadium side of game day. If half the crew would rather watch from the couch, the [Saints watch party guide](/guides/saints-watch-party-guide/) covers that. If you haven't picked a weekend yet, start with the [Saints season guide](/guides/nola-group-nola-saints-season-full-guide/).
 
 ## Quick Planning Checklist
 
-- Buy tickets 4-8 weeks out for regular season; 3+ months for playoff games
-- Book accommodation with proximity to the CBD/Superdome in mind — the walk matters; the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) runs the math for a big group
-- Establish a single group meeting point before any splitting up
-- Not everyone sold on a ticket? Split the day — the [Saints watch party guide](/guides/saints-watch-party-guide/) covers the couch crew
-- Research the opponent — some matchups fill the Dome louder than others
-- Plan the pre-game route and pick one bar as home base
-- Assign a group "game manager" — someone tracking time and coordinating transitions
-- Decide post-game exit strategy before kickoff (immediate leave or wait it out)
-- Confirm everyone's seat section and build a meet-up plan for halftime/post-game
+- Buy tickets as early as your group can commit — rivalry and playoff-race games are the first to thin out
+- Buy in two or three clusters in the same or adjacent sections, not one giant block
+- Base the trip within walking distance of the CBD if game day is the main event — the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) runs the math for a big group
+- Not everyone sold on a ticket? Split the day and reunite for the post-game
+- Pick one pre-game bar as home base and one meeting point outside the Dome
+- Send the clear-bag rules to the group chat the night before
+- Assign a "game manager" who tracks time and calls the transitions
+- Decide the exit plan before kickoff: leave early, wait it out, or walk and eat
+
+---
+
+## When to Go: Picking the Game
+
+The NFL regular season runs September into early January, so the Saints' home slate overlaps two very different stretches of the New Orleans calendar.
+
+| Home game month | City demand | What it means for your group |
+|-----------------|-------------|------------------------------|
+| September | Still hot; late August through mid-September is the city's value window | Lower rates, but it's hurricane season — have a backup plan |
+| October | Peak — the year's best weather plus Halloween | Full pricing and competition for big-group lodging |
+| November | Busy around Thanksgiving and the Bayou Classic weekend | Check the [festival calendar](/guides/festival-season-calendar/) before locking a date |
+| December | Holiday season; Réveillon dinners and the city dressed for Christmas | Good mix of football and festive city |
+| Early January | The post-holiday lull — the year's lowest rates | Cheapest base for a late-season game |
+
+Hurricane season (June through November) is a separate question from pricing — the [hurricane season guide](/guides/nola-group-hurricane-season-guide/) covers how to plan around it. For the month-by-month picture beyond football, see the [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/).
 
 ---
 
@@ -31,90 +46,83 @@ Here's how to do it right.
 
 ### Buying as a Group
 
-Getting the whole group's seats together in the same section for a Saints game is harder than it sounds. The Superdome holds about 73,000, but connected blocks of seats big enough for a full crew in lower sections sell out fast.
+Twenty contiguous seats in a good section is a unicorn, and paying the premium to find one usually isn't worth it.
 
 | Ticket Source | Best For | Considerations |
 |---------------|----------|----------------|
-| Official Saints site / Ticketmaster | First look; face value | Limited adjacent-seat availability for large groups |
-| SeatGeek | Best UI for seeing seat sections together | Use the zoom feature to verify adjacency |
-| StubHub | Wide inventory, easy group filter | Price premium on hot games |
-| Local resellers / Facebook marketplace | Occasionally good deals | Verify authenticity carefully |
-| Season ticket holders | Best for large blocks at face value | Requires a connection |
+| Official Saints site / Ticketmaster | Face value, verified tickets | Limited adjacent-seat inventory for big groups |
+| Major resale marketplaces | Seeing sections and rows side by side | Verify adjacency on the seat map before you buy |
+| Season ticket holders | Large blocks at face value | Requires a connection |
+| Social media / informal resale | Occasionally good deals | Real fraud risk — avoid for a group purchase |
 
-**For a big group:** Don't insist on everyone sitting together. Split into 2-3 clusters of 5-8 people in the same section or adjacent sections. Same section, different rows. You'll reunite at halftime and after. Trying to find 20 contiguous seats in a good section is usually not worth the premium.
+**The move:** split into two or three clusters in the same section or adjacent ones. Same section, different rows. You reunite at halftime and after the game, and nobody pays a premium for the privilege of sitting next to the person they're rooming with.
 
-**Timing:** Regular season home games sell out at varying rates depending on the opponent. Rivalry games (Falcons, Buccaneers, Panthers) and late-season playoff-race games are the hardest. Book early for those. Preseason games have wide availability.
+**Which games go first:** division rivals (Falcons, Buccaneers, Panthers), prime-time games and late-season games with playoff stakes. Preseason games have wide availability and are a cheap way to see the building.
 
 ### Price Reality
 
-| Ticket Category | Face Value Range | Secondary Market (Typical) |
-|-----------------|-----------------|---------------------------|
-| Upper deck | $50-90 | $40-120 |
-| Club level | $120-200 | $150-300 |
-| Lower bowl (end zone) | $100-180 | $120-250 |
-| Lower bowl (sideline) | $180-350 | $200-500+ |
-| Playoff games | $250+ | $400-1000+ |
+Prices swing hard by opponent, record and weekend, so treat any number you saw last season as stale. What holds every year:
 
-For a group of 20 people, the cost difference between upper deck and lower bowl can be $3,000-6,000 total. Upper deck at the Superdome is still a great experience — the sightlines are good and the atmosphere fills the whole stadium. The [budget guide](/guides/budget-guide/) covers how to fold ticket costs into the rest of the trip's per-person math.
+| Ticket Category | How it prices | Worth it for a group? |
+|-----------------|---------------|----------------------|
+| Upper deck | Cheapest tier by a wide margin | Yes — the noise reaches every seat |
+| End zone, lower bowl | Middle of the range | Good compromise if the budget stretches |
+| Club level | Premium, with nicer concourses | Only if comfort beats atmosphere for your crew |
+| Sideline, lower bowl | Top of the range | Multiply by twenty before you fall in love |
+| Playoff games | A separate, much higher tier | Decide fast — resale moves quickly |
+
+Multiply every tier by your headcount before anyone votes. The gap between upper deck and lower sideline, across a full crew, is often bigger than the lodging bill. The [budget guide](/guides/budget-guide/) shows how to fold tickets into the per-person math.
 
 ---
 
 ## The Full Gameday Timeline
 
-### 4-5 Hours Before Kickoff: Pre-Game Starts
+### Three to Four Hours Out: Pre-Game Starts
 
-The best Saints gamedays start early. This is not a "show up at kickoff" situation.
+This is not a show-up-at-kickoff situation.
 
-**The anchor neighborhood for pre-game:** The CBD (Central Business District) and Warehouse District, within walking distance of the Superdome. Poydras Street and the surrounding blocks are where the gameday energy concentrates.
+**The anchor neighborhood:** the [CBD](/neighborhoods/cbd/) and the edge of the [Warehouse District](/neighborhoods/warehouse-district/). Poydras Street and the blocks around it are where the energy concentrates.
 
-**Ideal pre-game structure for a large group:**
+**How a big group does pre-game:**
 - Pick one bar as home base
-- Arrive 3-4 hours before kickoff
-- Eat there (or grab food before you arrive — lines at bars get long)
-- Stay until 45-60 minutes before kickoff
-- Walk to the Superdome together
+- Arrive three to four hours before kickoff
+- Eat there, or eat before you arrive — kitchens get slammed
+- Stay until about an hour before kickoff
+- Walk to the Dome together
 
-**Don't try to bar-hop with 20 people on gameday.** Pick one place, commit to it. Moving a group of 20 through crowded gameday streets wastes 30-45 minutes per transition.
+**Don't bar-hop with twenty people on game day.** Every move through packed streets costs half an hour and at least one person who "will catch up."
 
-### 1-2 Hours Before Kickoff: Tailgating
+### Two to Three Hours Out: Champions Square
 
-The Superdome doesn't have a traditional stadium parking-lot tailgate culture the way college football stadiums do. The pregame action happens in the surrounding bars and streets.
+The Superdome doesn't have a college-style parking-lot tailgate culture. The pre-game happens in the bars and on the plaza.
 
-That said:
+**Champions Square** is the outdoor plaza next to the Dome, and it's the Saints' official pre-game party: live music, food and drink vendors, fan zones. It has typically opened free to the public about three hours before home games, with earlier openings for marquee games — check the Saints site the week of. Outside drinks aren't allowed in, and Square security runs the same clear-bag rules as the stadium.
 
-**The Dome's exterior plazas** fill with fans and vendors. Street food, beer vendors, and Who Dat merchandise everywhere.
-
-**The Benson Tower area and Champions Square** — The outdoor plaza adjacent to the Superdome. Live music, fan zones, food and drink vendors. Official Saints pregame experience. Good for groups — you can claim outdoor space and the atmosphere is right.
-
-**Champions Square** specifically: This is where large groups naturally gather. Open-air, multiple bars and food vendors, live entertainment. For the whole crew, meet here 90 minutes before kickoff. You can spread out, find food, and have a clear meeting point.
+For a big group, it's the best meeting point in the city on game day: open-air, easy to find, and room to spread out. If you want to go further into tailgate culture, the [Superdome tailgate guide](/guides/nola-group-superdome-tailgate-guide/) covers it.
 
 ---
 
 ## Pre-Game Bar Routes
 
-### Option A: Poydras Street and CBD
+### Option A: Poydras Street and the CBD
 
-Poydras runs directly toward the Superdome from the river. The bars along this route and the surrounding blocks fill up with Saints fans hours before kickoff.
+Poydras runs from the river straight to the Dome, and the bars along it and the surrounding blocks fill up with black and gold hours before kickoff.
 
-**Manning's** — Inside the Harrah's casino complex; sports bar, massive space, lots of TVs. Good for large groups because of the sheer size.
+**Manning's** — sports bar in the Caesars New Orleans casino complex (formerly Harrah's) on Fulton Street. Big room, lots of screens, built for crowds. Check game-day hours and whether they take group reservations.
 
-**Walk-ons Sports Bistreaux** — Local chain with a strong gameday reputation. Good for groups, watches the early game while you wait for yours.
+**Walk-On's Sports Bistreaux** — Louisiana sports-bar chain with a location in the Dome's orbit. Good for catching the early game while you wait for yours.
 
-**The Rusty Nail** — CBD bar with good space for groups.
+**Luke** — the brasserie on St. Charles in the CBD. Upscale by game-day standards, and the right call if your group wants a real lunch before the game instead of bar food.
 
-**Luke** — John Besh's brasserie on St. Charles. Upscale by gameday standards. If your group wants a real lunch instead of bar food before the game, this is worth knowing.
+The [Saints bar guide](/guides/nola-group-new-orleans-saints-bar-guide/) and the [sports bar guide](/guides/nola-group-sports-bar-guide/) have more options sized for groups.
 
-### Option B: Warehouse District Bars
+### Option B: Warehouse District
 
-The Warehouse District, slightly further from the Dome but 15-20 minutes walking distance, has a better bar environment during non-gameday hours — quieter, more interesting.
+A slightly longer walk to the Dome, but a better restaurant scene. It gets crowded on game day without the full Poydras crush — good if your group wants a sit-down meal before kickoff. The [Warehouse District dining guide](/guides/nola-group-warehouse-district-dining-guide/) has the shortlist.
 
-On gameday it gets crowded, but less chaotic than Poydras Street. Good if your group wants to eat a real meal before the game rather than standing at a bar.
+### Option C: Your Own Neighborhood
 
-### Option C: Magazine Street in the LGD
-
-If you're staying in the Lower Garden District or Garden District, your neighborhood has options before you head toward the Dome. Have lunch or early-evening drinks at a neighborhood bar, then Uber to the Superdome area 90-120 minutes before kickoff.
-
-This is a legitimate strategy for groups whose rental is in the LGD — you eat and drink in your neighborhood, then commute together.
+Staying in the Lower Garden District or Garden District? Have lunch and a round on Magazine Street, then rideshare toward the Dome two hours before kickoff. You skip the worst of the crowds and commute together. This is the legitimate strategy for any group based outside downtown.
 
 ---
 
@@ -122,153 +130,148 @@ This is a legitimate strategy for groups whose rental is in the LGD — you eat 
 
 ### Walking
 
-If you're staying in the CBD, Warehouse District, or French Quarter, you can walk. The Superdome is highly visible from most parts of central New Orleans.
+| Starting point | On foot | Verdict |
+|----------------|---------|---------|
+| CBD | 5–15 minutes | Walk |
+| Warehouse District | 10–20 minutes | Walk |
+| French Quarter | 15–25 minutes | Walk, unless it's September-hot |
+| Lower Garden District | 25–35 minutes | Rideshare or streetcar plus a walk |
+| Marigny / Bywater | 40+ minutes | Rideshare |
 
-**From the French Quarter:** About 15-20 minutes on foot; follow Poydras Street west.
+**For groups:** name one meeting point outside the Dome — a specific gate or a spot in Champions Square — and let people arrive in small clusters. Twenty people converging on one gate at one minute does not happen.
 
-**From the Warehouse District:** 10-15 minutes, easy walk.
+### Rideshare
 
-**From the Garden District:** 25-35 minutes on foot; consider Uber for large groups.
+- Smooth two-plus hours before kickoff
+- Surge pricing kicks in as kickoff approaches
+- For twenty people, request several rides at the same time from the same spot so you arrive together; for a crew doing this every night of a longer trip, the [charter bus guide](/guides/nola-group-charter-bus-guide/) covers when one reserved vehicle beats a fleet of cars
+- After the game, walk several blocks away from the Dome before you request a ride
 
-**From the Bywater or Marigny:** Uber. The walk is 40+ minutes.
+### Streetcar
 
-**For groups:** Designate a meeting point outside the Superdome (a specific gate or plaza entrance). Don't try to coordinate 20 people to the exact same gate at the same time — give people the meeting point and let them arrive individually or in small clusters.
-
-### Uber / Lyft
-
-- Works fine 2+ hours before kickoff
-- Prices surge 60-90 minutes before kickoff in the Superdome area
-- For a group of 20, coordinate Ubers together — request multiple rides at the same time from the same location so you arrive as a group; for a crew that's doing this every night of a longer trip, the [charter bus guide](/guides/nola-group-charter-bus-guide/) covers when a single reserved vehicle beats a fleet of rideshares
-- After the game, surge pricing is significant. Consider walking away from the immediate Superdome area before hailing a ride.
-
-### St. Charles Streetcar
-
-The St. Charles Streetcar is an option for groups in the Garden District/Uptown — it runs to the CBD. Slow, charming, and filled with Saints fans on gameday. Not the fastest option, but genuinely fun.
+Groups based Uptown or in the Lower Garden District can ride the St. Charles line into the CBD and walk the rest — it ends near Canal Street, not at the Dome, so budget the extra blocks. Slow, cheap and full of jerseys on game day. The [transportation guide](/guides/transportation-guide/) has current fares.
 
 ### Parking
 
-For large groups driving in: don't. Parking near the Superdome on gameday is expensive and far. Uber in as a group from wherever you're based.
+Don't. Game-day parking near the Dome is expensive and fills early. Rideshare in from wherever you're based.
 
 ---
 
 ## Inside the Superdome
 
-### Arriving and Entry
+### Entry
 
-- Security lines can be long for big games. Arrive 60-90 minutes before kickoff.
-- The Superdome has a clear bag policy. Each person should bring only a clear bag or small personal item.
-- No selfie sticks, no large umbrellas, no outside food (except sealed water and small snacks in clear bags)
+- Security lines get long for big games — be at your gate 60–90 minutes before kickoff
+- The NFL clear-bag policy applies: clear bag or a small clutch only
+- No outside food or drink beyond what the stadium's current policy allows — check it before you go
 
-**Bag policy check before you leave the rental:** Make sure everyone knows. The person who shows up with an opaque backpack full of stuff slows everyone down.
+**Bag check happens at the rental.** The one person with an opaque backpack holds up everyone behind them.
 
-### Finding Each Other Inside
+### Finding Each Other
 
-- Designate a section-meeting point if people are in different sections
-- Agree on where to meet at halftime (a specific portal or concourse area)
-- Cell signal is spotty inside during big games — have the plan set before you split up inside
+- Agree on a halftime meeting spot (a specific portal or concourse landmark)
+- Cell service gets unreliable when the building is full — set the plan before you split up
+- Screenshot everyone's section and row in the group chat
 
 ### Food and Drink
 
-The Superdome has full concession options. Lines are long at the first break in play. Timing tips:
-- Get food right when you arrive (before kickoff) or wait until after the 2nd quarter starts when lines thin
-- Big groups: send 2-3 people on a food run rather than everyone going
+Concession lines spike at the first break. Get food right when you arrive, or wait until the second quarter is underway. Send two or three people on a food run instead of the whole cluster.
 
 ---
 
 ## The Game Experience
 
-The Superdome atmosphere is legitimately one of the best in the NFL. The "Who Dat" chant fills 73,000 people. The noise on big third downs is physical. If this is your group's first NFL game, or even if it's not, the atmosphere will exceed expectations.
+The atmosphere earns its reputation. The "Who Dat" chant fills the building, and on a big third down the noise is something you feel in your chest. If this is anyone's first NFL game, they picked a good one.
 
-**The Dome's closed roof** means that crowd noise has nowhere to go. It's louder than most outdoor stadiums at double the capacity. Bring hearing protection if anyone in your group is noise-sensitive.
+**The roof matters.** Crowd noise has nowhere to escape, which is why it's louder than open-air stadiums that hold more people. Bring earplugs for anyone noise-sensitive — and for kids.
 
-**The crowd:** Saints fans are knowledgeable and passionate. The vibe is different from a college football crowd — older on average, lots of season ticket holders, strong local pride. Respectful groups are welcomed; obnoxious tourists are not.
+**The crowd:** passionate, knowledgeable, and very local. Visitors who join in are welcomed. Visitors who treat it like a frat party in someone else's living room are not.
 
 ---
 
 ## Post-Game: Getting Home
 
-This is where large-group gameday logistics fail most often.
+This is where large-group game days fall apart.
 
 ### Option A: Wait It Out
 
-If the Saints win, the Superdome area is electric for 30-60 minutes post-game. Bar patrons spill into the streets. Spontaneous Who Dat chanting. Street food vendors doing brisk business.
-
-Wait 20-30 minutes after the final whistle, then walk or Uber once surge pricing has subsided.
+After a win, the streets around the Dome stay loud for a while — chanting, brass, people who aren't ready to go home. Hang around 20–30 minutes, then walk or ride once surge pricing eases.
 
 ### Option B: Beat the Crowd
 
-Leave with 2 minutes on the clock during a lopsided game (or at the end of the 3rd quarter). Beat 50,000 people to the exits. Ride-share is normal pricing, streets are clear, everyone gets home in 20 minutes.
-
-This is the veterans' move. You've seen the game. The final two minutes of a non-competitive game aren't worth an hour in the parking exodus.
+In a lopsided game, leave with a few minutes on the clock. You beat most of the building to the exits, rideshare prices stay sane, and everyone is home fast. The last two minutes of a blowout are not worth an hour in the exodus.
 
 ### Option C: Walk and Eat
 
-Walk toward the French Quarter or Warehouse District from the Superdome. Stop for food and drinks along the way. Let the crowd thin while you eat. By the time you're done with dinner, the streets and surge pricing have normalized.
+Walk toward the French Quarter or Warehouse District and let the crowd thin while you eat. By dessert, the streets and the surge have normalized.
 
-**Best post-game meal neighborhoods for groups:**
-- **Warehouse District** — Short walk, good restaurant density
-- **French Quarter** — 20-minute walk; great post-game vibe on a win, and [live music](/guides/live-music-guide/) still going if the game ends early enough
-- **CBD** — Walkable, but closes earlier on weekdays
+**Best post-game neighborhoods for groups:**
+- **Warehouse District** — short walk, dense restaurant options
+- **French Quarter** — a longer walk, a great mood after a win, and [live music](/guides/live-music-guide/) still going
+- **CBD** — walkable, but quieter late on weeknights
 
-A Saints Sunday is rarely the whole trip — if your group is building a longer weekend around it, the [festival and event calendar](/guides/festival-season-calendar/) is worth checking for anything else worth timing the visit around.
+Night game? The [after-midnight guide](/guides/nola-group-after-midnight-guide/) covers what's still open when you finally sit down.
+
+A Saints Sunday is rarely the whole trip. If you're building a longer weekend around it, the [sports weekend guide](/guides/sports-weekend/) and the [festival and event calendar](/guides/festival-season-calendar/) help fill the other days.
 
 ---
 
-## Full Gameday Schedule: Sample Structure for 20 People
+## Sample Gameday Schedule for Twenty People
 
 | Time | What's Happening |
 |------|-----------------|
-| 3.5 hrs pre-kickoff | Meet at home base bar or Champions Square |
-| 3 hrs pre-kickoff | Settled in, ordering food and drinks |
-| 1.5 hrs pre-kickoff | Walk to the Superdome together |
-| 1 hr pre-kickoff | Arrive at designated gate, clear security |
-| 45 min pre-kickoff | Find seats, get concession run in |
+| 3.5 hrs before kickoff | Meet at the home-base bar |
+| 3 hrs before | Settled in, food ordered |
+| 2 hrs before | Walk to Champions Square |
+| 1 hr before | Head to the gate, clear security |
+| 45 min before | Find seats, first concession run |
 | Kickoff | Game on |
-| Halftime | Meet at designated concourse point |
-| Final whistle | Assess: wait it out or beat the crowd |
-| 1 hr post-game | Settled at dinner or back at rental |
+| Halftime | Meet at the agreed concourse spot |
+| Final whistle | Call it: wait, walk, or ride |
+| 1 hr after | Dinner, or back at the rental |
 
 ---
 
-## Gameday Budget per Person
+## Gameday Budget: What Drives the Cost
 
-| Category | Budget | Mid-Range | High-End |
-|----------|--------|-----------|---------|
-| Ticket | $50-90 | $100-200 | $200-500+ |
-| Pre-game (food/drinks) | $30-50 | $50-80 | $80-120 |
-| In-stadium (food/drinks) | $20-40 | $40-60 | $60-100 |
-| Transportation (round trip) | $10-20 | $20-35 | $35-50 |
-| Merchandise (optional) | $0-30 | $30-60 | $60-120 |
-| **Total** | **$110-230** | **$240-435** | **$435-890** |
+| Category | What moves the number | How to keep it down |
+|----------|----------------------|---------------------|
+| Ticket | Opponent, record, section, playoff stakes | Upper deck; skip the marquee rivalry game |
+| Pre-game food and drink | Sit-down lunch vs. bar food | Eat a big late breakfast at the rental |
+| In-stadium food and drink | Stadium pricing | Eat before you go in |
+| Transportation | Surge timing | Stay walkable; leave early or late |
+| Merchandise | Self-control | Buy before game day, away from the Dome |
+
+Ticket prices dwarf everything else on the list. Settle the section question first and the rest is rounding.
 
 ---
 
 ## Pro Tips
 
-1. **Get to Champions Square 90 minutes before kickoff.** The outdoor atmosphere is part of the gameday experience — don't skip it by cutting your arrival close.
+1. **Get to Champions Square early.** The plaza is part of the experience — cut your arrival close and you miss it.
 
-2. **One group, one bar, pre-game.** Stop trying to bar-hop with 20 people on gameday. You'll spend 2 hours in transit between bars and nobody will be happy.
+2. **One group, one bar.** Bar-hopping with twenty people on game day is two hours of walking and zero hours of fun.
 
-3. **Coordinate the Uber situation before the game.** Who's calling rides? How are you splitting 20 people into cars? Figure it out before you're standing outside a crowded stadium trying to coordinate on your phones.
+3. **Settle the ride plan before kickoff.** Who's calling cars, how you split into them, and where you're standing. Don't figure it out on the curb with a dying phone.
 
-4. **Don't underestimate the walk.** The Superdome is visible from a lot of New Orleans neighborhoods. It's also further than it looks on a map when you're hot and have had several beers. Budget walking time generously.
+4. **The Dome is farther than it looks.** It's visible from half the city, which tricks people into thinking it's close. Budget walking time generously, especially in September heat.
 
-5. **The upper deck is fine.** Don't overspend on lower bowl seats if budget is a factor for your group. The Superdome atmosphere reaches everywhere. Upper deck Saints fans are still Saints fans.
+5. **The upper deck is fine.** Noise fills the whole building. Spend the difference on a great post-game dinner.
 
-6. **Check the injury report and starting lineup.** Not because you're a scout — because you should know who's playing before you pay for tickets. A key player out can change the energy (and the resale price if you need to adjust plans).
+6. **Check the injury report before you buy.** A star sitting out changes the energy — and the resale price if you need to move tickets.
 
-7. **Post-game beats are more fun than pre-game stress.** Some groups overplan the pre-game and underplan the post-game. Win or lose, the night after a Saints game in New Orleans is excellent. Make dinner reservations for post-game.
+7. **Plan the post-game harder than the pre-game.** Most groups overthink the morning and wing the night. Win or lose, the night after a Saints game is excellent — book the dinner.
 
 ---
 
 ## For a Big Group
 
-Location matters on gameday, but so does having a real home base — the place you return to after the game, where the recap happens, where the highlights get watched. The property field spans a real range of fits here.
+Location matters on game day, but so does having a real home base — the place you walk back to, where the recap happens and the highlights get rewatched.
 
-A CBD or Warehouse District base means you walk to the game and walk back — no Uber coordination, no surge pricing; a mixed-budget group that wants its own keys and bills close to the Dome should look at room-block hotels like The Roosevelt or Hotel Peter & Paul, or CBD/Warehouse District suites at a property like Hotel Perle. A Lower Garden District base trades a few extra minutes on foot (or a short Uber) for streetcar access to the CBD and Magazine Street, which fits a group doing the Saints game as one piece of a bigger trip. A Bywater base is further out but trades that distance for quiet and a short walk to live music after the game — The Mazant, an 1880s guesthouse with a heated pool that sleeps 18, is the kind of place that works if the whole crew wants one house. A floor per crew at The Revelry in Central City is another way to keep everyone together with separate bills. Heirloom's large-format homes across the Lower Garden District and Central City add more choice on short notice for a group that's still deciding.
+A CBD or Warehouse District base means you walk to the game and walk back: no rideshare coordination, no surge pricing. A mixed-budget group that wants separate keys and bills near the Dome should look at room-block hotels like The Roosevelt or Hotel Peter & Paul, or CBD/Warehouse District group suites at a property like Hotel Perle. Roami's downtown apartment-hotel units are another way to get separate units with hotel-style booking.
 
-None of these is a booking recommendation — pick by fit, and don't wait to book once the schedule is announced, since large-format inventory during marquee home games goes fast.
+A Lower Garden District or Central City base trades a few extra minutes for space and streetcar access — a floor per crew at The Revelry, or one of Heirloom's large-format homes if the group is still deciding late. A Bywater base is farther out but quieter, with live music close by after the game; The Mazant, an 1880s guesthouse that sleeps 18 with a heated pool, fits a crew that wants one house.
 
-For the largest selection, book 6+ months out.
+None of these is a booking recommendation — pick by fit. For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
