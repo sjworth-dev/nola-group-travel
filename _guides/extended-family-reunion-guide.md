@@ -1,66 +1,83 @@
 ---
-title: "New Orleans Multigenerational Family Reunion Guide"
-description: "Planning a multigenerational family reunion in New Orleans for ages 5 to 75. Activities that span generations, restaurants with wide menus, mobility considerations, and the split-schedule model."
+title: "Multigenerational Family Reunion in New Orleans"
+description: "Ages 5 to 75, one city, nobody stranded. Run a split schedule, pick restaurants with wide menus, plan around heat and sidewalks, and sleep under one roof."
 category: "Friends & Family"
 card_title: "Family Reunions (All Ages)"
 card_description: "Ages 5 to 75 in the same city. How to plan a multigenerational family reunion in New Orleans without losing anyone."
-date: 2026-08-14
+date: 2026-12-06
 ---
 
-Planning a family reunion where the youngest attendee is five and the oldest is seventy-five is a fundamentally different problem than planning any other group trip.
+Verdict: New Orleans is one of the better reunion cities in the country, as long as you stop trying to keep everyone together all day. One shared meal, one shared activity, and a long leash in between. That's the whole trick.
 
-You have energy levels that span forty years. Dietary preferences that span generations. Some people walk five miles without noticing. Others need to sit down after two blocks. The kids want to do something. The teenagers want to do something different. The grandparents want to not be rushed.
+The problem is range. The youngest attendee is five, the oldest is seventy-five, and the energy gap between them is roughly forty years wide. Some cousins will walk five miles without noticing. Some grandparents need a bench after two blocks of French Quarter sidewalk, and honestly, so does everyone else.
 
-New Orleans handles this better than most cities. Here's why, and here's how to make it work.
+New Orleans helps because the things it does best, eating and listening to music, work at every age. The rest is logistics. This page covers the all-ages version specifically; if you want the broader reunion playbook with a planning timeline, start with the [family reunion guide](/guides/family-reunion/), and if you're still at the "where do we even start" stage, the [group trip planning hub](/guides/plan-a-group-trip/) sequences the decisions in order.
 
 ## Quick Planning Checklist
 
-- Survey the group: ages, mobility needs, dietary restrictions, budget range
-- Book villa accommodations early (multigenerational groups need shared space)
-- Plan a mix of group-all activities and sub-group days
-- Make restaurant reservations with advance notice of group size and dietary needs
-- Identify which attendees have mobility considerations—plan routes accordingly
-- Designate activity coordinators for different age groups
-- Create a shared digital album before the trip starts
-- Brief everyone on NOLA basics: heat, distance, neighborhoods
+- Survey the family first: ages, mobility needs, dietary restrictions, and what each branch can actually spend
+- Pick dates with the heat and the festival calendar in mind (table below)
+- Lock in one home base where everyone sleeps under one roof, or close to it
+- Plan one all-hands activity per day and let the afternoons split
+- Reserve the big dinners early and tell the restaurant about high chairs, wheelchairs, and allergies when you book
+- Map the mobility-limited routes before you arrive, not on the sidewalk
+- Name a coordinator per age group so the organizer isn't running five sub-trips
+- Start a shared photo album before anyone lands
+
+---
+
+## When to Hold the Reunion
+
+Reunions tend to land in summer because that's when school is out. In New Orleans, that's a mixed blessing: summer is the soft season, so rates drop, but the heat is a genuine health issue for your oldest and youngest attendees.
+
+| Window | Demand / Pricing | Reunion Verdict |
+|--------|-----------------|-----------------|
+| January | Soft — lowest rates of the year | Cheap and mild, but cold snaps happen and schools are in session |
+| February–May | Peak — Mardi Gras, French Quarter Fest, crawfish season, Jazz Fest | Best weather; expensive and crowded, and Carnival crowds are hard on grandparents and strollers |
+| June–August | Soft — heat, humidity, afternoon storms (Essence Fest spikes the Fourth of July weekend) | Works only if the schedule is built around air conditioning and a pool |
+| Late August–mid September | Value window | Cheapest warm-weather option, but it sits in hurricane season — buy flexible bookings |
+| October | Peak — the year's best weather, Halloween in the Quarter | Ideal for all ages if you can pay peak rates |
+| November–December | Busy holiday stretch | Mild, festive, and a natural fit for Thanksgiving or holiday reunions |
+
+If you're going June through September, read the [summer trip guide](/guides/nola-group-summer-trip-guide/) and the [hurricane season guide](/guides/nola-group-hurricane-season-guide/) before anyone books a flight. The [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) has the full month-by-month breakdown.
 
 ---
 
 ## Why New Orleans Works for All Ages
 
-**For the kids:** City Park has a world-class carousel, Storyland (a fairytale sculpture garden), Tad Gormley Stadium, and a miniature train. The Audubon Zoo is excellent. The aquarium is a half-day. Swamp tours are genuinely thrilling for ages five to fifteen. If the trip skews younger overall, the [kids and families guide](/guides/kids-families-guide/) goes deeper on structuring days around that age range.
+**For the kids:** City Park's Carousel Gardens has the antique carousel and kiddie rides, with Storyland (a fairytale sculpture playground) included on the same ticket. It's seasonal and ticketed — the 2026 season ran late February through early November, so check current hours and prices on the City Park site. The Audubon Zoo and Aquarium are covered in detail in the [zoo and aquarium guide](/guides/nola-group-audubon-zoo-aquarium-guide/), and a swamp tour is the single most reliable crowd-pleaser for anyone under fifteen. If the trip skews young overall, the [kids and families guide](/guides/kids-families-guide/) goes deeper.
 
-**For the teenagers:** [Frenchmen Street](/guides/live-music-guide/) is interesting even if you're not drinking. The Ogden Museum, the WWII Museum, and the history of the Tremé neighborhood are more engaging than teenagers expect. Swamp tours and kayaking have real appeal.
+**For the teenagers:** The [National WWII Museum](/guides/nola-group-wwii-museum-guide/) engages teenagers more than they'll admit. [Frenchmen Street](/guides/live-music-guide/) is interesting even when you're not old enough to drink — some clubs are 21+, so check the door policy, but the street itself and the brass bands on the corner are all-ages. Kayaking and ghost tours land well too.
 
-**For the adults:** The food is serious. The cocktail culture is legitimate. The live music is accessible and everywhere.
+**For the adults:** The food is serious, the cocktail culture is legitimate, and live music is everywhere.
 
-**For the older generation:** Garden District architecture walks. Commander's Palace. The Steamboat Natchez. Preservation Hall. These are experiences that map to a more traditional travel expectation and deliver.
+**For the older generation:** Garden District architecture, a jazz cruise on the [Steamboat Natchez](/guides/nola-group-steamboat-natchez-guide/), a long lunch at Commander's Palace, a set at Preservation Hall. Traditional travel experiences that actually deliver.
 
-**The through line:** New Orleans has food that spans all of this. A table at a good restaurant is the best version of being together regardless of age.
+**The through line:** a big table at a good restaurant is the best version of being together, at any age. New Orleans has more of those than almost anywhere.
 
 ---
 
 ## The Split-Schedule Model
 
-Don't try to keep everyone together all day every day. It won't work, and it'll make everyone miserable.
+Don't try to keep everyone together all day every day. It won't work, and by day three the cousins will be negotiating like a hostage situation.
 
-The better model:
+The model that works:
 
-**Shared meals:** Breakfast and dinner together at the villa or a group restaurant reservation. These are the anchors.
+1. **Shared anchors:** breakfast at the house and dinner together, either at home or at a reserved restaurant.
+2. **Split afternoons:** sub-groups by interest and energy level. Reconvene by 5 PM.
+3. **One all-hands activity per day:** a swamp tour, a cooking class, the WWII Museum, or a second line.
 
-**Split afternoons:** Break into sub-groups by interest/energy level. Each group does its own thing. Reconvene at the villa by 5 PM.
-
-**Group activity once per day:** One thing the whole group does together. Swamp tour, a cooking class, the WWII Museum, or a second line walk.
+The [split schedule guide](/guides/nola-group-split-schedule-guide/) covers the mechanics — who coordinates, how to regroup, how to keep the group chat from becoming a second job.
 
 ### Sample Sub-Group Structure
 
 | Group | Who | Options |
 |-------|-----|---------|
-| Kids 5-10 | Young kids + supervising adults | Audubon Zoo, City Park Storyland, aquarium |
-| Teens 11-17 | Teenagers + one adult | WWII Museum, swamp tour, Frenchmen Street evening |
+| Kids 5–10 | Young kids + supervising adults | Audubon Zoo, Carousel Gardens and Storyland, aquarium |
+| Teens 11–17 | Teenagers + one adult | WWII Museum, swamp tour, early-evening Frenchmen Street |
 | Active adults | Anyone who wants to walk | Garden District tour, Magazine Street, bike rental |
-| Relaxed pace | Those who prefer slow movement | Commander's Palace lunch, Steamboat Natchez, villa time |
-| Grandparent tier | Older attendees | Villa time, Preservation Hall, short car tour of neighborhoods |
+| Relaxed pace | Those who prefer slow movement | Long lunch, Steamboat Natchez, pool time |
+| Grandparent tier | Older attendees | House time, Preservation Hall, a short driving tour of the neighborhoods |
 
 ---
 
@@ -70,164 +87,158 @@ The better model:
 
 | Activity | Notes |
 |----------|-------|
-| Audubon Zoo | Full day, excellent zoo, take the bus or drive |
-| Audubon Aquarium | Half day, downtown, indoor |
-| City Park Storyland | Free, fairytale sculpture garden, magical for little kids |
-| City Park carousel | Old-school charm, very affordable |
-| Swamp tour | Airboat or boat—kids go crazy for alligators |
-| Beignets at Café Du Monde | Powdered sugar disaster, 100% worth it |
+| Audubon Zoo | Most of a day; Uptown, reachable by streetcar plus a walk, or drive |
+| Audubon Aquarium | Half day, downtown by the river, indoor and air-conditioned |
+| Carousel Gardens + Storyland | Ticketed, seasonal, combined admission; small kids under the height cutoff have entered free — check current rules |
+| City Park train | The miniature train loops part of the park; check whether it's running |
+| Swamp tour | Covered boat or airboat — the [swamp tour guide](/guides/nola-swamp-tour-guide/) explains which suits young kids |
+| Beignets at Café Du Monde | Powdered-sugar disaster, entirely worth it |
 
 ### Best for Teenagers
 
 | Activity | Notes |
 |----------|-------|
-| National WWII Museum | One of the best museums in the US, genuinely engages teenagers |
-| Swamp tour | Still great for this age |
-| Kayaking on Bayou St. John | Flat, easy, enjoyable |
-| Frenchmen Street (evening) | Music, atmosphere, energy—they can hang outside and watch |
-| New Orleans Ghost Tour | Walking tour, engaging for 12+ |
+| National WWII Museum | Budget most of a day; genuinely holds teenage attention |
+| Swamp or airboat tour | The [airboat guide](/guides/nola-group-airboat-deep-dive-guide/) covers the faster, louder option teens prefer |
+| Kayaking on Bayou St. John | Flat water, easy, low stakes |
+| Frenchmen Street (early evening) | Music spilling onto the street; check age policies at each club |
+| Ghost tour | Walking tour, best for 12 and up — see the [ghost tour guide](/guides/nola-group-ghost-tour-booking-guide/) |
 
 ### Best for Active Adults
 
 | Activity | Notes |
 |----------|-------|
-| Garden District walking tour | 2 hours, beautiful architecture |
-| Bike tour of neighborhoods | Multiple rental options, flat terrain |
-| Magazine Street walk | Shopping, coffee, casual restaurants |
-| Frenchmen Street at night | Genuine music culture |
-| Cooking class | New Orleans School of Cooking, groups up to 20+ |
+| Garden District walking tour | About two hours of architecture — the [walking tour guide](/guides/nola-group-garden-district-walking-tour-guide/) has routes |
+| Neighborhood bike tour | Flat terrain, several rental and guided options |
+| Magazine Street | Shopping, coffee, casual lunch |
+| Frenchmen Street at night | The real music scene, minus the kids |
 
 ### Best for the Full Group Together
 
 | Activity | Notes |
 |----------|-------|
-| Steamboat Natchez dinner or jazz cruise | Accessible, scenic, on the river, works for all ages |
-| Swamp tour | Usually accessible for most mobility levels, check with operator |
-| Cooking class | Everyone makes gumbo together |
-| Second line walk (private brass band) | Hire a band, walk a few blocks—festive, memorable, doable for most |
-| Dinner at Commander's Palace | The big group dinner everyone will remember |
+| Steamboat Natchez cruise | Scenic, seated, works for most ages — confirm accessibility details with the operator |
+| Cooking class | Everyone makes gumbo; the [cooking class guide](/guides/nola-cooking-class-guide/) compares formats and how they handle a big booking |
+| Private second line | A brass band leads the family down the street. Parading on public streets requires a city permit; the [second line hire guide](/guides/nola-jazz-second-line-bookings/) covers how that works |
+| Big family dinner | The one meal everyone remembers — book it first |
 
 ---
 
 ## Restaurants for Mixed-Age Groups
 
-The key for multigenerational groups is: wide menu range (not everyone eats everything), accommodating service, and ability to seat 15-30 people.
+What matters at a multigenerational table: a menu wide enough for the picky eaters and the adventurous ones, service that doesn't flinch at a high chair, and a private or semi-private room for the whole crew. Whether a given restaurant can seat your full headcount depends on the room and the night, so ask when you call rather than assuming.
 
 ### Dinner
 
-| Restaurant | Why It Works for All Ages | Group Size |
-|------------|--------------------------|------------|
-| Commander's Palace | Classic menu, professional service, everyone knows what they're getting | 20-30 |
-| Dooky Chase | Historic, Creole menu with broad appeal, civil rights history | 20+ |
-| Cochon | Extensive menu, great space, something for everyone | 20+ |
-| Parkway Bakery & Tavern | Casual, po-boys, cheap, no stress for the kids | Large groups |
-| Ralph's on the Park | Overlooking City Park, elegant but approachable | 15-25 |
+| Restaurant | Why It Works for All Ages |
+|------------|--------------------------|
+| Commander's Palace | Classic Creole menu, polished service, private rooms; has a dress code, so warn the teenagers |
+| Dooky Chase's | Creole cooking with civil rights history at the table; hours are limited, so check before planning around it |
+| Cochon | Wide Cajun menu, lively room, easy for a big table |
+| Parkway Bakery & Tavern | Casual po-boys, zero stress for the kids |
+| Ralph's on the Park | Overlooks City Park; elegant but approachable — pairs well with a park afternoon |
 
 ### Brunch
 
 | Restaurant | Why |
 |------------|-----|
-| Willa Jean | Baked goods and savory options, bright space |
-| Café Degas | Garden patio, French bistro feel, easy menu |
-| Atchafalaya | Wide menu, patio, comfortable for groups |
+| Willa Jean | Bakery plus savory plates, bright room |
+| Café Degas | French bistro with a patio, short easy menu |
+| Atchafalaya | Wide menu, comfortable for groups |
 
 ### Casual and Kid-Friendly
 
 | Spot | Notes |
 |------|-------|
-| Camellia Grill | Diner counter format, kids love it, American classics |
-| Dat Dog | Hot dogs, sausages, fries—unambiguous kid approval |
-| Domilise's | Po-boy shop, classic, nothing complicated |
+| Camellia Grill | Counter-seating diner — split the family into shifts |
+| Domilise's | Old-school po-boy shop, nothing complicated |
+| Café Du Monde | Beignets and café au lait; go early or late to dodge the line |
+
+For the big-table logistics — private rooms, set menus, splitting the bill — see the [group restaurant guide](/guides/restaurant-guide/).
 
 ---
 
 ## Mobility Considerations
 
-New Orleans is walkable, but it's not always accessible. Plan for this — the [accessible group guide](/guides/accessible-group-guide/) covers the mobility question in more depth than a reunion-specific page can.
+New Orleans is walkable, but it isn't easy walking. Plan for this — the [accessible group guide](/guides/accessible-group-guide/) covers the mobility question in more depth than a reunion page can.
 
 ### What to Know
 
-**Uneven surfaces:** French Quarter sidewalks are old and uneven. Anyone with mobility limitations should stick to the side streets in known patterns or use the streetcar.
+**Sidewalks everywhere are rough.** French Quarter sidewalks are old and uneven, and Uptown and Garden District sidewalks get heaved up by oak roots. Don't assume any neighborhood is smooth; plan short routes and use rides for the long stretches.
 
-**Heat:** Summer heat in New Orleans is extreme. For older attendees, mid-day outdoor walking in July and August is a health consideration, not just discomfort.
+**Heat:** In July and August, midday outdoor walking is a health consideration for older attendees and small kids, not just a comfort issue. The [heat management guide](/guides/nola-group-outdoor-festival-heat-management/) applies on non-festival days too.
 
-**The streetcar:** The St. Charles Streetcar line has step entry—not wheelchair accessible. The newer Rampart line has accessible boarding. Plan accordingly.
+**Streetcars:** The historic green St. Charles cars have high steps and aren't wheelchair accessible. The red cars on the Canal, Riverfront, and Rampart–St. Claude lines have lifts. Plan accordingly.
 
-**Restaurants:** Most have at least one accessible entrance. Call ahead for large groups to confirm seating can accommodate mobility devices.
+**Restaurants:** Call ahead to confirm an accessible entrance, restroom, and table spacing for wheelchairs or walkers — older buildings vary a lot.
 
-**City Park:** Almost entirely flat and paved. Good for strollers and mobility aids.
-
-**Best low-impact neighborhood:** Lower Garden District and the Magazine Street corridor are the most walkable for groups that include people with limited mobility. Flat, well-maintained sidewalks, short blocks.
+**City Park:** Largely flat with paved paths. Good for strollers and mobility aids.
 
 ### Mobility Planning Table
 
 | Activity | Mobility Friendly | Notes |
 |----------|------------------|-------|
-| Steamboat Natchez cruise | Yes | Generally accessible, confirm with operator |
-| Commander's Palace | Yes | Accessible entry and seating |
+| Steamboat Natchez cruise | Generally | Confirm boarding and deck access with the operator |
 | City Park | Yes | Mostly flat and paved |
-| Audubon Zoo | Yes | Paved, flat, accessible |
-| French Quarter walking | Partially | Uneven sidewalks, plan route carefully |
-| Swamp tours | Varies | Check with specific operator; some accessible, some not |
-| Cooking class | Yes | Indoor, seated portions of instruction |
+| Audubon Zoo | Yes | Paved paths; distances add up, so consider renting a wheelchair or scooter on-site if offered |
+| Aquarium | Yes | Indoor, climate-controlled |
+| French Quarter walking | Partially | Uneven sidewalks; plan the route and keep it short |
+| Swamp tours | Varies | Boat boarding differs by operator — ask specifically |
+| Cooking class | Usually | Indoor; demo-style classes are mostly seated |
 
 ---
 
 ## Budget: Managing Multiple Generations
 
-Family reunions almost always span multiple budgets. Be explicit about this upfront — the [budget guide](/guides/budget-guide/) runs the fuller per-person math if you want a starting reference beyond the age-tiered ranges below.
+Family reunions always span multiple budgets. Say so out loud before anyone books anything — the [budget guide](/guides/budget-guide/) runs the per-person math.
 
-**The hosting model:** The organizing family covers accommodation and one or two group meals. Individuals pay for their own activities and casual meals.
+Pick one of these models and announce it early:
 
-**The subscription model:** Everyone contributes a fixed amount to a group fund. That covers shared expenses. Leftover flexibility is individual.
+| Model | How It Works | Best When |
+|-------|-------------|-----------|
+| Hosting | The organizing branch covers lodging and one or two group meals; everyone else pays their own way | One branch is clearly better off and wants to host |
+| Group fund | Everyone pays a fixed amount into a shared pot for lodging and shared meals | Budgets are similar and you want zero bill-splitting at the table |
+| Per-event opt-in | Only lodging and shared meals are mandatory; every activity is opt-in with its own cost | Budgets are wildly different |
 
-**The per-event opt-in:** Every activity is opt-in with its own cost. Nothing is mandatory beyond the shared meals. This works for groups with very wide budget ranges.
-
-### Sample Cost Ranges (Per Person, 4 Days)
-
-| Age Group | Accommodation Share | Food | Activities | Total |
-|-----------|-------------------|------|------------|-------|
-| Adults | $100-200 | $200-400 | $75-150 | $375-750 |
-| Teenagers | $75-150 | $150-250 | $50-100 | $275-500 |
-| Young children | $50-100 | $75-150 | $30-75 | $155-325 |
+Two cost truths: lodging is the biggest line item and the one that drops most with a shared house, and kids' costs are mostly food and admission tickets. Cooking breakfast at home every day — the [group cooking guide](/guides/group-grocery-cooking-guide/) has the plan — saves more than any discount code.
 
 ---
 
 ## Where to Stay
 
-A multigenerational family reunion needs one home base, not a hotel block. Scattered rooms means scattered group. You lose the reuniting part of the reunion.
+A multigenerational reunion needs one home base, not a hotel block scattered across three neighborhoods. Scattered rooms mean a scattered family, and you lose the reuniting part of the reunion.
 
-The organizer math that matters more than headline capacity: everyone needs a real bed, grandparents need a door they can close, and someone needs a kitchen that isn't a restaurant three times a day.
+The organizer math that matters more than headline capacity: everyone needs a real bed, grandparents need a door they can close, and somebody needs a kitchen so you're not managing a restaurant reservation three times a day.
 
-**Editorial examples of what fits:** a family that splits by branch can take a floor each at The Revelry (apartment-style floors with separate billing) or a spread of large-format homes through Heirloom, so each sub-family has its own kitchen and quiet. If one historic house for the whole clan is the dream, The Mazant sleeps up to 18. For generations on separate bills, a hotel room block (The Roosevelt, Hotel Peter & Paul) puts grandparents somewhere quieter. None of these is a recommendation over the others — fit depends on how your family actually splits up, and the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) walks through the tradeoffs in more depth.
+**Editorial examples by fit:** a family that splits by branch can take a floor each at The Revelry (apartment-style floors, separate billing) or a spread of large-format homes through Heirloom, so each branch gets its own kitchen and quiet. If one historic house for the whole clan is the dream and the headcount fits, The Mazant sleeps up to 18. Apartment-style units around a shared pool, like The Natchez Vacation Rentals, give kids a pool scene and grandparents their own door. For branches on separate bills, a hotel room block (The Roosevelt, Hotel Peter & Paul) puts grandparents somewhere with an elevator and a front desk. None of these is a recommendation over the others — fit depends on how your family actually splits up, and the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) walks through the tradeoffs.
 
-**Why a villa works for multigenerational groups specifically:**
-- Kids can run around — private pool, private yard
-- Grandparents have quiet when they need it (their own room)
-- Common space large enough for a real family dinner
-- Kitchen for easy breakfasts and snack-stocking, no restaurant logistics three meals a day
+**Why a shared house works for multigenerational groups specifically:**
+- Kids can burn energy in a pool or yard instead of a hotel hallway
+- Grandparents get quiet when they need it
+- A common room big enough for a real family dinner
+- A kitchen for easy breakfasts and a stocked snack shelf
+
+Ask any property about stairs and ground-floor bedrooms before you book — many older New Orleans houses put the bedrooms upstairs.
 
 For the largest selection, book 6+ months out.
-
-[See where to stay for large groups →](/where-to-stay/)
 
 ---
 
 ## Pro Tips
 
-1. **Make the first meal together the best one.** Everyone arrives from different places, different amounts of stress. A great welcome dinner sets the whole tone.
+1. **Make the first meal together the best one.** Everyone arrives from different places carrying different amounts of travel stress. A great welcome dinner sets the tone for the whole trip.
 
-2. **Create age-specific jobs for the teenagers.** Give them ownership of something—the photo album, the playlist for the villa, organizing one activity. They'll engage more. The [welcome packet guide](/guides/group-welcome-packet-guide/) has a template for handing out exactly this kind of role before the trip starts.
+2. **Give the teenagers real jobs.** The photo album, the house playlist, planning one activity. Ownership beats boredom. The [welcome packet guide](/guides/group-welcome-packet-guide/) has a template for handing out roles before the trip.
 
-3. **Build in "free afternoon" slots.** Mandatory togetherness works for two days. After that, people need breathing room.
+3. **Schedule free afternoons on purpose.** Mandatory togetherness works for about two days. After that, people need air.
 
-4. **Stock the villa kitchen before everyone arrives.** Breakfast items, snacks, drinks. It changes the morning energy completely.
+4. **Stock the kitchen before the family arrives.** Breakfast, snacks, drinks. It changes the morning mood completely.
 
-5. **One group photo the first full day.** Not the last day—people leave at different times and you'll miss someone.
+5. **Take the group photo on the first full day.** Not the last day — people leave at different times and someone will be missing.
 
-6. **Heat is not optional to plan around.** If you're visiting May through September, keep the 11 AM to 3 PM window for air-conditioned activities or pool time.
+6. **Treat 11 AM to 3 PM as indoor hours from May through September.** Museums, aquarium, pool, nap.
 
-7. **Have a low-key backup for every outdoor plan.** Rain happens. Heat happens. Know what you're doing if the outdoor option falls through.
+7. **Have a rain plan for every outdoor plan.** Afternoon storms roll in fast. Know the indoor fallback before you leave the house.
 
 ---
 
@@ -235,40 +246,39 @@ For the largest selection, book 6+ months out.
 
 ### Day 1: Arrivals + Welcome
 
-- Rolling arrivals throughout day
-- Stock the villa kitchens
-- Pool time for those who arrive early
-- Group welcome dinner (catered at villa or nearby restaurant, low-key)
-- Group photo before dinner
+- Rolling arrivals all day — the [arrival and departure guide](/guides/group-arrival-departure-guide/) covers airport logistics for staggered flights
+- Stock the kitchens
+- Pool time for early arrivals
+- Group photo, then a low-key welcome dinner at the house or nearby
 
 ### Day 2: Together Day
 
-- Breakfast at villa (self-serve, spread out)
-- Group morning activity: Swamp tour or Steamboat Natchez
-- Lunch by sub-group (kids to Dat Dog, adults to a restaurant)
-- Pool afternoon at villa
-- Big group dinner: Commander's Palace or Cochon (reserved)
+- Breakfast at the house, self-serve
+- All-hands morning: swamp tour or Steamboat Natchez
+- Lunch by sub-group (kids to po-boys, adults to a sit-down)
+- Pool or nap afternoon
+- Big family dinner, reserved well ahead
 
 ### Day 3: Split Day
 
-- Breakfast at villa
-- Split by sub-group: zoo, museum, walking tour, villa time
-- Reconvene at villa by 5 PM
-- Grilling at villa or block dinner nearby
-- Adults: Frenchmen Street (optional, later)
+- Breakfast at the house
+- Sub-groups: zoo, WWII Museum, Garden District walk, or a slow morning at home
+- Reconvene by 5 PM
+- Cookout or casual dinner nearby
+- Adults: Frenchmen Street later, optional
 
 ### Day 4: Slow Morning + Departures
 
-- Brunch together at villa (easy spread)
-- City Park or garden walk for those who want it
-- Departures throughout afternoon and evening
+- Brunch together at the house
+- City Park walk for anyone with time
+- Departures through the afternoon
 
 ---
 
 ## Make It Happen
 
-The reunion will be remembered by whether people actually felt together—not whether the itinerary was maximally packed.
+A reunion gets remembered for whether people actually felt together, not for how packed the itinerary was.
 
-Book accommodations that keep the group in one place. Plan activities that include everyone at least once a day. Let the rest be flexible.
+Keep everyone under one roof. Do one thing together every day. Let the rest be loose.
 
 [See where to stay for large groups →](/where-to-stay/)
