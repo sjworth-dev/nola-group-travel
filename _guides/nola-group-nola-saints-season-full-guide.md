@@ -11,7 +11,7 @@ A Saints home game is not like a home game anywhere else. The Caesars Superdome 
 
 For the whole crew, a Saints weekend has a specific set of logistics challenges. Tickets at scale, transport to and from the Superdome, the pre-game structure, and what to do when your group splits between people who want the full stadium experience and people who'd rather watch at a serious Saints bar nearby. All of it is solvable with the right framework.
 
-This guide is the full Saints season playbook for large groups — from deciding whether to go inside the stadium to what to do when the game ends and the city is alive. (Still working out where a Saints weekend fits in the bigger trip? The [group trip planning hub](/guides/plan-a-group-trip/) sequences the decisions in order.)
+This guide is the full Saints season playbook for large groups — from deciding whether to go inside the stadium to what to do when the game ends and the city is alive. Once you've picked a game, the [Saints gameday mega-guide](/guides/saints-gameday-mega-guide/) runs the hour-by-hour logistics for the day itself. (Still working out where a Saints weekend fits in the bigger trip? The [group trip planning hub](/guides/plan-a-group-trip/) sequences the decisions in order.)
 
 ---
 

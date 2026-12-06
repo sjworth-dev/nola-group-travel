@@ -105,7 +105,7 @@ Book big-group tee times weeks out — the [large group golf guide](/guides/larg
 ### Other Ideas
 
 - **Gambling:** Harrah's (now Caesars New Orleans) downtown — the city's one land-based casino floor, with a sportsbook. Manage expectations: it's a casino, not a Vegas resort ecosystem. The [casino guide](/guides/nola-casino-guide/) and the [riverboat casino cruise guide](/guides/nola-group-riverboat-casino-cruise-guide/) cover the options.
-- **Saints/Pelicans game:** if timing works, nothing beats the Superdome with a crew. No tickets? The [sports bar guide](/guides/nola-group-sports-bar-guide/) and [Saints bar guide](/guides/nola-group-new-orleans-saints-bar-guide/) find a room that fits the whole headcount.
+- **Saints/Pelicans game:** if timing works, nothing beats the Superdome with a crew — the [Saints gameday mega-guide](/guides/saints-gameday-mega-guide/) covers buying seats in clusters and getting everyone home. No tickets? The [sports bar guide](/guides/nola-group-sports-bar-guide/) and [Saints bar guide](/guides/nola-group-new-orleans-saints-bar-guide/) find a room that fits the whole headcount.
 - **Axe throwing:** the rainy-day backup that gives the crew a scoreboard and something to argue about — the [axe throwing guide](/guides/nola-group-axe-throwing-guide/) covers booking lanes for a big headcount.
 - **Gun range:** shooting sports available outside the city for the group that wants it.
 

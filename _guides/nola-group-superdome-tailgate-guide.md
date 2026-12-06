@@ -136,7 +136,7 @@ The structure is simple: batch cocktail set up in the kitchen or courtyard, food
 
 For groups attending Saints games specifically, a few things worth knowing before you arrive:
 
-**Who Dat Nation is not a passive fan base.** The Saints fan culture at Caesars Superdome has a specific energy — loud, fully costumed, emotionally invested — that visitors experiencing it for the first time underestimate. Your group will be joining a crowd that has a specific relationship with this team and this stadium. Lean into it.
+**Who Dat Nation is not a passive fan base.** The Saints fan culture at Caesars Superdome has a specific energy — loud, fully costumed, emotionally invested — that visitors experiencing it for the first time underestimate. Your group will be joining a crowd that has a specific relationship with this team and this stadium. Lean into it. (For the rest of the day — tickets, entry, and the post-game exit — see the [Saints gameday mega-guide](/guides/saints-gameday-mega-guide/).)
 
 **Black and gold dress is not optional.** Groups that arrive without any Saints colors get absorbed into the crowd anonymously. Groups that coordinate even loosely — black shirts for one half, gold shirts for the other, Saints jerseys of whoever's on the roster — have a different experience. You can find Saints gear at the Superdome team shop, but you'll pay event pricing. Buy it before the trip.
 
