@@ -38,6 +38,8 @@ The honest number: expect highs in the low-to-mid 90s°F, with humidity that pus
 
 This is not the kind of hot you push through. It's the kind of hot you plan around.
 
+If the crew includes grandparents or small kids, the margin is thinner: midday heat is a health issue for them, not a comfort issue. The [multigenerational family reunion guide](/guides/extended-family-reunion-guide/) covers how to schedule an all-ages summer trip around it.
+
 **What changes in summer:**
 
 | Element | Summer Reality |

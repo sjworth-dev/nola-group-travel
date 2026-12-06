@@ -67,7 +67,7 @@ Not every group wants to do both sites, and forcing a uniform itinerary on twent
 
 3. **Sequential, different days.** Pair the Zoo with an Uptown/Magazine Street afternoon one day, and the Aquarium with a riverfront or French Quarter day another. This is the easiest version to actually execute and the one most groups land on once they map the geography honestly.
 
-If your group skews toward a mixed-age or mixed-interest [family reunion](/guides/family-reunion/) rather than a uniform-interest crew, option 1 or 3 tends to keep everyone happier than forcing a single combined day.
+If your group skews toward a mixed-age or mixed-interest [family reunion](/guides/family-reunion/) rather than a uniform-interest crew, option 1 or 3 tends to keep everyone happier than forcing a single combined day. When the age range runs from preschoolers to grandparents, the [multigenerational reunion guide](/guides/extended-family-reunion-guide/) covers mobility and pacing for the zoo day and everything around it.
 
 ---
 

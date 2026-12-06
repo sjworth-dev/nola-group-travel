@@ -37,6 +37,8 @@ You need a split schedule when your group has at least one of these:
 
 **Different interests.** A group that includes serious golfers, non-golfers, people who want to do the plantation tour, and people who explicitly don't want to do the plantation tour — this group cannot and should not share a single activity schedule.
 
+**Generational range.** A five-year-old, a teenager, and a seventy-five-year-old do not want the same afternoon, and pretending otherwise ruins it for all three. The [multigenerational family reunion guide](/guides/extended-family-reunion-guide/) applies this exact model to an all-ages family, with sub-groups by age and energy level.
+
 **Post-late-night recovery divergence.** After a big night out, some people will be functional by 10am and some won't be leaving the villa before noon. These are not failure modes to be fixed — they're facts to be planned around.
 
 **Size.** Once you're above 15 people, the logistics of moving everyone together everywhere become significant enough that the split schedule isn't just nice to have — it's necessary. Fifteen people trying to share a single rideshare call, walk into one restaurant together, or navigate the Frenchmen Street clubs as a single unit creates real friction. Smaller subgroups move better.
