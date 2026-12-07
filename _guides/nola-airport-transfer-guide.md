@@ -11,7 +11,7 @@ Getting the whole crew from the airport to their accommodation in New Orleans is
 
 MSY (Louis Armstrong New Orleans International Airport) is about 15 miles from the French Quarter and Bywater, and about 13 miles from the Lower Garden District. In normal traffic that's 25-35 minutes. During rush hour or after a major festival weekend, it can push 50-60 minutes. Every vehicle in your plan needs to account for this.
 
-This guide covers the real mechanics: what your options are, how to coordinate staggered arrivals, how departure morning works, and how to structure the logistics so nobody is standing at the curb for 45 minutes waiting for a ride. For the rest of how the group gets around once you're on the ground, see [getting around New Orleans with a group](/guides/transportation-guide/).
+This guide covers the real mechanics: what your options are, how to coordinate staggered arrivals, how departure morning works, and how to structure the logistics so nobody is standing at the curb for 45 minutes waiting for a ride. For the people side of the same problem (the arrivals lead, early check-in, and what happens to bags between checkout and the flight), see the [group arrival and departure guide](/guides/group-arrival-departure-guide/). For the rest of how the group gets around once you're on the ground, see [getting around New Orleans with a group](/guides/transportation-guide/).
 
 ---
 

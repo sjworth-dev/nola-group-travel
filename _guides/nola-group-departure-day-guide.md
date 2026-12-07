@@ -18,7 +18,7 @@ This guide is about managing that day well. It's also about the fact that depart
 ## Quick Checklist
 
 - [ ] Collect everyone's departure times before the trip begins (ask in the [group chat](/guides/group-communication-guide/))
-- [ ] Designate a checkout coordinator — one person managing the "keys and walkthrough" process
+- [ ] Designate a checkout coordinator — one person managing the "keys and walkthrough" process (the [arrival and departure guide](/guides/group-arrival-departure-guide/) covers the mirror-image role on day one)
 - [ ] Establish bag storage logistics: where do early-checkout bags go while the hotel window is open?
 - [ ] Identify who has the earliest flights and what time they need to leave the villa
 - [ ] Plan a final shared meal for the group (the people who can make it)
