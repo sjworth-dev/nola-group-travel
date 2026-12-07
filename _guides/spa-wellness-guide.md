@@ -23,7 +23,7 @@ This guide covers group spa bookings, float tanks, yoga, and the quiet afternoon
 - [ ] Stock the rental with recovery supplies the night before (electrolytes, coffee, easy food)
 - [ ] Plan a single optional group activity for late afternoon (yoga, float tanks, walk)
 - [ ] Save one of the better dinner reservations for the recovery evening — you'll all be ready for it
-- [ ] For [bachelorette](/guides/bachelorette-party/) or [milestone birthday](/guides/milestone-birthday/) groups: spa afternoon is the move, not the exception
+- [ ] For [bachelorette](/guides/bachelorette-party/) or [milestone birthday](/guides/milestone-birthday/) groups: spa afternoon is the move, not the exception (the [bachelorette spa day guide](/guides/nola-bachelorette-spa-day/) covers running it before a big night)
 
 ---
 

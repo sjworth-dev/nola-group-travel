@@ -136,7 +136,7 @@ The move, for most groups, is option two. The move for a group that specifically
 
 Here's what actually makes a night genuinely memorable versus merely expensive:
 
-**The getting-ready phase.** This is consistently underrated. When the group has a beautiful private space to get ready in — a villa with real bathrooms, good lighting, room to spread out, music on — the energy builds organically. The pre-night ritual matters more than most organizers budget for. The [bachelorette party themes guide](/guides/nola-bachelorette-party-themes/) has specific villa cocktail-hour setups if you want to build the phase out further.
+**The getting-ready phase.** This is consistently underrated. When the group has a beautiful private space to get ready in — a villa with real bathrooms, good lighting, room to spread out, music on — the energy builds organically. The pre-night ritual matters more than most organizers budget for, and if the day before it is nails, blowouts and a float, the [bachelorette spa day guide](/guides/nola-bachelorette-spa-day/) shows how to stagger it so everyone lands back at the house on time. The [bachelorette party themes guide](/guides/nola-bachelorette-party-themes/) has specific villa cocktail-hour setups if you want to build the phase out further.
 
 **The entrance moment.** Whether it's arriving at a restaurant in full matching looks, the group walking into a venue together, or descending a villa staircase for photos — there should be at least one organized moment of arrival. This is the shot everyone keeps.
 

@@ -76,7 +76,7 @@ Slow. Coffee at the house, pool, no alarms. If the group needs a mission, the Qu
 | Hands-on Creole cooking class | The BYOB cooking school option — bring your own champagne to gumbo class | about $110 a head |
 | Private pedal barge charter | BYOB cycle boat on the water, 105 minutes, the whole crew pedals | about $900 flat |
 | Bounce class at the house | A local instructor teaches the group to bounce like it's a Big Freedia video | varies, book 2–4 weeks out |
-| Spa afternoon | The proven big-group spa move: a private room all day, bring your own champagne | treatment prices |
+| Spa afternoon | The proven big-group spa move: a private room all day, bring your own champagne; the [bachelorette spa day guide](/guides/nola-bachelorette-spa-day/) has the wave schedule | treatment prices |
 
 One. Not two. The afternoon needs slack in it, because getting a big group dressed takes ninety minutes minimum and Friday night is the best music night of the trip.
 
