@@ -1,32 +1,32 @@
 ---
-title: "New Orleans Rehearsal Dinner Guide for Large Groups"
-description: "How to plan a rehearsal dinner in New Orleans for the whole wedding weekend crew: private dining rooms, restaurant buyouts, villa dinners, catering logistics, menu structure, and the full evening arc."
+title: "New Orleans Rehearsal Dinner: How to Plan It Right"
+description: "Pick the format before the venue. A private room, a buyout or a villa dinner with a chef: how each works in New Orleans, what to preset, and how the night ends."
 category: "Weddings & Celebrations"
 card_title: "Rehearsal Dinner Planning"
 card_description: "Private dining rooms, restaurant buyouts, and villa rehearsal dinners for the full wedding weekend crew. Venue types, catering logistics, menu structure, and how to run the full evening arc."
-date: 2026-08-15
+date: 2026-12-08
 ---
 
-The rehearsal dinner sets the tone for the entire wedding weekend. In New Orleans, that's actually an advantage — this city has more options for a memorable private dinner for a big wedding party than almost anywhere else in the country. Private courtyards, Creole-style private dining rooms, chef's tables, villa dinners with a private cook. The hard part isn't finding a good venue. It's deciding which format is right for your group.
+Verdict: the rehearsal dinner goes wrong for one reason, and it isn't the food. It's picking a restaurant before picking a format. Decide first whether you want a private room, the whole restaurant, or dinner at the house where the wedding party is staying. The venue shortlist writes itself after that.
 
-The typical wedding weekend crew exists in an awkward middle zone. Too large for most restaurant reservation systems that rely on big tables and regular service flow. Too small for the full-scale event venues designed for 200-person galas. The formats that work — private dining room buyouts, full restaurant buyouts on slower nights, and villa dinners — each have different economics, different atmospheres, and different logistical profiles.
+New Orleans makes this easier than most cities. Courtyards, old-line Creole dining rooms with private rooms upstairs, chef's tables, and rental houses big enough to seat both families. Finding a good room isn't the hard part. Choosing the right kind of evening is.
 
-This guide breaks down the mechanics of each format, explains the catering and menu decisions that matter, and gives you a full evening structure that actually works. If the villa is also the wedding party's home base, the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) covers how that choice plays out across the whole weekend, not just dinner.
+The wedding weekend crew sits in an awkward middle. Too big for a normal reservation and regular service flow, too small for the ballrooms built for 200-person galas. Each format that fits that middle has different costs, a different mood, and different headaches. This page covers how to plan the dinner. For where to hold it, the [rehearsal dinner venues guide](/guides/nola-group-wedding-rehearsal-dinner-venues/) goes room by room. If the rental house is also the wedding party's base, the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) covers how that choice plays out across the whole weekend.
 
 ---
 
 ## Quick Checklist
 
-- [ ] Decide on your format: private dining room, restaurant buyout, or villa dinner
-- [ ] Book 12-16 weeks out for Friday or Saturday evenings; 8-10 weeks for off-peak nights
-- [ ] Confirm headcount includes wedding party, both families, and any out-of-town guests expected
-- [ ] Ask venues specifically about their private dining room capacity and what's included
-- [ ] Agree on menu style upfront: preset menu, limited choice, or full à la carte for the group
-- [ ] Confirm audio: do you need a microphone for toasts, and does the venue provide one?
-- [ ] Clarify the event window: how long is the space reserved, and what's the plan when time ends
-- [ ] Designate one person as the venue contact — not a committee
-- [ ] Set a dress code and communicate it clearly before the trip
-- [ ] Plan the end of the evening: the rehearsal dinner ends, but the night doesn't have to
+- [ ] Pick the format first: private dining room, restaurant buyout, or villa dinner
+- [ ] Lock the headcount: wedding party, both families, and whichever out-of-town guests you're inviting. Decide this before you call anyone.
+- [ ] Check the date against the festival calendar (table below) before you fall for a room
+- [ ] Ask each venue for seated capacity, not the fire-code number
+- [ ] Agree on menu style upfront: preset or limited choice. Not à la carte.
+- [ ] Confirm a microphone for toasts, and whether there's a fee
+- [ ] Get the event window in writing: when the room is yours and when it isn't
+- [ ] Name one venue contact. One person, not a committee.
+- [ ] Set a dress code and send it before anyone packs
+- [ ] Plan what happens after dinner. The dinner ends; the night doesn't have to.
 
 ---
 
@@ -34,171 +34,168 @@ This guide breaks down the mechanics of each format, explains the catering and m
 
 ### Private Dining Room at a Restaurant
 
-The most common format for a wedding weekend crew. A restaurant reserves their private or semi-private dining space exclusively for your event, usually with a dedicated server team and a preset or limited-choice menu.
+The default, and the right call for most wedding parties. The restaurant gives you its private or semi-private room, a dedicated server team, and a preset or limited-choice menu.
 
-**What you get:** A curated food experience in a properly staffed setting, without managing the full complexity of a restaurant buyout. The kitchen is running its normal service; your group is sequestered in a space designed for events.
+**What you get:** A properly staffed dinner without running a whole buyout. The kitchen keeps its normal service; your group is tucked into a room built for events.
 
 **What to ask:**
-- What's the room capacity for a seated dinner (not just the fire code max)?
-- Is the room fully private, or does sound from the main dining room bleed in?
+- What's the seated capacity for a dinner, not the standing maximum?
+- Is the room fully private, or does noise from the main dining room carry in?
 - Is a microphone available for toasts? Is there a fee?
-- What's the minimum food-and-beverage spend for the room?
+- What's the food-and-beverage minimum for the room?
 - Can we customize the menu, or is it a fixed offering?
 
-**Best for:** Groups who want a great restaurant experience without the overhead of managing a full buyout. Works especially well for a mid-size wedding party where a private dining room provides genuine intimacy.
+**Best for:** Groups that want a great restaurant without the overhead. The old-line places (Commander's Palace, Galatoire's, Antoine's and their peers) all have their own reservation quirks and dress codes; the [landmark restaurant booking guide](/guides/nola-group-landmark-restaurant-booking-guide/) covers each one.
 
 ---
 
 ### Full Restaurant Buyout
 
-You rent the entire restaurant for the evening. No other diners, full service, and the run of the space including any courtyards, bars, and private areas.
+You rent the whole restaurant for the evening. No other diners, full service, and the run of the place, courtyard and bar included.
 
-**What you get:** Complete privacy, the full kitchen program, and the flexibility to spread your group across multiple spaces. Your group can move through the venue throughout the evening — cocktail hour in the courtyard, dinner in the main room, toasts at the bar.
+**What you get:** Complete privacy, the full kitchen, and room to move. Cocktails in the courtyard, dinner in the main room, toasts at the bar.
 
-**What it costs:** Buyout fees vary significantly by venue, night of the week, and season. The structure is usually a rental fee plus a food-and-beverage minimum. Off-season weekday buyouts are dramatically more affordable than peak weekend events.
+**What it costs:** Buyout pricing varies a lot by venue, night of the week and season. The usual structure is a rental fee plus a food-and-beverage minimum. A weeknight in a soft month (January, or the summer stretch) is a very different number from a spring Saturday. Ask for both quotes before you settle on a night.
 
-**Realistic use case:** A full restaurant buyout for 30 people on a Thursday in November is feasible for a mid-range wedding budget. The same buyout on the Saturday of Jazz Fest weekend is a different financial conversation entirely.
+**Realistic use case:** a weeknight buyout in late August or January is feasible on a mid-range wedding budget. The same restaurant on a Saturday of Jazz Fest weekend is a different conversation, if it's available at all. The [bar buyout guide](/guides/nola-group-bar-buyout-guide/) covers the same negotiation for the after-party.
 
-**Best for:** The biggest wedding parties who want the whole venue experience, or groups where the specific restaurant is meaningful (a family favorite, a venue that tells a story about the couple).
+**Best for:** The biggest wedding parties, or couples for whom one specific restaurant actually means something.
 
 ---
 
 ### Villa Rehearsal Dinner
 
-Hire a private chef and run the dinner at the villa where the wedding party is staying. This is the format most people underestimate — and the one that often produces the most memorable evening.
+Hire a private chef and hold the dinner at the house where the wedding party is staying. The most underrated format, and often the best night of the weekend.
 
-**What you get:** Complete control of the environment, the menu, the timeline, and the pace. No curfew, no minimum spend clock running, no competing with a kitchen's other tables. The dinner happens where everyone is already comfortable.
+**What you get:** Control over the room, the menu, the timeline and the pace. No minimum-spend clock, no kitchen juggling other tables, no coordinator hovering at 10 PM. Everyone is already comfortable where they're sitting.
 
 **What you need:**
-- A villa with a kitchen configured for large-group cooking (full range, multiple ovens, counter space)
-- A private chef or catering team with experience feeding a full wedding party in a residential kitchen — see the [private chef guide](/guides/private-chef-guide/) for how to book and structure one
-- Rental equipment if the villa doesn't have enough seating (tables, chairs, linens are all rentable)
-- A plan for flow: cocktail hour by the pool, dinner inside or under tents outdoors, toasts somewhere with the right acoustics
+- A kitchen that can actually feed a crowd: full range, real counter space, ideally two ovens
+- A chef or caterer who has cooked for a full wedding party in a home kitchen. The [private chef guide](/guides/private-chef-guide/) covers booking and structure, and the [private chef vs. villa cooking guide](/guides/nola-group-private-chef-vs-villa-cooking-guide/) covers why this is not the night to cook yourselves.
+- Rental tables, chairs and linens if the house can't seat everyone
+- A flow plan: cocktails by the pool, dinner inside or under a tent, toasts somewhere the back row can hear
 
-**Best for:** Groups who are already staying at the villa, couples who want a more personal and intimate setting than a restaurant provides, and any event where the toasts are going to run long and nobody wants a venue coordinator signaling that it's time to wrap up.
+**Best for:** Groups already staying together, couples who want something more personal than a restaurant, and any dinner where the toasts are going to run long.
 
 ---
 
 ## Format Comparison
 
-| Format | Privacy | Food Quality | Flexibility | Best Group Size | Booking Lead Time |
-|--------|---------|-------------|-------------|-----------------|-------------------|
-| Private dining room | High | Excellent | Moderate | 15-35 | 8-12 weeks |
-| Full restaurant buyout | Complete | Excellent | Moderate-high | 25-60 | 12-16 weeks |
-| Villa with private chef | Complete | Excellent | Very high | 15-40 | 4-8 weeks |
-| Hotel private room | Moderate | Good-excellent | Low | 20-50 | 4-8 weeks |
-| Catered outdoor venue | Variable | Good | High | 30+ | 10-16 weeks |
+| Format | Privacy | Flexibility | Who's in charge of the clock | Main headache |
+|--------|---------|-------------|------------------------------|---------------|
+| Private dining room | High | Moderate | The restaurant | Room minimums and a fixed end time |
+| Full restaurant buyout | Complete | Moderate-high | The restaurant | Cost, especially on peak weekends |
+| Villa with private chef | Complete | Very high | You | Kitchen, rentals and cleanup |
+| Hotel private room | Moderate | Low | The hotel | Banquet-style menus |
+| Catered outdoor venue | Variable | High | You and the venue | Weather and rain plans |
+
+Whichever format you pick, the venue sets its own booking window. For lodging for the weekend, for the largest selection, book 6+ months out.
 
 ---
 
-## Menu Structure for Large Groups
+## When the Date Fights You
 
-The biggest mistake in rehearsal dinner planning: trying to give a group of 30 full à la carte menu options.
+The rehearsal dinner date is usually fixed by the wedding. But check it against the city's calendar before you sign anything, because New Orleans demand doesn't follow the generic "summer is peak" pattern.
 
-The kitchen math doesn't work. A restaurant doing normal service times individual ticket timing across multiple orders. For 30 people, that model produces a table where the first person is done eating before the last person gets their food. Nobody wants that.
+| Wedding timing | What it means for the dinner |
+|---------------|------------------------------|
+| February–May (Mardi Gras, French Quarter Fest, Jazz Fest) | Peak. Private rooms and buyouts are hardest to get and priciest. In 2027 the superkrewe parades run Feb 3–8 and Fat Tuesday is Feb 9; Jazz Fest is announced for Apr 22–25 and Apr 29–May 2. Check the official sites. |
+| October | Peak, not shoulder. Best weather of the fall and busy Halloween weekends. Treat it like spring. |
+| June–August | Soft season. Better restaurant availability and pricing, but plan for heat and afternoon storms, so think twice about the courtyard. Essence Fest weekend (around July 4) is the exception. |
+| Late August–mid September | The real value window. Still hot, and it's hurricane season, so build a backup plan. |
+| January | The year's lowest rates and an easy month for buyouts. Cold snaps are possible. |
 
-**The preset menu model:**
+Weddings during Carnival have their own problems: road closures, parade crowds, and guests who can't get across town. The [Mardi Gras group guide](/guides/mardi-gras-group-guide/) covers how routes split the city. For summer and early-fall dates, read the [hurricane season guide](/guides/nola-group-hurricane-season-guide/) before you put down a deposit, and the [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) covers the full month-by-month.
 
-One or two options per course. Pre-selected when the event is booked. The kitchen stages each course and fires the table simultaneously. Everyone eats together. This is the correct format.
+---
+
+## Menu Structure for a Big Table
+
+The biggest mistake: offering the whole table a full à la carte menu.
+
+The kitchen math doesn't work. Normal service times each order separately. At full headcount, that means the first person finishes eating before the last plate lands. Nobody remembers the toast; everyone remembers waiting.
+
+**The preset menu model:** one or two options per course, chosen when you book. The kitchen stages each course and serves the table at once. Everyone eats together. This is the correct format.
 
 **Typical structure for a 90-minute seated dinner:**
 
 | Course | Notes |
 |--------|-------|
-| Cocktail hour bites | Passed appetizers during arrival and bar time |
-| First course | Seated; usually salad or soup, one option |
-| Main course | Two options pre-selected at RSVP; often one meat, one seafood or vegetarian |
-| Dessert | Often shared platters or a single selection |
+| Cocktail hour bites | Passed appetizers during arrivals and bar time |
+| First course | Seated; usually a soup or salad, one option |
+| Main course | Two options chosen at RSVP; usually one meat, one seafood or vegetarian |
+| Dessert | Shared platters or a single selection |
 
-**Course options to discuss with your venue or chef:**
+**New Orleans menu vocabulary to raise with your venue or chef:**
+- First course: turtle soup, gumbo, or a simple salad
+- Mains: Gulf fish (redfish, drum), Gulf shrimp, beef tenderloin or short rib, Creole chicken
+- Shared sides: seasonal vegetables, cornbread or biscuits, family-style
+- Dessert: bread pudding with whiskey sauce is the local default; bananas Foster if you want a little theater
 
-For New Orleans-specific menus, the city's culinary vocabulary gives you excellent options at every course:
-- First course: turtle soup or tomato bisque; simple green salad with local dressings
-- Mains: Gulf seafood (redfish, drum, Gulf shrimp); beef tenderloin or beef short rib; Creole chicken dishes
-- Shared: biscuits, cornbread, seasonal vegetables as family-style sides
-- Dessert: bread pudding with whiskey sauce is the local default and widely available; bananas Foster for theatrical value
+Dietary restrictions go on the RSVP, not the night of. The [mixed-diet restaurant strategy guide](/guides/nola-group-mixed-diet-restaurant-strategy-guide/) covers how to brief a kitchen when the table includes vegans, allergies and one uncle who only eats steak.
 
-**What to avoid:**
-
-Don't let people choose their entrée the night of. It slows service, creates kitchen chaos, and produces a table that doesn't eat together. Pre-select at RSVP confirmation, 2-3 weeks before the event.
+**What to avoid:** letting people choose entrées at the table. It slows service and kills the shared meal. Collect choices with RSVPs and send them to the venue a couple of weeks ahead, or whenever the venue asks.
 
 ---
 
 ## The Evening Arc
 
-A rehearsal dinner for 30 people is not just a dinner. It's a two-to-three-hour event with natural movement. Here's how to structure it so it flows rather than stalls.
+A rehearsal dinner for the whole crew isn't just a dinner. It's a two-to-three-hour event that needs to move.
 
-**Phase 1: Arrival and cocktails (45-60 min)**
+**Phase 1: Arrival and cocktails (45–60 min)**
 
-People don't arrive on time. Build this window into the plan. Bar open, passed appetizers circulating, guests introducing themselves across family lines. This is where the two families actually start to feel like one group.
+People don't arrive on time. Plan for it. Bar open, passed bites going around, the two families introducing themselves. This is where they start to feel like one group, so don't rush it.
 
-Don't rush this. The best wedding weekends are ones where, by Saturday, both families feel like they've known each other for years. That process starts at cocktail hour on Thursday night.
+**Phase 2: Seated dinner (60–90 min)**
 
-**Phase 2: Seated dinner (60-90 min)**
+Short welcome from the host, three minutes max. First course. Second course. Toasts. Dessert.
 
-Welcome remarks from the host (short — 3 minutes max). First course served simultaneously. The table talks. Second course. Toasts. The main event.
-
-**On toasts:** Build the toast order into the evening structure and communicate it to speakers in advance. Unplanned toasts that happen organically are wonderful for small groups. For 30 people, an unplanned toast from someone who's had three drinks and prepared nothing can derail the meal. Two or three planned speakers, one additional open invitation. Set a time limit (2-3 minutes each), and designate someone to gently signal when it's time to wrap.
+**On toasts:** set the order and tell the speakers in advance. Two or three planned speakers, one open invitation, two to three minutes each, and someone assigned to signal when time's up. An unplanned toast at a small dinner is charming. At a big one, a guest three drinks in with nothing prepared can take the room hostage.
 
 **Phase 3: After dinner (open-ended)**
 
-For dinner at a restaurant: either stay for another round at the bar, or transition to wherever the group is going next — a bar, a second line, the villa. Have the next destination ready before the table empties.
+At a restaurant: one more round at the bar, or move to the next place. Have that next place picked before the table empties.
 
-For a villa dinner: no transition needed. The night continues at the same address. The band plays on the patio or someone turns on a playlist and the evening extends naturally.
+At the villa: nothing to move. Same address, someone puts on a playlist, the night keeps going.
 
 ---
 
 ## The Night After the Dinner
 
-The rehearsal dinner ends. The wedding weekend doesn't.
+The dinner ends. The weekend doesn't. Leaving everyone to figure out the next move alone is a missed opportunity, and New Orleans is very good at the next move.
 
-For a wedding weekend crew who've just had a great dinner, leaving everyone to independently figure out what comes next is a missed opportunity. New Orleans handles this better than anywhere.
+Post-dinner options that work:
+- **A private second line:** a brass band leads the group from the restaurant to the next stop or back to the house. The [second line guide](/guides/second-line-guide/) covers how it works, and the [brass band hire logistics guide](/guides/nola-group-brass-band-hire-logistics-guide/) covers band size, permits and timing.
+- **A bar the group takes over informally for an hour**, in the Quarter or on Frenchmen. Pick it in advance.
+- **Back to the house:** pool, drinks, music, and a reasonable bedtime for anyone who's in the wedding tomorrow.
 
-Options that work well as a post-dinner program:
-- A private second line: hire a brass band to lead the group from the restaurant to the next venue or back to the villa — the [second line guide](/guides/second-line-guide/) covers permits, timing, and cost
-- A bar in the French Quarter or Bywater that the group takes over informally for an hour
-- Back to the villa: pool, drinks, music, and the exact energy that sets up a perfect next-day wedding
-
-The rehearsal dinners that land best always have a clear plan for what happens after dinner. Even if half the group peels off, the core crew knows where to go.
-
----
-
-## Timing and Booking Windows
-
-| Event Context | Contact Venues By |
-|--------------|------------------|
-| Weeknight rehearsal dinner, off-peak season | 8-10 weeks out |
-| Weekend rehearsal dinner, spring or fall | 12-14 weeks out |
-| Rehearsal dinner during Jazz Fest, Mardi Gras, or Essence Fest weekend | 16+ weeks out |
-| New Year's Eve or Super Bowl weekend | Consider this before booking the wedding date |
-
-The best private dining rooms in New Orleans are frequently booked 3-4 months in advance for peak spring and fall weekends. If you have a date, start venue conversations immediately.
+The [eve of wedding guide](/guides/nola-group-eve-of-wedding-guide/) covers the rest of that night: getting everyone home, splitting off the wedding party, and protecting the next morning. The [wedding weekend guide](/guides/wedding-weekend-guide/) puts the dinner in the context of the full schedule.
 
 ---
 
 ## Pro Tips
 
-1. **Visit the venue before you commit.** Private dining rooms look different in photos than they do in person. The room that appeared intimate on the restaurant's website may feel corporate when you're standing in it. A walk-through, even a virtual one, is worth the call.
+1. **See the room before you commit.** Private dining rooms photograph better than they feel. The room that looked intimate online can feel like a conference room in person. A walk-through, even a video call, is worth it.
 
-2. **Ask for a dedicated event coordinator at the venue, not just your server.** Large-group private dinners run smoothest when one staff person is tracking the event timeline, coordinating with the kitchen, and communicating with you throughout the evening. If the venue doesn't assign someone in this role, ask why not.
+2. **Ask for an event coordinator, not just a server.** Someone on staff should own the timeline, talk to the kitchen, and talk to you. If the venue doesn't assign one, ask why not.
 
-3. **Confirm the sound situation before you plan any toasts.** Acoustics in private dining rooms vary enormously. Some work without a microphone for 30 people; some don't. Test it when you visit. Nothing deflates a toast like people in the back who can't hear a word.
+3. **Test the sound before planning toasts.** Some rooms carry a voice without a mic; some don't. Nothing kills a toast like the back row mouthing "what?"
 
-4. **Build the menu around what's available locally.** New Orleans kitchens at their best are doing Gulf seafood, Creole proteins, and local produce. The couples who let the chef use what's in season always end up with better food than the couples who request a standard hotel-banquet-style menu.
+4. **Let the kitchen cook what's in season.** New Orleans kitchens are at their best with Gulf seafood and local produce. Couples who let the chef lead get better food than couples who ask for a banquet menu.
 
-5. **Set a hard end time and plan the transition.** The most common rehearsal dinner problem is a dinner that doesn't know when it ends. Pick a time — 10pm, 10:30pm — tell the venue, and have a plan for where the group is going afterward. Everyone can read the cue, and the night has momentum instead of a slow dissolve.
+5. **Set a hard end time and a transition.** The most common rehearsal dinner problem is a dinner that doesn't know when it's over. Pick 10 or 10:30, tell the venue, and have the next stop ready.
 
-6. **Pre-pay or pre-authorize the dinner bill.** On the night, you don't want to be doing division math on a $4,000 check while your guests are waiting. Pre-authorize a card with the venue, confirm the total (including gratuity) in advance, and handle the financial close before the event starts.
+6. **Settle the bill before the night.** You don't want to be doing math on a four-figure check while guests wait on the sidewalk. Pre-authorize a card, confirm the total with gratuity, and close it out before the first guest arrives.
 
-7. **The villa dinner is more special than most people expect.** If the wedding party is already staying together in a private villa, holding the rehearsal dinner at the villa is genuinely more intimate and more flexible than any restaurant. The group is already comfortable in the space, the toasts can run as long as they need to, and nobody has to leave when the venue coordinator says time is up.
+7. **Don't write off the house.** If the wedding party is already staying together, the villa dinner is usually more personal and more flexible than any restaurant. The toasts can run as long as they need to and nobody gets the check-is-coming look.
 
 ---
 
 ## Where to Stay (And Run Your Villa Dinner)
 
-For a wedding party that wants to hold the rehearsal dinner at the accommodation property, the villa format is the most natural fit in New Orleans — but the right property depends on what the evening needs.
+If the plan is to hold the rehearsal dinner where the wedding party is staying, the property has to do two jobs: sleep everyone and seat everyone. Pick by what the evening needs, not by the listing photos.
 
-**Editorial examples of what fits:** one historic house for toasts and a brass band on the patio favors a property like The Mazant, the Bywater guesthouse that sleeps 18. A walkable base — useful if the dinner is at a nearby restaurant and the lodging is just the staging ground and after-party — favors a property like Hotel Perle's CBD group suites. Deepest same-week inventory and choice favors a property like Heirloom. For groups splitting the bill or mixing budgets, a hotel room block (The Roosevelt, Hotel Peter & Paul, and others) can still host a private dining room for the rehearsal dinner itself. Neither is a booking recommendation — pick by what the evening actually needs, and see the [wedding party guide](/guides/wedding-party/) for how the rehearsal dinner fits into the rest of the weekend.
+**Editorial examples by fit:** one historic house for toasts and a brass band on the patio points to something like The Mazant, the Bywater guesthouse that sleeps 18. If the dinner is at a restaurant and the lodging is just the staging ground and after-party, a walkable base like Hotel Perle's CBD group suites makes sense. For the widest choice of big houses, Heirloom has the deepest inventory. Groups wanting apartment-style floors with separate billing can look at The Revelry. For mixed budgets, a hotel room block (The Roosevelt, Hotel Peter & Paul and others) works fine, with the dinner held in a restaurant's private room. None of these is a booking recommendation. The [wedding party guide](/guides/wedding-party/) covers how the rehearsal dinner fits into the rest of the weekend, and the [plan a group trip guide](/guides/plan-a-group-trip/) covers the decisions in order.
 
 For the largest selection, book 6+ months out.
 
