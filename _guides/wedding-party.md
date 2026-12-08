@@ -92,7 +92,7 @@ Some couples put bridesmaids and groomsmen in separate rentals. Others put every
 - Free time for other guests
 
 **Evening:**
-- Rehearsal dinner
+- Rehearsal dinner (the [rehearsal dinner planning guide](/guides/nola-group-rehearsal-dinner-guide/) covers formats, preset menus and toasts)
 - After-party at the rental (keep it reasonable—big day tomorrow)
 
 ---

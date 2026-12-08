@@ -30,9 +30,9 @@ This guide is organized by how your group will actually use it — by occasion, 
 
 The benchmark for New Orleans fine dining. Creole cuisine, impeccable service, and a dining room that has hosted every significant occasion in the city for over a century. The bread pudding soufflé is ordered at the start of the meal, not the end. Do it.
 
-**For groups:** Commander's has private dining rooms and extensive experience with large parties. Groups of 15-30 are handled routinely. The famous 25-cent martinis at lunch are a legend for a reason.
+**For groups:** Commander's has private dining rooms and extensive experience with large parties. A big table is routine here. The famous 25-cent martinis at lunch are a legend for a reason.
 
-**Best for:** The marquee dinner of the trip. Bachelorette parties, milestone birthdays, corporate dinners, wedding rehearsal.
+**Best for:** The marquee dinner of the trip. Bachelorette parties, milestone birthdays, corporate dinners, wedding rehearsal dinners (the [rehearsal dinner planning guide](/guides/nola-group-rehearsal-dinner-guide/) covers how to run one).
 
 **Booking:** Reserve well in advance. Weeks for normal weekends, months for Jazz Fest or holiday periods.
 

@@ -7,7 +7,7 @@ card_description: "Getting 20+ people ready, transported, and on time for a wedd
 date: 2026-09-09
 ---
 
-The wedding day itself is the highest-stakes coordination moment of the entire weekend. You've planned the [rehearsal dinner](/guides/nola-group-wedding-rehearsal-dinner-venues/), the welcome party, the day-after brunch — see the [wedding weekend guide](/guides/wedding-weekend-guide/) for how those pieces fit together. All of that runs on a loose schedule. The ceremony does not. The ceremony starts at a fixed time, and the bride, the wedding party, and every family member staying in your villa need to be in specific places at specific times before that happens.
+The wedding day itself is the highest-stakes coordination moment of the entire weekend. You've planned the [rehearsal dinner](/guides/nola-group-rehearsal-dinner-guide/) and picked [its venue](/guides/nola-group-wedding-rehearsal-dinner-venues/), the welcome party, the day-after brunch — see the [wedding weekend guide](/guides/wedding-weekend-guide/) for how those pieces fit together. All of that runs on a loose schedule. The ceremony does not. The ceremony starts at a fixed time, and the bride, the wedding party, and every family member staying in your villa need to be in specific places at specific times before that happens.
 
 For the whole crew sharing a private villa, the day-of logistics are both easier and harder than they'd be for a scattered hotel block. Easier because everyone is in one place. Harder because one place means one shared bathroom situation, one driveway, and one potential chokepoint where everything either flows or stacks up.
 
