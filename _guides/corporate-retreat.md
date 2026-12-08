@@ -166,7 +166,7 @@ The [private chef vs. villa cooking guide](/guides/nola-group-private-chef-vs-vi
 
 ### Cost Savings Tips
 
-- **Stay at a villa vs. hotel.** Often 20-30% cheaper for groups of 15+.
+- **Stay at a villa vs. hotel.** Often cheaper per head once the trip goes double-digit.
 - **Cook 1-2 meals at the house.** Saves $30-50/person.
 - **Go mid-week.** Better rates on everything.
 - **Walk to dinner.** Bywater restaurants eliminate transport costs.
@@ -174,7 +174,7 @@ The [private chef vs. villa cooking guide](/guides/nola-group-private-chef-vs-vi
 ## Logistics Checklist
 
 - Book accommodations 6+ months out for the largest selection
-- Make dinner reservations 3-4 weeks ahead — large groups need private rooms or dedicated sections; see the [large group seating strategy guide](/guides/nola-group-large-group-seating-strategy-guide/) for what to ask when you call
+- Make dinner reservations as early as your dates allow — large groups need private rooms or dedicated sections; see the [large group seating strategy guide](/guides/nola-group-large-group-seating-strategy-guide/) for what to ask when you call, and the [corporate group dinner guide](/guides/nola-corporate-dinner-guide/) for minimums, menus and A/V
 - Confirm WiFi speed at venue
 - Arrange airport transfers — for teams of 12+, a pre-arranged van beats coordinating 4 rideshares at MSY; the [rideshare and ground transport guide](/guides/nola-group-ride-share-master-guide/) covers the decision
 - Send pre-trip email with packing list and agenda

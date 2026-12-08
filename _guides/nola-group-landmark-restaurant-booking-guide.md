@@ -20,7 +20,7 @@ This is a mistake, but only for the right group. Not every big group is the righ
 ## Quick Checklist
 
 - [ ] Contact the restaurant directly for groups of 10 or more — OpenTable and Resy typically cannot handle true large-group reservations for landmark restaurants
-- [ ] For private dining rooms, contact the restaurant's events or catering department specifically; private room requirements (minimums, menus, lead times) are separate from the main dining room
+- [ ] For private dining rooms, contact the restaurant's events or catering department specifically; private room requirements (minimums, menus, lead times) are separate from the main dining room; for a work dinner, the [corporate group dinner guide](/guides/nola-corporate-dinner-guide/) covers minimums, service charges and A/V
 - [ ] Check dress code requirements before booking; confirm with every group member before arrival — enforced dress codes at these restaurants are real and a group arriving in violation will not be seated at some
 - [ ] Prix fixe menus for large groups are common at these restaurants; confirm whether the group must commit to a prix fixe format or can order à la carte
 - [ ] Lead times for private dining: Commander's and Antoine's can require 4-8 weeks for large party private room bookings during peak season

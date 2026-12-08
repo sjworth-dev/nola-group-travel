@@ -43,9 +43,9 @@ New Orleans adds a specific character to this dynamic. The city's relationship w
 ## Three Ceremony Formats
 
 ### Format One: Dinner-Integrated
-The awards happen during dinner. Each course transition or dinner pause gets a category or two. The MC keeps it moving, the food provides natural pacing, and the ceremony doesn't feel like a separate block that the group has to sit through before they can relax.
+The awards happen during dinner. Each course transition or dinner pause gets a category or two. The MC keeps it moving, the food provides natural pacing, and the ceremony doesn't feel like a separate block that the group has to sit through before they can relax. If dinner is at a restaurant rather than the house, book a fully private room with a microphone; the [corporate group dinner guide](/guides/nola-corporate-dinner-guide/) covers what to get in writing.
 
-**Best for:** Groups of 15-20, where a sit-down format works cleanly and everyone can hear each other at the table. Less friction, lower production. Best if the awards list is relatively short (fewer than 12).
+**Best for:** A crew small enough for one long table, where a sit-down format works cleanly and everyone can hear each other at the table. Less friction, lower production. Best if the awards list is relatively short (fewer than 12).
 
 **Setup:** Long dining table, seated dinner, MC at one end or standing. Every seat has a program card with the award names listed so people know what's coming. A bottle of champagne or prosecco on the table for toasting.
 
