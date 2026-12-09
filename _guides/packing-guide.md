@@ -191,7 +191,7 @@ New Orleans nightlife has no formal dress code at most venues. Frenchmen Street 
 
 ## Group-Specific Packing
 
-These items are worth thinking about for groups specifically:
+These items are worth thinking about for groups specifically — and worth assigning by name in the [welcome packet](/guides/group-welcome-packet-guide/), or everyone assumes someone else brought the power strip:
 
 ### Shared Supplies
 

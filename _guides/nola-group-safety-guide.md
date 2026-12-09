@@ -82,7 +82,7 @@ Getting a large group between bars, a rental, and a late dinner is where a surpr
 
 ## Pro Tips
 
-1. **Share locations, not just phone numbers.** A group location app costs nothing and solves the "where did everyone go" problem before it becomes a real one.
+1. **Share locations, not just phone numbers.** A group location app costs nothing and solves the "where did everyone go" problem before it becomes a real one. Put the emergency numbers and the address in the [welcome packet](/guides/group-welcome-packet-guide/) while you're at it.
 
 2. **Assign a nightly point person who stays reasonably sober.** Rotate it through the trip if needed—someone needs to be the one making calls at 2am.
 

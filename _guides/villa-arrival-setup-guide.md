@@ -212,7 +212,7 @@ The right move: One person books a restaurant for the group in advance — the [
 
 3. **Set up a shared photo album on arrival.** Not at the end of the trip. Do it when everyone's in the same room.
 
-4. **Create the house rules in the group chat.** When does the group need quiet? Who controls the thermostat? Parking rules? Post it early.
+4. **Create the house rules in the group chat.** When does the group need quiet? Who controls the thermostat? Parking rules? Post it early — or better, put it in a [welcome packet](/guides/group-welcome-packet-guide/) so it survives the scroll.
 
 5. **Charge all the portable speakers.** One speaker is always dead at the worst time. Charge everything on arrival.
 
