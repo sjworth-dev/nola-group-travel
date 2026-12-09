@@ -1,37 +1,46 @@
 ---
-title: "How to Build a Group Trip Welcome Packet for New Orleans"
-description: "The complete guide to building a pre-trip welcome packet for your NOLA group: neighborhood map, house rules, grocery list, restaurant recs, emergency contacts, and what to pack."
+title: "New Orleans Group Trip Welcome Packet: What Goes In It"
+description: "One shared doc beats a hundred group-chat answers. The seven sections a New Orleans welcome packet needs, what to cut, and when to send it so people read it."
 category: "Planning & Logistics"
 card_title: "Group Welcome Packet"
 card_description: "The exact welcome packet your group needs: neighborhood map, house rules, grocery list, restaurant recs, packing list, and emergency contacts."
-date: 2026-08-16
+date: 2026-12-09
 ---
+
+Verdict: build one. A single shared document, four pages at most, sent twice. It is the cheapest hour of planning on the whole trip and it saves you roughly forty texts.
 
 Nobody reads the group chat retroactively. The address gets asked three times. Someone shows up without bug spray. Another person didn't know there was a grocery stop on the way in.
 
-A welcome packet fixes all of this. One document. Shared before departure. Contains every piece of information anyone will need before they text you asking something you've already explained.
-
-This isn't a "nice to have." Once the trip goes double-digit, it's the difference between a chaotic arrival day and one that actually starts the trip well.
+A welcome packet fixes all of this, and New Orleans makes it more necessary than most cities: the drinking rules are unusual, the weather lies to people, and the neighborhoods are different enough that "we're staying in New Orleans" tells your crew almost nothing. Once the trip goes double-digit, the packet is the difference between a chaotic arrival day and one that actually starts the trip well.
 
 ## Quick Planning Checklist
 
 - Start building the packet the moment you book accommodations — some sections fill themselves
-- Use Google Docs, not a PDF. A living document stays accurate; a PDF is wrong by departure day
+- Use a shared live document, not a PDF. A living document stays accurate; a PDF is wrong by departure day
 - Share the link in the group chat and pin it
 - Resend the link 48 hours before departure — people lose things
 - Assign one person to own the document (not the person being celebrated)
 - Collect dietary restrictions, food allergies, and mobility needs *before* finalizing restaurants
-- Confirm the property address and key pickup procedure with the rental, then document it exactly
+- Confirm the property address and key pickup procedure with the property, then document it exactly
+- Check your dates against the city's calendar — a festival weekend changes what the packet has to say
 
 ---
 
-## Why You Need This
+## What Goes In, What Stays Out
 
-You're coordinating a whole crew across different flight schedules, time zones, and life circumstances. Some people are arriving Thursday at 2 PM. Some are coming in at 11 PM. One person is driving from Dallas. Somebody forgot the address.
+The packet's job is to answer the questions people will actually ask. Everything else is noise that stops them reading.
 
-A welcome packet centralizes every piece of logistics into one reference that anyone can check at any time — without texting you.
+| Section | Include | Leave out |
+|---------|---------|-----------|
+| Logistics | Address, check-in/out times, key procedure, WiFi, parking | The full rental agreement |
+| Neighborhood | Three sentences, what's walkable, how to reach the Quarter | A history of the neighborhood |
+| House rules | Quiet hours, pool, guests, trash, checkout chores | Explanations and lectures |
+| Groceries | Who's shopping, the shared list, where the store is | Individual snack requests |
+| Restaurants | What's booked, when, where; a short list for open meals | Twenty "maybe" options |
+| Safety | Phone numbers, the drinking rules, weather cautions | Anything that reads like a liability waiver |
+| Packing | What this season in this city actually requires | A generic travel packing list |
 
-The best welcome packets are simple enough that people actually read them and specific enough to be useful when someone is standing at the door at midnight trying to figure out the lockbox code.
+If you are still at the deciding-things stage, the packet comes later — [the group trip planning hub](/guides/plan-a-group-trip/) sequences the decisions that have to be made before there's anything to put in a document.
 
 ---
 
@@ -43,7 +52,7 @@ This is the first thing people look at. Make it scannable.
 
 | Item | What to Put |
 |------|-------------|
-| Property address | Full street address, copy-pasteable for Google Maps |
+| Property address | Full street address, copy-pasteable into a maps app |
 | Check-in time | Exact time. Note if early check-in is possible |
 | Check-out time | Exact time. Note if late check-out can be arranged |
 | Key/lockbox procedure | Code, location, what to do if it doesn't work |
@@ -55,9 +64,11 @@ This is the first thing people look at. Make it scannable.
 
 ### NOLA-Specific Notes
 
-New Orleans parking varies by neighborhood. The Bywater has more residential street parking than the CBD or French Quarter. The Lower Garden District is competitive near Magazine Street. Include whatever specific guidance applies to where you're staying — your rental should be able to tell you.
+New Orleans parking varies by neighborhood. The Bywater has more residential street parking than the CBD or French Quarter. The Lower Garden District gets competitive near Magazine Street. Include whatever specific guidance applies to where you're staying — your property should be able to tell you, and the [parking guide](/guides/nola-group-parking-guide/) covers the neighborhood-by-neighborhood picture.
 
 Key pickup: some properties have lockboxes; others require meeting a property manager. Clarify this before departure and document it precisely. "The key is in the lockbox to the left of the front door — the code is XXXX" is useful. "The key is somewhere on the porch" is not. See the [villa arrival setup guide](/guides/villa-arrival-setup-guide/) and the [check-in/check-out guide](/guides/group-check-in-check-out-guide/) for the full logistics beyond what belongs in the packet itself.
+
+Flights land at different hours, so add one line on getting in from the airport — the [arrival and departure guide](/guides/group-arrival-departure-guide/) has the options worth listing.
 
 ---
 
@@ -68,7 +79,7 @@ Most people in your group have never been to your specific neighborhood, even if
 ### What to Include
 
 - 2-3 sentences about the neighborhood's vibe
-- What's walkable (be specific: "Frenchmen Street is 10 minutes on foot")
+- What's walkable (be specific, and time the walk from your actual front door rather than guessing)
 - Nearest grocery store
 - Nearest coffee
 - Best breakfast or brunch spots within walking distance
@@ -77,45 +88,49 @@ Most people in your group have never been to your specific neighborhood, even if
 ### Sample Neighborhood Snapshots
 
 **If you're in the Bywater:**
-The Bywater is artsy and walkable. Bacchanal Wine is 5 minutes on foot — wine garden, live jazz, casual plates. The French Quarter is about 20 minutes on foot or a short rideshare. No Uber surge from here until Mardi Gras or Jazz Fest. Grocery at Rouses on Chartres.
+The Bywater is artsy, residential, and walkable. Bacchanal Wine — wine garden, live music, casual plates — is the neighborhood's default evening. The French Quarter is a longish walk through the Marigny or a short rideshare. Frenchmen Street sits between you and the Quarter, which is convenient in exactly the way you'd hope.
 
 **If you're in the Lower Garden District:**
-Quiet, residential, one block from the St. Charles Streetcar. The streetcar gets you to the CBD and French Quarter without Uber. Magazine Street shopping and restaurants are 5-10 minutes on foot. Avoid driving on Magazine on weekends — park once and walk.
+Quiet, residential, with the St. Charles streetcar a short walk away. The streetcar gets you to the CBD and the edge of the French Quarter without a rideshare. Magazine Street shopping and restaurants are close on foot. Avoid driving on Magazine on weekends — park once and walk.
+
+Write your own version from the street you're actually on. The [transportation guide](/guides/transportation-guide/) helps with the "how do we get to the Quarter" line.
 
 ---
 
 ## Section 3: House Rules
 
-This prevents 90% of the friction that happens in group rentals. Put it in writing before anyone arrives.
+This prevents most of the friction that happens in group rentals. Put it in writing before anyone arrives.
 
 ### Standard House Rules to Cover
 
-1. **Quiet hours** — Most New Orleans residential neighborhoods expect quiet after midnight or 1 AM. Confirm with your rental.
+1. **Quiet hours** — New Orleans residential neighborhoods are residential, whatever the city's reputation suggests. Confirm the property's quiet hours and print them.
 2. **Shoes inside** — Some properties ask for this; others don't care.
 3. **Pool rules** — No glass in the pool area. Supervision for children. Cut off after a certain hour.
 4. **Smoking policy** — Where it's allowed (usually outdoors only). Dispose of everything.
 5. **Trash** — Where bins are located and when pickup happens. Who's responsible for taking it out.
-6. **Dishes** — Is there a communal cleaning rule? Does the rental have a cleaner mid-stay?
+6. **Dishes** — Is there a communal cleaning rule? Does the property have a cleaner mid-stay?
 7. **Guest policy** — Can people bring non-staying guests to the property? How many?
 8. **Parking** — Don't block neighbors. This matters in New Orleans neighborhoods.
-9. **Checkout responsibilities** — What the rental expects: stripped beds, bagged trash, run the dishwasher, etc.
+9. **Checkout responsibilities** — What the property expects: stripped beds, bagged trash, run the dishwasher, etc.
 
-Keep this section matter-of-fact and brief. Don't lecture. "Pool closes at midnight, no glass in the pool area" is better than a paragraph about why.
+Keep this section matter-of-fact and brief. Don't lecture. "Pool closes at midnight, no glass in the pool area" is better than a paragraph about why. If you want the why for yourself, the [noise and neighbors guide](/guides/nola-group-noise-neighbors-villa-guide/) has it.
 
 ---
 
 ## Section 4: The Grocery and Kitchen List
 
-For groups staying in a villa, meals at the house are part of the trip. Breakfast especially. Sometimes dinner. This section prevents the "we don't have coffee" situation at 7:30 AM.
+For groups staying in a house or villa, meals at the property are part of the trip. Breakfast especially. Sometimes dinner. This section prevents the "we don't have coffee" situation at 7:30 AM.
 
 ### Who Handles Groceries
 
 Assign this before arrival. Options:
 - One person goes to the store the morning of arrival, reimbursed from the shared expense fund
 - Two people do the airport run and grocery stop together
-- Order delivery ahead (Instacart, FreshDirect) to the property (confirm the property accepts deliveries) — see the [food delivery guide](/guides/nola-food-delivery-guide/) for what actually works and what doesn't
+- Order delivery ahead to the property (confirm the property accepts deliveries, and that someone will be there) — see the [food delivery guide](/guides/nola-food-delivery-guide/) for what actually works and what doesn't
 
-### Standard Villa Grocery List for 15-20 People
+Whichever you pick, say in the packet how the cost gets split. The [money management guide](/guides/nola-group-money-management-guide/) covers the shared-fund mechanics.
+
+### The Shared Grocery List for a Full House
 
 **Breakfast:**
 - Coffee (ground or pods — confirm what's at the property)
@@ -135,17 +150,20 @@ Assign this before arrival. Options:
 **Essentials:**
 - Paper towels, dish soap
 - Trash bags (extra — properties never have enough)
-- Plastic cups, plates if you want outdoor pool use
+- Plastic cups and plates for the pool area
 - Coffee filters if the machine needs them
+
+For actual quantities and cook-at-the-house meal plans, the [grocery and cooking guide](/guides/group-grocery-cooking-guide/) goes deep.
 
 ### NOLA Grocery Stores
 
-| Store | Location | Best For |
-|-------|----------|----------|
-| Rouses | Multiple locations including Bywater | Full grocery, good beer/wine selection |
-| Whole Foods | Magazine Street | Prepared foods, upscale items |
-| Trader Joe's | Magazine Street | Budget-friendly staples |
-| Robert Fresh Market | Multiple | Local chain, solid wine section |
+| Store | What It Is | Best For |
+|-------|------------|----------|
+| Rouses | Louisiana chain, multiple locations around the city | Full grocery run, local products, beer and wine |
+| Robért Fresh Market | Local chain, several locations | Full grocery, solid wine section |
+| Whole Foods | National chain, including a Magazine Street store | Prepared foods, specialty items |
+
+Look up the one closest to your address and put that specific store in the packet. Louisiana grocery stores sell beer, wine, and spirits, so the booze run and the grocery run are the same run.
 
 ---
 
@@ -160,30 +178,30 @@ This section does double duty: it tells people where you've already booked, and 
 | [Name] | Friday | 7:30 PM | [#] | [Address] |
 | [Name] | Saturday | 8:00 PM | [#] | [Address] |
 
-Include the address and a Google Maps link. Include what the dress code is if it matters. Flag any restaurants that are BYOB or cash-only. For the actual restaurant list and reservation strategy, start with the [restaurant guide](/guides/restaurant-guide/) — it's built specifically around what handles a large party well.
+Include the address and a map link. Include what the dress code is if it matters — several of the old-line Creole dining rooms have one, and nobody wants to learn it at the door. Flag any restaurants that are cash-only. For the actual restaurant list and reservation strategy, start with the [restaurant guide](/guides/restaurant-guide/) — it's built specifically around what handles a large party well.
 
 ### Recs by Meal Type
 
-**Breakfast and Brunch (group-friendly, no reservation needed):**
+Check current hours before you print any of these; New Orleans kitchens keep their own calendars, and plenty close a day or two midweek.
+
+**Breakfast and Brunch:**
 - Café Du Monde — beignets, coffee, required stop, expect a line
-- Elizabeth's — the real local brunch, Bywater
-- Slim Goodies — Magazine Street, large plates, no frills
+- Elizabeth's — Bywater brunch institution
+- Slim Goodies — Magazine Street diner, large plates, no frills
 - See the [brunch guide](/guides/nola-brunch-guide/) for the full group-sized rundown
 
-**Lunch (walk-in, group-sized tables):**
-- Domilise's — legendary po-boy shop
-- Turkey and the Wolf — counter service, best sandwiches
-- Cochon Butcher — sandwich counter at the Cochon group
+**Lunch (counter service, which is what a big group wants at noon):**
+- Domilise's — old-school Uptown po-boy shop
+- Turkey and the Wolf — counter-service sandwiches, Lower Garden District
+- Cochon Butcher — sandwich counter in the Warehouse District
 
-**Dinner (require reservations for large groups):**
-- Groups of 10+ need reservations almost everywhere
-- Cochon, Pêche, Commander's Palace — all accommodate large groups with advance booking
-- Don't show up with 20 people and expect a table
+**Dinner:**
+- At full headcount, you need a reservation almost everywhere worth eating
+- Cochon, Pêche, and Commander's Palace are the kind of places that take large parties with advance booking
+- Don't show up with twenty people and expect a table
 
 **Late-night food:**
-- St. Roch Market — food hall, multiple options, late hours
-- Dat Dog — late-night hot dogs
-- Café Beignet — French Quarter, late
+- Don't name one place and hope. Hours after midnight change constantly — the [late-night food guide](/guides/nola-group-late-night-food-guide/) covers how to feed a crew at 1 AM without a twenty-minute sidewalk debate.
 
 ---
 
@@ -195,57 +213,76 @@ Write this section assuming something will go wrong for someone. Usually it's mi
 
 | Contact | Number |
 |---------|--------|
-| Property emergency line | [From rental confirmation] |
-| Nearest hospital | University Medical Center, 2000 Canal St |
-| Nearest urgent care | [Confirm nearest to your rental] |
+| Emergency | 911 |
+| Property emergency line | [From your booking confirmation] |
+| Level I trauma center | University Medical Center, 2000 Canal St |
+| Nearest urgent care | [Confirm nearest to your address] |
 | Nearest pharmacy | [Address] |
 | NOPD non-emergency | (504) 821-2222 |
 | Poison Control | 1-800-222-1222 |
-| Lyft / Uber | App-based, always available |
+| Trip lead's phone | [The one person everyone calls first] |
 
 ### NOLA Safety Notes
 
-- Walk-around cups are legal on public streets in New Orleans. Glass is not allowed in the street.
-- Stay aware in the French Quarter late at night — tourist areas attract pickpockets. Don't walk alone after 2 AM in unfamiliar areas.
-- Hurricane season runs June through November. Check weather apps before outdoor plans — see the [weather guide](/guides/nola-weather-guide/) for what each season actually means for your trip.
+- Go-cups are legal on public streets in New Orleans — in plastic. Glass and open cans on the street are not. The [open container guide](/guides/nola-group-open-container-law-guide/) has the full rules, and it's worth one line in the packet because half your group will ask.
+- Stay aware in the French Quarter late at night — tourist areas attract pickpockets. Nobody walks home alone; that's a house rule, not a suggestion. More in the [safety guide](/guides/nola-group-safety-guide/).
+- Hurricane season runs June through November, with August through October the statistical peak. If your dates fall inside it, add a line about trip insurance and the cancellation terms — the [hurricane season guide](/guides/nola-group-hurricane-season-guide/) explains what to watch.
 - Heat and humidity are serious in summer. Hydrate aggressively. Heat exhaustion is real.
-- The city floods in heavy rain — some streets become temporary rivers. Don't attempt to drive through standing water.
+- The city floods in heavy rain — some streets become temporary rivers. Don't attempt to drive through standing water, and don't park under an overpass that has a flood gauge painted on it.
 
 ---
 
 ## Section 7: What to Pack (NOLA-Specific)
 
-Standard packing guides don't account for what New Orleans actually requires. Include this section so someone doesn't arrive in October expecting crisp fall weather and spend three days sweating through their clothes.
+Standard packing guides don't account for what New Orleans actually requires. Include this section so someone doesn't arrive in October expecting crisp fall weather and spend three days sweating through a sweater.
 
 ### By Season
 
 | Season | What It's Actually Like | Pack This |
 |--------|------------------------|-----------|
-| June–September | Hot, humid, daily afternoon thunderstorms | Linen/moisture-wicking, rain jacket, sunscreen, bug spray |
-| October | Still warm (75-85°F), occasional rain | Light layers, one light jacket for evenings |
-| November–February | Mild days (55-70°F), cold at night | Layers, a real jacket, no heavy coat usually needed |
+| June–September | Hot, humid, afternoon thunderstorms | Linen/moisture-wicking, rain jacket, sunscreen, bug spray |
+| October | Warm days, the year's best weather, occasional rain | Light layers, one light jacket for evenings |
+| November–February | Mild days, cool nights, the odd genuine cold snap | Layers, a real jacket, no heavy coat usually needed |
 | March–May | Pleasant, some rain, festival season | Everything — weather changes daily |
+
+The [weather guide](/guides/nola-weather-guide/) has the month-by-month detail, and the [packing guide](/guides/packing-guide/) has the long version if someone in your group wants one.
 
 ### The Always-Pack List for NOLA
 
-- **Comfortable walking shoes** — You will walk 6-10 miles per day. NOLA sidewalks are uneven.
+- **Comfortable walking shoes** — You will walk more than you planned, on sidewalks that tree roots have been rearranging for a century.
 - **Small daypack or crossbody** — For carrying water, sunscreen, and your phone out at night.
 - **Reusable water bottle** — The city is hot. Dehydration is sneaky.
 - **Light cardigan or layer** — Restaurants and bars are heavily air-conditioned. You'll want it inside.
 - **Portable phone charger** — Long nights mean drained batteries. Essential.
-- **Cash** — Some bars and smaller restaurants are cash-only. Have it.
+- **Cash** — Some bars and smaller restaurants are cash-only, and musicians' tip jars always are.
 - **Good rain jacket or compact umbrella** — Summer afternoon thunderstorms are fast and heavy.
-- **Bug spray** — If you're doing outdoor evening activities, especially near the bayou or City Park.
+- **Bug spray** — For outdoor evenings, especially near the bayou or City Park.
+
+---
+
+## If Your Dates Hit a Big Weekend
+
+The packet needs an extra half-page when the city is running an event. Streets close, rideshares crawl, and the "how to get to the Quarter" line you wrote stops being true.
+
+| If your trip overlaps | 2027 dates | Add to the packet |
+|----------------------|------------|-------------------|
+| Mardi Gras main week | Superkrewe parades Feb 3–8; Fat Tuesday is Feb 9 | Parade route closures near your address, the walk-don't-drive plan, a meeting spot on the route |
+| French Quarter Fest | Scheduled Apr 8–11 (confirm on the official site) | Quarter street closures, which stages you're aiming for, a regroup point |
+| Jazz Fest | Scheduled Apr 22–25 and Apr 29–May 2 (confirm on the official site) | How you're getting to the Fair Grounds and back, ticket details, the sun-and-mud packing addendum |
+| Hurricane season | June–November | Cancellation terms, who's watching the forecast, the "we'll decide by" date |
+
+These are also the city's peak stretches — February through May, plus October — so dinner reservations and transport both need more lead time and belong in the packet in more detail. Summer and January are the soft months, when the packet can afford to be vaguer about dinner. The [Mardi Gras](/guides/mardi-gras-group-guide/), [French Quarter Fest](/guides/french-quarter-fest/), and [Jazz Fest](/guides/jazz-fest-group-guide/) guides cover what each one does to a group's logistics.
 
 ---
 
 ## How to Deliver the Packet
 
-**Format:** Google Docs shared link, view-only for most people (edit access for the logistics lead only). Not a PDF.
+**Format:** A shared live document, view-only for most people (edit access for the logistics lead only). Not a PDF.
 
-**When to send:** 
-1. First send: when you confirm accommodations (2-6 weeks before departure)
-2. Second send: 48 hours before departure with a reminder to read it
+**When to send:**
+1. Skeleton version: as soon as the booking is confirmed — address, dates, and the headline plan
+2. Full version: once reservations and the grocery plan are set, a couple of weeks before departure
+3. Reminder: 48 hours before departure, with a blunt instruction to read it
 
 **How to send:** In the group chat. Pin the message so it's findable. Say clearly: "This has the address, key pickup info, grocery plan, and restaurant reservations. Read before you get here."
 
@@ -257,26 +294,31 @@ Standard packing guides don't account for what New Orleans actually requires. In
 
 1. **The address is the most important thing in the packet.** Make it the first thing anyone sees. Don't bury it.
 
-2. **Test the lockbox or key procedure before arrival day.** Confirm with the property that the access code works. The worst moment of an arrival day is 12 people standing outside at 9 PM because the lockbox isn't working.
+2. **Confirm the lockbox or key procedure before arrival day.** Ask the property to verify the access code is live. The worst moment of an arrival day is twelve people standing outside at 9 PM because the lockbox isn't working.
 
 3. **Include one "what to do if something goes wrong" line.** "If you can't get in, call [property manager] at [number] or text the group chat." One sentence. People need to know this.
 
-4. **Don't put dietary restrictions in the packet publicly.** Collect them via private message, then share with whoever is making reservations. Not everyone wants their gluten intolerance announced to 25 people.
+4. **Don't put dietary restrictions in the packet publicly.** Collect them via private message, then share with whoever is making reservations. Not everyone wants their gluten intolerance announced to the whole trip.
 
 5. **The grocery list is for the group, not every individual need.** People with specific dietary needs or preferences should add their own items. The group list covers shared essentials.
 
-6. **Update the packet if anything changes.** Reservation time moved? New restaurant? Key pickup procedure changed? Edit the Google Doc — that's the whole point of not using a PDF.
+6. **Update the packet if anything changes.** Reservation time moved? New restaurant? Key pickup procedure changed? Edit the document — that's the whole point of not using a PDF.
 
-7. **Send the WiFi password separately in the group chat on arrival day.** It'll get asked. The packet has it, but someone standing outside with a dead phone can't read the packet.
+7. **Send the WiFi password separately in the group chat on arrival day.** It'll get asked. The packet has it, but someone standing outside on cellular with 4% battery isn't opening a document.
 
 ---
 
-## Where to Stay: The Foundation
+## The Large-Group Problem: One Address or Several
 
-A welcome packet only works because everyone is arriving at the same place. The whole model — shared house rules, communal grocery list, common meeting points — assumes you're staying together, which is the case for the [villa route generally](/guides/hotel-vs-villa-guide/) once the trip gets big enough that splitting across hotel rooms starts fragmenting the group.
+A welcome packet is simplest when everyone is arriving at the same place. Shared house rules, a communal grocery list, one key procedure — all of it assumes one roof, which is the case for the [house-or-villa route](/guides/hotel-vs-villa-guide/) once the trip gets big enough that hotel rooms start fragmenting the group.
 
-A single dedicated property simplifies every section of the packet: one address, one key procedure, one set of house rules. The Mazant, a Bywater guesthouse that sleeps 18, is one house with a heated pool and spa, which suits a self-contained crew. The Revelry, in Central City, gives each crew its own apartment-style floor with separate billing around a saltwater pool. Heirloom's large-format homes across the LGD and Central City are worth checking for short-notice bookings or a specific layout. Hotel room blocks (The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) suit mixed budgets or a group that wants separate bills.
+That said, the packet works for any setup; it just changes shape:
 
-Whichever route you pick, confirm the check-in logistics, house rules, and emergency contact before you start writing the packet — that information is what the whole document is built around. For the largest selection, book 6+ months out.
+- **One house.** The Mazant, a Bywater guesthouse that sleeps 18, is one historic house with a heated pool and spa — one address, one set of rules, the full packet as written above.
+- **A floor or unit per crew.** The Revelry, in Central City, gives each crew its own apartment-style floor around a saltwater pool with separate billing; Roami's downtown apartment-hotel units work similarly. The packet needs a who's-in-which-unit list.
+- **Lots of choice.** Heirloom's large-format homes across the Lower Garden District and Central City are worth checking for a specific layout or a short-notice trip.
+- **Hotel room blocks.** The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, and Hotel Saint Vincent suit mixed budgets and people who want their own key and their own bill. Drop the house rules and grocery sections; add a lobby meeting time for everything.
+
+Whichever route you pick, confirm the check-in logistics, house rules, and emergency contact before you start writing — that information is what the whole document is built around. For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
