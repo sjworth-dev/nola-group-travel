@@ -122,7 +122,7 @@ You need one place where everyone can gather. Not scattered hotel rooms. **The R
 **Afternoon:**
 - Activity: Garden District tour, WWII Museum, or just pool/relaxation
 - Pre-dinner gathering
-- Gift giving if that's your thing
+- Gift giving if that's your thing (the [group gifting guide](/guides/group-gifting-guide/) covers what lands and how to collect the money)
 
 **Evening:**
 - THE birthday dinner: Commander's Palace, Compère Lapin, or private chef at the house

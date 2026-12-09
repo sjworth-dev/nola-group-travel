@@ -72,6 +72,8 @@ The key word is immediately. Splitwise logs that sit for three days and then get
 - Individual shopping
 - Souvenir purchases
 
+One exception to keep out of the main ledger: a gift for the guest of honor. Run it as its own collection with one organizer and a deadline, so the birthday person never sees their own present in the group's Splitwise. The [group gifting guide](/guides/group-gifting-guide/) has the script.
+
 Establishing these categories before the trip eliminates 80% of post-trip financial ambiguity.
 
 ### Splitwise Splits: Equal vs. Unequal
