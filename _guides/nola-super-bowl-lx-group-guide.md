@@ -1,231 +1,199 @@
 ---
-title: "Super Bowl in New Orleans: The Large-Group Planning Guide"
-description: "Complete planning guide for a big group attending or experiencing the Super Bowl in New Orleans: ticket strategy, where to watch without tickets, full week structure, accommodation logistics, and how to make the most of one of the most electric weeks in American sports."
+title: "Super Bowl in New Orleans: When It's Back, How to Plan"
+description: "No Super Bowl is scheduled for New Orleans right now. Here's where the 2031 bid stands, what Super Bowl Sunday is like here anyway, and the host-week playbook."
 category: "Festivals & Events"
 card_title: "Super Bowl Group Guide"
-card_description: "Super Bowl week in NOLA with the whole crew. Ticket strategy, watch party options, full week structure, and accommodation logistics when the city triples in size."
-date: 2026-08-16
+card_description: "When the Super Bowl returns to New Orleans, what Super Bowl Sunday is like here in an ordinary year, and the host-week playbook for the whole crew."
+date: 2026-12-10
 ---
 
-Super Bowl week in New Orleans is a different animal from anything the city normally produces. The city transforms in a way that even Mardi Gras season doesn't fully replicate. Every major hotel gets block-reserved by media companies and NFL sponsors. The restaurants are packed at every meal for seven straight days. Bourbon Street looks like New Year's Eve each night starting Tuesday. The convention center and Superdome corridors fill with corporate activations, sponsor parties, and media compounds before the first kickoff has been scheduled.
+Verdict first, because it saves you an afternoon of searching: there is no Super Bowl on the New Orleans calendar right now. The city last hosted in February 2025, Super Bowl LIX at the Caesars Superdome, and the games already awarded for the next few years belong to other cities.
 
-For a big group, this is one of the highest-effort, highest-reward trips you can organize. The city's infrastructure is fully deployed. The energy is real and cumulative. It builds across the week. By game day, the entire city has been living inside a single shared moment for six days, and you feel it.
+New Orleans has been invited to bid on the 2031 game, which would be its twelfth. As of this writing that is a bid, not an award. Nobody should be booking anything around it yet.
 
-The difference between a good Super Bowl week trip and a miserable one comes down almost entirely to planning timing. Groups that lock accommodation and build the framework early have excellent experiences. Groups that start planning two months before the game pay punishing prices for whatever's left and spend the week scrambling. For the largest selection, book 6+ months out — the city does not reward late arrivals during Super Bowl week.
-
-This guide is about the mechanics: how to get tickets as a large group, how to structure the week, where to be if you don't have game tickets, and how to handle the accommodation challenge that defines every large-group Super Bowl trip.
+So this page does two jobs. First: what Super Bowl Sunday looks like in New Orleans in a year when the game is somewhere else, which is a better trip than it sounds. Second: the host-week playbook, for the day the NFL announces the city is back in the rotation and your group chat lights up.
 
 ---
 
 ## Quick Checklist
 
-- [ ] Decide immediately: is this a "everyone goes to the game" trip or a "some tickets, some watch parties" trip — the two structures require different planning frameworks
-- [ ] Book accommodation as early as possible — for the largest selection, book 6+ months out; anything less and your options at the group-friendly properties are gone
-- [ ] Set a ticket budget before you start shopping — secondary market prices fluctuate wildly and anchoring the group's expectation early prevents conflict
-- [ ] Make dinner reservations for every night of the trip at the same time you confirm accommodation — restaurants fill at the same pace hotels do
-- [ ] Identify one person as the trip logistics coordinator; this week generates too many moving parts for a committee
-- [ ] Build in a no-game-plan day early in the week — a pool day, late morning, brunch-as-anchor structure — before the week fully escalates
-- [ ] Register for the NFL's official free Super Bowl Live event (held on the riverfront or nearby large venue) — no tickets required, multiple stages, worth a full afternoon
-- [ ] Have a game-day watch party plan locked for any group members not attending the game
-- [ ] Research transportation options for game day specifically — the city restricts vehicle access near the Superdome and regular rideshare behavior breaks down
-- [ ] Build checkout logistics around Monday morning chaos — the entire city leaves simultaneously
+- [ ] Confirm where the game is actually being played before you plan anything. In most years it is not here
+- [ ] Check Super Bowl Sunday against the Carnival calendar. The two collide more often than people expect
+- [ ] Decide what the trip is: a watch-party weekend in a great food city, or a host-week trip built around a stadium ticket
+- [ ] Book accommodation first. For the largest selection, book 6+ months out
+- [ ] Pick the watch-party format (house, bar, or buyout) and lock it before you arrive
+- [ ] Put one person in charge of game-day logistics. This is not a committee job
+- [ ] In a host year: set the group's ticket ceiling before anyone opens a resale app
+- [ ] In a host year: plan a departure that is not Monday morning, if anyone has the flexibility
 
 ---
 
-## What Super Bowl Week Actually Looks Like
+## Where Things Stand
 
-Before logistics: a real picture of what the city becomes.
+| Question | Answer |
+|----------|--------|
+| When did New Orleans last host? | February 9, 2025: Super Bowl LIX at the Caesars Superdome |
+| How many has the city hosted? | Eleven, tied for the most of any city |
+| Is one scheduled now? | No |
+| What about 2031? | New Orleans was invited to bid during 2026. The game has not been awarded as of this writing. Check the NFL's announcements |
+| Where is the next Super Bowl? | Super Bowl LXI is scheduled for February 14, 2027, in the Los Angeles area |
 
-### The Week Timeline
+The NFL awards the game years ahead, so when New Orleans does land one you will have plenty of warning. That warning is the whole advantage. Use it.
 
-Super Bowl week doesn't start on Sunday. Most groups arrive Wednesday or Thursday of the preceding week, with serious fans starting even earlier. The energy builds noticeably as the week progresses.
-
-| Day | City Energy | What's Happening |
-|-----|-------------|-----------------|
-| Mon-Tue (pre-week) | Building | Media setup, early arrivals, corporate events begin |
-| Wednesday | Elevated | Both team fan bases fully arrive; NFL official events kick off |
-| Thursday | High | Super Bowl Live opens; sponsor activations live; streets noticeably fuller |
-| Friday | Very High | Peak media week; most official parties happen tonight |
-| Saturday | Peak | Final wave of arrivals; Bourbon Street at Mardi Gras volume |
-| Sunday (game day) | Maximum | The city operates on one frequency from 8 AM until the game ends |
-| Monday | Decompression | Mass departure; restaurants are eerily quiet; the city exhales |
-
-Your group's best experience comes from being present for the full arc. Arriving Wednesday and leaving Monday captures everything. Arriving Friday and leaving Sunday is a compressed experience that misses the week's buildup.
-
-### The Scale Shift
-
-New Orleans has approximately 400,000 residents. A Super Bowl brings in well over 100,000 visitors before you count all the day-trip attendees from the surrounding region. The French Quarter quadruples in pedestrian density. Frenchmen Street becomes difficult to walk. The Warehouse District — already heavy with convention traffic — adds another layer. Rideshare wait times during peak hours bear no resemblance to normal NOLA rideshare conditions.
-
-Knowing this helps you plan. Neighborhoods even a mile from the Superdome maintain something closer to normal function. Streets directly adjacent to major event venues do not.
+One note on this page's address: the URL mentions "LX," a game that was played in California, not here. The page has been corrected; the slug is just old.
 
 ---
 
-## Ticket Strategy for Groups
+## Super Bowl Sunday in New Orleans (When the Game Is Elsewhere)
 
-Getting a big group's worth of tickets together to the same game is one of the hardest ticket logistics problems in American sports. Here's the honest framework.
+This is the trip you can actually take, every year, and it is underrated.
 
-### Option A: Split the Group
+New Orleans is a football town with a bar on most corners and a legal framework that lets you carry your drink between them (the [open container rules](/guides/nola-group-open-container-law-guide/) have fine print; read it once). The city will watch the game whether or not the Saints are in it, and whether or not you have a plan.
 
-This is the move once the group gets past a dozen or so. Some members get game tickets and attend; others do a structured watch party experience — either a formal fan event, a bar buyout, or the villa with full catering and a big screen. Both groups have a plan from the start; nobody is an afterthought.
+### The Carnival Collision
 
-This framing changes the dynamics. The watch party group isn't "people who couldn't get tickets." They're doing a different version of the event that has its own value. Plan it that way and it works. Plan it as a consolation prize and it doesn't.
+Here is the New Orleans-specific part. The Super Bowl is played in early-to-mid February. So is a lot of Carnival.
 
-### Option B: Secondary Market, Full Group
+Mardi Gras moves with Easter, so the overlap changes every year:
 
-If the group is committed to everyone being in the stadium, the secondary market is your only realistic channel. The NFL's official ticket platform and authorized resellers are the starting points; private secondary markets fill in from there. Prices vary enormously based on team matchups, seat location, and how far in advance you're buying.
+| Year type | What Super Bowl Sunday looks like here |
+|-----------|----------------------------------------|
+| Early Mardi Gras | Game day lands on or near the big parade weekends. The city is at full volume, parade routes close streets, and the game is the second-biggest thing happening |
+| Late Mardi Gras | Game day falls in early Carnival season: king cake everywhere, a few parades, the city busy but workable |
+| Game falls just after Fat Tuesday | The city is exhaling. Quieter streets, tables easier to get, locals genuinely tired |
 
-For large group purchases on the secondary market:
+In 2027, Fat Tuesday is February 9 and the superkrewe parades run February 3–8. The game is scheduled for the following Sunday, February 14, which puts it in the post-Carnival quiet (and on Valentine's Day, so book dinner anyway).
 
-- You will rarely find a block of 15+ seats together; plan for pairs and quads distributed across sections
-- Establish a price ceiling before anyone starts shopping; anchor the group to that number before emotions get involved
-- Assign one person to do the purchasing; group-by-committee ticket shopping creates chaos and missed windows
-- Verify seller legitimacy carefully; Super Bowl week is when ticket fraud peaks nationally
-- Download tickets immediately on purchase; have a backup plan for the group to meet if a transfer fails at the gate
+Either way, February is high season here, not a bargain window. If you want the full picture of what the month costs and how it behaves, the [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) goes month by month, and the [Carnival parade calendar](/guides/nola-group-carnival-season-parade-calendar/) shows exactly which weekend you are walking into.
 
-### Option C: Official NFL Events and Experiences
+### Three Ways to Watch
 
-The NFL produces a week of official events that don't require game tickets. Super Bowl Live — the official free outdoor festival typically staged on the riverfront or in a large public space — runs for several days and features live music, interactive exhibits, and fan experiences. This is legitimate and worth attending for a full afternoon. Separate from this, the NFL hosts ticketed events at various price points that provide a "Super Bowl experience" without game tickets. These vary by year in quality and format.
+| Format | Best for | The catch |
+|--------|----------|-----------|
+| At the house | Groups that want to actually watch the game together | Someone has to own food, drinks, and the TV situation |
+| At a bar | Smaller crews, or people who want strangers yelling nearby | Seats for a big group at kickoff require showing up early or reserving |
+| Private buyout | The whole crew wanting bar energy without fighting for space | Costs real money, and needs to be arranged well ahead |
 
-### Reading the Secondary Market
+**At the house.** The strongest option for a big group. You control the volume, the food arrives when you say, and when the game ends you are already home. Confirm before booking that the property has a screen big enough to matter and a room that fits everyone in front of it. Then decide between a grocery run, catering, or a [private chef](/guides/private-chef-guide/). The [Saints watch party guide](/guides/saints-watch-party-guide/) covers the setup in detail, and it applies to this Sunday unchanged.
 
-Secondary market pricing for Super Bowl tickets follows predictable patterns:
+**At a bar.** The [sports bar guide](/guides/nola-group-sports-bar-guide/) covers which kind of room suits a group. The honest limit: twenty people cannot walk into a bar at kickoff and sit together. Call ahead, arrive early, or split up without resentment.
 
-| Timing | General Trend |
-|--------|--------------|
-| 6-9 months out | Prices reflect early demand; speculative pricing from sellers |
-| 3-6 months out | Prices often soften as inventory expands; best window for planned purchases |
-| 4-6 weeks out | Prices spike again as game builds urgency |
-| Final week | Extreme volatility; prices can drop sharply the day before as sellers unload, but this is a gamble |
+**A buyout.** If the budget is there, a private room or full buyout gets you the bar atmosphere with guaranteed space. The [bar buyout guide](/guides/nola-group-bar-buyout-guide/) walks through minimums and what to get in writing.
 
-For large groups buying in bulk, the 3-6 month window often produces the best combination of price and inventory.
+### Build the Weekend Around It
 
----
+The game is four hours. The trip is three days. Treat Sunday as the anchor and plan the rest like a normal New Orleans weekend: one good group dinner, one real activity, one slow morning.
 
-## Week Structure for the Whole Crew
-
-The best Super Bowl week trips have a deliberate shape. Without structure, the week can become a blur of crowded bars and expensive meals with no memorable throughlines.
-
-### Suggested Week Architecture
-
-**Day 1 (Arrival — Wednesday or Thursday)**
-Arrival day is transition day. Don't overplan it. Get to the villa, do a grocery run, have a group dinner at a restaurant you've pre-reserved. This night is about landing, not performing. Walk to the nearest bar district to see what the energy is. Early to bed if you can — the week escalates.
-
-**Day 2 (Experience Day)**
-Afternoon at Super Bowl Live on the riverfront. This is the free, accessible, low-friction version of the event and it's worth the time. Then dinner, then Frenchmen Street or the French Quarter for the night. This is when your group first experiences the Super Bowl week version of New Orleans nightlife.
-
-**Day 3 (Big Activity Day)**
-Lock in one major group activity for the day — swamp tour, cooking class, second line — that anchors the afternoon. This gives the trip a distinct day that isn't just moving between bars. Evening is either a bar buyout you've pre-arranged or a restaurant reservation that you've had on the books for months.
-
-**Day 4 (Recovery / Pool Day)**
-The week has been building. Build in a slow day. Pool morning, late brunch, afternoon free. This pacing move pays dividends on game day. It's also when you run any activity for the sub-group that doesn't want the full week's intensity.
-
-**Game Day**
-Game day in New Orleans has its own rhythm regardless of whether your group is in the stadium.
-
-For those going to the game:
-- Plan on leaving the villa significantly earlier than you think you need to
-- Eat before you go; stadium food lines are long
-- Identify the exact meeting point for your group at the venue before you leave the villa — people scatter after the final whistle
-- Have a post-game plan for getting home; rideshare post-game at the Superdome requires patience
-
-For those watching:
-- Lock the watch party setup by noon
-- A private villa with a large screen and proper catering is one of the best Super Bowl environments you can create
-- Have the game-day food arrive before kickoff; don't be managing a delivery during the game
-
-**Day After (Monday Departure)**
-The Monday checkout and departure experience is the hardest logistical moment of the week. The entire city — your city, every hotel, every visitor — is trying to leave simultaneously. MSY airport lines are long. Rideshare surge pricing is real. If your group has flexibility, a Monday night departure or even Tuesday morning avoids the crush.
+If it is a parade weekend, the [parade watching guide](/guides/nola-group-parade-watching-guide/) is the more important read. Parades will shape your movement far more than the game will.
 
 ---
 
-## Where to Watch Without Game Tickets
+## When New Orleans Hosts Again: The Playbook
 
-The watch party infrastructure during Super Bowl week in New Orleans is better than in any other city because the entire hospitality industry mobilizes for it.
+Everything below applies to a host year. It is written generally on purpose. The NFL and the city set new event locations, street closures, and transit plans for every game, so anything specific has to come from the official sources for that year.
 
-### The Villa Watch Party
+### What Host Week Actually Is
 
-The best Super Bowl watch party your group can create is inside a private villa with a large screen, a full bar program, and proper food — whether that's catering, a private chef setup, or a robust grocery run. You control the environment, the timing, the volume, and the company. Nobody is cutting in front of you at the bar. Nobody's table is being rushed for a turn. The game ends and you're already home.
+Super Bowl week is a week, not a day. The league runs official events through the days before the game, sponsors throw parties, media take over downtown, and the fan bases of both teams arrive in waves.
 
-This is not a consolation prize format. For groups who care about actually watching the game together and talking through it without venue noise management, the villa watch party is the superior product.
+In 2025 the official fan event, the Super Bowl Experience, was a ticketed event at the Ernest N. Morial Convention Center, and Opening Night was held at the Superdome earlier in the week. Expect the same general shape next time and different details.
 
-### Official Fan Events
+| Part of the week | What to expect |
+|------------------|----------------|
+| Early week | Media and corporate arrivals. Downtown gets busy; the rest of the city is close to normal |
+| Midweek | Official events open. Both fan bases arrive. Restaurants fill |
+| Friday and Saturday | The big party nights. The Quarter and the Warehouse District are packed |
+| Sunday | One-track city. Everything near the Superdome runs on the game's schedule |
+| Monday | Everyone leaves at once |
 
-The NFL and major sponsors typically operate official watch experiences that provide a structured environment with screens, food, entertainment, and a crowd that's specifically there for the game. These vary by year in quality, venue, and availability. Book early; they sell out.
+The geography helps. The Superdome sits downtown, walkable from the CBD, the Warehouse District, and the Quarter. That is why New Orleans keeps getting the game, and it is also why those neighborhoods are the ones that seize up. A mile or two out, the city stays recognizable.
 
-### Bar Watch Parties
+### Tickets, Honestly
 
-Most bars in New Orleans run some version of a Super Bowl watch party, ranging from informal to full buyout. The bars with large screen setups and the ones that specifically organize Super Bowl events tend to fill fast. If you're going this route, identify the venue and confirm details weeks before game day — not the week of. The venues worth attending during Super Bowl week are not waiting for walk-in business.
+Getting a big group into the same Super Bowl is one of the hardest ticketing problems in sports. Three approaches:
 
-### Buyout Option
+1. **Split the group on purpose.** Some people go to the game; everyone else does a planned watch party. This is the move for most big groups. The key is planning the watch party as its own event from day one, not as a consolation prize.
+2. **Everyone in the stadium, via resale.** Possible, expensive, and you will not sit together. Expect pairs and fours scattered across sections.
+3. **Nobody in the stadium.** Come for the week, do the official fan events, watch the game together at the house. Far cheaper, and for people who mainly want the atmosphere it delivers most of it.
 
-A bar buyout specifically for game day is a legitimate move once the group is big enough to want the shared-bar energy without competing for space. The economics shift during Super Bowl week — venues know the demand and price accordingly — but for a group that's already committed to the trip budget, a Super Bowl watch party buyout in a New Orleans courtyard bar is a strong option.
+If you buy on the resale market:
 
-For more on bar buyout logistics, see the [bar buyout guide](/guides/nola-group-bar-buyout-guide/). For a similar mega-event playbook on a smaller time horizon, the [Saints gameday guide](/guides/saints-gameday-mega-guide/) covers the same watch-party-vs-tickets decision for a single regular-season Sunday.
+- Use the NFL's official ticket marketplace or another well-known reseller. Game week is prime season for fake tickets
+- Agree on a price ceiling before anyone starts shopping
+- Give one person the purchasing job
+- Accept mobile transfers immediately, and never post a photo of a ticket barcode
 
----
+Prices swing with the matchup and with timing, and nobody can tell you in advance which way. Anyone who says they know the best week to buy is guessing.
 
-## Accommodation: The Central Challenge
+### A Shape for the Week
 
-Accommodation during Super Bowl week follows a simple rule: the best properties book up early, and the demand curve for this one week is steeper than anything else on the New Orleans calendar. Properties that typically have availability weeks in advance have no availability during Super Bowl week at any reasonable price. For the largest selection, book 6+ months out — earlier is better, and this is the one week of the year where "earlier" pays off the most.
+A host week without structure becomes a blur of crowded bars. Give it a spine:
 
-At full headcount, this creates the familiar large-group problem — hotel room blocks require minimum purchase commitments and coordination overhead, or you end up in rooms scattered across three different hotels. Neither is ideal. See the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) for the full breakdown of that tradeoff.
+1. **Arrival day:** land, shop, one pre-booked dinner, early night
+2. **Fan-event day:** the official NFL events, then a night out
+3. **Activity day:** one real New Orleans thing that has nothing to do with football, such as a swamp tour or a cooking class
+4. **Slow day:** pool, late brunch, nothing booked. The week is long and this is what makes game day enjoyable
+5. **Game day:** stadium group leaves early; watch-party group has food in the house before kickoff
+6. **Departure:** not Monday morning, if you can help it
 
-If you're in the "we want to go to Super Bowl week" conversation: start the accommodation search now, whatever "now" is when you're reading this. Every week you wait is a week of inventory gone.
+The [group trip planning hub](/guides/plan-a-group-trip/) sequences the decisions underneath all of this: dates, headcount, budget, beds, then everything else.
 
----
+### Getting Around in a Host Year
 
-## Getting Around During Super Bowl Week
+Normal New Orleans transport logic bends during host week.
 
-Normal NOLA transportation logic does not apply during Super Bowl week.
+- **Rideshare:** Expect surge pricing and long waits around the big nights and after the game. The [rideshare guide](/guides/nola-group-ride-share-master-guide/) covers group tactics
+- **Driving:** Streets around the Superdome and event sites close or restrict access. Do not plan to park downtown on game day
+- **Walking:** Often the fastest option downtown. Set a meeting point, because keeping twenty people together on a packed street does not work
+- **Streetcar:** Useful for getting between Uptown and downtown, but event-week detours and crowding are common. Check the transit agency's service alerts
+- **The airport:** Monday after the game is the worst travel morning of the year here. The [airport transfer guide](/guides/nola-airport-transfer-guide/) covers the options for moving a crowd
 
-### What Changes
+For game-day specifics, the playbook is the same as any big Superdome event, just more so. The [Saints gameday guide](/guides/saints-gameday-mega-guide/) and the [Superdome tailgate guide](/guides/nola-group-superdome-tailgate-guide/) cover the stadium neighborhood in normal conditions.
 
-**Rideshare:** Surge pricing is constant during peak hours. Wait times during [Bourbon Street](/guides/nola-bourbon-street-guide/) rush and game day pre/post are significant. Plan accordingly — either build in lead time or walk more than you normally would; the [rideshare guide](/guides/nola-group-ride-share-master-guide/) covers group-specific tactics for beating surge pricing.
+### What It Costs
 
-**Driving:** Certain streets near the Superdome and major event venues are restricted on game day. If your group is driving to any event during the week, research restrictions in advance. Do not assume you can park where you normally park.
+More than a normal trip, and that is as precise as anyone can honestly be before a host year's prices exist. Rooms, tickets, and anything labeled "official" carry event pricing.
 
-**Walking:** The French Quarter becomes extremely dense on weekend nights. Walking between venues requires more time than usual. Groups larger than 10 people walking together through peak-hour streets should have a meeting point protocol — keeping 20 people together on a crowded Bourbon Street is genuinely difficult.
+What you can control:
 
-**Streetcar:** The St. Charles line remains one of the best transportation options during the week. It runs on its own track, it's not affected by street closures, and it gives you access from the Garden District and Uptown to the downtown core without rideshare dependency.
-
-### The Game Day Logistics
-
-Game day has its own transportation logic. The city sets up designated routes, rideshare pickup/dropoff zones, and shuttle infrastructure specifically for the game. Research what's specific to your game year; the NFL and City of New Orleans publish this closer to game week. What doesn't change: leave earlier than you think you need to, and have a confirmed meeting point for the group both pre-game (outside the venue) and post-game (a specific location within walking distance where you'll all converge before figuring out the ride home).
+- Lock beds before anything else
+- Book every group dinner as soon as dates are firm
+- Set the ticket ceiling early, in writing, in the group chat
+- Track shared spending as you go. The [budget guide](/guides/budget-guide/) has the baseline numbers for a normal weekend so you know what the premium is
 
 ---
 
 ## Pro Tips
 
-1. **Make dinner reservations before your friends know you're going.** The restaurants worth eating at during Super Bowl week fill on the same early timeline as the accommodation. If you've locked the villa, immediately lock every dinner reservation for the week. This is not an exaggeration.
-
-2. **Assign a dedicated logistics coordinator.** Super Bowl week generates more moving parts than almost any other group trip format: tickets, reservations, game-day transportation, watch party setup, departure logistics. One person owns all of this and has authority to make calls without a group vote. Committee logistics during Super Bowl week will drive someone insane.
-
-3. **Budget for the week, not just the game.** The game ticket is the headline cost but not the total cost. Food and beverage runs 30-50% higher during Super Bowl week at most venues. Special events have event pricing. Factor this in before the trip or someone gets surprised.
-
-4. **Schedule a no-agenda afternoon.** The week is relentless. Build in one completely unstructured afternoon where no restaurant is booked, no activity is planned, and the group goes wherever it goes. This breathing room makes the rest of the week more enjoyable, not less.
-
-5. **Download everything before the game.** Tickets, maps, rideshare apps, the group's shared location. Cell data congestion near the Superdome on game day is real. Screenshots work when data doesn't.
-
-6. **The watch party experience is genuinely competitive with the stadium.** If your group is price-sensitive or the secondary market timing didn't work, don't frame the watch party as a lesser outcome. A properly planned villa watch party — big screen, real food, your people, no crowds — is a high-quality version of the event. Commit to making it excellent and it will be.
-
-7. **Monday is the hardest logistical day.** MSY airport on the Monday after the Super Bowl is a specific kind of stress. If you have any flexibility in departure timing, moving to Monday evening or Tuesday morning materially improves the experience. If you must leave Monday morning, plan to arrive at the airport significantly earlier than you normally would.
+1. **Check the host city before you check flights.** A surprising number of plans start from the assumption that the game is in New Orleans. Usually it is not.
+2. **Check the Carnival calendar second.** Super Bowl Sunday can land on a major parade weekend. That changes the trip more than the game does.
+3. **Plan the watch party like the main event.** Big screen, food in the house before kickoff, drinks sorted. A good watch party beats a bad stadium seat.
+4. **One coordinator, with authority.** Tickets, tables, rides, and departures are too many moving parts for a group vote. The [roles guide](/guides/nola-group-trip-roles-assignment-guide/) shows how to split the rest.
+5. **Book dinners when you book beds.** In a host year the good tables go on the same clock as the good houses.
+6. **Download everything.** Tickets, maps, the house address. Cell networks around a full stadium get slow, and a screenshot of a map still works.
+7. **Leave on Tuesday if you can.** Or Monday night. Anything but Monday morning.
 
 ---
 
 ## Large-Group Accommodation
 
-The accommodation challenge during Super Bowl week is the same challenge that defines every large-group NOLA trip, amplified by extreme demand. A hotel room block leaves your group distributed across multiple floors with no shared common space — no home base for the watch party, the pool day recovery, or the after-midnight wind-down. A private villa solves that by keeping everyone together with shared space for the whole week.
+The usual big-group problem applies, and a host year makes it sharper. A hotel block gives everyone their own key and their own bill but no shared room for the watch party. A house or a set of apartments gives you the common space but takes one organizer and one payment plan. The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) lays out the tradeoff.
 
-**Editorial examples of what fits, none of them a booking recommendation:** Bywater properties like The Mazant put a group within a short ride of the Superdome while staying adjacent to the Marigny and Frenchmen Street — the neighborhoods that hold their character best when the rest of the city is at full volume. Apartment-style options like The Revelry or Roami's downtown units keep you close to the action, useful during a week when driving downtown gets complicated. Heirloom's deeper inventory across the LGD and Central City is worth checking if the usual villas are already booked by the time your group commits. For groups that want separate bills or a mixed-budget setup, a hotel room block still works — The Roosevelt, Hotel Bennett, and Hotel Peter & Paul are the kind of properties that can absorb a group this size downtown.
+Which fits depends on the trip:
 
-Every one of these fills during Super Bowl week at the same pace as the best restaurants. For the largest selection, book 6+ months out.
+- **One house for the watch party:** a single large property such as The Mazant in the Bywater keeps the whole group under one roof, a short ride from downtown and outside the worst of the congestion
+- **Close to the stadium, separate units:** apartment-style setups such as The Revelry, Roami's downtown buildings, or Hotel Perle's group suites keep the Superdome within walking or short-ride distance and let people split the bill
+- **Lots of options to compare:** Heirloom's inventory of larger homes around the Lower Garden District and Central City is worth a look when you are choosing between several layouts
+- **Mixed budgets or own-room people:** a room block at a downtown hotel such as The Roosevelt, Hotel Bennett, or Hotel Peter & Paul
+
+These are examples of types, not recommendations. For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
 
 ---
 
-## Game Week Ready
+## The Short Version
 
-Super Bowl week in New Orleans is one of the best sporting events you can attend as a large group — the city is built for it in a way that most Super Bowl host cities are not. The food is good. The nightlife is real. The streets are walkable. The culture is its own entertainment apart from the game.
+In a normal year, Super Bowl Sunday in New Orleans is a watch party in a city that is very good at parties, possibly with a parade attached. Check the calendar, pick your format, and enjoy a weekend that costs a fraction of going to the game.
 
-Get the planning right and the week takes care of itself. Lock the [accommodation](/where-to-stay/) first, then work outward — dinner reservations, [transportation](/guides/transportation-guide/), and a [logistics coordinator](/guides/nola-group-trip-roles-assignment-guide/) to hold it all together.
+In a host year, it is one of the biggest weeks the city ever puts on. When the NFL announces the next one, start with [where you are sleeping](/where-to-stay/) and work outward.
