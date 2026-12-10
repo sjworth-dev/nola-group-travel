@@ -212,7 +212,7 @@ Get this sorted before the trip:
 
 1. **Assign one person** to handle the rental payment and reservations
 2. **Use Splitwise or Venmo** to track shared expenses — our [mid-trip budget tracking guide](/guides/nola-group-budget-tracking-mid-trip-guide/) covers the mid-trip Splitwise audit and how to handle the inevitable "can we recalibrate?" conversation
-3. **Agree on budget level** upfront (bougie vs. budget)
+3. **Agree on budget level** upfront (bougie vs. budget) — and if the crew won't agree, the [mixed-budget trip guide](/guides/multi-group-trip-guide/) shows how to share the base and two dinners and split the rest
 4. **Handle individual extras separately** (spa treatments, shopping, etc.)
 
 ### Budget Breakdown (Per Person, 3 Days)

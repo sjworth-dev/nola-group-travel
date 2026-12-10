@@ -160,6 +160,8 @@ Don't try to reunite the group mid-day when two subgroups are in different parts
 | Daily coffee | Individual — buy your own; don't make this a group activity |
 | Dinner (planned group dinners) | Full group — 2-3 per trip; mid-range restaurants everyone can afford |
 | Premium day activities (spa, fishing charter, golf) | Opt-in; individuals choose and pay for their own |
+
+When the money gap is the main thing dividing the group, the [mixed-budget trip guide](/guides/multi-group-trip-guide/) covers the shared-floor approach and what to do when someone can't afford the base.
 | Bars and nightlife | Individual + whatever the natural subgroup at the bar is spending |
 | Villa nights (cook together, cocktails at the villa) | Full group — cheapest and often best option |
 

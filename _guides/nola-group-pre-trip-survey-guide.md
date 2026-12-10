@@ -139,7 +139,7 @@ Walking is unavoidable in New Orleans, but there's a difference between "I'll wa
 
 2. **Weight the must-dos.** If 14 out of 18 people list the same activity, it's on the schedule. If two people want something that conflicts with everyone else, be honest about the math.
 
-3. **Ask about budget indirectly.** Instead of "what's your budget?" ask "how do you feel about one special dinner at a nicer place versus keeping all meals casual?" People answer honestly when the question is specific.
+3. **Ask about budget indirectly.** Instead of "what's your budget?" ask "how do you feel about one special dinner at a nicer place versus keeping all meals casual?" People answer honestly when the question is specific. If the answers come back far apart, the [mixed-budget trip guide](/guides/multi-group-trip-guide/) covers planning one trip around several budgets.
 
 4. **The heat question saves trips.** Organizers who skip this find out the hard way at 2 PM in August when half the crew taps out and the other half wants to keep walking. One question prevents a group split.
 
