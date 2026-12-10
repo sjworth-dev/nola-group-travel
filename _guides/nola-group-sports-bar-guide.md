@@ -35,7 +35,7 @@ Get it right and a sports bar session is one of the easiest, highest-energy even
 
 This is the most important thing to understand if your group is visiting for a Saints game.
 
-Saints fans are passionate in a way that has a specific NOLA character — warm, loud, and genuinely invested, but also surprisingly welcoming to outsiders who approach it right. The city has hosted Super Bowls repeatedly precisely because it knows how to welcome large numbers of visitors. You will not be made to feel unwelcome as a visiting fan if you behave well.
+Saints fans are passionate in a way that has a specific NOLA character — warm, loud, and genuinely invested, but also surprisingly welcoming to outsiders who approach it right. The city has hosted Super Bowls repeatedly precisely because it knows how to welcome large numbers of visitors (the [Super Bowl in New Orleans guide](/guides/nola-super-bowl-lx-group-guide/) covers when it's due back). You will not be made to feel unwelcome as a visiting fan if you behave well.
 
 **The basics of visiting fan etiquette:**
 
@@ -178,7 +178,7 @@ NOLA sports bar culture isn't limited to the Saints. March Madness is consistent
 
 The challenge is simultaneous games — up to eight games running at once during the opening rounds. Venue selection becomes about screen count and audio management. The best venues for March Madness groups have the ability to dedicate specific screens to specific games with audio control, so your group can follow the games you care about without being forced to watch whatever the crowd most wants to see.
 
-Book private rooms for the first weekend of the tournament at least 4-6 weeks out. This is the busiest sports weekend for NOLA bars outside of Saints playoff games and the Super Bowl.
+Book private rooms for the first weekend of the tournament well ahead. This is the busiest sports weekend for NOLA bars outside of Saints playoff games and the Super Bowl.
 
 **College football in NOLA:** LSU's fan base is deeply embedded in New Orleans — this is not a college town's team playing in the city, this is genuine regional identity. LSU games, particularly big SEC matchups, draw significant sports bar crowds. For groups visiting during college football season who want to experience the culture, finding a bar with a strong LSU crowd is a different but equally authentic experience to Saints game days.
 

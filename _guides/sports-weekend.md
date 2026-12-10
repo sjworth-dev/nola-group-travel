@@ -24,7 +24,7 @@ For large groups, sports weekends in New Orleans have a built-in logic: you have
 
 ## New Orleans Saints
 
-The Saints are the soul of this city in a way few NFL franchises can claim. The team's post-Katrina 2009 Super Bowl season remains one of the most emotionally significant sports stories in American history. The fan base — Who Dat Nation — is loud, loyal, and present.
+The Saints are the soul of this city in a way few NFL franchises can claim. The team's post-Katrina 2009 Super Bowl season remains one of the most emotionally significant sports stories in American history. The fan base — Who Dat Nation — is loud, loyal, and present. (Planning around the big game itself? The [Super Bowl in New Orleans guide](/guides/nola-super-bowl-lx-group-guide/) covers when the city hosts next and what that Sunday is like here in an ordinary year.)
 
 ### The Superdome
 

@@ -45,6 +45,8 @@ This guide is the couch side of game day. For the stadium side — tickets, the 
 
 **Stay in if:** interest is mixed, it's the morning after a big night, or the budget is better spent on dinner. Still on the fence about rental vs. hotel for the trip itself? The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) covers that — a watch party is one of the few things a room block genuinely can't do.
 
+The same setup works for the biggest game of the year. The [Super Bowl in New Orleans guide](/guides/nola-super-bowl-lx-group-guide/) covers what that Sunday looks like here, including the years it lands in the middle of Carnival.
+
 The compromise that works: dome crew and couch crew meet at the same bar for the post-game. Everybody wins, including the people who didn't watch.
 
 ---
