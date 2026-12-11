@@ -149,7 +149,7 @@ The short version: book one experience per day that only exists here. The [team 
 - Cater from local restaurants
 - Cook together (team activity + meal in one)
 
-The [private chef vs. villa cooking guide](/guides/nola-group-private-chef-vs-villa-cooking-guide/) breaks down the real cost difference and what a private chef actually delivers for a big team.
+The [private chef vs. villa cooking guide](/guides/nola-group-private-chef-vs-villa-cooking-guide/) breaks down the real cost difference and what a private chef actually delivers for a big team. The [vendor directory](/guides/group-vendor-directory/) covers vetting the chef, the charter, and the photographer before anyone signs a contract.
 
 ## Budget Planning
 

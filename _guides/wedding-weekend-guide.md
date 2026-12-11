@@ -77,7 +77,7 @@ Keep it low-key. It's not the wedding. It doesn't need a DJ, a seating chart, or
 
 **A rented bar or event space.** Some bars and smaller venues rent out their space for private events on weeknights. This works especially well if your guest group skews toward wanting a fun, casual welcome event with a bar feel rather than a dinner feel.
 
-**The second line welcome.** For couples who want to start the weekend in a purely New Orleans way: hire a brass band for a short private second line through the neighborhood before the welcome dinner. The band plays, the guests parade, the neighborhood watches. Nothing says "you're in New Orleans now" more clearly. It does need a city parade permit and usually a police escort; the band or your planner normally handles both, but get it in writing. See the [private vs. public second line guide](/guides/nola-group-private-second-line-vs-public-guide/) for how to book one and what it actually costs.
+**The second line welcome.** For couples who want to start the weekend in a purely New Orleans way: hire a brass band for a short private second line through the neighborhood before the welcome dinner. The band plays, the guests parade, the neighborhood watches. Nothing says "you're in New Orleans now" more clearly. It does need a city parade permit and usually a police escort; the band or your planner normally handles both, but get it in writing. See the [private vs. public second line guide](/guides/nola-group-private-second-line-vs-public-guide/) for how to book one and what it actually costs, and the [group vendor directory](/guides/group-vendor-directory/) for vetting the band, the photographer, and everyone else who touches the weekend.
 
 ---
 
