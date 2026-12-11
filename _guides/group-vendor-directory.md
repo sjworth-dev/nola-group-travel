@@ -1,301 +1,269 @@
 ---
-title: "NOLA Group Travel Vendor Directory"
-description: "Curated categories of New Orleans vendors that work with large groups: charter transport, private chefs, photographers, brass bands, florists, and event rentals."
+title: "New Orleans Group Vendors: Who to Hire and How to Vet"
+description: "Book the transport first, the brass band second, and the florist last. How to vet New Orleans charter, chef, photo, band, florist, and rental vendors."
 category: "Planning & Logistics"
 card_title: "Vendor Directory"
 card_description: "Who to hire for a large group trip: transport, chefs, photographers, brass bands, florists, and event rentals."
-date: 2026-08-17
+date: 2026-12-11
 ---
 
-Most vendors in New Orleans are set up for small parties. A table of 6. A couple. An anniversary dinner for two.
+Verdict: hire fewer vendors than you think, and book them in this order — transport, brass band, chef, photographer, then florists and rentals. The first three are the ones that run out. The last two almost never do.
 
-Then your group of 22 calls, and suddenly nobody knows what to do.
+Most New Orleans vendors are built for small parties. A table of six. A couple's photo walk. An anniversary dinner for two. Then the whole crew calls, and the quote, the logistics, and the vendor's confidence all change at once.
 
-This directory is built for the whole crew. For each vendor category, we cover what to look for, how to book, lead times, and the questions that separate good vendors from bad ones. We don't list specific companies—that information goes stale fast—but we tell you exactly how to vet whoever you find.
+This page doesn't list specific companies — names go stale, and an independent guide has no business picking winners. Instead, for each category: what you actually need, what to verify, and the questions that separate a vendor who has handled a big group from one who is hoping to.
 
 ## Quick Planning Checklist
 
-- Lock in dates and finalize headcount before contacting any vendor
-- Book charter transport first—it has the worst availability crunch
-- Hire a private chef at least 6-8 weeks out for large groups
-- Contact photographers 4-6 weeks out minimum
-- Brass bands for a private second line need 6-8 weeks lead time
-- Florists and event rentals can often be arranged within 2-3 weeks for simple setups
-- Get contracts and deposits in writing for every vendor you hire
+- Lock dates and a realistic headcount before contacting anyone — every quote depends on both
+- Check your dates against the city's calendar (table below); a Carnival or festival weekend changes everything
+- Book charter transport first — it has the tightest supply on busy weekends
+- Contact the brass band and private chef next; both are people, not inventory
+- Leave florists and event rentals for last
+- Get a written contract, deposit receipt, and day-of timeline from every vendor
+- Name one person in your group as the vendor contact
+- Confirm every vendor 48 hours out
+
+---
+
+## When Your Dates Change the Math
+
+Vendor availability follows the city's calendar, not a generic travel calendar. New Orleans runs peak in **October and February–May**, and soft in **June–August and January**. Check your dates before you start calling.
+
+| If Your Trip Lands On… | What It Means for Vendors |
+|------------------------|---------------------------|
+| Mardi Gras main week (superkrewe parades Feb 3–8, 2027; Fat Tuesday Feb 9, 2027) | Charters, bands, and photographers are at their scarcest; parade route closures dictate every pickup and drop-off |
+| French Quarter Fest (scheduled Apr 8–11, 2027) or Jazz Fest (first weekend scheduled Apr 22–25, 2027) | Musicians are booked across the city; confirm dates on the official festival sites |
+| Any spring or October weekend | High season — expect less flexibility on pricing and fewer open slots |
+| Essence Festival (Fourth of July weekend) | A sharp demand spike in an otherwise soft month |
+| June–August or January | Soft season — the easiest time to get your first-choice vendor, with heat (summer) or cold snaps (January) as the trade-off |
+| August–October | Hurricane-risk peak. Not a pricing season — a contract-reading season. Know each vendor's weather and cancellation terms |
+
+The [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) has the month-by-month verdicts, and the [group trip planning hub](/guides/plan-a-group-trip/) puts vendor booking in its proper place in the sequence.
 
 ---
 
 ## Charter & Group Transportation
 
-Getting the whole group around New Orleans is harder than it looks. Ubers don't scale — see the [ride-share guide](/guides/nola-group-ride-share-master-guide/) for exactly where that breaks down. Splitting into 4 separate cars is a coordination nightmare. Charter is the move; the [charter bus guide](/guides/nola-group-charter-bus-guide/) and [transportation guide](/guides/transportation-guide/) cover the rest of the ground logistics.
+Verdict: if the whole group needs to move together more than once, charter. Rideshare doesn't scale — the [ride-share guide](/guides/nola-group-ride-share-master-guide/) shows exactly where it breaks — and splitting into five cars turns every dinner into a staggered arrival.
 
 ### What You Need
 
-**Sprinter vans** fit 12-15 people with luggage, or 15-20 without. Ideal for airport pickups and restaurant runs.
+| Vehicle | Best For | Watch Out For |
+|---------|----------|---------------|
+| Sprinter-style van | Airport runs, dinner transfers, a mid-size crew | Luggage eats seats — ask about capacity *with* bags |
+| Mini-coach / charter bus | Day trips, plantation tours, game day, the full headcount at once | Narrow French Quarter streets; the drop-off point may be a block or two away |
+| Party bus | One big night out | Ask the operator directly about their alcohol rules before you plan around them |
 
-**Charter buses** fit 20-55 people. Use these for any activity where the whole group moves together—a plantation tour, a stadium run, a day trip to Cajun Country.
+The [charter bus guide](/guides/nola-group-charter-bus-guide/) and [transportation guide](/guides/transportation-guide/) cover the rest of the ground logistics.
 
-**Party buses** fit 15-40 and have built-in sound systems, lighting, and often a bar setup. Good for a big night out or a bachelorette crawl.
+### What to Verify
 
-**Golf carts** are popular in the French Quarter and Bywater for short hops. Fit 4-6 per cart. Less useful for large groups unless you're booking a fleet.
-
-### What to Look For
-
-| Factor | What to Verify |
-|--------|----------------|
-| Capacity | Confirm legal passenger limit, not just seats |
-| Commercial license | Not Uber. Licensed operator with DOT or LA state permit |
-| Insurance | Ask for certificate of insurance |
-| Deposit terms | Typical is 25-50% upfront, remainder on day of |
-| Cancellation policy | What you lose if dates change |
-
-### Lead Times
-
-- Airport pickups: 2-4 weeks
-- Full-day charter (game day, plantation tour): 4-8 weeks
-- Party bus for weekend nights (Mardi Gras season, Jazz Fest, NFL games): 3-6 months
+| Factor | What to Ask For |
+|--------|-----------------|
+| Capacity | The legal passenger limit, not just the seat count |
+| Licensing | A licensed commercial operator, with permits you can see |
+| Insurance | A certificate of insurance |
+| Deposit terms | The deposit amount and when the balance is due, in writing |
+| Cancellation | What you lose if dates change or weather hits |
 
 ### Questions to Ask
 
-1. "Do you have experience with [your group size]?"
-2. "What's included—driver, fuel, tolls, waiting time?"
+1. "Have you moved a group our size before, and where?"
+2. "What's included — driver, fuel, tolls, waiting time, gratuity?"
 3. "What's the overtime rate if we run long?"
-4. "Do you have a backup vehicle if ours breaks down?"
-5. "Can I see your DOT or operating license?"
+4. "Is there a backup vehicle if ours breaks down?"
+5. "How do you handle parade-season street closures?" (Ask this one even outside Carnival — the answer tells you whether they know the city.)
 
 ### Pro Move
 
-For multi-day trips, negotiate a day-rate rather than hourly. If the driver has to sit and wait during your restaurant dinner, you want that baked into a flat fee—not watching the meter run.
+For multi-day trips, ask for a day rate instead of hourly. If the driver waits through a two-hour dinner, you want that baked into a flat fee, not running on a meter.
 
 ---
 
 ## Private Chefs
 
-Hiring a private chef is one of the best decisions a large group can make. You eat better than any restaurant, you stay together, and the prep and cleanup are someone else's problem — the [private chef guide](/guides/private-chef-guide/) and [private chef vs. villa cooking guide](/guides/nola-group-private-chef-vs-villa-cooking-guide/) walk through when it beats cooking yourselves.
+Verdict: one chef night per trip is the single best-value splurge for a big group. Everyone eats together, nobody negotiates a reservation for the whole crew, and the dishes are someone else's problem. The [private chef guide](/guides/private-chef-guide/) and [private chef vs. villa cooking guide](/guides/nola-group-private-chef-vs-villa-cooking-guide/) cover when it beats cooking yourselves.
 
-In New Orleans, the caliber of available private chefs is exceptionally high. The city trains chefs relentlessly, and many work private events between restaurant gigs.
+### What the Service Usually Covers
 
-### What Private Chef Service Covers
+At minimum: shopping, prep, cooking, serving, and cleanup. Ask about the extras:
 
-At minimum: shopping, prep, cooking, plating, and cleanup.
+- Menu consultation beforehand
+- Cocktail or wine pairings
+- A cooking-class format where everyone participates
+- Family-style vs. plated service
+- A Creole or Cajun menu built around what's in season
 
-Some chefs also offer:
-- Menu design consultation beforehand
-- Cocktail/beverage pairings
-- A cooking demonstration or class format (everyone participates)
-- Multi-course tasting menus
-- Cajun/Creole cooking classes where guests cook with the chef
+### Pricing
 
-### Price Ranges (General)
-
-| Format | What to Expect |
-|--------|----------------|
-| Casual family-style dinner | $60-100/person |
-| Multi-course plated dinner | $100-175/person |
-| Cooking class format | $100-150/person |
-| Full-day (meals + cooking class) | $150-250/person |
-
-*Ranges vary significantly based on menu, headcount, and chef experience. Always get an itemized quote.*
+Chefs price per person, and the range is wide — menu, headcount, service style, and the calendar all move it. Get at least two itemized quotes, and ask whether gratuity, groceries, and any service staff are included or added on top.
 
 ### Questions to Ask
 
-1. "What's your experience cooking for groups of [your size]?"
-2. "Do you handle grocery shopping, or do we coordinate separately?"
-3. "Can you accommodate dietary restrictions? How many, and what types?"
-4. "Is cleanup included?"
-5. "Do you have liability insurance?"
+1. "What's the largest group you've cooked for in a rental kitchen?"
+2. "Do you shop, or do we coordinate groceries?"
+3. "How many dietary restrictions can you handle in one menu?"
+4. "Is cleanup included — fully?"
+5. "Do you carry liability insurance?"
 6. "Can we see a sample menu for a group our size?"
-
-### Lead Times
-
-- 10-15 person group: 3-4 weeks
-- 15-30 person group: 6-8 weeks
-- Holiday weekends or festival times: 3-4 months
 
 ### Where to Find Them
 
-Search for "private chef New Orleans" + your group size. The New Orleans area has multiple culinary staffing agencies that place private chefs for events. Airbnb Experiences also lists vetted cooking class hosts. Personal referrals from your rental host are often the best path—hosts who work with large groups regularly have seen which chefs actually deliver for a crowd, and which ones oversell.
+Search "private chef New Orleans" with your headcount, check culinary staffing agencies that place chefs for events, and ask your rental host or hotel event staff. Anyone who works with large groups regularly knows which chefs actually deliver for a crowd and which ones oversell.
+
+One kitchen check before you book: tell the chef what the rental kitchen has. A chef who asks about oven count and counter space is a chef who has done this before.
 
 ---
 
 ## Group Photographers
 
-Your group will take hundreds of phone photos. Most of them will be bad. A professional photographer spends 2-3 hours with your group and captures the actual thing—the people, the place, the energy. The [group photography guide](/guides/group-photography-guide/) goes deeper on booking, posing large groups, and what to expect from delivery timelines.
-
-In New Orleans, there's no shortage of photographers. The challenge is finding one who knows how to move a large group efficiently through city locations without burning an hour per shot.
+Verdict: book one short session, early in the trip, while everyone still looks rested. Your group will take hundreds of phone photos and get maybe three where everyone is in frame. The [group photography guide](/guides/group-photography-guide/) and [photo session guide](/guides/nola-group-photography-session-guide/) go deeper on posing and delivery.
 
 ### What to Look For
 
-**Experience with large groups specifically.** A photographer who does couples and families is not the same as one who regularly directs 20 people.
+**Large-group experience specifically.** Someone who shoots couples is not the same as someone who can direct twenty people and keep them moving.
 
-**Knowledge of NOLA locations.** They should be able to rattle off 5-7 group-friendly locations without prompting. If they're googling, move on.
+**Real location knowledge.** They should name several group-friendly spots without looking anything up — and know which ones are mobbed at which hours.
 
-**Quick turnaround.** For a trip that's ending Sunday, you want photos back before people scatter. Ask specifically: "How long until we get edited photos?"
+**Turnaround.** Ask: "When do we get edited photos?" If the trip ends Sunday, you want at least a preview before everyone scatters.
 
 ### Session Types
 
-| Type | Duration | Best For |
-|------|----------|----------|
-| Mini session | 1 hour | 1-2 locations, candid shots |
-| Standard session | 2-3 hours | 3-5 locations, full coverage |
-| Full event coverage | 4+ hours | Big events, second lines, dinners |
-| Documentary day | 6+ hours | Milestone trips, wedding weekends |
+| Type | Length | Best For |
+|------|--------|----------|
+| Mini session | About an hour | One or two locations, the group portrait |
+| Standard session | Two to three hours | Several locations, candids plus portraits |
+| Event coverage | Four hours or more | A second line, a dinner, a welcome party |
+| Documentary day | Most of a day | Milestone trips and wedding weekends |
 
-### Prime Photo Locations for Large Groups
+### Group-Friendly Locations
 
-1. **Frenchmen Street** – Street art, bars, energy. Best at golden hour before the crowds arrive.
-2. **Garden District mansions** – Iconic painted ladies. Good light, beautiful backdrops.
-3. **French Quarter balconies** – Classic. Several hotels and rentals have photogenic second-floor balconies.
-4. **Mississippi River levee (Bywater)** – City skyline background, more space than the Quarter.
-5. **City Park** – Massive live oaks draped in Spanish moss. One of the most beautiful spots in the city.
-6. **St. Charles Streetcar** – Moving streetcar, historic line, authentic NOLA.
-7. **Second line parade route** – If you hire a brass band, photograph the parade in motion.
+1. **Garden District streets** — big houses, live oaks, enough sidewalk to arrange a crowd.
+2. **City Park** — the oaks and Spanish moss, and the room to spread out.
+3. **Crescent Park and the Bywater riverfront** — skyline backdrop, far more space than the Quarter.
+4. **The French Quarter early** — balconies and color, but go before the crowds or don't go at all.
+5. **The St. Charles streetcar line** — a classic, if your photographer can work around a moving car.
+6. **Your own second line** — if you hire a band, the parade *is* the photo shoot.
 
-### Price Ranges (General)
+### Pricing
 
-| Session | Range |
-|---------|-------|
-| 1 hour | $200-400 |
-| 2-3 hours | $400-800 |
-| Full day | $800-2,000+ |
-
-*Prices vary by photographer experience. Ask what's included: how many edited photos, delivery timeline, usage rights.*
+Rates vary by length, experience, and how many edited images you get. Before you compare quotes, ask each photographer the same three things: how many edited photos, how fast, and what usage rights you get.
 
 ---
 
 ## Brass Bands
 
-This is the most uniquely New Orleans thing you can do. A brass band for a private second line parade turns any group trip into something nobody will ever forget. The [second line guide](/guides/second-line-guide/) and [brass band hire logistics guide](/guides/nola-group-brass-band-hire-logistics-guide/) cover the tradition and the booking mechanics in more depth than this section can.
+Verdict: if you hire one vendor on this page, make it this one. A private second line is the most New Orleans thing a group can do, and doing it as the only participants is a completely different experience from watching one from the sidewalk.
 
-The tradition is real and alive. The bands are professional. And doing it privately—with your group as the only participants—is completely different from watching a second line from the sidewalk. The [private vs. public second line guide](/guides/nola-group-private-second-line-vs-public-guide/) breaks down that trade-off if you're deciding between the two.
+The [second line guide](/guides/second-line-guide/) covers the tradition, the [brass band hire logistics guide](/guides/nola-group-brass-band-hire-logistics-guide/) covers the booking mechanics, and the [private vs. public second line guide](/guides/nola-group-private-second-line-vs-public-guide/) helps if you're deciding between the two.
 
 ### What a Private Second Line Involves
 
-- A licensed brass band (typically 6-10 musicians)
-- A parade route through a neighborhood (Bywater, Marigny, and Tremé are most common)
-- A "Social Aid & Pleasure Club" style permit for the route (the vendor handles this)
-- 45-90 minutes of parading, dancing, and general chaos
-- Optional: a grand marshal to lead the line, decorated umbrellas, second-line handkerchiefs
+- A brass band, usually somewhere between a compact combo and a full horn section
+- A route through a neighborhood, agreed with the band in advance
+- A city parade permit and, depending on the route, police escort — ask who handles both
+- Somewhere under an hour to an hour and a half of parading, dancing, and general chaos
+- Optional extras: a grand marshal, decorated umbrellas, handkerchiefs (or [make your own umbrellas](/guides/nola-group-second-line-umbrella-making-guide/))
 
-### What to Clarify Before Booking
+### Questions to Ask Before Booking
 
-1. "Is the parade permit included or separate?"
+1. "Is the permit included, or separate — and who files it?"
 2. "How long is the standard route? Can we extend it?"
-3. "Do you provide parasols/umbrellas and handkerchiefs for guests?"
-4. "How many musicians? Can we upgrade to a larger band?"
-5. "What happens in case of rain?" (Most bands play through light rain. Torrential downpours are a different story.)
+3. "How many musicians, and can we add more?"
+4. "Do you provide umbrellas and handkerchiefs?"
+5. "What happens if it rains?" (Most bands play through light rain; a downpour is a different conversation.)
+6. "Can the route end at our dinner?" (The best second lines go somewhere.)
 
-### Lead Times
+### Pricing
 
-Private second lines require more logistics than people expect—permits, route planning, band availability.
-
-- Standard: 6-8 weeks
-- Festival weekends or Mardi Gras season: 3-4 months
-- Same week: Possible but expensive and not guaranteed
-
-### Price Ranges (General)
-
-| Band Size | Duration | Range |
-|-----------|----------|-------|
-| 6-piece | 45 minutes | $800-1,200 |
-| 8-10 piece | 60-90 minutes | $1,200-2,000 |
-| Full 12+ piece | 90 minutes | $2,000-3,500+ |
-
-*Permit fees typically run $200-400 extra and should be included in your total.*
+Price depends on band size, length, route, and whether the permit and escort are bundled. Get the all-in number in writing, permit included, before you compare bands.
 
 ### Where to Find Bands
 
-Search "New Orleans brass band for hire" or "private second line New Orleans." Multiple well-established booking agencies specialize specifically in this. A rental host who works with large groups regularly can often refer you to bands their past guests have used well.
+Search "private second line New Orleans" or "brass band for hire New Orleans" — several established booking agencies specialize in exactly this. Your hotel event staff or rental host can usually point you to bands past groups have used. Tip the musicians on the day; the [live music tipping guide](/guides/nola-group-live-music-tipping-protocol-guide/) covers how.
 
 ---
 
-## Florists & Event Decorators
+## Florists & Event Decor
 
-For bachelorettes, milestone birthdays, weddings, and corporate events, flowers and decor can transform a rental house into a venue.
-
-New Orleans has a strong florist scene—the city's culture of celebration means demand is consistently high and local talent is genuinely good.
+Verdict: useful for bachelorettes, milestone birthdays, weddings, and corporate events — and the one category where you can usually wait. Flowers and decor turn a rental living room into a venue; they're also the first thing to cut when the budget gets tight.
 
 ### What Groups Typically Order
 
-- **Welcome arrangements:** One large statement piece per room, usually delivered day of arrival
-- **Tablescapes:** Centerpieces for a dinner party setup
-- **Bachelorette decor:** Balloon arches, personalized signage, specialty arrangements
-- **Bar setups:** Tropical arrangements, citrus bowls, bud vases scattered across surfaces
-- **Photo-ready installations:** Dried flower arrangements, greenery backdrops for photo ops
+- **Welcome arrangements** — one statement piece, delivered on arrival day
+- **Tablescapes** — centerpieces for a chef dinner
+- **Celebration decor** — balloon installs, signage, a photo backdrop (the [bachelorette themes guide](/guides/nola-bachelorette-party-themes/) has the ideas)
+- **Bar setups** — citrus bowls, bud vases, tropical greenery
 
 ### What to Clarify
 
-1. "Do you deliver directly to the rental property? When?"
+1. "Do you deliver directly to the rental or hotel — and when?"
 2. "Is setup and takedown included?"
-3. "What's your minimum order for deliveries?"
-4. "Can you work with a specific color palette or theme?"
-5. "Do you coordinate with other vendors (photographers, planners)?"
+3. "What's your minimum order?"
+4. "Can you work from a color palette or theme?"
+5. "Will you coordinate with our photographer or planner?"
 
-### Lead Times
-
-- Simple delivery arrangements: 1-2 weeks
-- Custom tablescapes or large installs: 3-4 weeks
-- Wedding-scale floral: 2-3 months
+Check the property's rules before you order anything that hangs from a wall or ceiling. Damage deposits have opinions about tape.
 
 ---
 
-## Event Rental Companies
+## Event Rentals
 
-Renting furniture, linens, tableware, or lighting can significantly upgrade an outdoor dinner or a large gathering at your rental property.
+Verdict: rent tables, chairs, and place settings before you rent anything decorative. Rental kitchens are stocked for the bedroom count, not for a seated dinner for the whole group.
 
 ### What Groups Rent
 
 | Item | Why |
 |------|-----|
-| Folding tables + chairs | Villa kitchens seat 8-12. Add tables for 20+ |
-| Linens | Elevate an outdoor dinner from picnic to event |
-| Tableware (plates, glasses, cutlery) | Rental kitchens don't stock 25 place settings |
-| Cocktail tables + bar setup | Reception-style setup for welcome parties |
-| String lights + outdoor lighting | Transform a pool deck for evening events |
-| Tents or shade structures | Critical for outdoor summer events |
-| Small stage or riser | For live music, speeches, or presentations |
+| Folding tables + chairs | Most rental dining tables won't seat everyone at once |
+| Plates, glasses, cutlery | Rental kitchens rarely stock a full set for a big dinner |
+| Linens | The cheapest way to turn a patio dinner into an event |
+| Cocktail tables + bar setup | Welcome party, reception-style |
+| String lights | Transforms a courtyard or pool deck after dark |
+| Tents or shade | Non-negotiable for summer daytime events; useful insurance for afternoon storms |
 
 ### What to Verify
 
-1. "Do you deliver and pick up directly, or do we handle returns?"
-2. "Is setup included or self-setup?"
+1. "Do you deliver and pick up, or do we handle returns?"
+2. "Is setup included?"
 3. "What's the damage policy?"
-4. "What's your minimum order?"
-5. "Do you require a venue walk-through for outdoor setups?"
-
-### Lead Times
-
-- Simple table/chair rental: 1-2 weeks
-- Full tableware and linen setup: 2-3 weeks
-- Tent with lighting and furniture: 3-4 weeks
+4. "What's your minimum order and delivery fee?"
+5. "Do you need to see the space before a tent or lighting install?"
 
 ---
 
 ## Pro Tips for Working With Vendors
 
-1. **Get everything in writing.** Verbal confirmations don't hold. Contract, deposit receipt, and day-of schedule all need to be documented.
+1. **One vendor day per trip.** Photographer, brass band, and chef dinner on the same night sounds incredible. It's also three arrival windows and three timelines running at once. Spread them out or pick one.
 
-2. **Confirm 48 hours before.** Call or email every vendor 2 days before your event. People forget. This surfaces problems while you still have time to fix them.
+2. **Name one point of contact.** Vendors do not do well with five people texting conflicting instructions. One person coordinates; everyone else stays off the vendor's phone.
 
-3. **Name one point of contact from your group.** Vendors don't do well with 5 different people texting conflicting instructions. One person coordinates, everyone else stays off the vendor's phone.
+3. **Get everything in writing.** Contract, deposit receipt, day-of timeline. A verbal "we'll take care of it" is not a plan.
 
-4. **Plan for arrival windows.** Vendors often give 1-2 hour delivery windows. Build buffer into your schedule so an 11 AM delivery doesn't blow up your noon event.
+4. **Confirm 48 hours out.** Call or email every vendor two days before. It surfaces problems while you can still fix them.
 
-5. **Tip in cash.** Photographers, chefs, and musicians all appreciate cash gratuities. 15-20% is standard for exceptional service.
+5. **Build buffer around delivery windows.** Vendors quote windows, not minutes. An 11 AM delivery can blow up a noon event.
 
-6. **Ask your rental host first.** Any property that handles large groups regularly has hosts who've seen what works—and what vendors have delivered well for past guests. That referral network is part of what you're paying for when you book a dedicated large-group property.
+6. **Bring cash for tips.** Chefs, drivers, and musicians all appreciate it. The [group tipping guide](/guides/group-tipping-etiquette/) has the norms.
 
-7. **Stack vendors strategically.** A photographer + brass band + catered dinner on the same night is amazing. It's also three vendor arrivals, three timelines, and three coordination tasks running simultaneously. One big vendor day per trip is plenty.
+7. **Read the weather clause.** Especially August through October. Know what happens to your deposit if a storm moves the trip.
 
 ---
 
-## Where to Stay for Large-Group Events
+## Where to Stay When Vendors Are Coming to You
 
-Hosting vendors at your rental—chef dinners, second line departures, welcome arrangements—requires a property that can actually handle it. See the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) for the broader tradeoff, but for vendor-heavy trips a villa usually wins: one address for deliveries, one kitchen for a chef to work in, and no other guests to disturb during load-in.
+Hosting vendors — chef dinners, second line departures, delivered decor — changes what your base needs to do. The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) covers the broader trade, but for a vendor-heavy trip, ask three things of any property: can a vendor park and load in, is there a kitchen a chef can actually work in, and are there house rules about outside vendors or events?
 
-The field spans a few different shapes of this. Apartment-style properties like The Revelry in Central City give each sub-group its own floor and bill, useful for staggering vendor events without collisions, while a single large house like The Mazant in the Bywater (sleeps 18) pulls everyone into one space for a catered event. Heirloom's large-format homes are worth checking for deeper inventory or a short-notice booking. If the group needs separate bills, hotel room blocks (The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) work too, though vendors will be coordinating room deliveries and setup in a public space rather than a private one.
+The field offers a few different shapes:
 
-Whatever you book, mention the vendors you're planning to bring when you confirm — a host who handles large groups regularly can tell you load-in times, parking logistics, and any house rules that affect your event planning.
+- **One historic house** — The Mazant in the Bywater (sleeps 18) puts everyone, and the chef, under one roof.
+- **A floor or unit per crew** — The Revelry in Central City or Roami's apartment-hotel units downtown let sub-groups keep separate bills, with a shared space for the one big dinner.
+- **Suites with a rooftop** — Hotel Perle in the CBD/Warehouse District, if walkability matters more than a private kitchen.
+- **Deep inventory** — Heirloom's large-format homes in the Lower Garden District and Central City, when you need choice or a short-notice booking.
+- **Hotel room blocks** — The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, or Hotel Saint Vincent; your vendors will work with the hotel's event staff and its rules, which is a feature if you'd rather not manage load-in yourself.
+
+Whatever you book, tell the host or hotel which vendors are coming when you confirm. Someone who handles groups regularly can tell you load-in times, parking, and the rules that will shape your event. The [villa arrival setup guide](/guides/villa-arrival-setup-guide/) covers the first-hour logistics once you're in.
 
 For the largest selection, book 6+ months out.
 
