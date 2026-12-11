@@ -47,7 +47,7 @@ Everything else requires the split.
 
 ## The NOLA Cocktail Heritage: What You're Drinking Into
 
-Before the evening starts, it's worth a brief orientation for the group on what makes NOLA's cocktail history actually significant.
+Before the evening starts, it's worth a brief orientation for the group on what makes NOLA's cocktail history actually significant. (If the history is the point rather than the warm-up, run the [cocktail history tour](/guides/nola-cocktail-history-tour/) instead — four walkable stops, each the room where its drink made its name.)
 
 **The Sazerac** is arguably the oldest named American cocktail — rye whiskey, Peychaud's bitters, a rinse of absinthe or Herbsaint, no garnish, served in a chilled Old Fashioned glass. It originated in nineteenth-century New Orleans and is still made here the way it was originally made. A Sazerac at a serious NOLA cocktail bar is not the same as a Sazerac made from a cocktail book in a bar somewhere else.
 

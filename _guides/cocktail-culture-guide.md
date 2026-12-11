@@ -7,9 +7,9 @@ card_description: "Classic drinks, their origins, the best craft bars, and how t
 date: 2026-11-09
 ---
 
-Start at the Sazerac Bar, drink one thing per stop, and save the craft bars for the night you want to sit down. New Orleans has a stronger claim to American cocktail culture than any other city, and that is not a slogan. The Sazerac — widely considered the first American cocktail — was born here in the 1800s. The word "cocktail" itself may have originated in New Orleans. The city's relationship with mixed drinks is over two centuries old and still actively evolving.
+Start at the Sazerac Bar, drink one thing per stop, and save the craft bars for the night you want to sit down. New Orleans has a stronger claim to American cocktail culture than any other city, and that is not a slogan. The Sazerac — widely considered the first American cocktail — was born here in the 1800s. (The story that New Orleans coined the word "cocktail" is a myth — the city doesn't need it.) The city's relationship with mixed drinks is over two centuries old and still actively evolving.
 
-For a large group, that history means something tangible: there are real bars to visit, real origin stories to know, and a genuine cocktail tour that's more interesting than what most cities can offer. This guide gives you the drinks, the bars, and the logistics for doing it right with the whole crew.
+For a large group, that history means something tangible: there are real bars to visit, real origin stories to know, and a genuine cocktail tour that's more interesting than what most cities can offer. This guide gives you the drinks, the bars, and the logistics for doing it right with the whole crew. If you want the stops in walking order with an origin story at each, the [self-guided cocktail history tour](/guides/nola-cocktail-history-tour/) is the ready-made route.
 
 ## Quick Checklist
 
