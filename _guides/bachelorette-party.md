@@ -72,7 +72,7 @@ Anchor points, not a schedule. Three commitments a day; New Orleans handles the 
 
 ### Day 1: Arrival
 
-- **3:00pm** — Check in, claim rooms (decide the room-assignment method *before* arrival; "first cab from the airport wins" starts wars)
+- **3:00pm** — Check in, claim rooms (decide the room-assignment method *before* arrival; "first cab from the airport wins" starts wars — the [first-two-hours arrival playbook](/guides/villa-arrival-setup-guide/) has the full move order)
 - **4:00pm** — Grocery and liquor delivery arrives (ordered the week before — nobody wants a supermarket run in going-out clothes)
 - **5:00pm** — Pool, drinks, decorations, the sound of a weekend starting. If the group needs an icebreaker, a [cocktail competition](/guides/nola-group-villa-cocktail-competition-guide/) does the introductions for you
 - **8:00pm** — Welcome dinner at the house: order in from a local spot (Pizza Delicious travels well) or walk to a wine garden like Bacchanal if you're Bywater-based

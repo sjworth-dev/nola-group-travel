@@ -56,7 +56,7 @@ Anchor points, not a schedule. Three commitments a day; New Orleans fills the re
 
 ### Day 1: Arrival
 
-- **3:00pm** — Check in, claim rooms (decide the method before arrival; "first Uber from the airport wins" starts wars)
+- **3:00pm** — Check in, claim rooms (decide the method before arrival; "first Uber from the airport wins" starts wars — the [rental arrival playbook](/guides/villa-arrival-setup-guide/) sorts rooms, bar, and roles in order)
 - **4:00pm** — Grocery and liquor delivery arrives (ordered the week before)
 - **5:00pm** — Pool, cards, the sound of a weekend starting
 - **8:00pm** — Dinner: Cochon (meat-heavy, built for groups) or keep it at the house with a po-boy run
