@@ -80,7 +80,7 @@ Build the New Orleans experience into the schedule—don't leave it to the margi
 
 **Day 1: Arrive + Connect**
 - Arrivals throughout day
-- 4 PM: Welcome at the house
+- 4 PM: Welcome at the house — the [welcome reception guide](/guides/nola-corporate-welcome-reception-guide/) covers formats, timing, and the night-one mistakes to avoid
 - 6 PM: Team dinner (Compère Lapin, Cochon)
 - Evening: Optional drinks at Bacchanal Wine
 

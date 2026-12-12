@@ -24,7 +24,7 @@ Here's how to do it right.
 - [ ] Order trophies, plaques, or whatever physical award you're giving — don't let this be the thing you forget
 - [ ] Prepare remarks for each award in advance — reading from a phone is fine; improvising usually isn't
 - [ ] Set a bar for the evening (either stock the villa bar or coordinate a bartender)
-- [ ] Build in a social period before and after the ceremony — don't make it the whole evening
+- [ ] Build in a social period before and after the ceremony — don't make it the whole evening (the same format rules as a [welcome reception](/guides/nola-corporate-welcome-reception-guide/) apply)
 - [ ] Have a plan for what happens after the ceremony: second bar, going out, music at the villa, or wrap
 - [ ] Brief the MC on the tone — awards nights should feel celebratory, not corporate
 

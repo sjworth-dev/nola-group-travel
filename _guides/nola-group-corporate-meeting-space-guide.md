@@ -168,7 +168,7 @@ Either way, don't assume the hotel with the best meeting rooms also has the best
 
 6. **Get the cancellation policy for the meeting space specifically** — it's frequently different from the sleeping-room cancellation policy at the same property.
 
-7. **If your agenda has any evening social component, book it as a separate line.** Don't assume the meeting-space quote includes an evening reception; that's usually priced and contracted separately, closer to the [private event spaces guide](/guides/private-event-spaces-guide/) territory.
+7. **If your agenda has any evening social component, book it as a separate line.** Don't assume the meeting-space quote includes an evening reception; that's usually priced and contracted separately, closer to the [private event spaces guide](/guides/private-event-spaces-guide/) territory. For night one specifically, the [welcome reception guide](/guides/nola-corporate-welcome-reception-guide/) covers formats and budget math.
 
 ---
 
