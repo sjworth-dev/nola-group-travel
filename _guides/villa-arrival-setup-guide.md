@@ -1,69 +1,72 @@
 ---
-title: "Villa Arrival Setup Guide: First Two Hours in Your NOLA Villa"
-description: "The exact playbook for the first two hours at your New Orleans villa—grocery run, bar setup, room assignments, and the moves that set the tone for your whole trip."
+title: "New Orleans Rental Arrival: The First Two Hours, Sorted"
+description: "Assign three jobs before anyone flies, stock the bar before the walkthrough ends, post rooms before dark. The arrival playbook for a big New Orleans rental."
 category: "Planning & Logistics"
 card_title: "Villa Arrival Setup"
 card_description: "Don't wing the first two hours. Here's the exact move order for setting up your NOLA villa and making the trip launch right."
-date: 2026-08-17
+date: 2026-12-12
 ---
 
-The first two hours at a villa make or break the energy for the whole trip. Groups that nail the arrival are eating great food, drinking cold drinks, and laughing in the pool by hour three. Groups that don't spend two days in logistical catch-up.
+Verdict: the first two hours at a big rental are a sequencing problem, not a vibes problem. Give three people jobs before anyone boards a plane, send one of them straight to the store, and have a cold drink in the first latecomer's hand. Do that and the trip launches itself.
 
-This isn't complicated. It's about sequencing.
+Skip it and you get the other version: twelve people standing in a kitchen with an empty fridge, nobody sure which room is theirs, and a 45-minute group debate about dinner that ends with someone quietly ordering a pizza.
+
+None of this is complicated. It just has to happen in the right order. If you're still choosing the house rather than arriving at it, start with the [group trip planning hub](/guides/plan-a-group-trip/) and come back.
 
 ## The Problem With Group Arrivals
 
-People land at different times. Someone's always waiting on a car. Someone else made their flight but forgot their charger and is texting from baggage claim. The "we'll figure it out when we get there" approach means nobody buys the groceries, the bar is empty, and the first dinner is an argument about where to go.
+A big group never arrives at once. Flights land across an afternoon. Someone is stuck at baggage claim, someone else is still in the rideshare line, and one person drove in from Baton Rouge and is somehow already there. (The [arrival and departure guide](/guides/group-arrival-departure-guide/) covers staggering the flights themselves; the [airport transfer guide](/guides/nola-airport-transfer-guide/) covers getting everyone from the airport to the door.)
 
-Fix it before you land. Assign roles. Run the sequence below.
+"We'll figure it out when we get there" means nobody buys groceries, the bar is empty, and the first dinner is an argument. Fix it before you land.
 
 ---
 
 ## Quick Checklist
 
-- [ ] Assign one person the grocery role before anyone boards a plane
-- [ ] Share the villa address and check-in code with all travelers in advance
-- [ ] Pre-make a shared grocery list (drinks first, food second)
-- [ ] Designate the first person to arrive as the "setup lead"
+- [ ] Assign the grocery runner, setup lead, and money person before anyone travels
+- [ ] Share the address, door code, and parking instructions with everyone in advance
+- [ ] Build a shared grocery list — drinks first, food second
+- [ ] Look up the nearest full-size supermarket to the house (not just the corner store)
 - [ ] Agree on a room assignment method before you land
-- [ ] Identify the nearest grocery or liquor store to the villa
-- [ ] Confirm checkout time and house rules in the rental booking
-- [ ] Set a group meetup time for the first evening
+- [ ] Read the house rules for quiet hours, pool rules, trash days, and checkout time
+- [ ] Decide the first-night dinner plan before arrival day
+- [ ] Set one group meetup time for the first evening
 
 ---
 
 ## Role Assignments (Do This Before Anyone Travels)
 
-You need three people to volunteer before the trip:
+Three volunteers. Everyone else is free to wander.
 
-**The Grocery Runner** — Goes straight to the store on arrival. Doesn't see the villa first, doesn't unpack, doesn't stop for beignets. Grocery store, then villa.
+| Role | Job | Golden Rule |
+|------|-----|-------------|
+| **Grocery runner** | Goes straight to the store from the airport | Store first, house second. No beignet detours. |
+| **Setup lead** | First one in the door. Walkthrough, AC, rooms, house manual | Texts the group the moment the house is open |
+| **Money person** | Fronts group purchases, runs the split app | Has Splitwise (or equivalent) set up before landing |
 
-**The Setup Lead** — First person to arrive at the villa. Opens it up, does the walkthrough, starts assigning rooms, reads the house manual. Texts updates to the group.
-
-**The Money Coordinator** — Venmoed or paid back for group purchases. Has Splitwise running. Handles the first night's tab.
-
-Everyone else can wander. These three people have jobs.
+Ideally the setup lead is on the earliest flight. If the grocery runner and setup lead are the same person, the grocery run goes first anyway — an empty house can wait twenty minutes; an empty bar can't. How to split the costs those two rack up is its own topic: see the [group money management guide](/guides/nola-group-money-management-guide/).
 
 ---
 
 ## The Grocery Run
 
-This is your first priority. Everything else waits.
+First priority. Everything else waits.
 
-### How to Structure the Grocery Run
+One piece of local good news: in Louisiana, supermarkets sell spirits alongside beer and wine. The bar run and the breakfast run are one stop, not two.
 
-Send one or two people maximum. Three people at the grocery store is three times slower. The grocery runner should have the full list before landing.
+Send one or two people, maximum. Three people in a grocery store is three times slower. The runner should have the full list before the plane lands.
 
-**For the bar (essential, stock first):**
+**For the bar (stock first):**
 
 | Category | What to Buy |
 |----------|-------------|
-| Spirits | Bourbon, vodka, tequila, rum—one handle each unless you know the group |
+| Spirits | Bourbon, vodka, tequila, rum — one handle each unless you know the group |
 | Mixers | Simple syrup, club soda, tonic, ginger beer, juices |
 | Beer | Whatever the group drinks, at least 2 per person per day |
-| Wine | 2-3 bottles of white (cold), 2-3 red |
-| Ice | More than you think. Double it. |
-| Limes, lemons | Non-negotiable for cocktails |
+| Wine | A few bottles of white (cold) and red |
+| Non-alcoholic | Sparkling water, a couple of interesting NA options — someone always wants one |
+| Ice | More than you think. Then double it. |
+| Limes, lemons | Non-negotiable |
 
 **For the first night (grab while you're there):**
 
@@ -71,162 +74,162 @@ Send one or two people maximum. Three people at the grocery store is three times
 |----------|-------------|
 | Snacks | Chips, cheese, crackers, something substantial |
 | Breakfast basics | Coffee, eggs, bread, butter, bacon |
-| Drinks for morning | OJ, sparkling water, Gatorade |
-| Condiments | Salt, pepper, hot sauce |
+| Morning-after | OJ, sparkling water, electrolyte drinks |
+| Condiments | Salt, pepper, Louisiana hot sauce (obviously) |
 
-**Skip for now:** Full grocery shops for cooking dinner are a second run. Get the essentials. Don't spend 45 minutes deciding on pasta.
+**Skip for now:** the full cook-dinner shop is a second run. Don't spend 45 minutes in the pasta aisle on arrival day.
 
-### Grocery Run Logistics
+### Where the Run Actually Happens
 
-**Bywater:** A small grocery scene. Most groups run to Rouses Market or Whole Foods in the Lower Garden District for a full shop. Closer options exist for quick beer and wine.
+Corner stores are everywhere in New Orleans and fine for ice and a six-pack. They are not where you stock a house for the whole crew. Before the trip, pin the nearest full-size supermarket to your address and plan to drive there — in most neighborhoods it's a short trip, but it's rarely a walk with twenty bags.
 
-**Lower Garden District:** Multiple grocery and specialty options within a short drive. Magazine Street has specialty food shops for snacks and prepared food if you're doing a light first night.
-
-If nobody wants to leave the villa at all, delivery can cover the essentials — see the [food delivery guide](/guides/nola-food-delivery-guide/) for what actually works for a group-sized order, and the [grocery and cooking guide](/guides/group-grocery-cooking-guide/) for structuring the bigger shop once the first night is handled.
+If nobody wants to leave the house at all, delivery covers the essentials — the [food delivery guide](/guides/nola-food-delivery-guide/) covers what works for a group-sized order, and the [grocery and cooking guide](/guides/group-grocery-cooking-guide/) covers the bigger shop once night one is handled.
 
 ---
 
-## The Villa Walkthrough
+## The Walkthrough
 
-When the setup lead arrives, do this immediately. Fifteen minutes now saves an hour of confusion later.
+When the setup lead gets in, do this before unpacking. Fifteen minutes now saves an hour later.
 
-### Walk the Whole Space First
+1. **Count bedrooms and beds.** Make sure they match what you booked.
+2. **Find every bathroom.** Some old houses hide a half-bath somewhere unexpected.
+3. **Turn on every AC zone.** For much of the year New Orleans is hot and humid; you want the house cool before the group walks in.
+4. **Find the kitchen basics:** coffee maker, ice maker, enough glasses, the grill igniter if there is one.
+5. **Locate every door and gate.** Know which key or code opens what.
+6. **Read the house manual.** Quiet hours, pool rules, trash days, checkout time.
+7. **Check the parking situation.** Street parking rules vary block to block — read the signs for street-sweeping and residential permit restrictions before anyone parks a rental car. The [parking guide](/guides/nola-group-parking-guide/) has the details.
 
-Before anyone unpacks:
-
-1. Count bedrooms. Make sure it matches what you booked.
-2. Find all bathrooms. Some villas have half-baths in unexpected locations.
-3. Test all air conditioning zones. NOLA is hot—you want this running before the group arrives.
-4. Find the kitchen basics: coffee maker, ice maker, grill igniter if there's a grill.
-5. Locate all exterior access points. Know which key/code works where.
-6. Read the house manual. Know quiet hours, pool rules, trash days.
-
-Text the group: "We're in. Here's the door code. AC is on. Here's parking."
+Then text the group: "We're in. Door code is ___. AC is on. Here's where to park."
 
 ---
 
 ## Room Assignments
 
-Don't leave this for when everyone's tired and slightly drunk at midnight.
+Do not leave this for midnight, when everyone is tired and slightly drunk.
 
-### Options by Group Type
+| Group Type | Method | Why |
+|-----------|--------|-----|
+| Couples + singles | Couples get private rooms first; post the map early | Nobody wants to negotiate a door that locks at 1 AM |
+| Close friends, low drama | Pick on arrival from what's left | Works only if the group actually is low-drama |
+| Mixed crowd (friends, partners, plus-ones) | Assign in advance, post a map, done | Removes the politics entirely |
 
-**Couples / partners:** Assign them early. Couples get private rooms first.
-
-**Friends:** The "pick your spot when you arrive" approach works if the group is low-drama. Otherwise, assign in advance and post in the group chat.
-
-**Mixed groups (friends + couples + randoms):** Make a map. Post it. Done.
-
-Whatever method you use, decide it in the same thread you're already using for logistics — the [group communication guide](/guides/group-communication-guide/) covers how to keep that channel useful instead of chaotic once the trip starts.
+Whatever you choose, announce it in the same thread you're already using for logistics — the [group communication guide](/guides/group-communication-guide/) covers keeping that channel useful once the trip starts.
 
 ### The Key Rules
 
-1. **Don't let people claim rooms before they arrive.** Group chat reservation wars are annoying. First arrival gets to pick from remaining rooms.
-
-2. **Assign based on sleep schedules.** Night owls shouldn't be sleeping adjacent to early risers who have thin walls.
-
-3. **Give couples and sharing roommates a heads up before arrival.** Nobody likes a surprise.
-
-4. **Name the rooms by feature, not number.** "Pool room," "corner room," and "top floor" are easier to track than room 1, 2, 3.
+1. **No claiming rooms from the group chat.** Reservation wars are annoying. Assign it or let arrival order decide.
+2. **Sort by sleep schedule.** Night owls do not go next to early risers in a house with old walls.
+3. **Warn roommates before arrival.** Nobody likes a surprise bunkmate.
+4. **Name rooms by feature, not number.** "Pool room," "attic," and "the one with the clawfoot tub" are easier to track than Room 3.
 
 ---
 
 ## Bar Setup
 
-This is the first thing people see when they walk in. Get it right.
+The bar is the first thing people see when they walk in. Get it right.
 
-### The Setup
-
-1. Clear a counter or table for the bar area
-2. Ice bucket out, ice from the freezer or ice delivery
-3. Bottles visible and organized (spirits up front)
-4. Glasses out—not still in the cabinet
-5. A few limes cut and a knife nearby
-6. A simple cocktail suggestion written on a note or text thread: "Welcome drink is a bourbon lemonade"
+1. Clear a counter or table for the bar
+2. Ice bucket out and full
+3. Bottles visible, spirits up front
+4. Glasses out — not still in the cabinet
+5. Limes cut, knife and board nearby
+6. One welcome drink announced in the group chat: "Welcome drink is a bourbon lemonade"
 
 ### The Welcome Drink
 
-Pick one drink. Make it simple. Have the ingredients stocked. When someone walks through the door, hand them something cold.
+Pick one. Make it batchable. When someone walks through the door, hand them something cold. That single move tells the group somebody thought about this, and the energy goes up immediately.
 
-This is the move. It signals that you thought about this. The trip energy goes up immediately.
+Good welcome drinks:
 
-Good NOLA welcome drinks:
-- Bourbon lemonade (easy to batch)
-- Tequila Ranch Water (tequila, lime, sparkling water)
-- Vodka seltzers for non-drinkers or drink-light people
-- Sparkling water with fruit for anyone not drinking
+- **Bourbon lemonade** — easy to batch by the pitcher
+- **Ranch water** — tequila, lime, sparkling water
+- **Vodka soda with fruit** — for the light drinkers
+- **Sparkling water with citrus** — for anyone not drinking, served in the same glass as everyone else
 
 ---
 
 ## The First Two Hours: Full Sequence
 
-| Time | What's Happening |
+| When | What's Happening |
 |------|-----------------|
-| First arrival | Villa walkthrough, AC on, pool uncovered |
-| +15 min | Text group the door code and parking situation |
-| Grocery runner | Straight to store. Back within 90 minutes. |
-| Room assignments | Posted to group chat before second person arrives |
-| Bar setup | Done before the group gathers, ideally |
-| Everyone arrives | Welcome drink ready. People settle in. |
-| T+2 hours | Bar stocked. People know their rooms. First evening plan discussed. |
+| First arrival | Walkthrough, AC on, pool cover off |
+| +15 minutes | Door code and parking instructions to the group |
+| Meanwhile | Grocery runner at the store, back within about 90 minutes |
+| Before the second arrival | Room map posted to the group chat |
+| Before the group gathers | Bar set up, welcome drink batched |
+| As people arrive | Drink in hand, bags to rooms |
+| Two hours in | Bar stocked, rooms sorted, dinner plan confirmed |
 
 ---
 
-## The First Evening Move
+## When Your Dates Change the Arrival
 
-Make a decision about dinner before people arrive, or be prepared to decide within 30 minutes of everyone arriving.
+Arrival day isn't the same in February as it is in July. Check your dates against this:
 
-The wrong move: "Where does everyone want to eat?" to a group that's already tired at 7pm. This takes 45 minutes and someone always ends up resentful.
+| When | What Changes on Arrival Day |
+|------|-----------------------------|
+| **Carnival season** (2027: first big parade weekend Jan 29–31; superkrewe stretch Feb 3–8; Fat Tuesday Feb 9) | Parade routes close streets and stores get mobbed. Do the grocery run early in the day, check which streets close near your house, and expect slow drives. See the [Mardi Gras group guide](/guides/mardi-gras-group-guide/). |
+| **Spring festival peak** (French Quarter Fest and Jazz Fest — scheduled for April 2027; confirm on the official sites) | Peak demand: busy stores, busy restaurants. Book the first-night dinner before you land. |
+| **October** (peak — best weather of the year, Halloween in the Quarter) | Courtyard and pool weather. The welcome drink goes outside. Restaurants fill fast, so book dinner ahead. |
+| **June–August** (soft season) | Heat, humidity, afternoon thunderstorms. Get the AC on early, buy twice the ice, and plan the grocery run around the storm window. Hurricane risk runs June–November — see the [hurricane season guide](/guides/nola-group-hurricane-season-guide/). |
+| **January** (soft season, before Carnival ramps up) | Cold snaps happen. Check the heat works as well as the AC, and know where the extra blankets are. |
 
-The right move: One person books a restaurant for the group in advance — the [restaurant guide](/guides/restaurant-guide/) has options that actually take large-party reservations. Or the group agrees on a vibe ("casual neighborhood spots, let's walk and see what's open") before anyone lands.
+More on what each month actually feels like in the [New Orleans weather guide](/guides/nola-weather-guide/).
 
-**Good first-night options by location:**
+---
 
-**Bywater:** Walk the neighborhood. Excellent options within walking distance of the villas in that part of town.
+## The First Evening
 
-**Lower Garden District:** Magazine Street corridor has excellent options in both directions. The St. Charles streetcar can get the group uptown or downtown in minutes.
+Decide dinner before arrival day, or be ready to decide within 30 minutes of the group assembling.
+
+The wrong move: "Where does everyone want to eat?" asked of a tired group at 7 PM. This takes 45 minutes and ends with someone resentful.
+
+The right moves:
+
+1. **Book one table in advance.** The [restaurant guide](/guides/restaurant-guide/) has places that actually take large-party reservations.
+2. **Or agree on a vibe.** "Casual neighborhood spots, we walk and see what's open" — decided before anyone lands.
+3. **Or stay in.** Arrival night at the house, with the bar you just stocked and food delivered, is an underrated first night.
+
+The [first-night structure guide](/guides/nola-group-first-night-structure-guide/) goes deeper on pacing night one, and the [arrival-day orientation walk](/guides/nola-group-arrival-day-orientation-walk/) is a good low-effort way to get the group's bearings before dinner.
 
 ---
 
 ## Common First-Night Mistakes
 
-**Not stocking the bar before people arrive.** The first question every time: "Is there anything to drink?" Have an answer.
-
-**Leaving room assignments for midnight.** Someone's drunk and there's an argument about who gets the nice room. Sort this first.
-
-**Skipping the house walkthrough.** Someone will discover there's no paper towels at 11pm. Know what's in the house.
-
-**Over-planning the first night.** It's an arrival night. People are tired from travel. A casual dinner and pool time is the right pace.
-
-**Not downloading Splitwise before arrival.** You will owe money for something in the first hour. Have the app ready.
-
-**Assuming everyone knows checkout time.** Post it in the group chat before day one — the [check-in/check-out guide](/guides/group-check-in-check-out-guide/) covers the other end of this trip in the same detail.
+- **No bar before people arrive.** The first question is always "is there anything to drink?" Have an answer.
+- **Room assignments at midnight.** Someone's had four drinks and there's an argument about the nice room. Sort it first.
+- **Skipping the walkthrough.** Someone discovers there are no paper towels at 11 PM.
+- **Over-planning night one.** People are tired from travel. Casual dinner and pool time is the right pace.
+- **No split app set up.** You will owe money for something in the first hour.
+- **Nobody knows checkout time.** Post it on day one — the [check-in/check-out guide](/guides/group-check-in-check-out-guide/) covers the other end of the trip in the same detail.
 
 ---
 
 ## Pro Tips
 
-1. **Pre-shop online if you can.** Rouses Markets and other local grocers have delivery or pickup options. Order the bar run the day before you arrive.
-
-2. **Bring one thing from home that doesn't travel well.** Your specific hot sauce. The good coffee. Something that signals "we live well" immediately.
-
-3. **Set up a shared photo album on arrival.** Not at the end of the trip. Do it when everyone's in the same room.
-
-4. **Create the house rules in the group chat.** When does the group need quiet? Who controls the thermostat? Parking rules? Post it early — or better, put it in a [welcome packet](/guides/group-welcome-packet-guide/) so it survives the scroll.
-
-5. **Charge all the portable speakers.** One speaker is always dead at the worst time. Charge everything on arrival.
-
-6. **Take a group photo early.** Day one, everyone's fresh, hair's done. Don't wait until the last night when you're wrecked.
-
-7. **Figure out the ride-share dynamic before the first night out.** Who's calling cars? Does everyone have the app? Any designated drivers? Decide this before 10pm, not during — the [ride-share guide](/guides/nola-group-ride-share-master-guide/) covers what actually works once the group splits up.
+1. **Pre-order the bar run.** Many grocers offer pickup or delivery. Order the day before and the runner just grabs it.
+2. **Bring one thing from home that doesn't travel well.** The good coffee. A specific hot sauce. A small signal that the trip is going to be done properly.
+3. **Start the shared photo album on arrival,** not at the end. Do it while everyone's in the same room.
+4. **Put the house rules in writing.** Quiet hours, thermostat control, parking. Better yet, put them in a [welcome packet](/guides/group-welcome-packet-guide/) so they survive the group chat scroll.
+5. **Charge every speaker on arrival.** One is always dead at the worst moment.
+6. **Take the group photo on day one.** Everyone's fresh. Don't wait for the last night when you're all wrecked.
+7. **Sort the ride situation before the first night out.** Who's calling cars, and how will the group split up? Decide before 10 PM — the [ride-share guide](/guides/nola-group-ride-share-master-guide/) covers what works once the group scatters.
 
 ---
 
-## Large Group Logistics: Why a Villa Makes This Easier
+## Large Group Logistics: Why a Shared House Makes This Easier
 
-This whole sequence — grocery run, bar setup, room assignments — works because a private villa gives you a full kitchen, a full bar area, and common space built for a group to land and make it their own. A hotel room block can't replicate any of this; see the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) for the full comparison.
+This whole sequence — grocery run, bar setup, room map — works because a big shared rental gives you a full kitchen, a bar area, and common space for the whole group to land in together. A hotel room block can't do that part; it does other things well, like separate bills and individual check-in. The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) has the full comparison.
 
-The field spans a few different shapes of it. Bywater options like The Mazant put a group in one historic house with a heated pool and spa, and the Bywater neighborhood is excellent for a walk-to-dinner first night. The Revelry's apartment-style floors and saltwater pool in Central City suit a group that wants separate spaces plus one shared pool scene for the welcome drink. Heirloom's large-format homes across the LGD and Central City are worth checking for deeper inventory or a short-notice booking. If the group needs separate bills instead of one shared house, hotel room blocks (The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) work too — you lose the shared-kitchen setup this guide is built around, but gain individual check-in.
+The field comes in a few shapes:
+
+| Setup | Examples | Arrival Day Looks Like |
+|-------|----------|------------------------|
+| One historic house | The Mazant (Bywater, sleeps 18, heated pool and spa) | The full playbook above, one kitchen, one bar |
+| Apartment-style floors with a shared pool | The Revelry (Central City), The Natchez Vacation Rentals | A mini-setup per unit, welcome drink at the pool |
+| Apartment-hotel units | Roami (The Lola, The Mandeville), Hotel Perle group suites | Front-desk check-in, then a shared gathering spot |
+| Large-format homes | Heirloom (LGD and Central City) | The full playbook; good when you need inventory or short notice |
+| Hotel room blocks | The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent | Skip the grocery run; book a welcome spot instead |
 
 For the largest selection, book 6+ months out.
 
@@ -234,8 +237,8 @@ For the largest selection, book 6+ months out.
 
 ---
 
-## The First Night Sets the Whole Trip
+## The First Two Hours Set the Whole Trip
 
-Groups that nail the first two hours have a better trip. Not because of luck—because the tone is set, the bar is stocked, people know where to sleep, and everyone's been handed a cold drink.
+Groups that nail arrival have a better trip. Not by luck — because the bar is stocked, everyone knows where they're sleeping, and the first thing anyone was handed was a cold drink.
 
-Handle the setup. The rest takes care of itself.
+Handle the setup. The rest mostly takes care of itself.
