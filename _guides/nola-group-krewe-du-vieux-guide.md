@@ -7,7 +7,7 @@ card_description: "The satirical adults-only parade that kicks off real Carnival
 date: 2026-10-12
 ---
 
-Most groups planning a Mardi Gras trip lock in the final weekend — Bacchus Saturday, Lundi Gras, Fat Tuesday. That's the right instinct if you want the spectacle. But you're also competing with everyone else who had that same instinct: peak pricing, sold-out villas, a city running at emergency capacity, restaurants with waits measured in hours.
+Most groups planning a Mardi Gras trip lock in the final weekend — Endymion Saturday, Bacchus Sunday, Lundi Gras, Fat Tuesday. That's the right instinct if you want the spectacle. But you're also competing with everyone else who had that same instinct: peak pricing, sold-out villas, a city running at emergency capacity, restaurants with waits measured in hours.
 
 Krewe du Vieux weekend is the counterargument. Next one: Saturday, January 23, 2027 — weeks before the superkrewe crush — it's the first parade of the season that genuinely feels like Mardi Gras. Satirical floats pulled by mules. Political commentary sharp enough that it's landed the krewe in actual controversy. An adults-only crowd that flew in specifically for this parade. Frenchmen Street running at full energy. And January rates that bear no resemblance to what you'd pay once Mardi Gras proper ramps up.
 

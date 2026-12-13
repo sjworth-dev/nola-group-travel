@@ -39,12 +39,12 @@ Mardi Gras is not one day. The season runs from January 6 (Twelfth Night/Epiphan
 | Jan 6 | Season opens — first balls and krewe events begin |
 | Late January | Early neighborhood parades, Krewe du Vieux (adult/satirical parade in Marigny/Bywater) |
 | 2 weekends before Fat Tuesday | Mid-season parades, Uptown routes, crowds building |
-| Friday before Fat Tuesday | Krewe of Endymion (one of the largest parades) |
-| Saturday before | Krewe of Bacchus — superkrewe, massive floats, celebrity monarchs |
+| Saturday before Fat Tuesday | Krewe of Endymion (one of the largest parades, Mid-City route) |
+| Sunday before | Krewe of Bacchus — superkrewe, massive floats, celebrity monarchs |
 | Lundi Gras (Monday before) | Krewe of Proteus, Krewe of Orpheus (co-founded by Harry Connick Jr.) |
 | Fat Tuesday | Krewe of Zulu (historically significant, morning), Rex (classic, follows Zulu), truck floats all day |
 
-The superkrewe weekends — the Saturday and Monday before Fat Tuesday — are when most visitors arrive. If your group wants to see the biggest parades, plan around these days. For the full parade-by-parade breakdown across the whole season, not just the headline weekend, see the [Carnival season parade calendar](/guides/nola-group-carnival-season-parade-calendar/).
+The superkrewe stretch — Saturday through Lundi Gras Monday before Fat Tuesday — is when most visitors arrive. If your group wants to see the biggest parades, plan around these days. For the full parade-by-parade breakdown across the whole season, not just the headline weekend, see the [Carnival season parade calendar](/guides/nola-group-carnival-season-parade-calendar/).
 
 ### Which Days to Be There
 
@@ -158,15 +158,15 @@ Either neighborhood works for a Mardi Gras base — the deeper tradeoffs (privac
 
 ### The Weekend Before Fat Tuesday (Superkrewe Weekend)
 
-**Friday (Feb 5, 2027):** Endymion parade runs in the evening. One of the largest and longest parades of the season. The route goes through Mid-City — different from the St. Charles route. Huge floats, enormous crowds.
+**Friday (Feb 5, 2027):** Night parades on the Uptown/St. Charles route. Big crowds already, and a good warm-up night before the heaviest two days.
 
-**Saturday (Feb 6):** Bacchus. A superkrewe with celebrity monarchs, massive floats, and massive throws. Runs the Uptown/St. Charles route. This is the parade most visitors build their trip around.
+**Saturday (Feb 6):** Endymion rolls in the evening. One of the largest and longest parades of the season, and the route goes through Mid-City — different from the St. Charles route. Huge floats, enormous crowds; Mid-City streets near the route fill early.
 
-**Sunday (Feb 7):** Mid-day recovery. Smaller parades. Pre-game for the final push.
+**Sunday (Feb 7):** Bacchus. A superkrewe with celebrity monarchs, massive floats, and massive throws. Runs the Uptown/St. Charles route. This is the parade many visitors build their trip around.
 
 ### Lundi Gras (Monday, Feb 8)
 
-Krewe of Proteus runs in the afternoon. Krewe of Orpheus (evening) is one of the best parades of the season — large, well-organized, excellent music on the floats.
+Krewe of Proteus rolls in the evening, followed by the Krewe of Orpheus — one of the best parades of the season — large, well-organized, excellent music on the floats.
 
 ### Fat Tuesday (Feb 9, 2027)
 
