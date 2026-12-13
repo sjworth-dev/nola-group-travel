@@ -186,6 +186,8 @@ Want a fancier night for the bride? See the [VIP night guide](/guides/nola-group
 
 7. **Don't over-plan.** Three anchors a day. New Orleans rewards spontaneity, and the [drink pace guide](/guides/nola-group-drink-pace-management-guide/) keeps night one from stealing the weekend.
 
+8. **Find out where the bachelor party is going.** If it's also New Orleans, the same weekend, base in a different neighborhood and agree on one shared moment at most — the [bachelor + bachelorette same-city guide](/guides/bachelorette-vs-bach-party-guide/) covers how to keep two parties from merging into one.
+
 ## Plan Your Trip
 
 Ready to start? Here's the order:

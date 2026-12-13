@@ -11,7 +11,7 @@ New Orleans is the best city in the country for a bachelorette party. The food i
 
 The problem most groups run into: they arrive with a vague idea ("we want to be festive") rather than a full theme. A full theme changes the experience. It gives everyone direction, makes logistics easier, generates better photos, and creates a shared identity for the weekend that elevates every moment.
 
-These five themes are fully developed — costume direction, venue list, activity schedule, and decoration logistics. Pick the one that matches your bride, your group, and your budget. If none of the five quite fits and you'd rather build a day-by-day plan from scratch, the [Bywater bachelorette itinerary](/guides/bachelorette-itinerary-bywater/) and the [general bachelorette weekend guide](/guides/bachelorette-weekend/) both cover that ground.
+These five themes are fully developed — costume direction, venue list, activity schedule, and decoration logistics. Pick the one that matches your bride, your group, and your budget. If none of the five quite fits and you'd rather build a day-by-day plan from scratch, the [Bywater bachelorette itinerary](/guides/bachelorette-itinerary-bywater/) and the [general bachelorette weekend guide](/guides/bachelorette-weekend/) both cover that ground. And if the groom's crew picked New Orleans for the same weekend, read the [bachelor + bachelorette same-city guide](/guides/bachelorette-vs-bach-party-guide/) before anyone books a house.
 
 ---
 

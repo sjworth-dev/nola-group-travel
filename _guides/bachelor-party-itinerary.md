@@ -28,7 +28,7 @@ This is the itinerary. Steal it. Adjust for your group. Run it. If you're still 
 
 ## The Setup: What Kind of Group Is This?
 
-Not every bachelor party is the same. Before you run this itinerary, answer two questions:
+Not every bachelor party is the same. Before you run this itinerary, answer a few questions:
 
 **Activity level?**
 - High activity crew: Add morning golf or fishing Thursday or Friday
@@ -38,6 +38,8 @@ Not every bachelor party is the same. Before you run this itinerary, answer two 
 - Budget: Villa split is cheap per person, skip the fancy dinner, cook one night
 - Mid-range: Villa + one nice dinner + activities
 - Bougie: Private chef one night, private event space, the works
+
+**Is the bachelorette in town too?** If both parties land in New Orleans the same weekend, keep them in separate rentals and limit the crossover to one brunch. The [bachelor + bachelorette same-city guide](/guides/bachelorette-vs-bach-party-guide/) has the rules.
 
 This itinerary assumes a mid-range, activity-curious crew at typical bachelor-party size. Adjust accordingly.
 
