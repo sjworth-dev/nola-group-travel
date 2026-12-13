@@ -20,7 +20,7 @@ This guide covers the logistics. The events page on this site covers dates. Read
 - [ ] Book accommodation early — for the largest selection, book 6+ months out
 - [ ] Identify which parades your group wants to prioritize — map out the route
 - [ ] Plan transportation from the airport well before you arrive (rideshare surges)
-- [ ] Assign a group point person to track daily parade schedules and street closures
+- [ ] Assign a group point person to track daily parade schedules and street closures — including the ones between the airport van and your front door (the [check-in and checkout playbook](/guides/group-check-in-check-out-guide/) covers arrival and Ash Wednesday departure)
 - [ ] Set a meeting point at your rental for when the group inevitably splits up
 - [ ] Bring or order costumes before you arrive — local costume shops run out
 - [ ] Stock your rental kitchen before Fat Tuesday — grocery stores get picked over

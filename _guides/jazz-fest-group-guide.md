@@ -63,7 +63,7 @@ The Fair Grounds are in Mid-City, about 3-4 miles from the French Quarter and do
 
 **Rideshare:** Works well early in the day, surges heavily after the festival ends when everyone tries to leave at once. Budget 2-3x normal pricing for post-fest departure, especially on headliner nights. The [rideshare master guide](/guides/nola-group-ride-share-master-guide/) covers how to split a group across cars without anyone waiting 40 minutes for a surge-priced ride.
 
-**Official shuttles:** Jazz Fest operates official shuttle service from several downtown pickup points. For large groups, this is often the most practical option — fixed schedule, no surge pricing, and you skip the post-fest rideshare queue. Check the official festival website for current shuttle routes and pricing each year.
+**Official shuttles:** Jazz Fest operates official shuttle service from several downtown pickup points. For large groups, this is often the most practical option — fixed schedule, no surge pricing, and you skip the post-fest rideshare queue. Check the official festival website for current shuttle routes and pricing each year. And plan the trip's last morning before you arrive: Monday after the final weekend, half the festival heads to MSY at once, so the [check-in and checkout playbook](/guides/group-check-in-check-out-guide/) is worth a read before anyone books a late flight.
 
 **Streetcar + walk:** Take the St. Charles or Canal Streetcar to Canal Street, then transfer or walk/bike. The city is flat. A 20-minute walk from a Streetcar stop is manageable in the morning; harder in the heat of the afternoon.
 
