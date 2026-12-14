@@ -1,241 +1,233 @@
 ---
-title: "Group Tipping Etiquette in New Orleans"
-description: "Automatic gratuity on large party tabs, how to prep your group before arrival, how service economics change when the whole crew shows up, and how to handle the bill split without ruining the trip."
+title: "Tipping in New Orleans for Groups: Auto-Grat and Splits"
+description: "Read the bill before you tip: big tables usually carry auto-grat already. Who to tip in New Orleans, how much, and the one-card split that ends the argument."
 category: "Planning & Logistics"
 card_title: "Group Tipping Guide"
 card_description: "Automatic gratuity, bill splits, and how service economics change when you're at full headcount. Brief your crew before arrival."
-date: 2026-08-19
+date: 2026-12-14
 ---
 
-Nothing ends a good dinner faster than the bill split argument. Nothing embarrasses a group faster than trying to tip incorrectly at a restaurant where the servers have been running food for 18 people for two hours.
+Verdict: read the bill before anyone touches the tip line. At a big table in New Orleans, the gratuity is usually already on the check, and the single most common group money mistake here isn't under-tipping — it's tipping twice and finding out at the hotel bar.
 
-New Orleans has a strong service culture. Servers, bartenders, musicians, and hospitality workers are skilled professionals. Groups that understand the economics—and brief their crew accordingly—have a fundamentally better experience than groups that wing it.
+The second verdict: tip musicians in cash, generously, every time you stop. This is a city where a lot of the best entertainment runs on a bucket at the front of the stage, and your crew is the audience it was built for.
 
-This is the briefing.
+Everything else — bartenders, guides, drivers, house staff — follows normal American rules. Brief your group once before the trip and nobody has to do math at the table. Tipping is one line in the broader [group budget](/guides/budget-guide/); the money system that keeps it painless is in the [group money management guide](/guides/nola-group-money-management-guide/).
 
 ---
 
 ## Quick Checklist
 
-- [ ] Tell your group about automatic gratuity before the first dinner
-- [ ] Agree on a single-payer system before you sit down at each restaurant
-- [ ] Never double-tip on a large party bill (it happens constantly)
-- [ ] Tip musicians at Frenchmen Street — the tip jar is their income
-- [ ] Brief your group on the walk-around cup and open container rules
-- [ ] Decide your Splitwise or Venmo approach before the trip starts
-- [ ] Factor tipping into your per-person budget (not an afterthought)
+- [ ] Send the tipping briefing (template below) to the group chat before the first dinner
+- [ ] Ask about the large-party gratuity when you book each restaurant, not when the check lands
+- [ ] Name one payer per meal before anyone orders
+- [ ] Scan every group check for an auto-grat line *and* any separate surcharge line
+- [ ] Get a stack of small bills for musicians, bands, and drivers on day one
+- [ ] Set up Splitwise (or your shared-expense app of choice) before anyone lands
+- [ ] Put tipping in the per-person budget from the start, not as an afterthought
 
 ---
 
-## Automatic Gratuity: How It Works
+## Automatic Gratuity: Read Before You Tip
 
-### The Standard
+### What to Expect
 
-Most New Orleans restaurants add automatic gratuity (auto-grat) to parties of 6 or more. Once your group hits double digits, auto-grat is universal — no [restaurant](/guides/restaurant-guide/) waives it for a big table.
+Most sit-down restaurants in New Orleans add an automatic gratuity to large parties. The threshold and the percentage are each restaurant's call — it's often around six guests, and often in the high teens to low twenties — so ask when you book. Once the trip goes double-digit, assume it's on the check until the server tells you otherwise.
 
-**Typical rate:** 18-20%, though some restaurants set it at 22% or higher.
-
-This is not optional. It is built into the bill. You see it as a line item on the check before any additional tip line.
+It appears as its own line on the bill, above the blank tip line. That blank line is for optional extra, not the main tip.
 
 ### The Double-Tip Problem
 
-Every large group does this at least once: the bill comes out, someone looks at the tip line and assumes no tip was included, and adds 20% on top of the already-included 18% auto-grat.
+Every big group does this at least once. The check comes out, someone glances at the empty tip line, assumes nothing's included, and adds 20% on top of the auto-grat that's already there.
 
-You've now tipped 38%. The server did not complain. You are now annoyed.
+You've now tipped close to 40%. The server is delighted. Your organizer is not.
 
 **How to avoid it:**
 
-1. Tell your group before you sit down: "This restaurant adds 18% automatically. Do not add more unless the service was exceptional."
+1. Ask at booking: "Do you add gratuity for a party our size, and what percentage?" Put the answer in the group chat.
+2. The payer scans the check before it gets passed around. Find the gratuity line and say it out loud.
+3. Leaving the extra tip line blank is normal and expected when auto-grat is on the bill.
 
-2. Scan the bill before it goes to the table. Find the auto-grat line. Point it out.
+### The Line That Isn't a Tip
 
-3. The additional tip line on the receipt is meant for supplemental tips if you want to go above the auto-grat. Leaving it blank is completely normal and expected.
+Some restaurants also print a separate surcharge or fee on the check — wording varies (kitchen, staff, wellness, service). Treat it as its own thing: it may not go to your server the way a gratuity does. If the wording is unclear, ask. That's not rude; it's how you know whether to add anything on top.
 
 ### When to Add More
 
-Auto-grat is the floor, not the ceiling. If the service was genuinely excellent—especially for a group that required significant coordination—adding to auto-grat is appropriate.
+Auto-grat is the floor, not the ceiling. If the server ran a long, complicated table well — staggered arrivals, allergies, a toast, three people leaving early — supplementing it is the right call.
 
-Good benchmark: 25-30% total tip for excellent service, which means adding 5-10% on top of the auto-grat.
-
-| Service quality | Total tip target | Action |
-|----------------|-----------------|--------|
-| Standard | 18-20% | Auto-grat handles it, leave the line blank |
-| Good | 22-25% | Add a small supplement |
-| Excellent | 25-30% | Add a meaningful supplement |
-| Below expectation | 15-18% | Speak to a manager first; auto-grat may still apply |
+| Service | What to do |
+|---|---|
+| Standard | Auto-grat covers it. Leave the extra line blank. |
+| Good, with real coordination | Add a small supplement on top |
+| Excellent, the table was a lot of work | Add a meaningful supplement — this is the night to round up |
+| Genuinely bad | Talk to a manager before the check; don't just quietly zero the extra line and stew |
 
 ---
 
-## The Service Economics for Large Groups
+## Why the Big Table Costs What It Costs
 
-Understanding how serving a large group works changes your relationship to the tip.
+Understanding the workload makes the auto-grat feel less like a tax.
 
-### What a Server Is Managing for Your Crew
+### What the Server Is Juggling for Your Crew
 
-- Individual drink orders from people who all want different things
-- Food orders from people with substitutions, allergies, and last-minute changes
-- Multiple courses timed so everyone gets food together
-- Check management (who's paying, who's splitting, who's leaving early)
-- A dining room where their other tables are also watching how much attention your group gets
+- A dozen-plus drink orders, half of them changing mid-round
+- Food orders with substitutions, allergies, and someone who "just wants to try a bite of yours"
+- Courses timed so everyone eats together
+- Check logistics: who's paying, who's splitting, who's leaving for the show at 9
+- Every other table in the room, watching how much attention your group is getting
 
-Serving a group of 18 is roughly equivalent to serving 3-4 normal tables simultaneously—except the complexity is higher because everyone's decisions are linked.
+A large party is several tables' worth of work braided into one, and it usually occupies that section for most of the night. Auto-grat exists so the server isn't gambling on twenty strangers' arithmetic.
 
-**The economic reality:** One server for a large party earns the same auto-grat regardless of how many hours they've been working. Auto-grat is not "extra"—it's the appropriate compensation structure for the workload involved.
+### Support Staff
 
-### Bussers and Support Staff
-
-At better restaurants, a portion of the tip is shared with bussers, food runners, and bar staff who supported the table. This is invisible to the customer but relevant: auto-grat money doesn't all go to one person.
-
-### Bartenders
-
-Bars typically don't add auto-grat unless you've got a tab at a private event or a reserved section. The standard for bar service: $1-2 per drink, or 20% of the tab. For large groups running a tab at a single bar, 20% at tab close is the move.
-
-Don't tip per drink if you're planning to run a tab and tip at the end. But if you're doing cash drink-by-drink transactions, tip on each drink.
+At many restaurants, tips are shared with bussers, food runners, and the bar. You won't see it, but it's another reason the auto-grat isn't padding.
 
 ---
 
-## The Bill Split: How to Handle It
+## Bars and Day Drinking
 
-### The One-Card-Per-Table Rule
+Bars don't usually add auto-grat unless you've booked a private event or reserved section. The standard US norm holds: roughly a dollar or two per drink, or about 20% of the tab.
 
-One person pays. Everyone else Venmos them. This is the correct approach.
+- **Running a tab:** one tab, one card, tip at close. Don't tip per drink and again at the end.
+- **Paying per round:** tip on each round.
+- **Go-cups:** taking a drink to walk out with doesn't change the tip. The [open container rules](/guides/nola-group-open-container-law-guide/) — plastic only, no glass — are the part to brief.
+- **Labor-intensive cocktails:** a bartender who just shook twelve Ramos Gin Fizzes earned more than the tab says. Round up.
 
-Splitting a bill for 15 people onto 15 credit cards is a nightmare for the server and takes 20-30 minutes. Some restaurants won't do it at all. Many will split to a maximum of 4-5 cards.
-
-**Before every restaurant:** Designate the payer. The payer should have the highest credit limit or the most flexible card in the group. The group Venmos or Splitwises the payer before leaving the restaurant or within 24 hours.
-
-### Even Splits vs. Itemized
-
-**Even split (recommended):** Total bill divided by number of people. Simple. Fast.
-
-**Itemized:** People pay for exactly what they ordered. Creates arguments when someone ordered the $28 entrée and someone else ordered the $18 entrée. Sometimes appropriate (one person didn't drink, one person had two extra appetizers) but generally not worth the friction.
-
-The social rule: unless the difference is dramatic, even splits are the right move. The person who drank two extra cocktails is probably aware of it and will round up.
-
-### Handling the "I Don't Drink" Situation
-
-This comes up every trip. Someone in the group doesn't drink or barely drank and objects to paying an equal share of the bar tab.
-
-**The correct approach:** Acknowledge it. Have a rough accounting. Add a non-drinker adjustment (typically 30-40% less than the per-drinker split). This requires a slightly more careful accounting but is fair.
-
-**The incorrect approach:** Making the non-drinker pay the same as the person who had five cocktails, or making the five-cocktail person feel guilty about it.
-
-Decide your group's policy on this in the group chat before the trip. It avoids conflict later.
-
-### Splitwise Setup
-
-Download Splitwise before the trip. Add all group members. Set a default "group" for the trip. Every shared expense goes into Splitwise. Settle at the end.
-
-This eliminates 90% of the money awkwardness. Someone pays for the group Uber. Goes into Splitwise. Someone buys the beer run. Goes into Splitwise. Nobody's tracking in their head. Pair it with a [group communication plan](/guides/group-communication-guide/) — the money conversation goes smoother when the logistics conversation is already handled.
+If you're doing a full-day crawl, the [day-drinking guide](/guides/nola-day-drinking-guide/) covers pacing; the [bar buyout guide](/guides/nola-group-bar-buyout-guide/) covers what changes when you rent the room.
 
 ---
 
-## Tipping Street Musicians and Performers
+## The Bill Split: One Card, Then Settle
 
-New Orleans has a world-class street music culture. The people performing in Jackson Square, on Royal Street, on Frenchmen Street—these are often professional musicians who have chosen to play outside because they can and because it's part of the city's culture.
+### The One-Card Rule
 
-**The rule:**
+One person pays. Everyone else reimburses them. That's the whole system.
 
-If you stop to listen, tip. If you're just walking by, tip anyway if they were good.
+Splitting a check for fifteen onto fifteen cards slows the server down for everyone in the section, and some restaurants cap how many cards they'll run. Ask at booking if separate checks matter to you; don't spring it at the end.
 
-**For a group:** If 15 people stop to listen to a brass band for 10 minutes, the band should get a meaningful contribution. Pass a hat or designate one person to tip on behalf of the group.
+**Before every meal:** name the payer. Rotate the role so no one carries the whole trip on one card. Everyone settles through Splitwise or Venmo the same day.
 
-**Frenchmen Street venue tip jars:** At the Art Market and the clubs on Frenchmen, tip jars on stage are the musicians' direct income on top of any venue payment. These are [live music](/guides/live-music-guide/) professionals. Tip accordingly—$5-10 per person over an evening is appropriate if you're spending the night on Frenchmen.
+### Even Split vs. Itemized
+
+**Even split (the default):** total divided by headcount. Fast, and it ends the evening on a good note.
+
+**Itemized:** fair in theory, an argument in practice. Use it only when the gap is dramatic — someone skipped dinner entirely, or one person ordered the seafood tower solo.
+
+### The "I Don't Drink" Problem
+
+It comes up on almost every trip. Somebody didn't drink, and paying an even share of a bar-heavy bill feels wrong to them — because it is.
+
+**The fix:** decide a policy in the group chat before the trip. The cleanest is food-even, drinks-separate: split the food evenly, and the people who drank split the bar portion. It's a minute of extra math and saves a week of quiet resentment.
+
+### One Shared-Expense App
+
+Download Splitwise (or equivalent) before the trip, add everyone, and log every shared cost: the rideshare, the grocery run, the brass band deposit. Settle once at the end. The money conversation goes smoother when the [group communication plan](/guides/group-communication-guide/) is already handled.
 
 ---
 
-## Second Line and Brass Band Tips
+## Musicians, Brass Bands, and Second Lines
 
-If you hire a brass band for a [private second line](/guides/second-line-guide/) or a private event (very common for bachelorette parties, birthday celebrations, rehearsal dinners), tipping is handled differently:
+This is where New Orleans tipping actually differs from home.
 
-- The agreed fee for the performance is the base
-- Additional tip of 15-20% for the band is customary and appreciated, especially for a long set or a particularly good performance
-- Tip the band leader directly, who distributes to musicians
-- Don't tip each musician individually in addition—the band leader handles the split
+### Street and Club Musicians
+
+**The rule:** if you stop to listen, tip. If twenty people stop for a brass band on Royal Street, the band should be able to tell.
+
+- Have one person tip for the group, or pass the cash around — a big group drifting off without tipping is noticed.
+- In the clubs, the tip jar or bucket is part of how the band gets paid, on top of any cover. On a night of [live music](/guides/live-music-guide/), plan to tip at every room you stay in for more than a song or two.
+- Small bills matter. Musicians can't break your twenty while playing.
+
+The detailed protocol — per-song tips, requests, whole-band vs. individual players — lives in the [live music tipping guide](/guides/nola-group-live-music-tipping-protocol-guide/).
+
+### Hired Bands and Private Second Lines
+
+If you've booked a band for a [private second line](/guides/second-line-guide/) or an event, the contract fee is the base.
+
+- A tip on top is customary when the set was great — agree on an amount in advance so it's not a scramble on the sidewalk
+- Hand it to the bandleader, who splits it with the band
+- Check whether the booking already includes gratuity before adding more
+
+The [brass band hire guide](/guides/nola-group-brass-band-hire-logistics-guide/) covers the booking side.
 
 ---
 
-## Hotel and Villa Staff
+## Everyone Else on the Trip
 
-**At hotels:** Standard tipping applies—$2-5 per bag for bellhops, $3-5 per night for housekeeping, $5-10 for concierge help.
+| Who | Standard practice | Group note |
+|---|---|---|
+| Restaurant server | Check for auto-grat first | Supplement for a hard table |
+| Bartender | About a dollar or two a drink, or ~20% of a tab | One tab per crew |
+| Street/club musicians | Cash in the bucket when you stop | One person tips for the group, or everyone chips in |
+| Tour guides | Customary tip at the end of a walking, food, or [swamp tour](/guides/nola-swamp-tour-guide/) | Collect it in the van, hand it over once |
+| Drivers (rideshare, shuttle, party bus) | In-app for rideshare; cash or per contract for hired vehicles | Check the contract for built-in gratuity |
+| Hotel staff | Standard US hotel norms for bell, housekeeping, concierge | Leave housekeeping tips daily, not at checkout |
+| Private chef / caterer | Check the contract; tip on top if not included | Same logic as a hired band |
+| Rental cleaners | Usually built into the cleaning fee | Leave the house in reasonable shape — that's the real tip |
 
-**At private villas:** Different structure than hotels. There's typically no daily housekeeping staff. Cleaning is handled on checkout.
+If a rental host or manager went out of their way — an early bag drop, a midnight AC fix — a direct thank-you tip is a nice gesture, not an obligation. The [check-in and checkout playbook](/guides/group-check-in-check-out-guide/) covers the rest of the house side. For hiring a cook, see the [private chef guide](/guides/private-chef-guide/).
 
-Check your rental agreement—some properties ask groups to leave the space in a baseline clean condition. Leaving a genuine mess for cleaning staff is poor form regardless of what's "included."
+---
 
-If the property has staff who helped during your stay (early check-in, extra supplies, maintenance issues handled quickly), a direct tip is always appropriate. $20-50 depending on the extent of the help is reasonable.
+## Busy-Weekend Notes
+
+Tipping norms don't change with the calendar, but the table logistics do.
+
+- **Mardi Gras** (Fat Tuesday is February 9, 2027) and the spring festival stretch are peak season. Expect more restaurants to steer big parties toward set menus, deposits, or private rooms — and those packages often build gratuity in. Read the contract.
+- **October** is peak too. Same advice.
+- **Summer and January** are the soft months. Big tables are easier to land, and the auto-grat rules are exactly the same.
+
+The [restaurant guide](/guides/restaurant-guide/) and the [landmark restaurant booking guide](/guides/nola-group-landmark-restaurant-booking-guide/) cover how to get the table in the first place.
 
 ---
 
 ## Pre-Trip Briefing Template
 
-Send this to your group chat before the trip:
+Paste this into the group chat before anyone lands:
 
-> "Quick heads up on tipping in NOLA for our group:
+> "Quick tipping rundown for NOLA:
 >
-> **Restaurants:** Most places add 18-20% gratuity automatically for groups our size. You'll see it on the bill. Don't add more tip unless you want to—the auto-grat covers the server.
+> **Restaurants:** Big tables usually get gratuity added automatically. The payer will check. Don't add more unless the service was great.
 >
-> **Bars:** Standard 20% on tabs. $1-2 per drink if you're paying cash by the round.
+> **Bars:** About 20% on tabs, a buck or two per drink if paying per round.
 >
-> **Bill splits:** We're doing one card per table. I'll pay and you Venmo me. Use Splitwise for other shared costs.
+> **Bills:** One card per meal, then Splitwise. Non-drinkers split food only.
 >
-> **Street musicians:** Tip if you stop to listen. It's their living."
+> **Music:** Bring small bills. If we stop to listen, we tip."
 
-Two minutes of prep eliminates most of the awkwardness.
+Two minutes of prep. Saves a week of side-eye.
 
 ---
 
-## The Budget Reality: Tipping Adds Up
+## Budgeting the Tips You'll Actually Pay
 
-Groups under-budget for tipping more often than any other expense. Here's the honest accounting:
+Auto-grat is inside your restaurant budget already. The tips that blindside people are the cash ones: musicians, guides, drivers, the extra on a great night. Give them their own line in the [per-person budget](/guides/budget-guide/) rather than hoping they come out of "miscellaneous."
 
-### Per-Person Tipping Budget (3-Night Trip)
-
-| Activity | Frequency | Per Person | Total |
-|----------|-----------|-----------|-------|
-| Sit-down dinners (auto-grat covered) | 2 dinners | $0 extra | $0 |
-| Bar tabs (tip on top) | 3 nights | $20-40/night | $60-120 |
-| Street musicians / Frenchmen | 2 nights | $10-20 | $20-40 |
-| Private activity tip (tour guide, etc.) | 1 activity | $10-20 | $10-20 |
-| Other miscellaneous | — | $20-30 | $20-30 |
-| **Total** | | | **$110-210** |
-
-This is real money. Build it into your [per-person trip budget](/guides/budget-guide/) from the start.
+For a cheap version of the whole trip, the [budget itinerary](/guides/budget-itinerary-guide/) is honest about where the money goes.
 
 ---
 
 ## Pro Tips
 
-1. **Tell your group about auto-grat before the first dinner.** Not at the table when the bill comes. Before.
-
-2. **Designate the payer before you sit down.** Not when the check arrives. Before you order.
-
-3. **Never tip the auto-grat amount in cash on top of a card payment.** This doesn't help the server—it's confusing and often gets returned.
-
-4. **Carry some cash.** Street musicians, emergency tip moments, the walk-up window at Café Du Monde, parking attendants. NOLA is more cash-friendly than most cities.
-
-5. **The person who complained about service the most should tip the most.** If you made the server's job harder with substitutions and special requests, don't be the person who tips least.
-
-6. **When in doubt, round up.** Servers are skilled professionals, cost of living is real, and a group of 20 is a significant request of any restaurant.
-
-7. **Tip in the context of the effort, not just the check size.** A bartender who made 12 Ramos Gin Fizzes worked harder than the check total reflects.
-
----
-
-## The Service Culture Is Why the City Works
-
-New Orleans service workers are professionals who have chosen a demanding craft in one of the most service-dependent cities in the country. The restaurant industry is genuinely woven into the city's identity in a way that goes beyond most other places.
-
-Tip well. Brief your crew. The economics are clear. The expectation is clear. Groups that understand this leave better relationships and better memories behind them.
+1. **Ask about gratuity when you book.** "What's your large-party policy?" is a normal question and prevents every problem in this guide.
+2. **The payer reads the check first.** Before it's passed down the table. Every time.
+3. **Small bills are infrastructure.** Get them on day one, from your bank at home or an ATM that dispenses smaller notes.
+4. **Rotate the payer role.** One person fronting every dinner gets a cash-flow problem and a grudge.
+5. **The person who made the order hardest tips most.** Six substitutions and a split check? You know who you are.
+6. **Tip the musicians you remember.** If you're still talking about the band at breakfast, you underpaid them.
+7. **Decide the non-drinker policy before the trip.** Settling it on night three is how friendships end.
 
 ---
 
 ## For a Big Group
 
-One reason a shared roof beats scattered hotel rooms for tipping friction: the group settles as one house, not eight separate room charges. It's the same logic behind the [hotel vs. villa](/guides/hotel-vs-villa-guide/) decision generally — one property, one bill, split by headcount.
+The stay shapes how much bill-splitting you do. A whole-house rental with a full kitchen moves some meals in-house, so shared costs — groceries, the bar cart, a private chef — run through one tab; a hotel block keeps every bill separate by default. The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) lays out that tradeoff.
 
-**Editorial examples of what fits:** whole-house rentals (The Mazant, a Bywater guesthouse that sleeps 18, is one example) put the whole crew under one roof with a full kitchen, so shared costs — groceries, the bar cart, a private chef — run through one tab instead of a dozen personal cards. Heirloom's large-format homes across the Lower Garden District and Central City work the same way for groups that want deeper inventory or a short-notice booking. A hotel room block gives mixed-budget groups the option of separate bills and separate keys instead. None of these is a booking recommendation — pick by fit.
+**Editorial examples of the field, by fit:**
 
-For the largest selection, book 6+ months out.
+- **One house, one tab:** The Mazant (a Bywater guesthouse sleeping up to 18) or one of Heirloom's large-format homes in the Lower Garden District and Central City.
+- **Separate units, separate bills:** The Revelry (apartment-style floors in Central City), The Natchez Vacation Rentals (apartments sharing a pool), Roami's downtown apartment-hotel units, or Hotel Perle's group suites in the CBD/Warehouse District.
+- **Everyone holds their own key and bill:** a hotel room block at The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, or Hotel Saint Vincent.
+
+None of these is a booking recommendation — pick by how your crew wants to split money. For the largest selection, book 6+ months out. Start with the [plan-a-group-trip hub](/guides/plan-a-group-trip/) if you're still sequencing decisions.
 
 [See where to stay for large groups →](/where-to-stay/)
