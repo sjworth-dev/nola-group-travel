@@ -237,7 +237,7 @@ A backyard crawfish boil or a big pot of red beans and rice at the house is ofte
 
 4. **Happy hour is serious here.** Many excellent restaurants run half-price oysters and drink specials from 3-6 PM. This is one of the best deals in the city for groups.
 
-5. **Tip well.** New Orleans hospitality workers are skilled professionals. The service culture here is world-class. Recognize it.
+5. **Tip well.** New Orleans hospitality workers are skilled professionals. The service culture here is world-class. Recognize it — and read the check first, because big tables usually carry [automatic gratuity](/guides/group-tipping-etiquette/) already.
 
 6. **Don't judge by the exterior.** Some of the best restaurants in the city look like nothing from the outside. The dive bar with the line is usually the right move.
 

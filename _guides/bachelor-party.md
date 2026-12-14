@@ -155,7 +155,7 @@ Worked example for a crew of twelve at mid-range: roughly $725–1,075 each, so 
 
 - **Collect before you book.** Deposit first, reservation second. Every time.
 - **One coordinator, one ledger.** A single Venmo/Splitwise pool, pre-loaded, topped up once mid-trip. Twelve-way check splits at the table are how dinners end badly.
-- **Budget the forgotten lines:** rental cleaning fees, auto-gratuity (a big-group dinner adds 20% automatically), the groom's share (the group covers him — say so in the first message so it's priced in), and one "second van" contingency.
+- **Budget the forgotten lines:** rental cleaning fees, auto-gratuity (most big-group dinners add it automatically — [check before anyone tips twice](/guides/group-tipping-etiquette/)), the groom's share (the group covers him — say so in the first message so it's priced in), and one "second van" contingency.
 - **Say the number early.** Send the per-person cost *before* anyone books flights. The awkward conversation is cheaper in month one than at checkout.
 
 ## The Messages to Send (Copy, Paste, Adjust)

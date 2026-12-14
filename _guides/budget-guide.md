@@ -7,7 +7,7 @@ card_description: "What a NOLA group trip actually costs. Line-by-line breakdown
 date: 2026-08-20
 ---
 
-**The short answer:** a 3-night New Orleans group trip runs about **$330–490 per person on a budget, $600–870 mid-range, and $1,060–1,750+ at the luxury tier** — excluding flights. The single biggest lever is a filled-to-capacity shared house; the most-forgotten line items are airport transfers, auto-gratuity on big-group dinners, and drinks.
+**The short answer:** a 3-night New Orleans group trip runs about **$330–490 per person on a budget, $600–870 mid-range, and $1,060–1,750+ at the luxury tier** — excluding flights. The single biggest lever is a filled-to-capacity shared house; the most-forgotten line items are airport transfers, [auto-gratuity on big-group dinners](/guides/group-tipping-etiquette/), and drinks.
 
 Nobody budgets honestly for New Orleans. Groups either under-budget dramatically (New Orleans is cheap, right?) or over-budget out of anxiety (we don't know what things cost here).
 
