@@ -62,7 +62,7 @@ Know the calendar before you pick your dates. It changes everything. If dates ar
 | Final weekend | Endymion, Bacchus, Orpheus | Massive |
 | Fat Tuesday | All-day parade, city-wide celebration | Maximum |
 
-The weekend before Fat Tuesday (Orpheus Sunday, Lundi Gras Monday) is often the sweet spot — big crowds, all the energy, slightly more availability than Fat Tuesday itself.
+The weekend before Fat Tuesday (Bacchus on Sunday, Orpheus on Lundi Gras Monday) is often the sweet spot — big crowds, all the energy, slightly more availability than Fat Tuesday itself.
 
 ---
 
