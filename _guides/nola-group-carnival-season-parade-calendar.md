@@ -135,7 +135,7 @@ This is the framework for a group arriving Thursday and leaving Sunday, targetin
 
 **Morning:** Slow. This is intentional. The group needs fuel for the evening and the temptation to fill the morning with activity is incorrect.
 
-**Midday:** Food. Either villa cooking or a restaurant that takes reservations — walk-in dining during Mardi Gras weekend is not reliable for a group of 20. The restaurant needs to be booked before arrival, not on the day.
+**Midday:** Food. Either villa cooking (stocked ahead — [delivery near the route mostly fails](/guides/nola-food-delivery-guide/)) or a restaurant that takes reservations — walk-in dining during Mardi Gras weekend is not reliable for a group of 20. The restaurant needs to be booked before arrival, not on the day.
 
 **Afternoon (2-5pm):** One afternoon parade, or free time in the neighborhood. The afternoon is not the highest-value window — save the group's energy.
 

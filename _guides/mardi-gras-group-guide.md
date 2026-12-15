@@ -182,7 +182,7 @@ By mid-afternoon, most of the organized parades are done. The city shifts into o
 
 2. **Wear pockets or a bag.** You'll catch beads, doubloons, cups, and stuffed animals. You need somewhere to put them. There's an actual etiquette to the catching — the [bead-throwing etiquette guide](/guides/nola-group-bead-throwing-etiquette-guide/) covers it so your group doesn't look like the out-of-towners.
 
-3. **Eat before the big parades.** Restaurants along the parade routes get overwhelmed before major parades. Either eat early or plan to eat after. Have food at the house. Drinks on the route go in cans or plastic, never glass — the [open container guide](/guides/nola-group-open-container-law-guide/) has the actual rules.
+3. **Eat before the big parades.** Restaurants along the parade routes get overwhelmed before major parades. Either eat early or plan to eat after. Have food at the house, and don't count on delivery — drivers can't reach houses near a closed route, which the [group food delivery guide](/guides/nola-food-delivery-guide/) works around. Drinks on the route go in cans or plastic, never glass — the [open container guide](/guides/nola-group-open-container-law-guide/) has the actual rules.
 
 4. **Bring wet wipes.** The city runs out of hand soap. The streets are not clean.
 

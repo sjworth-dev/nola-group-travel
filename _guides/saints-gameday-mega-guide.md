@@ -237,7 +237,7 @@ A Saints Sunday is rarely the whole trip. If you're building a longer weekend ar
 | Category | What moves the number | How to keep it down |
 |----------|----------------------|---------------------|
 | Ticket | Opponent, record, section, playoff stakes | Upper deck; skip the marquee rivalry game |
-| Pre-game food and drink | Sit-down lunch vs. bar food | Eat a big late breakfast at the rental |
+| Pre-game food and drink | Sit-down lunch vs. bar food | Eat a big late breakfast at the rental, or [call ahead for a tray](/guides/nola-food-delivery-guide/) |
 | In-stadium food and drink | Stadium pricing | Eat before you go in |
 | Transportation | Surge timing | Stay walkable; leave early or late |
 | Merchandise | Self-control | Buy before game day, away from the Dome |
