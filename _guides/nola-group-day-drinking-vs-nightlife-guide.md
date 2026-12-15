@@ -126,7 +126,7 @@ This is what most groups don't think about until they're already in the crash.
 - Hours 5-8 are where the variance starts. Some people are ready for a nap. Some are going strong. The group starts to fragment.
 - Hours 9-12 (if you push to a nightlife evening after a full day-drinking day) are where the damage happens. People who have been drinking since 10am are not functional nightlife participants at 11pm. They're loud, they're slurring, or they're asleep standing up.
 
-A full day-drinking day that ends at the pool or dinner is a great day. A full day-drinking day that tries to extend to 2am on Frenchmen Street is setting up half the group for their worst night of the trip.
+A full day-drinking day that ends at the pool or dinner is a great day. A full day-drinking day that tries to extend to 2am on Frenchmen Street is setting up half the group for their worst night of the trip — unless you build in a real dinner and a late-afternoon reset, which is exactly what the [full-day drinking playbook](/guides/nola-day-drinking-guide/) is structured around.
 
 **Nightlife pacing reality:**
 

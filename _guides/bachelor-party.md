@@ -67,7 +67,7 @@ Anchor points, not a schedule. Three commitments a day; New Orleans fills the re
 
 - **8:00am** — The activity: golf (tee times below), a fishing charter fleet, or the airboat swamp tour ([the deep-dive](/guides/nola-group-airboat-deep-dive-guide/) says bring sunglasses and a sense of humor)
 - **1:00pm** — Back to the house. Pool, grill, pre-game.
-- **3:00pm** — Nap window. Enforce it. The nap is the difference between a legendary Saturday night and a 10pm casualty.
+- **3:00pm** — Nap window. Enforce it. The nap is the difference between a legendary Saturday night and a 10pm casualty. (The [day-drinking playbook](/guides/nola-day-drinking-guide/) builds the whole day around this reset.)
 - **7:30pm** — *The* dinner (below). One good group photo before, not after.
 - **10:00pm** — The Bourbon Street lap (once, ironically, get it out of the system) then Frenchmen for the real music
 - **1:00am+** — The crew splits into night owls and pumpkin coaches. Plan for it: everyone knows the address, rideshares in twos and threes, and Verti Marte exists for a reason at 3am. The [after-midnight guide](/guides/nola-group-after-midnight-guide/) covers what's still worth doing once the clock rolls over.

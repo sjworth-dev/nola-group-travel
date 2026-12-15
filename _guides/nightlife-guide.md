@@ -11,7 +11,7 @@ The verdict: do Bourbon Street once, early, with a go-cup in hand. Then walk to 
 
 The detail matters, though, because New Orleans has no mandated last call. Bars close when they feel like it, and plenty of them don't feel like it. There's no scramble to order one more before the lights come on. That's a gift — and it's a trap if your group has no plan.
 
-This guide covers every major nightlife zone, how they work for large groups, what to expect on weekday vs. weekend nights, and the logistics of running a good night out with the whole crew without losing half of them on Bourbon Street. If your group is still deciding between a bar-crawl night and a slower day-drinking pace, the [day-drinking-vs-nightlife guide](/guides/nola-group-day-drinking-vs-nightlife-guide/) breaks down that call first.
+This guide covers every major nightlife zone, how they work for large groups, what to expect on weekday vs. weekend nights, and the logistics of running a good night out with the whole crew without losing half of them on Bourbon Street. If your group is still deciding between a bar-crawl night and a slower day-drinking pace, the [day-drinking-vs-nightlife guide](/guides/nola-group-day-drinking-vs-nightlife-guide/) breaks down that call first — and if the answer is "both, same day," the [day-drinking playbook](/guides/nola-day-drinking-guide/) is the brunch-to-Frenchmen schedule that gets everyone to the night.
 
 ## Quick Checklist
 
