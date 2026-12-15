@@ -1,235 +1,261 @@
 ---
-title: "How to Structure a Full Day-Drinking Day in New Orleans"
-description: "The complete playbook for large-group day drinking in NOLA: Bloody Mary brunch, afternoon bars with outdoor space, early happy hours, pacing, and the hydration reality."
+title: "Day Drinking in New Orleans: A Group Plan That Lasts"
+description: "Most crews peak at 4pm and are asleep by ten. The day-drinking plan that gets yours from Bloody Mary brunch to Frenchmen Street still standing."
 category: "Nightlife & Music"
 card_title: "Day Drinking Playbook"
 card_description: "Bloody Mary brunch to sunset — how to structure a full NOLA day-drinking day without wrecking your group by 7pm."
-date: 2026-08-19
+date: 2026-12-15
 ---
 
-New Orleans doesn't have a last call. Which means the day starts early and the night never technically ends. This is not an accident. The whole city is optimized for extended drinking in a way nowhere else in America is.
+Verdict: the day-drinking day is won or lost at brunch and at dinner, not at the bars in between. Eat two real meals, change neighborhoods twice, put one deliberate break in the late afternoon, and the whole crew makes it to the night. Skip any of that and you'll be ordering pizza to the rental at 8pm while two people argue about whether they're "fine."
 
-The problem: groups that don't plan it right peak at 4pm, get dinner, and pass out. Groups that plan it right are still standing at 2am.
+New Orleans makes this dangerously easy. There's no citywide last call, bars set their own hours, and in the French Quarter and the downtown core you can carry a drink between stops — in plastic, never glass. The city is built for a twelve-hour day. Your group's livers are not.
 
-This is the plan.
+So this is a structure, not a bar list. Swap in your own stops; keep the shape. If the day is part of a bigger weekend, the [trip-planning hub](/guides/plan-a-group-trip/) sequences the rest of the decisions.
 
 ---
 
 ## Quick Checklist
 
-- [ ] Eat a real breakfast before you start drinking
-- [ ] Establish the start time and the first stop in advance — don't debate it in the morning
-- [ ] Identify who is not drinking or is pacing slowly — make the route work for them too
-- [ ] Water rule: one glass of water per stop
-- [ ] Have the night plan loosely locked before the day drinking starts
-- [ ] Pre-book anything with a line (certain brunch spots)
-- [ ] Designate a "we're done here" decision-maker for each stop
-- [ ] Have a safety plan for anyone who overdoes it early
+- [ ] Eat a real breakfast or brunch before the first drink — non-negotiable
+- [ ] Lock the start time and first stop the night before; don't debate it at 10am
+- [ ] Know who isn't drinking or is pacing slow, and make the route work for them too
+- [ ] Water rule: one glass of water per stop, every stop
+- [ ] Reserve brunch and dinner for the full headcount — those are the two stops that can't absorb a walk-in crowd
+- [ ] Brief the group on [open container rules](/guides/nola-group-open-container-law-guide/): plastic cups, the right streets, nothing in the rideshare
+- [ ] Name a "we're done here" decision-maker for each stop
+- [ ] Have a plan for anyone who overdoes it early — who walks them home, and to where
 
 ---
 
-## The Structure of a Good Day-Drinking Day
+## The Shape of a Good Day-Drinking Day
 
-Here's the framework. Adjust the timeline based on when your group wakes up.
+Adjust the clock to when your group actually wakes up. Keep the order.
 
-| Phase | Timing | Location Type | Goal |
-|-------|--------|---------------|------|
-| Brunch | 10:30am – 12:30pm | Restaurant with Bloody Marys | Ease in, eat real food |
-| Afternoon bar | 1:00pm – 3:00pm | Outdoor space or bar with patio | Social, leisurely |
-| The signature stop | 3:30pm – 5:00pm | Iconic bar or specific cocktail spot | The anchor experience |
-| Sunset stretch | 5:00pm – 7:00pm | Outdoor bar or walk-around cups | Transition to evening |
-| Dinner | 7:00pm – 9:00pm | Actual food, actual table | Reset before the night |
-| Night phase | 9:00pm+ | Frenchmen Street, wherever | The real party |
+| Phase | Rough timing | Where | The job it does |
+|-------|--------------|-------|-----------------|
+| Brunch | 10:30am – 12:30pm | Sit-down restaurant, good Bloody Mary | Ease in, eat real food |
+| Afternoon bar | 1:00pm – 3:00pm | Courtyard, patio, or wine garden | Social, slow, outdoors |
+| Signature stop | 3:30pm – 5:00pm | One classic cocktail bar or daiquiri window | The stop that becomes the story |
+| The reset | 5:00pm – 7:00pm | Back at the house, or a walk | Recalibrate before dinner |
+| Dinner | 7:00pm – 9:00pm | Real table, real menu | The meal that saves the night |
+| Night | 9:00pm on | Frenchmen Street or wherever | The actual party |
+
+If your crew would rather peak in daylight and call it early, that's a legitimate choice — the [day drinking vs. nightlife guide](/guides/nola-group-day-drinking-vs-nightlife-guide/) helps you decide which kind of trip you're running before you plan the hours.
 
 ---
 
 ## Phase 1: Bloody Mary Brunch (10:30am – 12:30pm)
 
-The Bloody Mary is not an accessory. It is a meal. A properly made NOLA Bloody Mary — thick, spiced, garnished with a shrimp — is practically a food group.
+The Bloody Mary here is not an accessory. Done properly — thick, spiced, garnished like a small salad — it's halfway to a meal. The other half needs to be an actual meal.
 
-Start with a real [brunch](/guides/nola-brunch-guide/). This is the foundation of the day. Groups that skip breakfast and go straight to the bar are toasted by 4pm.
+Start with a real [brunch](/guides/nola-brunch-guide/). Groups that skip food and go straight to the bar are done by 4pm. If you want a band with it, a [jazz brunch](/guides/nola-group-jazz-brunch/) does double duty.
 
-**What to look for in a brunch spot for groups:**
-- Takes reservations or has a large patio
-- Full menu (not just brunch cocktails)
-- Good Bloody Mary program
-- Doesn't rush large groups
+**What to look for in a brunch spot for a big group:**
+- Takes reservations for your full headcount, or has a patio that can absorb you
+- Full menu, not just brunch cocktails
+- A Bloody Mary program somebody bothered with
+- Doesn't rush a long table
 
 **What to order:**
-- Bloody Mary or a Ramos Gin Fizz (it's a NOLA thing — brunch, not just cocktail hour)
-- A full plate of food. Eggs, biscuits, grillades and grits if you see it on the menu
+- A Bloody Mary, or a Ramos Gin Fizz — it's a brunch drink here, not just a cocktail-hour one
+- A full plate. Eggs, biscuits, grillades and grits if you see them
 - Water alongside everything
 
-**The pace:** Brunch should take 90 minutes to 2 hours. This is not a time to rush. Let the conversation happen, let the food land, let people arrive at different times if needed.
+**The pace:** 90 minutes to two hours. Let people straggle in. Let the food land.
 
 ---
 
 ## Phase 2: The Afternoon Bar (1:00pm – 3:00pm)
 
-Post-brunch, you need somewhere with outdoor space. The goal: be outside, have a few drinks, not feel trapped in a dark bar in the middle of the afternoon.
+After brunch you want to be outside, not in a dark bar at 1pm feeling vaguely guilty.
 
 **What to look for:**
-- Outdoor space or a patio that fits your group
-- Beer and simple drinks — don't order craft cocktails at this stage
-- Low stakes. You're not performing, you're hanging.
-- Some shade if it's summer
+- A courtyard, patio, or garden that actually fits the group
+- Beer, wine, simple drinks — the elaborate cocktail order can wait
+- Low stakes. You're hanging, not performing
+- Shade, if it's anywhere between May and September
 
-**The Bacchanal Option:** Bacchanal Wine in the Bywater is the textbook answer for this phase. Wine garden, live music starting around noon, beautiful outdoor space. You can stay for two hours and feel like you did something cultural.
+**The wine-garden option:** Bacchanal in the Bywater is the textbook answer for this phase — a wine shop with a backyard and live music on many days. Check the current hours and music schedule before you build the afternoon around it, and expect it to be busy on a nice weekend.
 
-**The Abita option:** Find a bar with Abita on draft and a porch. That's it. Bayou lager and a ceiling fan is very much a NOLA afternoon.
+**The porch option:** Find a neighborhood bar with Abita on draft and a ceiling fan. That's the whole plan. It works better than it sounds.
 
-**For very large groups:** Some bars in the Bywater and Marigny have outdoor courtyards that can accommodate 15-20 people without a formal reservation. For 20+, call ahead.
+**At full headcount:** an open courtyard can usually absorb a mid-size crowd without notice, but once the trip goes double-digit, call ahead — or look at a [private room or bar buyout](/guides/nola-group-bar-buyout-guide/) if you want the space guaranteed.
 
-**Duration:** Two hours, max. If your group is locked in for 3+ hours here, you've peaked too early. Keep the momentum going.
+**Duration:** two hours, max. Still here at hour three? You've peaked early.
 
 ---
 
 ## Phase 3: The Signature Stop (3:30pm – 5:00pm)
 
-This is the anchor experience of the day — the stop that becomes the story. Pick one thing that's specific and memorable.
+One stop that's specific and memorable. Change neighborhoods to get there — movement is what keeps the day from going stale.
 
-**Options:**
-
-| Stop Type | What to Order | Why It Works |
+| Stop type | What to order | Why it works |
 |-----------|---------------|--------------|
-| [Classic NOLA cocktail](/guides/nola-cocktail-history-tour/) bar | Sazerac or Vieux Carré | History, craft, the real thing |
-| Frozen drink window | Frozen Daiquiri | Walk-around cup, quintessential NOLA |
-| Rooftop bar | Whatever's on the menu | Views of the city mid-afternoon |
-| Jazz bar with drink minimum | Beer, whiskey | Music adds atmosphere |
-| Rum bar or tiki bar | Rum punch | Different energy, crowd-pleaser |
+| [Historic cocktail bar](/guides/nola-group-historic-bar-guide/) | Sazerac or Vieux Carré | History in a glass; the drinks were invented here |
+| Frozen daiquiri window | Frozen daiquiri | Go-cup culture at its most honest |
+| [Rooftop bar](/guides/nola-rooftop-bar-guide/) | Whatever's on the menu | The city from above, mid-afternoon |
+| Music bar with a drink minimum | Beer, whiskey | The band does the entertaining |
+| Tiki or rum bar | Rum punch | Different energy; easy crowd-pleaser |
 
-The signature stop should feel different from brunch and from the afternoon bar. Change neighborhoods. Change the vibe. Give the day a sense of movement.
+If the signature stop is the whole point of the trip for your crew, the [cocktail history tour](/guides/nola-cocktail-history-tour/) turns it into a route.
 
-**Walk-around cups:** New Orleans allows open containers of alcohol on public streets (not in glass). This is legal, normal, and one of the things that makes the city unique. The frozen daiquiri shops throughout the city are built for this. Get a drink, walk, explore.
+**Walk-around cups:** in the French Quarter and the downtown core, carrying a drink between stops in a plastic go-cup is normal. Glass is the line. Outside the tourist core, residential neighborhoods are a different story, and parks post their own rules — read the sign. Never get into a rideshare with an open cup.
 
 ---
 
-## Phase 4: The Sunset Stretch (5:00pm – 7:00pm)
+## Phase 4: The Reset (5:00pm – 7:00pm)
 
-This is the transition phase. The day drinking is winding down. The evening is starting. You need to either slow down or properly pace for the night.
+This is the phase most groups skip, and it's why most groups don't see 11pm.
 
-**Options:**
+**Back to the house.** An hour at the pool or on the porch between afternoon and dinner isn't defeat. It's the single best move in this guide. Showers, water, a snack, phone chargers. You arrive at dinner looking like people who planned this. If the house has a pool, the [pool-day drinking guide](/guides/nola-group-pool-bar-day-drinking-guide/) covers how to keep the reset from turning into Phase 3, Part 2.
 
-**Levee walk:** The Mississippi River levee has a walking path with beautiful views. It's free, you can walk with drinks from a nearby bar, and it naturally slows the pace.
+**A riverfront walk.** The Moonwalk along the Quarter's riverfront slows the pace without ending the day — the [riverfront evening guide](/guides/nola-group-riverfront-evening-guide/) has the route.
 
-**Outdoor bar with food:** A place that serves food as well as drinks lets some people eat while others drink. The food arrival naturally resets the group's energy.
+**Sit-down food.** If nobody's going back, find somewhere that serves food with the drinks. Plates arriving reset a group's energy faster than any pep talk.
 
-**Back to the villa:** An hour or two at the pool or on the porch between afternoon and evening is not a defeat. It's a recalibration. Smart groups build this in. You arrive at dinner in better shape than groups that drank continuously.
-
-**The sunset rule:** If you're outdoors and facing west around 7pm in New Orleans, stop what you're doing and watch the light. The light in New Orleans at golden hour is famous for a reason.
+**About golden hour:** it moves with the calendar. It's close to 8pm in high summer and before 5pm in December, so check tonight's sunset time before you promise anyone a view. The [sunset cocktail hour guide](/guides/nola-group-sunset-cocktail-hour-guide/) has where to be when it happens.
 
 ---
 
 ## Phase 5: Dinner (7:00pm – 9:00pm)
 
-Dinner is not optional. Dinner is the reset that makes the night possible.
+Dinner is not optional. Dinner is what makes the night possible.
 
-Groups that skip dinner after a day of drinking don't make it past 10pm. The ones that eat a real meal are still going at midnight.
+Groups that skip it after a day of drinking don't make it past 10pm. Groups that sit down to a real meal are still going at midnight.
 
 **What to eat:**
-- Protein. Rice. Bread. Something substantial.
-- Skip the bar food mindset — sit at a table, order off a menu
-- Pace of drinking slows dramatically during dinner. That's the point.
+- Protein, rice, bread. Something that will still be there at 1am
+- Sit at a table and order off a menu — this isn't the moment for bar snacks
+- Drinking slows during dinner. That's the point
 
-**Reservation logistics:** If you have 15+ people and want to eat somewhere with a kitchen rather than bar food, you need a reservation. Book it three to four days in advance. Same-day calls work for smaller groups but not for 15+.
+**Reservations:** a big table at 7:30 on a Saturday doesn't happen by walking in. Reserve when you plan the day, not the morning of — the [restaurant guide](/guides/restaurant-guide/) covers how big-table bookings work here.
 
 ---
 
-## Phase 6: The Night (9:00pm+)
+## Phase 6: The Night (9:00pm on)
 
-After a properly paced day, your group is in good shape at 9pm. You've been drinking since 11am, you've eaten, you've rested, you're ready.
+After a properly paced day, your group is in decent shape at 9pm. You've been drinking since late morning, but you've eaten twice and rested once.
 
-**Frenchmen Street is the move.** Three blocks of [live music](/guides/live-music-guide/) clubs, no cover at most spots, outdoor patios with music spilling out. Your group can flow between venues for hours.
+**Frenchmen Street is the move.** A few blocks of [live music](/guides/live-music-guide/) clubs, many running on a one-drink minimum and the tip bucket rather than a big cover. The group can flow between rooms for hours. Bring small bills for the bands.
 
-**The French Quarter:** Bourbon Street is fine for one pass, especially if anyone in the group hasn't seen it. But you're not spending the night there after you've done a proper day. Frenchmen is where the city lives.
+**Bourbon Street:** worth one pass if anyone hasn't seen it — the [Bourbon Street guide](/guides/nola-bourbon-street-guide/) tells you which hour. You're not spending a well-paced night there.
 
-**No last call:** This is the unique fact about New Orleans bars. They don't have to close. Some do (around 2-3am). Many don't. The city operates on your schedule, not the other way around.
+**No citywide last call:** bars set their own hours. Some close around 2am, some keep going. That's a gift and a trap — pick an end-of-night meeting spot before the group splinters.
 
 ---
 
 ## Pacing: The Actual Math
 
-Here's the reality of 10-12 hours of drinking:
+A twelve-hour day adds up whether anyone's counting or not.
 
-| Hours of drinking | Drinks consumed (at 1/hr) | Risk level |
-|------------------|--------------------------|------------|
-| 2 (brunch) | 2-3 | Low |
-| 4 (brunch + afternoon) | 4-6 | Medium |
-| 6 (brunch + afternoon + signature) | 6-8 | High without food |
-| 8+ (full day) | 8-10+ | Needs food, water, pacing |
+| Hours in | Drinks at roughly one an hour | What it needs |
+|----------|-------------------------------|---------------|
+| 2 (brunch) | 2–3 | Food already on the table |
+| 4 (through the afternoon bar) | 4–6 | Water at every stop |
+| 6 (through the signature stop) | 6–8 | The reset, now |
+| 8+ (full day) | 8–10+ | Dinner, water, and someone honest about who's done |
 
 **The rules that keep the day intact:**
 
-1. **One glass of water at every stop.** Not optional. Not a suggestion. Do it.
-2. **Eat at brunch, eat at dinner, snack in between.** Food is the variable that separates functional groups from embarrassing ones.
-3. **Know your group's pace.** Some people are naturally going to slow down around 4pm. That's fine. Don't peer-pressure them to keep up.
-4. **Don't do shots during day drinking.** Shots are for the night phase. During the day, stay on beer, wine, and cocktails.
-5. **The person who peaked too early needs an escort.** Decide in advance who handles this.
+1. **One glass of water at every stop.** Not every other stop. Every one.
+2. **Eat at brunch, eat at dinner, snack in between.** Food is the variable that separates functional groups from cautionary tales.
+3. **Let people slow down.** Some will fade at 4pm. Peer pressure to keep up is how a day turns into an ER visit.
+4. **No shots before dinner.** Daytime is beer, wine, and one good cocktail.
+5. **The person who peaked early needs an escort.** Decide who in advance, and where they're going.
+
+The [drink pace management guide](/guides/nola-group-drink-pace-management-guide/) goes deeper on keeping a mixed-tolerance crew together.
 
 ---
 
-## Hydration Reality
+## When You Go Changes the Day
 
-NOLA in summer is 90-95°F with 80%+ humidity — see the [weather guide](/guides/nola-weather-guide/) for the month-by-month reality. You are sweating. You are drinking. You are losing more water than you think.
+Season matters more than the bar list. Check this before you plan anything outdoors.
 
-**The math:** A 12-oz beer in 90° heat does not hydrate you. You need to actively counter-drink.
-
-**The strategy:** Every bar stop, order at least one bottled water or drink tap water. Not every other drink. Every stop.
-
-**Electrolytes:** If you're doing a big day drinking day in summer, bring electrolyte packets. This sounds paranoid until it saves your group on day two.
+| When | What it means for day drinking |
+|------|-------------------------------|
+| October | Peak season. The year's best patio weather, full crowds, and Halloween in the Quarter. Reserve brunch and dinner |
+| November – December | Pleasant afternoons, early sunsets. Move the signature stop earlier if you want daylight |
+| January | Soft season and the year's lowest rates. Cold snaps happen — have an indoor backup for the afternoon bar |
+| February – May | Peak. Carnival runs into Fat Tuesday on Feb 9, 2027, then French Quarter Fest and Jazz Fest (scheduled for April 2027; confirm on the official sites). Crowds everywhere; parade days rewrite the route entirely — see the [Mardi Gras group guide](/guides/mardi-gras-group-guide/) |
+| June – August | Soft season: heat, humidity, afternoon storms. Essence Festival over the Fourth of July weekend is the exception. Shorten the outdoor phases and lengthen the reset |
+| Late August – mid-September | The closest thing to a value window. Still hot. Hurricane season runs June through November, so watch the forecast |
 
 ---
 
-## Day Drinking Itinerary by Neighborhood
+## Heat and Hydration
 
-### If You're Staying in the Bywater
+Summer here means 90s with heavy humidity — see the [weather guide](/guides/nola-weather-guide/) for the month-by-month reality. You're sweating and drinking at the same time, and the sweating is winning.
 
-| Time | Where | Activity |
-|------|-------|----------|
-| 10:30am | Bywater restaurant | Brunch + Bloody Marys |
-| 1:00pm | Bacchanal Wine | Wine garden, live music |
-| 3:00pm | Walk to Marigny | Transition, scenic walk |
-| 3:30pm | Frenchmen Street bar | Afternoon drinks, music |
-| 5:00pm | Levee park | Sunset walk with walk-around cup |
+**The reality:** a beer in that heat does not count as hydration.
+
+**The strategy:** order water at every stop. Sit in shade. Swap one drink for a soda water somewhere in the afternoon and nobody will notice.
+
+**Electrolytes:** pack a box for a summer trip. Sounds paranoid until it saves day two — and if day two needs saving anyway, there's a [hangover recovery plan](/guides/nola-group-villa-hangover-recovery-guide/).
+
+---
+
+## Day-Drinking Routes by Home Base
+
+### If You're Staying in the Bywater or Marigny
+
+| Time | Where | What |
+|------|-------|------|
+| 10:30am | Bywater or Marigny restaurant | Brunch + Bloody Marys |
+| 1:00pm | Bacchanal or a neighborhood courtyard bar | Wine garden, maybe music |
+| 3:00pm | Walk toward the Marigny | Scenic transition |
+| 3:30pm | Frenchmen Street bar | Signature stop, early music |
+| 5:00pm | Back to the house | The reset |
 | 7:00pm | Bywater or Marigny restaurant | Dinner |
-| 9:00pm | Frenchmen Street | Night phase |
+| 9:00pm | Frenchmen Street | Night |
+
+The [Bywater bar crawl guide](/guides/nola-group-bywater-bar-crawl-guide/) has more stops for the afternoon.
 
 ### If You're Staying in the Lower Garden District
 
-| Time | Where | Activity |
-|------|-------|----------|
+| Time | Where | What |
+|------|-------|------|
 | 10:30am | Magazine Street or LGD restaurant | Brunch |
-| 1:00pm | Outdoor bar near Magazine | Afternoon drinks |
-| 3:00pm | Streetcar to French Quarter | Iconic cocktail stop |
-| 5:00pm | Royal Street, walk-around cup | Transition to evening |
-| 7:00pm | Restaurant back in LGD or Uptown | Dinner |
-| 9:00pm | Frenchmen Street | Night phase (short streetcar ride) |
+| 1:00pm | Patio bar near Magazine | Afternoon bar |
+| 3:00pm | Streetcar to the French Quarter | Historic cocktail stop |
+| 5:00pm | Streetcar back to the house | The reset |
+| 7:00pm | Restaurant in the LGD or Uptown | Dinner |
+| 9:00pm | Frenchmen Street | Night (rideshare or a longer streetcar ride plus a walk) |
+
+The [Uptown and Magazine bar crawl guide](/guides/nola-group-uptown-magazine-bar-crawl-guide/) fills in the afternoon if you'd rather not leave the neighborhood.
+
+Running this for a bride? The [bachelorette day-drinking itinerary](/guides/bachelorette-day-drinking-itinerary/) is the same skeleton with the party details filled in.
 
 ---
 
 ## Pro Tips
 
-1. **Decide the day plan the night before.** Morning debates about where to brunch while 15 people are slow to start will eat an hour of your day.
+1. **Decide the plan the night before.** A morning debate about brunch with the whole crew half-awake eats an hour.
 
-2. **The person who doesn't drink is the group MVP.** They keep the money straight, get the Ubers, and remember where you left the credit card. Appreciate them — and see the [tipping guide](/guides/group-tipping-etiquette/) for how to handle a running bar tab without the math turning into an argument.
+2. **The person who isn't drinking is the MVP.** They keep the tab straight, call the rides, and remember where the card got left. Thank them — and see the [tipping guide](/guides/group-tipping-etiquette/) for running a bar tab without the math becoming an argument.
 
-3. **Don't stay anywhere more than 2 hours.** Movement keeps the energy fresh. Long static sessions at one bar cause the group to fragment and the pace to die.
+3. **Two hours, then move.** Long static sessions fragment the group and kill the pace.
 
-4. **Skip the novelty shots.** The hurricane at Pat O'Brien's, the Hand Grenade — they're high-sugar, high-alcohol novelties. They are not the move in the middle of the day.
+4. **Skip the novelty sugar bombs before dinner.** The famous hurricane and the green souvenir-cup drinks are a one-time photo, not a daytime pace.
 
-5. **Have the night conversation at dinner.** Decide together what the night plan is before you leave the dinner table. It's much easier to agree when people are full and sober-adjacent.
+5. **Settle the night plan at dinner.** People agree faster when they're full and sober-adjacent.
 
-6. **The pool back at the villa is always an option.** If the group hits a wall at 6pm, going back to the villa for an hour before dinner is not giving up. It's the smart play.
+6. **Build the reset into the schedule.** If it's written down, nobody feels like they're quitting.
 
-7. **Walk as much as possible.** New Orleans is flat. Walking between bars burns calories, gets fresh air, and naturally paces the day in a way that riding everywhere doesn't.
+7. **Walk when you can.** The city is flat, the walk paces the day, and fresh air does more than another round.
 
 ---
 
 ## For a Big Group
 
-Everything about a long day-drinking day is better with a home base you can duck back into, and nobody worrying about a hotel lobby or scattered room keys at 2am.
+A long day-drinking day is dramatically easier with a home base you can duck back into at 5pm — somewhere with enough bathrooms, a fridge full of water, and no hotel lobby to herd people through at 2am.
 
-**Editorial examples of what fits:** a Bywater house like The Mazant — an 1880s guesthouse that sleeps 18, heated pool and spa included — puts a crew within walking distance of Bacchanal, Frenchmen Street, and the rest of the day-drinking infrastructure, useful for that hour of reset between afternoon bars and dinner. A Lower Garden District base puts you a block or two from the St. Charles Streetcar, which makes it easy to move between neighborhoods all day without parking or rideshares; Heirloom's inventory across LGD and Central City is worth checking there, or a hotel room block if the group wants separate bills and its own keys instead of one shared house. None of these is a booking recommendation — pick by fit.
+**Editorial examples of what fits (no booking recommendation implied — pick by fit):**
+
+- **Walk-to-Frenchmen base:** a Bywater house like The Mazant (an 1880s guesthouse sleeping 18, heated pool and spa) or The Lookout Inn for a group right around a dozen keeps Bacchanal and Frenchmen on foot.
+- **Streetcar base:** Heirloom's large-format homes across the Lower Garden District and Central City, or The Revelry's apartment-style floors in Central City, put the St. Charles line close by.
+- **Pool-scene base:** The Natchez Vacation Rentals pair separate apartments with a shared pool and hot tubs — a built-in Phase 4.
+- **Downtown base:** Hotel Perle's group suites or Roami's apartment-hotel units keep the Quarter walkable; a hotel room block works if the group wants separate bills and its own keys.
 
 For the largest selection, book 6+ months out.
 
