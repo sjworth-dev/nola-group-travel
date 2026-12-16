@@ -60,7 +60,7 @@ Put tips in that conversation too — brass bands, guides, drivers, and private 
 
 A table for eighteen on a Saturday night in New Orleans is a reservation made weeks out, not a walk-in. It's also the skeleton of your trip: once two or three big dinners are on the books, the days plan themselves around them.
 
-The [restaurant guide](/guides/restaurant-guide/) covers which places genuinely handle large parties — including private dining rooms — and which beloved spots will never seat your crew no matter how nicely you ask. Book the dinners, then stop. You don't need every meal planned; you need the anchor meals locked.
+The [restaurant guide](/guides/restaurant-guide/) covers which places genuinely handle large parties — including private dining rooms — and which beloved spots will never seat your crew no matter how nicely you ask. If one night needs a whole room rather than a long table, the [private event spaces guide](/guides/private-event-spaces-guide/) sorts out buyouts, courtyards, and private dining. Book the dinners, then stop. You don't need every meal planned; you need the anchor meals locked.
 
 ## Step 6: Now — and only now — the itinerary
 

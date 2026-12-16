@@ -172,7 +172,7 @@ Cost: $100-200/person including food and service. The [private chef vs. villa co
 
 ## Restaurant Options
 
-For groups over 15, a private dining room or pre-arranged large-group seating isn't optional — it's the difference between a real celebration dinner and a chaotic table-cramming situation. The [large group seating strategy guide](/guides/nola-group-large-group-seating-strategy-guide/) covers exactly what to ask when you call ahead.
+For groups over 15, a private dining room or pre-arranged large-group seating isn't optional — it's the difference between a real celebration dinner and a chaotic table-cramming situation. The [large group seating strategy guide](/guides/nola-group-large-group-seating-strategy-guide/) covers exactly what to ask when you call ahead, and the [private event spaces guide](/guides/private-event-spaces-guide/) covers the step up to a bar buyout or courtyard party.
 
 ### Upscale (The Big Night)
 

@@ -100,7 +100,7 @@ House breakfast, pack-out assignments (one person owns the fridge, one owns lost
 
 ## The Dinner
 
-One dinner should be *the* dinner. For a big group that means a private room or a dedicated section, booked well ahead — walk-ins do not happen at this size.
+One dinner should be *the* dinner. For a big group that means a private room or a dedicated section, booked well ahead — walk-ins do not happen at this size. If you want the whole room rather than a section, the [private event spaces guide](/guides/private-event-spaces-guide/) covers what "private" actually means on the contract.
 
 - **Commander's Palace** – The classic. Private rooms, turquoise everything, 25-cent martinis at lunch. The marquee choice.
 - **Compère Lapin** – Caribbean-influenced, stylish; ask about the back room.
