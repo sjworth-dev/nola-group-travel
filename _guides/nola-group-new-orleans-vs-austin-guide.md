@@ -115,7 +115,7 @@ New Orleans spreads cost more evenly across food, music, and villa accommodation
 
 **Pick New Orleans if your group has already done Austin.** A meaningful share of organizers landing here are repeat bachelorette or milestone-trip planners looking for the next city after Austin or Nashville. If that's your group, this is very likely the better next trip.
 
-For groups still deciding what kind of trip this actually is, the [girls trip guide](/guides/nola-group-girls-trip-guide/) and [bachelorette party guide](/guides/bachelorette-party/) lay out what a NOLA itinerary looks like once you commit.
+For groups still deciding what kind of trip this actually is, the [girls trip guide](/guides/nola-group-girls-trip-guide/) and [bachelorette party guide](/guides/bachelorette-party/) lay out what a NOLA itinerary looks like once you commit — and if it's the groom's weekend, the [bachelor party playbook](/guides/bachelor-party/) does the same job, hour by hour.
 
 ---
 

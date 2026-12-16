@@ -97,7 +97,7 @@ For groups renting a private villa instead of splitting hotel rooms, the [hotel 
 
 **Pick New Orleans if you've already done Nashville.** A meaningful share of the groups that end up here are repeat bachelorette-circuit organizers looking for the next city after Nashville and Charleston. If that's your group, this is very likely the better trip.
 
-For groups still deciding between destinations broadly, the [girls trip guide](/guides/nola-group-girls-trip-guide/) and [bachelorette party guide](/guides/bachelorette-party/) lay out what a NOLA itinerary actually looks like once you commit.
+For groups still deciding between destinations broadly, the [girls trip guide](/guides/nola-group-girls-trip-guide/) and [bachelorette party guide](/guides/bachelorette-party/) lay out what a NOLA itinerary actually looks like once you commit. Planning the groom's side instead? The [bachelor party playbook](/guides/bachelor-party/) runs the same decision for the guys — house, golf-or-boat morning, the one big dinner.
 
 ## Nashville or New Orleans for a Bachelorette Party?
 
