@@ -11,7 +11,7 @@ date: 2026-08-20
 
 Every generic "best time to visit" list defaults to the same script: spring and fall are shoulder season, summer is brutal, book the shoulder months for the best mix of weather and value. None of that applies here.
 
-New Orleans runs its own calendar. October is the best weather of the year and the fullest pricing to match it — not a secret bargain month. Summer is genuinely hot, and it's also the closest thing this city has to a real discount window. Spring isn't shoulder season at all; it's Mardi Gras, French Quarter Fest, and Jazz Fest stacked back to back, which makes February through May the single longest peak stretch most destinations don't have.
+New Orleans runs its own calendar. October is the best weather of the year and the fullest pricing to match it — not a secret bargain month. Summer is [genuinely hot](/guides/nola-weather-guide/), and it's also the closest thing this city has to a real discount window. Spring isn't shoulder season at all; it's Mardi Gras, French Quarter Fest, and Jazz Fest stacked back to back, which makes February through May the single longest peak stretch most destinations don't have.
 
 This guide exists because that inverted calendar is scattered across a dozen other pages on this site — the [festival calendar](/guides/festival-season-calendar/), the [shoulder season guide](/guides/shoulder-season-guide/), the [October guide](/guides/nola-group-october-guide/) — but never assembled into one place a group organizer can use to actually pick a month. Here it is, straight through. If you're still at the "where do we even start" stage, the [group trip planning hub](/guides/plan-a-group-trip/) puts the dates decision in order with everything else.
 
@@ -33,7 +33,7 @@ This guide exists because that inverted calendar is scattered across a dozen oth
 
 Most U.S. destinations follow a simple rhythm: summer is peak, spring and fall are shoulder, winter is quiet. New Orleans doesn't follow it, and treating it like it does is the single most common planning mistake group organizers make here.
 
-**Peak season is October, and February through May.** October is peak because of weather, not a festival calendar quirk — it's the first real relief from summer heat, plus a Halloween scene the whole city leans into ([Voodoo Fest](/guides/nola-voodoo-fest-guide/), the old City Park anchor, hasn't run since 2019). February through May is peak because it's Mardi Gras, French Quarter Fest, spring crawfish season, and Jazz Fest, one after another with barely a gap. Even the free neighborhood events, like [Bayou Boogaloo](/guides/nola-group-bayou-boogaloo-guide/), land inside it.
+**Peak season is October, and February through May.** October is peak because of weather, not a festival calendar quirk — it's the first real relief from summer heat, plus a Halloween scene the whole city leans into ([Voodoo Fest](/guides/nola-voodoo-fest-guide/), the old City Park anchor, hasn't run since 2019). February through May is peak because it's Mardi Gras, French Quarter Fest, [spring crawfish season](/guides/nola-group-spring-crawfish-festival-season-guide/), and Jazz Fest, one after another with barely a gap. Even the free neighborhood events, like [Bayou Boogaloo](/guides/nola-group-bayou-boogaloo-guide/), land inside it.
 
 **Soft season is June through August, and January.** Summer means heat, humidity, and afternoon thunderstorms that clear out both crowds and rates — real value, if your group can handle the weather. A June trip can still have an anchor: the free [Creole Tomato Festival](/guides/nola-group-creole-tomato-festival-guide/) is an easy French Market morning. January is the lull after the holidays and before Mardi Gras ramps up: the year's cheapest rates, full city operations, cold snaps possible. A mid-month [Restaurant Week](/guides/nola-group-restaurant-week-guide/) gives a food-minded crew a reason to book it.
 
@@ -48,13 +48,13 @@ Most U.S. destinations follow a simple rhythm: summer is peak, spring and fall a
 | January | Soft | Cool, 50s–60s, occasional cold snap | Post-holiday lull, Sugar Bowl early in the month, Mardi Gras season begins Jan 6 | Year's best rates, if you go before parade season builds |
 | February | Peak (partial) | Mild, 50s–60s | Mardi Gras season ramps; Fat Tuesday date shifts annually | Early weeks are a real value window; final 1–2 weeks are full peak |
 | March | Peak (variable) | Warming, 60s–70s | Mardi Gras if it falls here, St. Patrick's Day, Super Sunday | Depends entirely on where Fat Tuesday lands that year |
-| April | Peak | Warm, 70s–80s | French Quarter Fest, Jazz Fest weekend one, Zurich Classic | Among the busiest, most expensive months of the year |
+| April | Peak | Warm, 70s–80s | [French Quarter Fest](/guides/french-quarter-fest/), Jazz Fest weekend one, Zurich Classic | Among the busiest, most expensive months of the year |
 | May | Peak | Warm, 70s–80s | Jazz Fest weekend two, crawfish season winding down | Same story as April — book far ahead |
 | June | Soft | Hot, 80s–90s, humid | Creole Tomato Festival, Bayou Boogaloo, hurricane season begins | First real value month; heat is the tradeoff |
 | July | Soft | Hottest, 90s+, humid | Independence Day, Essence Festival (Fourth of July weekend spike) | Cheap and quiet, except the [Essence Fest weekend](/guides/essence-festival/) |
-| August | Soft | Hottest, 90s+, humid | Satchmo SummerFest early in the month, [Red Dress Run](/guides/nola-group-red-dress-run-guide/) mid-month | Deep-value month; the crowd spike comes with Labor Day weekend |
+| August | Soft | Hottest, 90s+, humid | [Satchmo SummerFest](/guides/nola-group-satchmo-summerfest-guide/) early in the month, [Red Dress Run](/guides/nola-group-red-dress-run-guide/) mid-month | Deep-value month; the crowd spike comes with Labor Day weekend |
 | September | Transitional | Still hot, easing late in month | [Southern Decadence](/guides/lgbtq-southern-decadence-guide/) over Labor Day weekend (September 2–6, 2027), Saints season kicks off | Late August through mid-September is the real shoulder window, Decadence weekend excepted |
-| October | Peak | Best of the year, 60s–70s | Halloween week, Krewe of Boo, best weather stretch | Peak pricing for peak weather — no discount here |
+| October | Peak | Best of the year, 60s–70s | [Halloween week](/guides/halloween-guide/), Krewe of Boo, best weather stretch | Peak pricing for peak weather — no discount here |
 | November | Peak (early) / Soft (late) | Cooling, 60s–70s | Bayou Classic, Thanksgiving | Good weather, moderate rates outside the holiday weekend |
 | December | Moderate | Cool, 50s–60s | Celebration in the Oaks, [Reveillon dinners](/guides/nola-group-reveillon-dinner-guide/), New Year's Eve | Quiet mid-month, spikes hard around the 31st (see the [New Year's Eve guide](/guides/new-years-guide/)) |
 
@@ -64,7 +64,7 @@ Most U.S. destinations follow a simple rhythm: summer is peak, spring and fall a
 
 October and February through May aren't peak by accident — they're peak because this is genuinely the best version of the city. The weather cooperates, the festival calendar is stacked, and the energy on the street reflects it.
 
-If your group is set on Mardi Gras or Jazz Fest, the [Mardi Gras group guide](/guides/mardi-gras-group-guide/) and [Jazz Fest group guide](/guides/jazz-fest-group-guide/) cover the day-by-day logistics. If October's weather and Halloween culture are the draw, the [October guide](/guides/nola-group-october-guide/) has the full pricing and event breakdown. Either way, book 6+ months out — large-group inventory during these stretches is genuinely limited, not just marketed that way.
+If your group is set on Mardi Gras or Jazz Fest, the [Mardi Gras group guide](/guides/mardi-gras-group-guide/) and [Jazz Fest group guide](/guides/jazz-fest-group-guide/) cover the day-by-day logistics. If October's weather and Halloween culture are the draw, the [October guide](/guides/nola-group-october-guide/) has the full pricing and event breakdown. Either way: for the largest selection, book 6+ months out.
 
 ---
 
