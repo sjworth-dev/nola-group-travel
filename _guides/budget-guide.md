@@ -38,7 +38,7 @@ Most groups land here. Good restaurants. Comfortable accommodations. One or two 
 
 ### Tier 3: Luxury ($900–$1,500+/person, 3 nights)
 
-Private villas, multiple fine-dining dinners, private activities. Realistic for corporate retreats, bachelorette groups with a bigger budget, and birthday trips where no one is watching the tab.
+Private villas, multiple fine-dining dinners, private activities. Realistic for corporate retreats, bachelorette groups with a bigger budget (the [bachelorette party plan](/guides/bachelorette-party/) breaks down per-person costs by tier), and birthday trips where no one is watching the tab.
 
 ---
 

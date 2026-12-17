@@ -206,7 +206,7 @@ Worked example for a crew of twelve at mid-range: roughly $725–1,075 each, so 
 
 ## Related
 
-Planning a looser, non-wedding version of this weekend? The [guys weekend guide](/guides/guys-weekend-guide/) covers it. Running both parties? See [bachelorette vs. bachelor party](/guides/bachelorette-vs-bach-party-guide/).
+Planning a looser, non-wedding version of this weekend? The [guys weekend guide](/guides/guys-weekend-guide/) covers it. Running both parties? See [bachelorette vs. bachelor party](/guides/bachelorette-vs-bach-party-guide/), and send the maid of honor the [bachelorette party playbook](/guides/bachelorette-party/) — it runs the same timeline, so the two organizers can compare notes.
 
 ---
 
