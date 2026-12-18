@@ -231,7 +231,7 @@ A backyard crawfish boil or a big pot of red beans and rice at the house is ofte
 
 1. **Make the important reservation before you finalize travel dates.** If Commander's Palace on a Saturday night matters to your group, check their availability first. Then book your flights.
 
-2. **Brunch is competitive on weekends.** Many of the best brunch spots don't take reservations or have long waits. Arrive at opening time or accept a wait.
+2. **Brunch is competitive on weekends.** Many of the best brunch spots don't take reservations or have long waits. Arrive at opening time or accept a wait — or use the [group brunch guide](/guides/nola-brunch-guide/) to pick a format (sit-down, crawl, or brunch at the house) that fits your crew.
 
 3. **Po-boys are a meal, not a snack.** A full dressed po-boy from Parkway or Domilise's is one of the best things you'll eat. Don't make the mistake of treating it as a side trip.
 

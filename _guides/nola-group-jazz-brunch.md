@@ -11,7 +11,7 @@ Sunday brunch with live jazz is not a concept that New Orleans invented and then
 
 A proper New Orleans jazz brunch is a full occasion. Live brass or traditional jazz while you eat. White tablecloths and serious food. A dining pace that treats the meal as the day's main event, not a prelude to something else. When it's done right — which means the right restaurant, a reservation that's been managed properly, and a group that shows up ready to sit and eat — it's one of the most distinctly New Orleans experiences you can have.
 
-For large groups, the jazz brunch is also one of the few anchor experiences that holds the whole crew together for two and a half hours without anyone losing interest. The music, the food, and the ritual of the thing work on everyone simultaneously. Plan this right and it becomes the moment the whole trip gets organized around. (If you haven't locked in dates and a place to stay yet, [start with the planning sequence](/guides/plan-a-group-trip/) first — brunch slots in easily once those are set.)
+For large groups, the jazz brunch is also one of the few anchor experiences that holds the whole crew together for two and a half hours without anyone losing interest. The music, the food, and the ritual of the thing work on everyone simultaneously. Plan this right and it becomes the moment the whole trip gets organized around. (If you haven't locked in dates and a place to stay yet, [start with the planning sequence](/guides/plan-a-group-trip/) first — brunch slots in easily once those are set. If the crew wants a looser morning without the live band, the [general group brunch guide](/guides/nola-brunch-guide/) covers crawls and brunch at the house.)
 
 ## Quick Checklist
 
