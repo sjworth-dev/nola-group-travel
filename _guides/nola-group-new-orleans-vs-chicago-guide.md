@@ -95,7 +95,7 @@ New Orleans' winter is mild by comparison — January is actually the city's val
 
 1. **Don't assume Chicago is automatically the bigger trip.** Chicago has more scale, but New Orleans' walkable core often means less transit time and more actual time spent doing things.
 
-2. **Run the actual budget in both destinations.** The [budget guide](/guides/budget-guide/) runs the per-person math for a New Orleans trip; Chicago's hotel-block costs deserve the same scrutiny, especially downtown during peak convention season.
+2. **Run the actual budget in both destinations.** The [budget guide](/guides/budget-guide/) runs the per-person math for a New Orleans trip; Chicago's hotel-block costs deserve the same scrutiny, especially downtown during peak convention season. Picking between the two for a company offsite? The [corporate retreat guide](/guides/corporate-retreat/) covers the New Orleans version — venues, agendas, and which months to avoid.
 
 3. **Book large-group lodging early in both.** Availability, not price, is the real bottleneck once a group hits real double digits. For the largest selection, book 6+ months out.
 

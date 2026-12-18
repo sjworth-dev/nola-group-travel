@@ -36,6 +36,8 @@ Dates come first because everything else — price, availability, what the trip 
 
 So before anyone votes on dates, check the [festival and events calendar](/events/). Landing on a festival weekend by accident is the single most expensive planning mistake a group makes. Landing on one on purpose can be the whole reason to come.
 
+Planning on the company's dime? The [corporate retreat guide](/guides/corporate-retreat/) runs the same calendar through an offsite lens — which months work for a working trip, and which ones guarantee nobody does.
+
 If you're eyeing August or September, read the [hurricane season guide](/guides/nola-group-hurricane-season-guide/) first — not to scare you off, but so you book refundable where it counts.
 
 ## Step 2: Lock the headcount with money

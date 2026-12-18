@@ -104,6 +104,8 @@ October sits inside hurricane season and is simultaneously the most expensive, m
 
 **Group wants quiet, walkable streets over festival energy:** Late January. Fewer visitors, full restaurant availability, a city running at its own pace.
 
+**Group is a company offsite:** January or October, depending on whether the budget or the patio wins — and never Carnival week, when nobody works and getting across town is a project. The [corporate retreat guide](/guides/corporate-retreat/) has the month-by-month offsite verdicts.
+
 **Group can't handle heat or humidity:** Anything except June through September. If summer is the only window that works schedule-wise, plan the day around the heat rather than around activities. The [heat management guide](/guides/nola-group-outdoor-festival-heat-management/) has the tactics, and an early [courtyard stretch session](/guides/nola-group-villa-morning-yoga-guide/) is a decent way to use the only cool hour.
 
 ---
