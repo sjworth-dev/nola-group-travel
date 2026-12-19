@@ -139,7 +139,7 @@ Still deciding what kind of trip this is? The [girls trip guide](/guides/nola-gr
 
 4. **Don't skip Graceland if it's why you're going.** It's a full half-day with a big group and needs a plan — tickets, transport, and timing. If the museum circuit is the point, Memphis rewards building the trip around it.
 
-5. **Check the New Orleans festival calendar before locking dates.** The season is inverted from most destinations — October and February through May are peak, not shoulder — so a random-looking weekend can be a major event weekend.
+5. **Check the New Orleans festival calendar before locking dates.** The season is inverted from most destinations — October and February through May are peak, not shoulder — so a random-looking weekend can be a major event weekend. The [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) sorts the year month by month.
 
 6. **Ask what "a good last night" means to your group.** "We want it to wind down naturally after Beale" is a Memphis answer. "We want the option to keep going" is a New Orleans answer.
 

@@ -77,7 +77,7 @@ New Orleans has a developed purpose-built large-group villa market, concentrated
 
 This is a real tradeoff if your group is planning a cold-weather-season trip. Chicago's winter is a serious consideration — lake-effect wind, real snow, and a city that's a different experience in January than in July. It's a beautiful city year-round, but a winter Chicago trip means bundling up and planning around the weather in a way a summer trip doesn't.
 
-New Orleans' winter is mild by comparison — January is actually the city's value season, with the lowest rates of the year and thinner crowds, though [check the event calendar](/guides/festival-season-calendar/) before assuming it's dead: Mardi Gras season starts ramping up as winter turns to spring. Neither city has a true off-season the way a beach destination does, but New Orleans' winter is a genuinely easier planning proposition than Chicago's.
+New Orleans' winter is mild by comparison — January is actually the city's value season, with the lowest rates of the year and thinner crowds, though [check the event calendar](/guides/festival-season-calendar/) before assuming it's dead: Carnival parades can start rolling in January itself when Fat Tuesday lands early, as it does in 2027 (February 9). The [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) has the month-by-month verdicts. Neither city has a true off-season the way a beach destination does, but New Orleans' winter is a genuinely easier planning proposition than Chicago's.
 
 ---
 

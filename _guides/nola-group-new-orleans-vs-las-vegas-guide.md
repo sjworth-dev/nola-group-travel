@@ -84,7 +84,7 @@ The real distinction: Vegas dining is largely imported talent performing for a t
 
 Neither city offers real relief for most of the year, but the discomfort is different in kind. Las Vegas runs extreme, dry desert heat — regularly well past 100°F in summer, with far less humidity but correspondingly harsh, direct sun. New Orleans runs hot and humid, with afternoon thunderstorms as a near-daily feature of summer.
 
-New Orleans does have a genuine peak season with markedly better weather — check the [festival season calendar](/guides/festival-season-calendar/) for how October and February through May offer real relief from summer heat and humidity here. Las Vegas's shoulder months (spring and fall) are milder too, but the desert heat window runs longer and hotter than New Orleans' humid stretch.
+New Orleans does have a genuine peak season with markedly better weather — check the [festival season calendar](/guides/festival-season-calendar/) for how October and February through May offer real relief from summer heat and humidity here. Las Vegas's shoulder months (spring and fall) are milder too, but the desert heat window runs longer and hotter than New Orleans' humid stretch. For the month-by-month version on the New Orleans side, see the [best time to visit New Orleans](/guides/nola-group-best-time-to-visit-guide/) guide.
 
 ---
 

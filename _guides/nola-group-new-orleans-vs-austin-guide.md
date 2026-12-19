@@ -95,7 +95,7 @@ New Orleans doesn't have a closing time. Bars can legally stay open all night, a
 
 Both cities get genuinely brutal in summer, but the shape of the problem differs. Austin's summer heat is dry-hot, which the lake and Barton Springs exist partly to solve — jump in, cool off, keep going. New Orleans summer heat comes with heavy humidity and afternoon thunderstorms, which is a different kind of exhausting and less solvable by a quick swim in a lake.
 
-For New Orleans specifically, the smart move for a group that wants to dodge the worst of it is targeting October or the February-through-May stretch — which also happens to be the city's most active season for festivals, not a quiet shoulder window. Check the [festival season calendar](/guides/festival-season-calendar/) before locking dates in either city, since SXSW, ACL, Jazz Fest, and Mardi Gras all reshape their respective cities' pricing and crowds.
+For New Orleans specifically, the smart move for a group that wants to dodge the worst of it is targeting October or the February-through-May stretch — which also happens to be the city's most active season for festivals, not a quiet shoulder window (the [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) explains why New Orleans' real value windows are January and late summer). Check the [festival season calendar](/guides/festival-season-calendar/) before locking dates in either city, since SXSW, ACL, Jazz Fest, and Mardi Gras all reshape their respective cities' pricing and crowds.
 
 ---
 
