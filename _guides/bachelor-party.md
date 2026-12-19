@@ -155,7 +155,7 @@ Reserve a double-digit table by phone, as soon as the dates are locked. **The ca
 
 Want the night to have a route instead of a drift? The [bar crawl guide](/guides/bar-crawl-guide/) sequences it for a big group. Still choosing dates? The [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) says which months cost you and which ones save you.
 
-**Know the street rules before the first go-cup:** plastic yes, glass no — the [open container guide](/guides/nola-group-open-container-law-guide/) is the two-minute read that keeps the night simple.
+**Know the street rules before the first go-cup:** plastic yes, glass no — the [open container guide](/guides/nola-group-open-container-law-guide/) is the two-minute read that keeps the night simple. None of that tolerance covers anything you smoke: [weed is decriminalized here, not legal](/guides/nola-group-marijuana-laws-guide/), and the 2026 rules made lighting up outdoors a worse idea than it used to be.
 
 Want one decent photo of the whole crew before the night gets blurry? The [night photography guide](/guides/nola-group-night-photography-guide/) picks the spots (Royal Street, not Bourbon) and the 20-minute window.
 

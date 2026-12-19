@@ -34,7 +34,7 @@ Las Vegas nightlife runs on the Strip's economics: casino floors built to keep y
 
 New Orleans doesn't have that architecture at all. Drinks go on the street, bars don't close on a fixed schedule, and there's no cover charge or guest list standing between your group and a brass band bar or a dive with a legendary house act. Check the [live music guide](/guides/live-music-guide/) and the [day drinking vs. nightlife guide](/guides/nola-group-day-drinking-vs-nightlife-guide/) for what an actual night here looks like structured for a group. The no-structure part is the catch: the [Saturday night playbook](/guides/nola-group-saturday-night-peak-guide/) is how a big crew avoids the 11pm scatter.
 
-**The one real similarity:** both cities allow open containers in their core entertainment districts, which is unusual in the U.S. and part of why they get compared in the first place. Past that surface similarity, the two experiences diverge completely — Vegas nightlife is a produced show with a price of admission; New Orleans nightlife is a 24-hour default state of the city that costs nothing to walk into.
+**The one real similarity:** both cities allow open containers in their core entertainment districts, which is unusual in the U.S. and part of why they get compared in the first place. (One real difference, if it matters to your crew: Nevada has legal recreational dispensaries; in New Orleans [weed is decriminalized, not legal](/guides/nola-group-marijuana-laws-guide/), and there is nowhere to buy it.) Past that surface similarity, the two experiences diverge completely — Vegas nightlife is a produced show with a price of admission; New Orleans nightlife is a 24-hour default state of the city that costs nothing to walk into.
 
 ---
 

@@ -76,7 +76,7 @@ Getting a large group between bars, a rental, and a late dinner is where a surpr
 
 **Agree on a "home base" cutoff before the night starts.** If your group is staying in a villa in the [Bywater](/neighborhoods/bywater/) or [Lower Garden District](/neighborhoods/lower-garden-district/), decide in advance roughly when the last rideshare or van pickup happens, rather than negotiating it drunk at 2am on a sidewalk. Bar-crawl routes matter here too—see the [bar crawl guide](/guides/bar-crawl-guide/) and the [nightlife guide](/guides/nightlife-guide/) for routes that stay inside well-trafficked blocks the whole night.
 
-**Know your open-container status before you leave the bar.** A group carrying drinks the wrong way, in the wrong container, in the wrong zone draws exactly the kind of attention you don't want at midnight—the [open container guide](/guides/nola-group-open-container-law-guide/) covers where the rule actually applies.
+**Know your open-container status before you leave the bar.** A group carrying drinks the wrong way, in the wrong container, in the wrong zone draws exactly the kind of attention you don't want at midnight—the [open container guide](/guides/nola-group-open-container-law-guide/) covers where the rule actually applies. The go-cup tolerance is alcohol-only; [the marijuana rules](/guides/nola-group-marijuana-laws-guide/) are stricter, and stricter again since 2026.
 
 ---
 

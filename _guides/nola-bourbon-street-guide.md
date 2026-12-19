@@ -69,7 +69,7 @@ Not every bar on Bourbon Street is the same. There are a handful of spots with g
 
 ## The Walk-Around Cup Protocol
 
-This is the single most useful thing to understand about Bourbon Street. New Orleans allows open containers on public streets — but in plastic cups only.
+This is the single most useful thing to understand about Bourbon Street. New Orleans allows open containers on public streets — but in plastic cups only. (The allowance is for alcohol. Smoking weed on the street is a different matter entirely — see [is weed legal in New Orleans](/guides/nola-group-marijuana-laws-guide/).)
 
 The way it works: any bar will pour your drink into a plastic to-go cup when you ask. You can then walk out and keep drinking while you move to the next spot. The entire street is essentially one long bar.
 
