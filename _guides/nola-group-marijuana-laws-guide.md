@@ -4,17 +4,21 @@ description: "No — but 14 grams or less is decriminalized: a fine of up to $10
 category: "Planning & Logistics"
 card_title: "Marijuana Laws"
 card_description: "Decriminalized isn't the same as legal. Here's what that actually means for a group trip."
-date: 2026-08-20
+date: 2026-12-19
 ---
 
 **No, marijuana is not legal in New Orleans — but possession of 14 grams or less is decriminalized.** Under Louisiana law, small-amount possession is a summons and a fine of up to $100 — no arrest, no jail, for the first offense and every one after it. New Orleans goes a step further: the city automatically forgives its own possession summonses. What remains fully illegal: buying or selling it, holding more than 14 grams, smoking in public, and bringing any amount near the airport.
 
-That gap between "decriminalized" and "legal" matters more for a group of fifteen than it does for one person traveling alone. This guide covers where the real lines sit, the two legal-ish ways THC actually gets bought here (there are two, and neither is a dispensary run), and how the picture changes depending on whether your group is staying in a villa-style rental or a hotel.
+That gap between "decriminalized" and "legal" matters more for a group of fifteen than it does for one person traveling alone. Two things changed in the back half of 2026, and both cut against the city's relaxed reputation: smoking anywhere near a school or campus is now a felony under state law, and the THC seltzers that used to sit in every corner-store cooler came off the shelves in December.
+
+This guide covers where the real lines sit, the one legal way THC still gets bought here (it isn't a dispensary run), and how the picture changes depending on whether your group is staying in a villa-style rental or a hotel.
 
 ## Quick Planning Checklist
 
 - [ ] Understand the core distinction: decriminalized possession of up to 14 grams, not legal possession
 - [ ] Don't assume public consumption is fine anywhere—smoking in public carries its own, separate risk
+- [ ] Know the 2026 school-zone rule: smoking or vaping within 2,000 feet of a school or university campus is now a state felony, and this city is dense with both
+- [ ] Don't plan around THC seltzers or gummies from a shop — the federal hemp change that took effect December 11, 2026 pulled them from Louisiana shelves
 - [ ] If someone in the group holds a valid medical marijuana card from home, they can legally buy at a Louisiana-licensed pharmacy — but everyone else can't
 - [ ] Never bring anything through MSY airport security or on a flight—airports are federal property and federal law doesn't recognize any state's decriminalization
 - [ ] If staying at a villa, treat consumption as an indoor, private-property matter, not a porch or street activity
@@ -39,17 +43,21 @@ The cliff is at 14 grams. Above that — or anything that looks like distributio
 
 No. Public consumption is a separate issue from possession, and it's the one that actually draws enforcement. There is nothing like the [open container allowance for alcohol](/guides/nola-group-open-container-law-guide/) for marijuana — smoking on Bourbon Street, a Frenchmen Street sidewalk, or in a park is not covered by any decriminalization, and it's the most visible possible version of the conduct. Groups often assume the alcohol rule and the marijuana rule work the same way. They don't.
 
+**The 2026 change that raises the stakes.** A state law in effect since August 2026 makes it a felony to smoke, vape, or otherwise use marijuana within 2,000 feet of school property — and that includes university campuses. The penalty is up to a year in jail and a fine of up to $1,000. That is a very different animal from a forgiven $100 summons, and 2,000 feet is most of half a mile. New Orleans is an old, dense city with schools tucked into nearly every neighborhood and Tulane and Loyola sitting on the St. Charles streetcar line, so "we'll just step around the corner" is no longer a small-stakes plan. The possession rules above didn't change. What changed is the price of lighting up outdoors in the wrong spot — and you will not know where the wrong spot is.
+
 Indoors isn't automatically safe either: New Orleans' smoke-free rules and, more practically, every hotel's own no-smoking policy apply regardless of what the possession law says. A hotel hallway or balcony is a shared, semi-public space — it puts you back in the public-consumption category even though it feels private.
 
 ---
 
 ## Can You Buy Weed in New Orleans?
 
-There is no recreational dispensary system in Louisiana — no legal retail path for a visitor to buy marijuana, period. But two adjacent things are legal, and it's worth knowing exactly what they are because half the confusion on this topic comes from conflating them:
+There is no recreational dispensary system in Louisiana — no legal retail path for a visitor to buy marijuana, period. One adjacent path is legal, and one that used to be has just closed. Half the confusion on this topic comes from conflating them:
 
 **1. Medical marijuana — including for visitors with an out-of-state card.** Louisiana's medical program runs through licensed pharmacies, and since 2022 the law has allowed a "visiting qualifying patient" — someone holding a valid medical marijuana card issued by another state — to purchase at a Louisiana-licensed pharmacy with that card and a photo ID. If someone in your group is a medical patient at home, they have a legal route here. (Flying home with it is still a federal problem — plan around that.) Everyone without a card has no purchase path at all.
 
-**2. Hemp-derived THC drinks and edibles.** The THC seltzers and low-dose gummies sold openly around New Orleans are federally-legal hemp products, and Louisiana regulates rather than bans them: since January 2025, servings are capped at **5 milligrams of THC**, packages at 40 mg, sales are 21-and-up at permitted retailers only (gas stations can no longer carry them), and inhalable hemp products are banned outright. A 5 mg seltzer is a genuinely mild product — closer to a light beer than to anything a dispensary sells. One caution for trips in late 2026 and beyond: a federal law taking effect in November 2026 redefines hemp in a way that's expected to pull most of these products from shelves, so check what's actually available rather than building plans around it.
+**2. Hemp-derived THC drinks and edibles — gone as of December 2026.** For a few years the easy answer was the THC seltzers and low-dose gummies sold openly around town: hemp products that Louisiana regulated at 5 milligrams of THC per serving, 21-and-up, at permitted retailers. That answer has expired. A federal redefinition of hemp took effect on **December 11, 2026**, capping these products at 0.4 milligrams of total THC per *container* — a level that rules out essentially every seltzer and gummy that was on the shelf. Louisiana's alcohol and tobacco regulator told permit holders to stop selling, displaying, or even storing the affected products from that date, and bars, groceries, and specialty shops across the city cleared their coolers.
+
+If you're reading an older trip report that says "just grab THC seltzers at the store," it's describing a market that no longer exists. Efforts to reverse the federal change are under way but nothing has passed; if your trip is months out, check the current status rather than assuming either way. What's left on shelves is non-intoxicating CBD-type product.
 
 If a member of your group already has product with them, that's a possession question — governed by the 14-gram math above — not a shopping trip your group can plan around.
 
@@ -63,8 +71,9 @@ If a member of your group already has product with them, that's a possession que
 | Possession over 14 grams, or anything resembling distribution | Real criminal exposure — a different category entirely |
 | Buying or selling | No recreational retail path exists in Louisiana |
 | Medical marijuana | Louisiana patients — and visitors with a valid out-of-state medical card — via licensed pharmacies |
-| Hemp-derived THC drinks/edibles (5 mg servings) | Legal, 21+, at permitted retailers; rules tightening again in late 2026 |
+| Hemp-derived THC drinks/edibles (the old 5 mg seltzers and gummies) | Off the shelves since December 11, 2026 under the federal 0.4 mg-per-container cap |
 | Smoking in public (streets, sidewalks, parks) | Not covered by decriminalization — separate enforcement risk |
+| Smoking or vaping within 2,000 feet of a school or campus | State felony since August 2026 — up to a year in jail and a $1,000 fine |
 | Smoking inside a private villa rental | Private property; the rental's own policy governs it, not city ordinance |
 | Smoking inside a hotel room | Almost always against the hotel's no-smoking policy — expect a cleaning fee or worse |
 | MSY airport and other federal property | Federal law applies; decriminalization does not extend here at all |
@@ -88,7 +97,7 @@ The practical takeaway for a group organizer: a private house gives a big group 
 
 ## What Actually Gets Enforced
 
-1. **Public consumption**, far more than quiet possession, is what draws police attention—smoking openly on a street or in a park reads very differently to enforcement than a bag in a bag.
+1. **Public consumption**, far more than quiet possession, is what draws police attention—smoking openly on a street or in a park reads very differently to enforcement than a bag in a bag. Since August 2026 it also carries felony exposure anywhere within 2,000 feet of a school or campus.
 2. **Driving under the influence** is treated exactly like alcohol-impaired driving, with the same real consequences. The [rideshare guide](/guides/nola-group-ride-share-master-guide/) covers how to move a group around at night without anyone needing to be behind the wheel.
 3. **Anything at the airport or on federal property** is enforced under an entirely different, stricter framework that the city's decriminalization has no effect on.
 4. **Quantities beyond 14 grams** move the conversation out of "decriminalized possession" territory and into distribution-adjacent risk, which is a different and more serious category entirely. A group pooling its supply in one place is the accidental version of this.
@@ -98,15 +107,15 @@ The practical takeaway for a group organizer: a private house gives a big group 
 
 ## Pro Tips
 
-1. **Don't confuse decriminalized with legal when you're briefing the group.** Set the expectation correctly before the trip: up to 14 grams is a forgiven-summons situation in the city; everything else is not.
+1. **Don't confuse decriminalized with legal when you're briefing the group.** Set the expectation correctly before the trip: up to 14 grams is a forgiven-summons situation in the city; everything else is not. Put it in the same pre-trip message as the rest of the [group safety briefing](/guides/nola-group-safety-guide/).
 
-2. **Keep it indoors, at the rental, full stop.** Whatever your group decides to do privately, doing it in a shared or public space is the actual legal exposure—not the possession itself.
+2. **Keep it indoors, at the rental, full stop.** Whatever your group decides to do privately, doing it in a shared or public space is the actual legal exposure—not the possession itself. The 2026 school-zone felony makes "outside, but discreetly" the worst version of the plan. A house's own rules still apply, and so do [the neighbors](/guides/nola-group-noise-neighbors-villa-guide/).
 
-3. **Never bring any amount near MSY.** Airport security operates under federal rules that don't care what the city or state allows. Leave it behind.
+3. **Never bring any amount near MSY.** Airport security operates under federal rules that don't care what the city or state allows. Leave it behind — before the [airport transfer](/guides/nola-airport-transfer-guide/), not at the curb.
 
 4. **If someone has a medical card from home, bring it.** A valid out-of-state medical marijuana card plus photo ID works at Louisiana-licensed pharmacies — the one genuinely legal purchase path a visitor has.
 
-5. **If the group wants the legal-adjacent version, the 5 mg hemp seltzers are it.** Sold at permitted shops, 21+, mild by design. Verify what's on shelves if your trip is after late 2026 — the federal rules are changing.
+5. **Cross "THC seltzers from the shop" off the plan.** That was the legal-adjacent option until December 11, 2026. It isn't one now. If the group's idea of a mellow afternoon was a cooler of 5 mg cans, the honest substitute is the city's entirely legal [day-drinking scene](/guides/nola-day-drinking-guide/).
 
 6. **If you're at a hotel, assume the no-smoking policy is real and enforced.** A cleaning fee is the best-case outcome; treat the room like any other no-smoking space.
 
@@ -118,7 +127,7 @@ The practical takeaway for a group organizer: a private house gives a big group 
 
 A group of fifteen or twenty behaves differently than one or two people, and that matters here the same way it matters for open containers or noise. A couple stepping outside a hotel for a minute is a non-event. A visible group doing the same thing on a balcony or in a hotel hallway reads very differently, and it's the kind of thing that draws a policy violation or a complaint fast. And a group's pooled stash does the 14-gram math a lot faster than one person's does.
 
-This is one more argument for a whole-house base over scattered hotel rooms for a group this size. A private house with its own indoor space gives the group room to manage its own choices without turning a private matter into a public or semi-public one. It's the same logic that applies to loud music, late arrivals, and everything else that's easier to contain inside four walls and a real front door than across a shared hotel corridor.
+This is one more argument for a whole-house base over scattered hotel rooms for a group this size — with the stated caveat that a house has its own rules too, and the [hotel-vs-villa comparison](/guides/hotel-vs-villa-guide/) has plenty of rows where the hotel wins. A private house with its own indoor space gives the group room to manage its own choices without turning a private matter into a public or semi-public one. It's the same logic that applies to loud music, late arrivals, and everything else that's easier to contain inside four walls and a real front door than across a shared hotel corridor.
 
 ---
 
