@@ -49,7 +49,7 @@ You don't have to go deep on day one. But go with an open itinerary and you'll f
 | Tremé | Oldest Black neighborhood in the US | Jazz culture, second lines, Congo Square |
 | Mid-City | Central, Bayou St. John | City Park, local food scene |
 
-The map is more compact than you think. French Quarter to Bywater is a 20-minute walk. Garden District to the Quarter is a quick Uber. These neighborhoods are not far from each other.
+The map is more compact than you think. French Quarter to Bywater is a 20-minute walk. Garden District to the Quarter is a quick Uber. These neighborhoods are not far from each other. Which one you actually sleep in is a separate question — the [neighborhood comparison](/guides/nola-group-neighborhood-comparison-guide/) settles it on noise, walkability, and beds.
 
 ---
 

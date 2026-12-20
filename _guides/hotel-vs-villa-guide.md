@@ -120,7 +120,7 @@ Let's be fair. Hotels offer real things that villas don't.
 
 **Privacy from strangers.** At a villa, your group is the only group. At a hotel, you share every common space with hundreds of strangers who are doing entirely different things on entirely different schedules.
 
-**The accommodation becomes part of the experience.** A beautiful villa in the Bywater or the Lower Garden District is something you talk about during the trip and after. A hotel room is functional. The [Bywater vs. LGD comparison](/guides/nola-group-bywater-vs-lgd-deep-comparison/) breaks down how those two villa neighborhoods actually differ. If a short-term rental is new territory for your group, the [Airbnb vs. villa guide](/guides/nola-group-airbnb-vs-villa-honest-comparison/) and the [short-term rental rules guide](/guides/nola-group-short-term-rental-rules-guide/) cover what to expect before you book.
+**The accommodation becomes part of the experience.** A beautiful villa in the Bywater or the Lower Garden District is something you talk about during the trip and after. A hotel room is functional. The [Bywater vs. LGD comparison](/guides/nola-group-bywater-vs-lgd-deep-comparison/) breaks down how those two villa neighborhoods actually differ, and the [full neighborhood comparison](/guides/nola-group-neighborhood-comparison-guide/) adds the Marigny, the French Quarter, and the hotel-heavy CBD. If a short-term rental is new territory for your group, the [Airbnb vs. villa guide](/guides/nola-group-airbnb-vs-villa-honest-comparison/) and the [short-term rental rules guide](/guides/nola-group-short-term-rental-rules-guide/) cover what to expect before you book.
 
 ---
 

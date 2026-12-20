@@ -121,7 +121,7 @@ New Orleans is the counter-programming: original music instead of cover bands, a
 
 6. **Ask what "last night out" means to your group.** If the answer is "we want the option to keep going," that's a New Orleans answer. If the answer is "we want a clean, predictable night that wraps up by 2," that's a Nashville answer.
 
-7. **Don't assume either city is more walkable than it is.** Research your specific rental's location in both cities. A Nashville rental 25 minutes from Broadway and a New Orleans rental outside Bywater or LGD both mean rideshares are part of your daily budget.
+7. **Don't assume either city is more walkable than it is.** Research your specific rental's location in both cities. A Nashville rental 25 minutes from Broadway and a New Orleans rental outside Bywater or LGD both mean rideshares are part of your daily budget. For the New Orleans half of that homework, the [neighborhood comparison](/guides/nola-group-neighborhood-comparison-guide/) shows what each base puts on your doorstep.
 
 ---
 
