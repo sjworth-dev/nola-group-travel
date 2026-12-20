@@ -38,7 +38,7 @@ New Orleans didn't just host music history, it produced it. Jazz, brass band, R&
 
 ## Food: A Real Fight, Different Categories
 
-This one's closer than the Nashville or Charleston comparisons. Austin has built a legitimately excellent food scene — barbecue is the headline, food trucks are a genuine culture rather than a novelty, and Tex-Mex here is taken seriously. It's a strong, modern food city.
+This one's closer than the [Nashville](/guides/nola-group-new-orleans-vs-nashville-guide/) or [Charleston](/guides/nola-group-new-orleans-vs-charleston-guide/) comparisons. Austin has built a legitimately excellent food scene — barbecue is the headline, food trucks are a genuine culture rather than a novelty, and Tex-Mex here is taken seriously. It's a strong, modern food city.
 
 New Orleans runs on centuries, not decades. Creole and Cajun cooking developed here as a full culinary tradition long before "food scene" was a phrase anyone used. A group of 20 can eat a different genre of New Orleans food every night for four nights — Creole, Cajun, po'boys, brunch culture, late-night food — without repeating themselves. Check the [food tour vs. self-guided guide](/guides/nola-group-food-tour-vs-self-guided/) for how to organize that for a big crew.
 
