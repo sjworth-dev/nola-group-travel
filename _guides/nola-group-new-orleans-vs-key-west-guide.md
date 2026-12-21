@@ -7,7 +7,7 @@ card_description: "Sunset catamarans or brass bands on the street? The honest co
 date: 2026-08-31
 ---
 
-Key West shows up constantly in the same bachelorette and girls-trip group chats as New Orleans, and for a genuinely different reason than Scottsdale or Vegas does. It isn't a resort-pool pitch — it's a boat-and-bar-crawl island where the whole trip revolves around water, sunset, and a few famous blocks of Duval Street.
+Key West shows up constantly in the same bachelorette and girls-trip group chats as New Orleans, and for a genuinely different reason than Scottsdale or [Vegas](/guides/nola-group-new-orleans-vs-las-vegas-guide/) does. It isn't a resort-pool pitch — it's a boat-and-bar-crawl island where the whole trip revolves around water, sunset, and a few famous blocks of Duval Street.
 
 New Orleans doesn't have an island to sail around or a sunset to schedule a catamaran cruise for. What it has instead is a city built for walking between live music venues, a food culture centuries deep, and nights that run on their own clock rather than a boat departure time.
 

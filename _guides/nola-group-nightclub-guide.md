@@ -31,7 +31,7 @@ The key is understanding where nightclubs fit in the city's ecosystem — and wh
 
 ## The NOLA Nightclub Landscape
 
-New Orleans doesn't have a clubbing scene like Miami, Vegas, or New York. The city doesn't have purpose-built mega-clubs with world-famous DJ residencies and tiered velvet rope systems. What it has instead is a layered nightlife ecosystem where bars, jazz clubs, music venues, and clubs all blur together.
+New Orleans doesn't have a clubbing scene like Miami, Vegas, or New York (the [New Orleans vs. Las Vegas guide](/guides/nola-group-new-orleans-vs-las-vegas-guide/) lays out that trade-off honestly). The city doesn't have purpose-built mega-clubs with world-famous DJ residencies and tiered velvet rope systems. What it has instead is a layered nightlife ecosystem where bars, jazz clubs, music venues, and clubs all blur together.
 
 The practical implication: most of what other cities call "nightclubs" in New Orleans are really late-night bars with a DJ, elevated prices, and a velvet rope for optics. The actual club infrastructure is smaller, more concentrated, and more dependent on events than on the venue itself.
 

@@ -7,7 +7,7 @@ card_description: "Staying in vs. going out for New Year's in New Orleans — th
 date: 2026-08-26
 ---
 
-New Year's Eve in New Orleans is underrated in the best possible way. The city doesn't need to manufacture anything for NYE — it is already the thing. Walk-around cups, balconies over the street, live music everywhere without a cover, fireworks over the river, and a French Quarter that genuinely delivers on the midnight moment. Compared to Vegas, Nashville, or any city where NYE is an expensive, overcommitted, crowded disaster, New Orleans does it without trying.
+New Year's Eve in New Orleans is underrated in the best possible way. The city doesn't need to manufacture anything for NYE — it is already the thing. Walk-around cups, balconies over the street, live music everywhere without a cover, fireworks over the river, and a French Quarter that genuinely delivers on the midnight moment. Compared to [Vegas](/guides/nola-group-new-orleans-vs-las-vegas-guide/), [Nashville](/guides/nola-group-new-orleans-vs-nashville-guide/), or any city where NYE is an expensive, overcommitted, crowded disaster, New Orleans does it without trying.
 
 For large groups, the private villa adds a layer that makes NYE even more functional. You have your own countdown space. You control the music, the drinks, the food, and the schedule. The midnight moment can happen in your own courtyard instead of elbow-to-elbow on Bourbon Street. And then — and this is the move — you can go out after midnight when the crush has thinned and the city is still fully alive.
 
