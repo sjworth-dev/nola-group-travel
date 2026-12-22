@@ -9,7 +9,7 @@ date: 2026-11-17
 
 **The short answer:** walk Bourbon Street once, then spend your music nights on Frenchmen Street. Add one ticketed show — Preservation Hall, Tipitina's, or Snug Harbor — and you've covered what most groups fly home wishing they'd done.
 
-New Orleans is the birthplace of jazz. That's not marketing — it's just what happened here. The music coming out of a Frenchmen Street doorway on a Tuesday at midnight is a direct descendant of what Congo Square sounded like two hundred years ago.
+New Orleans is the birthplace of jazz. That's not marketing — it's just what happened here. The music coming out of a Frenchmen Street doorway on a Tuesday at midnight is a direct descendant of what Congo Square sounded like two hundred years ago. (If the group is choosing between this and honky-tonks, the [Nashville comparison](/guides/nola-group-new-orleans-vs-nashville-guide/) is the honest version.)
 
 For a big group, live music is the easiest part of the trip to get right and the easiest to get wrong. Get it wrong and you're in a Bourbon Street tourist bar hearing "When the Saints Go Marching In" on loop. Get it right and the whole crew has the night people still bring up ten years later.
 

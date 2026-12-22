@@ -9,7 +9,7 @@ date: 2026-11-14
 
 **Verdict: pick Raleigh if the drive is the whole decision, New Orleans if the trip is supposed to be the point.** Raleigh wins outright only when half the group can't take a travel day or the budget is genuinely tight.
 
-Raleigh shows up in Southeast girls-trip and bachelorette planning threads for the same reason Charlotte and Nashville do: it's an easy regional drive or a short flight for a big chunk of the Southeast and mid-Atlantic, the Research Triangle has real breweries and a growing food scene, and getting a group's calendars aligned doesn't require anyone to burn a full travel day.
+Raleigh shows up in Southeast girls-trip and bachelorette planning threads for the same reason Charlotte and [Nashville](/guides/nola-group-new-orleans-vs-nashville-guide/) do: it's an easy regional drive or a short flight for a big chunk of the Southeast and mid-Atlantic, the Research Triangle has real breweries and a growing food scene, and getting a group's calendars aligned doesn't require anyone to burn a full travel day.
 
 That's also the honest limit of the case for it. Raleigh is a solid, low-friction regional weekend — genuinely pleasant, easy to get to, nothing wrong with it — and a fairly familiar one as group trips go. New Orleans asks more of your group logistically (it's further for a lot of the Southeast, and it's a real destination trip rather than a quick regional hop) but delivers a trip built around live music that doesn't stop, food that's the actual point of the visit, and a city that feels like nowhere else rather than a well-executed version of a city your group has already been to. If New Orleans wins the debate, the [group trip planning hub](/guides/plan-a-group-trip/) sequences everything that comes next.
 

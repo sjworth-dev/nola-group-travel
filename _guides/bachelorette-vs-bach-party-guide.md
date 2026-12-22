@@ -11,7 +11,7 @@ Verdict: New Orleans can host the bachelor party and the bachelorette party in t
 
 The city is unusually good at this because it absorbs both shapes of trip at once. The bachelorette wants reservations, a getting-ready hour, and a route. The bachelor wants a tee time, a game on a big screen, and no plan after 10pm. Both get what they want here, often on the same street, an hour apart.
 
-This guide is for couples whose parties land in New Orleans on the same weekend (on purpose or by accident), and for anyone deciding between separate, overlapping, or fully joint. For the deep version of each trip on its own, see the [bachelorette party guide](/guides/bachelorette-party/) and the [bachelor party guide](/guides/bachelor-party/).
+This guide is for couples whose parties land in New Orleans on the same weekend (on purpose or by accident), and for anyone deciding between separate, overlapping, or fully joint. For the deep version of each trip on its own, see the [bachelorette party guide](/guides/bachelorette-party/) and the [bachelor party guide](/guides/bachelor-party/). If one of the two parties is still lobbying for Broadway, [Nashville or New Orleans](/guides/nola-group-new-orleans-vs-nashville-guide/) settles it.
 
 ## Quick Planning Checklist
 
