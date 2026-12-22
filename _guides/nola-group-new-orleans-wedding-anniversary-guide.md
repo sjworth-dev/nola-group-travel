@@ -236,7 +236,7 @@ Budget an hour for assembly, the second line itself, and the emotional aftermath
 | Distinct local cuisine | Yes | Yes | Moderate | No |
 | Walkability for a group | Strong (French Quarter) | Strong | Strong | Moderate |
 
-New Orleans is the right answer for a celebration that involves a second line and a historically rooted dinner. The other cities are fine. They are not this. (Planning the wedding itself rather than a later milestone? The [wedding weekend guide](/guides/wedding-weekend-guide/) sequences that trip.)
+New Orleans is the right answer for a celebration that involves a second line and a historically rooted dinner. The other cities are fine. They are not this. (If Savannah is the family's runner-up, the [full comparison](/guides/nola-group-new-orleans-vs-savannah-guide/) covers the rental math for a big crew.) (Planning the wedding itself rather than a later milestone? The [wedding weekend guide](/guides/wedding-weekend-guide/) sequences that trip.)
 
 ---
 

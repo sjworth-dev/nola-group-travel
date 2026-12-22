@@ -7,7 +7,7 @@ card_description: "Private vs. public ghost tours for a big group. What's genuin
 date: 2026-08-29
 ---
 
-New Orleans has a genuine claim to haunted. The city's history — colonialism, slavery, yellow fever epidemics, floods, fires, and two and a half centuries of dense urban layering — left real darkness in the physical landscape. The above-ground cemeteries, the Creole townhouses, the former hospital complexes, and the bayou edges all carry historical weight that most American cities don't have.
+New Orleans has a genuine claim to haunted. The city's history — colonialism, slavery, yellow fever epidemics, floods, fires, and two and a half centuries of dense urban layering — left real darkness in the physical landscape. The above-ground cemeteries, the Creole townhouses, the former hospital complexes, and the bayou edges all carry historical weight that most American cities don't have. Savannah would like a word, and [that comparison](/guides/nola-group-new-orleans-vs-savannah-guide/) is its own guide.
 
 What the city's ghost tour industry has done with that history is a different question. Some of it is rigorous and honest — genuinely interesting historical interpretation with ghost stories as the entry point. Some of it is theatrical to the point of parody — jump scares, fabricated legends, and performances calibrated for bachelor parties who want an excuse to be dramatic.
 

@@ -9,7 +9,7 @@ date: 2026-08-20
 
 **Yes, you can walk down the street with a drink in New Orleans — in a plastic cup, in the tourist core.** That's the short answer, and it's the reason half your group already showed up assuming they can carry a daiquiri anywhere in the city with no consequences. They can't. The written rule, city code Sec. 54-404, bans drinking from **opened glass containers** on public streets and sidewalks in the French Quarter — the area bounded by Canal Street, Rampart Street, Esplanade Avenue, and the river. The universal practice built around that rule is the plastic go-cup.
 
-Two conditions matter: the container (plastic, never glass) and the geography (the drink-in-hand reputation belongs to the Quarter, the CBD, and the Frenchmen Street strip — not the whole city). Get this wrong with a group of fifteen and you're the reason someone's holding a citation on day one. Get it right and it's one less thing anyone has to think about for the rest of the trip.
+Two conditions matter: the container (plastic, never glass) and the geography (the drink-in-hand reputation belongs to the Quarter, the CBD, and the Frenchmen Street strip — not the whole city). Get this wrong with a group of fifteen and you're the reason someone's holding a citation on day one. Get it right and it's one less thing anyone has to think about for the rest of the trip. (Savannah is the other Southern city with a legal go-cup, and [how the two compare](/guides/nola-group-new-orleans-vs-savannah-guide/) comes down to more than the cup.)
 
 This guide covers what the ordinance actually says, where it applies, where it quietly stops applying, and what that means for how you move a big group between bars, pools, and parade routes.
 

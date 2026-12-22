@@ -9,7 +9,7 @@ date: 2026-08-26
 
 Most American cities do St. Patrick's Day as a bar holiday. Green beer, crowded pubs, amateur-hour crowds. It's fine. It's the same everywhere.
 
-New Orleans does something different.
+New Orleans does something different. (So does Savannah, at a much larger scale. If that's the other tab you have open, here's [New Orleans vs. Savannah](/guides/nola-group-new-orleans-vs-savannah-guide/).)
 
 St. Patrick's Day in New Orleans — specifically, the Irish Channel parade and the Magazine Street sequence that follows — is a neighborhood event that happens to take place on or near March 17. The Irish Channel is one of the oldest working-class Irish neighborhoods in the American South, and its community has been running a St. Patrick's parade through their streets since 1947. The parade throws cabbage and potatoes from the floats. The bars on Magazine Street have been doing this for generations. The whole thing has the feel of a neighborhood celebrating its own identity rather than a calendar event marketed to tourists.
 
