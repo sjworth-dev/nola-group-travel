@@ -32,9 +32,9 @@ This is the shared feature that puts both on the list, so start here. Both let y
 
 Memphis lets you carry a to-go cup within the Beale Street entertainment district — a compact, bounded, few-block strip downtown. Inside that footprint it's genuinely fun and easy to work as a crew. Step off Beale and the permission ends. It's a real perk with hard edges.
 
-New Orleans is looser: a plastic go-cup is a citywide norm, not a bounded downtown exception, and there's no closing time forcing the party to a stop. The mechanics of where it applies are worth knowing before a bar crawl — the [open container law guide](/guides/nola-group-open-container-law-guide/) breaks down exactly where a go-cup is fine and where it isn't (glass, for one, is a problem).
+New Orleans is looser: plastic go-cups are normal across the French Quarter, the CBD, and the Frenchmen Street strip, a much bigger footprint than one street, and there's no closing time forcing the party to a stop. The mechanics of where it applies are worth knowing before a bar crawl — the [open container law guide](/guides/nola-group-open-container-law-guide/) breaks down exactly where a go-cup is fine and where it isn't (glass, for one, is a problem).
 
-**The honest read:** Memphis gives your group a lively, bounded version of the street-drink experience inside one entertainment district. New Orleans gives your group the full, unbounded citywide version. If that specific feature is central to the trip, New Orleans is the deeper cut.
+**The honest read:** Memphis gives your group a lively, bounded version of the street-drink experience inside one entertainment district. New Orleans gives your group several connected neighborhoods of it. If that specific feature is central to the trip, New Orleans is the deeper cut.
 
 ---
 
@@ -88,7 +88,7 @@ New Orleans has a more developed purpose-built large-group market, concentrated 
 
 | Factor | New Orleans | Memphis |
 |--------|-------------|---------|
-| Open container | Citywide go-cup norm, no closing time | Beale Street entertainment district only |
+| Open container | Plastic go-cups across the Quarter, CBD, and Frenchmen strip; no citywide last call | Beale Street entertainment district only |
 | Nightlife hours | No last call, runs all night | Standard closing hours |
 | Music identity | Live, original music every night — jazz, brass, funk | Heritage powerhouse — blues, soul, rock 'n' roll roots |
 | Signature food | Deep Creole/Cajun range, among the country's best | World-class BBQ; narrower overall range |

@@ -25,7 +25,7 @@ Couples can wing all of it. Twenty people cannot. A big group needs a position, 
 - [ ] Settle the bathroom plan before anyone opens a drink
 - [ ] Agree on an anchor point by cross-street and share live locations in the group chat
 - [ ] Pack a bag per person for throws, plus layers. Carnival is a winter event
-- [ ] Bring the wait: chairs, a cooler, snacks, drinks in plastic or cans, never glass
+- [ ] Bring the wait: chairs, a cooler, snacks, drinks to pour into plastic cups (no opened glass or cans)
 - [ ] Lock the post-parade plan in advance. Every restaurant near the route is slammed the minute the last float passes
 
 ---
@@ -167,7 +167,7 @@ Going outdoors is not option five. Public urination gets people arrested during 
 | One bag per person | You will fill it |
 | Layers and a rain shell | Carnival runs January into February or March; a night parade can be warm at kickoff and cold by the last float |
 | Folding chairs | The wait is long and the curb is not comfortable |
-| A small cooler | Drinks in cans or plastic. Glass is the thing that gets you a citation |
+| A small cooler | Plus a sleeve of plastic cups. Opened glass and metal are both banned near the route, so pour the beer |
 | Snacks or a real meal | Route-side restaurants will be packed |
 | Cash | Bathroom passes, street vendors, corner stores |
 | Wet wipes and hand sanitizer | See: portable toilets |
@@ -175,7 +175,7 @@ Going outdoors is not option five. Public urination gets people arrested during 
 | Closed-toe shoes | You're standing for hours, and the street after a parade is not clean |
 | Sunscreen | For day parades and anything outside winter; a clear February afternoon will still burn you |
 
-Drinking on the route is normal. The [open container guide](/guides/nola-group-open-container-law-guide/) explains what's actually legal and where, and the [weather guide](/guides/nola-weather-guide/) covers what each month does to a day outdoors.
+Drinking on the route is normal. The [open container guide](/guides/nola-group-open-container-law-guide/) explains what's actually legal and where, including why the can has to become a cup, and the [weather guide](/guides/nola-weather-guide/) covers what each month does to a day outdoors.
 
 ---
 

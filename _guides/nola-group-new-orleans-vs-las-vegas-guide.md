@@ -80,7 +80,7 @@ None of those is a recommendation — they're examples of the range. The [hotel 
 | Nightlife style | No citywide last call, live music everywhere, low or no covers | Casino floors, dayclubs/nightclubs, table minimums, residencies |
 | Gambling | One big casino downtown | A few miles of them — the central draw |
 | Large-group lodging | Houses, apartment floors, group suites, or room blocks | Hotel rooms and suites; whole-house rentals tightly restricted near the Strip |
-| Walking with a drink | Plastic go-cups, citywide culture | Allowed in core tourist districts |
+| Walking with a drink | [Plastic go-cups](/guides/nola-group-open-container-law-guide/) in the Quarter, CBD, and Frenchmen strip | Allowed in core tourist districts |
 | Climate | Hot, humid summers; best weather October and February–May | Dry desert heat, routinely past 100°F in summer |
 | Cost concentration | Spread across food, music, and lodging | Concentrated in resort fees, table minimums, covers, and shows |
 | Walkability for groups | High in the French Quarter/Marigny/Bywater corridor and downtown | High along the Strip itself, low beyond it |

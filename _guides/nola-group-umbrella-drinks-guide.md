@@ -7,7 +7,7 @@ card_description: "Frozen daiquiri, Hand Grenade, Hurricane — what's worth it 
 date: 2026-09-07
 ---
 
-New Orleans is one of the few American cities where you can walk down a public street with a drink in your hand. This is not a myth or a misunderstanding of the law — it is the law (the [open container law guide](/guides/nola-group-open-container-law-guide/) has the full rules if you want the fine print). Louisiana allows open containers in public, and the city of New Orleans has explicitly permitted walk-around cups in entertainment districts. The cultural result is a city that is in motion in a way most American cities are not. The drink comes with you.
+New Orleans is one of the few American cities where you can walk down a public street with a drink in your hand. This is not a myth or a misunderstanding of the law — it is the law (the [open container law guide](/guides/nola-group-open-container-law-guide/) has the full rules if you want the fine print). The city's written ban in the French Quarter is on opened glass, so the plastic walk-around cup became the standard. The cultural result is a city that is in motion in a way most American cities are not. The drink comes with you.
 
 For large groups, this changes the logistics of a night out fundamentally. You don't need to finish your drink before leaving a bar. You don't need to plan your entire evening around one venue. You can keep moving without losing the social thread of the evening. This is genuinely useful.
 
