@@ -1,233 +1,190 @@
 ---
 title: "How to Run a Pool Day at Your NOLA Villa"
-description: "Morning setup, day-drinking pacing, food vs. cookout, music logistics, sunscreen reality, and the afternoon nap strategy for the whole crew."
+description: "Feed people by 1, close the pool at 4:30, defend the nap. The hour-by-hour villa pool day in New Orleans, with ice math and a thunderstorm plan."
 category: "Activities & Day Trips"
 card_title: "NOLA Villa Pool Day"
-card_description: "How to actually run a pool day without it collapsing by 3pm. Setup, pacing, food, music, and the nap pivot."
-date: 2026-08-20
+card_description: "How to actually run a pool day without it collapsing by 3pm. The schedule, the ice math, the storm plan, and the nap that saves the night."
+date: 2026-12-23
 ---
 
-A pool day sounds simple. Everyone lounges, someone makes drinks, it's perfect. What actually happens is: nobody brings sunscreen, the speaker dies at noon, someone orders delivery for 18 people and it takes two hours, and half the group is too sunburned to go out that night.
+**The short answer:** ice the drinks before anyone swims, serve real food by 1pm, close the pool at 4:30, and make everybody lie down. That's the difference between a pool day and a pool day that ate Saturday night.
 
-This is how you run a pool day correctly.
+It sounds like the one part of the trip that needs no planning. Then nobody packs sunscreen, the speaker dies at noon, eighteen people discover they're hungry at the same minute, and dinner is attended by whoever can still wear a shirt.
+
+This guide is the schedule: what happens when, how much to buy, and what to do when the sky turns purple at 2pm. For the crew politics (float rotation, towel math, kids versus adults) see the [pool day plan](/guides/nola-group-pool-day-etiquette-guide/). If you're inviting a DJ, you want the [villa pool party guide](/guides/villa-pool-party-guide/) instead.
 
 ---
 
 ## Quick Checklist
 
-- [ ] Designate a pool day coordinator the night before
-- [ ] Stock drinks and ice before anyone gets in the pool
-- [ ] Assign the aux cord to one person who knows how to manage music
-- [ ] Apply sunscreen before getting in the water — not after you're already burned
-- [ ] Decide food approach (delivery, cookout, or market run) before anyone's hungry
-- [ ] Plan the nap window so the group can actually go out that night
-- [ ] Keep the first drink of the day after 11am unless you enjoy not remembering dinner
-- [ ] Have two large trash bags visible so trash stays off the deck
+- [ ] Ask the property whether the pool is heated, and whether it's private or shared
+- [ ] Name one pool day coordinator the night before
+- [ ] Buy ice, water, and sunscreen on the arrival-day grocery run
+- [ ] Charge the speaker overnight and hand the music to one person
+- [ ] Pick the food plan (grill or trays) before anyone is hungry
+- [ ] Check the forecast, then decide where twenty wet people go if it storms
+- [ ] Hold the first drink until late morning
+- [ ] Announce the 4:30 shutdown at noon, while people still like you
 
 ---
 
-## Morning Setup (The Hour Before Anyone's in the Pool)
+## When a Pool Day Works in New Orleans
 
-This window determines how the whole day goes. Get it right.
+The calendar matters more than the pool does.
 
-### Drinks
+| Months | Pool verdict | What to know |
+|--------|--------------|--------------|
+| May–September | Yes, build days around it | Hot enough to need one; afternoon storms are routine from June on |
+| October | Usually yes | The year's best weather, at peak-season demand |
+| March, April, November | Only if it's heated | Pleasant afternoons, cold water |
+| December–February | Hot tub weather | A heated pool is a dare, not a plan |
 
-The goal is a full cooler, stocked and iced, before the first person hits the water. Once people are in the pool, the "drinks situation" becomes someone's part-time job and everyone gets annoyed.
+"Heated" on a listing can mean always, on request, or for a fee. Ask which. The [weather guide](/guides/nola-weather-guide/) has the month-by-month temperatures, and the [summer trip guide](/guides/nola-group-summer-trip-guide/) makes the case for a whole trip shaped like this one: mornings out, afternoons in the water, nights on Frenchmen Street.
 
-**The cooler setup:**
-- One large cooler: beer, seltzer, sparkling water, juice
-- Ice: more than you think (figure 1–1.5 lbs per person per half day minimum in summer heat)
-- Cups or koozies within arm's reach of the pool
-- Pitchers or a drink dispenser for batch cocktails if you're doing day cocktails
-
-For a group of 15, plan on 3–4 drinks per person in a 4-hour pool session in summer. New Orleans heat is not theoretical. Add extra for the people who "don't drink much" and then drink much.
-
-**What works for batch pool drinks:**
-- Aperol spritz (simple, refreshing, not too strong)
-- Vodka lemonade in a pitcher (adjustable strength per batch)
-- Watermelon rum punch (seasonal, crowd-pleaser)
-- A mocktail batch for the people who want something cold and flavorful
-
-Keep a full backup stock inside. The cooler empties faster than expected.
-
-### Ice Situation
-
-This needs to be handled before everyone's awake. Grocery store trip or delivery the night before — see the [villa arrival and setup guide](/guides/villa-arrival-setup-guide/) for getting the kitchen and coolers stocked before day one — or you're buying ice in the morning when you should be enjoying your morning.
-
-**Ice math for a summer day:** 20 people, 6 hours outside → minimum 30 lbs of ice. 40 lbs is better. New Orleans in summer is genuinely hot.
+**Which day of the trip?** The middle one. Day one gets eaten by arrivals and the last day by checkout. On a three-night weekend, that means Saturday's pool day has to end in time for Saturday night, which is why this schedule has a shutdown in it.
 
 ---
 
-## Music Setup
+## The Schedule
 
-Bad music management is the second fastest way to ruin a pool day (after running out of drinks).
+| Time | What happens | Who owns it |
+|------|--------------|-------------|
+| Night before | Drinks in the fridge, speaker charging, food plan settled | Coordinator |
+| 9:30am | Coffee and breakfast; coolers get iced | Whoever is awake |
+| 10:30am | Sunscreen goes on, before the water | Everyone |
+| 11am | Pool opens, music low, first drinks for those who want one | Music person |
+| 12:45pm | Grill lit, or trays arriving | Grill person |
+| 1pm–1:30pm | Everybody eats an actual meal | Everyone |
+| 2pm | Check-in: water, shade, sunscreen again | Coordinator |
+| 2pm–4pm | The good part | Nobody |
+| 4:30pm | Pool closes, bar closes, snack comes out | Coordinator, firmly |
+| 5pm–7pm | Showers and naps | Everyone, no debate |
+| 7:30pm | Out the door | Whoever napped |
 
-### The Speaker Situation
-
-**What you need:**
-- One primary speaker that connects to Bluetooth reliably (confirm your villa has this or bring your own)
-- A backup plan if the primary speaker dies (phone speaker is not a backup plan)
-- Full charge before the pool day, and a charging cable that reaches the outdoor area
-
-**The charged-the-night-before rule:** Someone puts the speaker on charge before they go to bed. Every time. A pool day that starts with a dead speaker will haunt you.
-
-### The Aux Cord Rule
-
-One person controls the music. Not a shared playlist that anyone can skip. Not a democracy. One person, one queue, and that person understands pacing.
-
-**The pool day music arc:**
-- **Morning (pre-noon):** Easy listening — jazz, bossa nova, soul, light hip-hop, anything that sets a mood without being aggressive. People are easing in, nursing coffee, finding their spot.
-- **Mid-day (noon to 3pm):** Energy builds. Upbeat but not peak. Mix in something everyone knows.
-- **Late afternoon (3pm to 5pm):** Either maintain or start winding down depending on the group's energy.
-
-The mistake is going too hard too early. Playing club music at 11am when someone's on their second coffee is the wrong call.
+If yours is a storm-season trip, slide everything an hour earlier. The worst of the weather tends to show up in the afternoon.
 
 ---
 
-## Day-Drinking Pacing
+## What to Buy
 
-This is the actual skill that separates a good pool day from a disaster.
+Do this on arrival day. The [villa arrival guide](/guides/villa-arrival-setup-guide/) covers getting the kitchen ready, and the [grocery and cooking guide](/guides/group-grocery-cooking-guide/) covers the store run itself.
 
-### The Pacing Rules
+| Item | For about twenty people | Why |
+|------|-------------------------|-----|
+| Ice | 40 lbs, half held back indoors | One load will not last a summer afternoon |
+| Water | Two cases, plus a filled dispenser | More than you think, then more |
+| Drinks | 3–4 per drinker across the afternoon | Cans only. Glass and a pool deck don't mix |
+| Something good without alcohol | One big batch | Several people will be quietly grateful |
+| Sunscreen | 4–6 bottles, SPF 50 | People forget theirs, or bring an airport-sized one |
+| Trash bags | Two, open and visible | Otherwise the deck becomes the bag |
+| Food thermometer | One | See the chicken section |
 
-**Rule 1: Water is not optional.** One water per every 1-2 drinks, minimum. New Orleans heat accelerates dehydration faster than the drinking does. Put a case of water bottles in the cooler alongside the beer.
-
-**Rule 2: The first drink starts after 10:30–11am.** Starting at 9am means half your group is done by 3pm and missing dinner. There is nothing good at 9am that requires a drink.
-
-**Rule 3: Eat something before 1pm.** Not chips — a real meal. Pool day drinking on an empty stomach after 3 hours produces predictable results.
-
-**Rule 4: Pace the group, not just yourself.** If someone is clearly going too fast, the day coordinator has implicit permission to slow the drink service or steer them toward water. A pool day where one person gets sick derails the whole afternoon.
-
-### The 2pm Check-In
-
-Someone in the group should do a quiet gut-check around 2pm:
-- How's everyone actually doing?
-- Does anyone need food, shade, or water?
-- Are we still on track for dinner at 7?
-
-This sounds over-organized. It's the move that keeps a pool day from becoming an emergency.
+**Batch drinks that survive the heat:** vodka lemonade, a spritz, watermelon rum punch. Mix them weaker than you would indoors. Nobody has ever complained about this at dinner.
 
 ---
 
-## Food: Delivery vs. Cookout
+## Pacing: The Actual Skill
 
-Decide this before anyone is hungry. The worst food decision is the one made when 18 people are starving and nothing is in motion.
+Four rules, none of them fun, all of them why the night still happens:
 
-### Decision Framework
+1. **Nothing before late morning.** A 9am start means half the group is finished by 3pm and dinner is a table of empty chairs.
+2. **One water for every drink.** Heat dehydrates you with no help at all. The drinks are just assisting.
+3. **Real food by 1pm.** Chips are packaging, not lunch.
+4. **Someone stays sharp.** One sober adult watches the water while people are in it. Rotate by the hour so it isn't a punishment. Anyone who has clearly had enough stays out of the pool, however good their case for the diving contest.
 
-| Situation | Best approach |
-|-----------|--------------|
-| It's Saturday, hot, everyone wants to stay at the villa | Cookout — keep everyone together, no wait time |
-| You have vegetarians, dietary restrictions across the group | Delivery from a flexible restaurant — easier to accommodate |
-| You want minimal setup and cleanup | Delivery tray order from one restaurant |
-| You want it to feel like an event, not just eating | Cookout — grilling together is social |
-| You're doing this on a Saints game day or festival weekend | Delivery placed 2+ hours ahead, or cookout |
+**The 2pm check-in** takes a minute. Who needs shade, who needs water, who has gone quiet. Someone confused, faint, or hot and no longer making sense is a 911 call, not a lie-down.
 
-### The Cookout Case
-
-If your villa has a grill and outdoor space, the pool day cookout is usually the right call. The logistics are contained, the food is ready when the group is ready, and grilling is an activity not a chore.
-
-**Pool day cookout setup:**
-- Grill person confirmed the night before (not assigned day-of when the grill is already hot)
-- Grocery run done on arrival day — see the [grocery and cooking guide](/guides/group-grocery-cooking-guide/)
-- Keep it simple: burgers, hot dogs, chicken thighs, sausage. Don't attempt an elaborate menu for 15 people at a pool.
-- Prep all food inside before bringing it outside. Sun-warmed raw meat is a health situation.
-
-**Timing:** Start the grill 45 minutes before the target eating time. Food takes longer than you expect. Plan to eat at 1:30pm, start at 12:45.
-
-### The Delivery Case
-
-If you're going delivery, read the [villa food delivery guide](/guides/nola-food-delivery-guide/). The short version: one coordinator, one restaurant, one order, placed 90+ minutes before you want to eat. Add time on weekends and game days.
-
-**Pool day delivery that works:**
-- Tray orders (jambalaya, fried chicken, BBQ) designed for groups
-- Subs or sandwiches with variety
-- Pizza with enough lead time
-
-**Pool day delivery that doesn't work:**
-- 15 individual orders from 3 different restaurants
-- Delivery ordered when everyone is already hungry
-- Anything that requires utensils when people are in wet bathing suits eating off paper plates
+If the plan is bars rather than naps, the [pool-to-bar guide](/guides/nola-group-pool-bar-day-drinking-guide/) runs that version of the day.
 
 ---
 
-## Sunscreen Reality
+## Food: Grill or Trays
 
-You will burn. The sun reflects off the pool water. The NOLA summer sun is equatorial-adjacent — see the [weather guide](/guides/nola-weather-guide/) for what the heat and humidity actually feel like by month before you plan around it.
+Both work. What fails is fifteen separate app orders placed at 1:15 by people who are already angry.
 
-**The rule:** Apply before getting in the water. Reapply every two hours, more often if people are in the pool. SPF 30 minimum, SPF 50 if you're pale.
+| Situation | Best call |
+|-----------|-----------|
+| The house has a grill and someone who likes using it | Grill |
+| Nobody wants to cook or clean | One tray order from one restaurant |
+| Several dietary restrictions | Trays, ordered with those in mind |
+| Festival, parade, or Saints home game weekend | Grill. Delivery is at its worst exactly then |
+| Crawfish season and a free afternoon | A [boil](/guides/nola-crawfish-boil-guide/), which is a pool day with better food |
 
-**The coordinator move:** Buy two bottles of SPF 50 sunscreen on the arrival-day grocery run and put them on the patio table before the pool day starts. Don't announce it. Just have it there. You'll save at least one person from a painful sunburn that ruins their night out.
+**If you grill:** keep it to burgers, sausage, and chicken thighs, and light it 45 minutes before you want to eat. Chicken comes off at 165°F by the thermometer, not by the opinion of the guy holding the tongs. Once it's above 90°F outside, federal food-safety guidance gives food one hour on the table. The potato salad is on a clock.
 
-**Note for the group:** A sunburn in New Orleans means you can't go out that night comfortably, and "I'll just push through it" is rarely true at hour four of a hot day in the city.
-
----
-
-## The Afternoon Nap Strategy
-
-This is the move that makes pool days work for people who also want to go out at night.
-
-### The Pivot Window
-
-The pool day winds down around 4–5pm. The group is sun-tired and slightly day-drunk. The temptation is to keep going. The right call is to stop.
-
-**The 4:30pm shutdown:**
-- Pool stuff goes in. Drinks service closes.
-- Everyone gets a real snack or small meal if they haven't eaten in a while.
-- Showers and rooms by 5pm.
-- Nap window: 5pm–7pm.
-- Reconvene: 7pm–7:30pm, showered, changed, headed out.
-
-This structure consistently produces the best evenings. The group who pushes through to 6pm still drinking is the group that eats dinner an hour late, doesn't get out until 10pm, and has someone tapping out by midnight.
-
-If the plan is to keep the party at the villa instead of heading out, the [villa pool party guide](/guides/villa-pool-party-guide/) covers the version of this day that doesn't wind down at 5pm.
-
-### Making the Nap Stick
-
-You need to actually stop the pool day with authority. "Okay, we're shutting this down, showers, naps, back out at 7:30" is a sentence someone has to say out loud with conviction. The coordinator says it.
+**If you order:** one person, one restaurant, one order, by phone, and well ahead. Jambalaya, fried chicken, and po'boy platters all travel. The [food delivery guide](/guides/nola-food-delivery-guide/) covers how to order trays without losing an afternoon to it.
 
 ---
 
-## Pool Day Gear
+## The Storm Plan
 
-Things worth having that most groups forget:
+Summer afternoons here come with thunderstorms. They're often brief and rarely shy. The rule is simple: **if you hear thunder, everyone is out of the water and inside.** Not under the umbrella. Wait 30 minutes after the last rumble before going back in, which is the National Weather Service's advice and also about as long as a round of cards.
 
-| Item | Why you need it |
-|------|----------------|
-| Floating cup holders | Drinks in the pool without anyone holding them |
-| Inflatables (pool floats) | Actually relaxing, not just decorative |
-| Waterproof speaker | For the group who goes in the pool and still wants music |
-| Large shade umbrella | The people who want shade will sit indoors all day without one |
-| Sunscreen (×2) | See above. Have more than you think. |
-| Mesh bag for pool toys | Contains the chaos of 6 floats and 12 pool noodles |
-| Portable charger | Phones die. Everything in the sun dies faster. |
+What to settle beforehand:
+
+- **Where wet people go.** Pick a room with a floor that forgives. Put towels by the door.
+- **What comes in first.** Speaker, phones, food, floats. In that order.
+- **What happens inside.** Have [a game](/guides/group-games-activities-guide/) ready. An unplanned hour indoors is when somebody opens the good tequila.
+- **When to call it.** If it's still thundering at 3:30, start the nap early and claim it was strategy.
+
+If the whole day is a washout, go to the [rainy day guide](/guides/rainy-day-guide/).
+
+---
+
+## Sunscreen, Briefly
+
+Put it on before you get in. Reapply at least every two hours, and again after swimming or toweling off. "Water-resistant" on the label means 40 or 80 minutes, not the afternoon.
+
+Leave the bottles on the table by the pool, where people have to walk past them. The coordinator says the word "sunscreen" at 10:30 and again at 2, and accepts being mocked for it. The mockery stops around dinner, when one person can't lean back in a chair.
+
+---
+
+## Music Without a Tribunal
+
+One person, one queue. Low and easy until lunch, louder until about 3pm, then down again. Nobody drinking a first coffee has asked for a drop.
+
+Keep the volume at a level where people can talk across the pool. Most of the big houses sit on residential streets, and house rules on outdoor music are often stricter than the city's. Read yours first; the [noise and neighbors guide](/guides/nola-group-noise-neighbors-villa-guide/) explains what happens when you don't.
+
+---
+
+## The 4:30 Shutdown
+
+This is where pool days are won. By late afternoon the group is sun-tired and slightly drunk, and somebody will suggest one more round. That round costs you the evening.
+
+So the coordinator stands up and says it out loud: "Pool's closed, snacks are inside, showers, naps, leaving at 7:30." No question mark. Twenty people sharing the bathrooms need most of the two hours anyway, so send the slowest first.
+
+Then count heads, look in the water, and bring in the floats. Close the gate on your way.
+
+Dinner should be [booked before the trip](/guides/restaurant-guide/), because a sun-struck group will not find a table for twenty at 7pm. Keep it close and keep it early. After that, [Frenchmen Street](/guides/live-music-guide/) asks nothing of you but standing.
 
 ---
 
 ## Pro Tips
 
-1. **Stock the cooler the night before.** Warm drinks on a hot day while you wait for someone to get ice is a terrible start. Iced cooler, stocked, before the first swim.
+1. **Hold back half the ice.** Keep it in the freezer or a closed cooler indoors and refill at 2pm. The first load always loses.
 
-2. **One person runs music.** No exceptions. A shared queue becomes a negotiation every three songs. Assign someone who has good judgment and let them run it.
+2. **Bring shade if the house has none.** Ask before you arrive. A deck with no umbrella sends a third of the group indoors by noon, and they don't come back.
 
-3. **Eat before noon.** Doesn't have to be a full meal. Eggs, fruit, something with substance. An empty pool day drinker is a liability by 2pm.
+3. **Label the cups.** A marker and a stack of plastic cups saves about sixty cups and one argument.
 
-4. **Mandate the nap.** It sounds unnecessary. It is not unnecessary. The group that naps goes out well and stays out. The group that skips it is home by 11.
+4. **Feed the late risers separately.** Leave breakfast out until 11. People who skip it and go straight to punch are your 2pm problem.
 
-5. **Keep one sober or light person designated.** Not a sacrifice — just good logistics. They handle the delivery order, manage the grill timing, and are the person who counts heads when it matters.
+5. **Give phones a dry, shaded home.** A phone left in direct sun will overheat, and it's usually the one with the dinner reservation on it.
 
-6. **Towels:** Assign a towel each. Communal towel piles become wet pile disasters. Everyone brings their own out, everyone takes their own in.
+6. **Let people leave.** Pool days are the easiest time for a faction to go to [Magazine Street](/guides/nola-group-magazine-street-full-day-guide/) or a museum. Nobody needs eight hours of the same twenty faces.
 
-7. **Outdoor trash bags before the day starts.** Once food wrappers, beer cans, and sunscreen tubes start accumulating, the patio looks like a disaster in 20 minutes. Two large trash bags, visible and open, from the start.
+7. **Clean up before the nap, not after.** Ten minutes with many hands at 4:30. By midnight it's one person and a lot of ants.
 
 ---
 
-## Where to Have This Pool Day
+## Where a Big Crew Can Actually Do This
 
-Not every villa pool is equal. The pool's size, privacy, and kitchen setup determines how good the day actually is — and the field has a few different shapes of it.
+"Has a pool" covers a lot of ground, so ask what kind before you picture the weekend.
 
-The Mazant, an 1880s Bywater guesthouse that sleeps 18 with a heated pool and spa, puts a group around one pool with no other guests to coordinate around. The Natchez Vacation Rentals take the opposite approach: apartment-style rentals sharing a saltwater pool and hot tubs, which suits a group that wants its own space plus a pool scene. Heirloom's large-format homes across the LGD and Central City are worth checking for deeper inventory or a short-notice booking. If the group would rather have separate bills than a shared house, hotel room blocks (The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) trade the private pool for individual check-in — see the full [hotel vs. villa breakdown](/guides/hotel-vs-villa-guide/) if you're weighing that tradeoff.
+- **One house, one pool.** The Mazant, an 1880s Bywater guesthouse sleeping 18, has a heated pool and spa. Many of Heirloom's large-format homes in the Lower Garden District and Central City have pools too; confirm for the specific house.
+- **Apartments around a shared pool.** The Natchez Vacation Rentals share a saltwater pool and hot tubs, and The Revelry in Central City wraps apartment-style floors around a saltwater pool. More doors to close. Unless you've taken the whole place, other guests may be in the water too.
+- **A rooftop with rules.** Hotel Perle's group suites come with a rooftop pool, at hotel volume and hotel hours. Good for a swim, wrong for a cooler and a playlist.
 
-For the largest selection, book 6+ months out.
+No pool where you're staying? A [hotel day pass](/guides/nola-group-hotel-pool-day-guide/) can work for a smaller group, with caveats. Still deciding on the format? The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) runs the trade-offs. For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
