@@ -202,7 +202,7 @@ A second line in 90°F heat is possible but not fun. If this is on your list, pl
 **Best:** May-October (pool is warm, weather justifies it)  
 **Worth heating for:** March-April and November (check whether the pool is actually heated before you book — not every property's is)
 
-Pool time in New Orleans is excellent across a wide range because of the climate. Even in March, a heated pool on a 70°F afternoon is a great afternoon.
+Pool time in New Orleans is excellent across a wide range because of the climate. Even in March, a heated pool on a 70°F afternoon is a great afternoon. The [pool day guide](/guides/nola-pool-day-guide/) covers running one for a crowd, storms included.
 
 ### Walking Tours and Outdoor Exploration
 

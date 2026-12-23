@@ -78,7 +78,7 @@ For a big group, a pool at your rental turns a summer trip into something that w
 
 The daily rhythm at a summer villa isn't "pool as backup plan." It's "pool as the best three hours of the day." Groups figure this out by day two and start planning their mornings so the pool afternoon is defended.
 
-A few things that make pool afternoons work at scale:
+The [pool day guide](/guides/nola-pool-day-guide/) has the hour-by-hour version, including the thunderstorm plan. A few things that make pool afternoons work at scale:
 
 - **Stock the villa.** A pool afternoon for twenty people needs to be set up: drinks in the cooler, snacks, towels, music sorted. Take thirty minutes the night before. The payoff is a self-sufficient afternoon that doesn't require anyone to go anywhere.
 - **Shade matters.** Properties with a mix of sun and shade in the pool area work better for groups than fully exposed pools. Not everyone can take direct sun for three hours.

@@ -126,7 +126,7 @@ No plan, no tour guide. Walk from Canal Street down Royal Street (galleries, arc
 Take the St. Charles Streetcar to Washington Avenue. Walk the Garden District. St. Charles mansions, Commander's Palace (if you haven't been), and Lafayette Cemetery No. 1, which reopened in fall 2026 by guided tour after a long closure, so check access first. 2 hours, and the walk itself is free.
 
 **Option D: Pool Day**
-It's your vacation. If half the group doesn't want to go anywhere, don't make them. Home base with a pool is a legitimate choice. The people who want to explore can go; the people who want to decompress can stay.
+It's your vacation. If half the group doesn't want to go anywhere, don't make them. Home base with a pool is a legitimate choice. The people who want to explore can go; the people who want to decompress can stay. The [pool day guide](/guides/nola-pool-day-guide/) keeps the decompressing from swallowing dinner.
 
 ### 5:30 PM — Happy Hour
 

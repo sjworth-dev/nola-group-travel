@@ -85,7 +85,7 @@ The day four structure that works:
 | Track | Who It's For | Example Activities |
 |---|---|---|
 | High-energy | People who found their second wind | Day trip, active tour, full neighborhood walk |
-| Low-energy | People still recovering | Pool day, slow brunch, villa reading, catching up on sleep |
+| Low-energy | People still recovering | [Pool day](/guides/nola-pool-day-guide/), slow brunch, villa reading, catching up on sleep |
 | Converging | Everyone, evening | One dinner that brings both tracks back together |
 
 The converging dinner at the end of day four is the structural anchor. Both tracks know where they're meeting. The high-energy people have had their day; the low-energy people have had their rest. The final evening starts from a baseline where everyone is more or less functional.
