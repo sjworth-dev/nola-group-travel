@@ -57,9 +57,9 @@ The Algiers Ferry is a working commuter ferry that crosses the Mississippi betwe
 
 For a group of 20, the ferry crossing is one of the more memorable 15-minute experiences available in New Orleans. You're on the Mississippi River, at water level, watching the city from the water. The scale of the river becomes apparent in a way that walking along the levee doesn't fully communicate. Barges are enormous. The water moves fast. The current is unmistakable.
 
-**Fare:** The ferry charges a small fare per crossing. Round-trip for a group of 20 is a modest total. Confirm current pricing before your trip.
+**Fare:** $2 per person each way, payable in the RTA's Le Pass app. Round-trip for twenty people is $80.
 
-**Schedule:** The ferry does not run continuously. There is a schedule, and the last ferry back from Algiers is a hard cutoff. Missing it means ridesharing back to the Quarter, which works but defeats the purpose. Check the current schedule at ferryboat.norta.com or at the ferry terminal and build your Algiers time accordingly.
+**Schedule:** The ferry does not run continuously. There is a schedule, and the last ferry back from Algiers is a hard cutoff: recently listed as 8:30pm Sunday through Thursday and 10:30pm on Friday and Saturday, so run the sunset version below on a weekend. Missing it means ridesharing back to the Quarter, which works but defeats the purpose. Check the current schedule at ferryboat.norta.com or at the ferry terminal and build your Algiers time accordingly.
 
 ### The Crossing Experience
 
@@ -136,7 +136,7 @@ The ferry itself imposes a small constraint — the schedule — but that constr
 |---------|----------|------|-----------|
 | Moonwalk levee walk | Elevated promenade, Quarter side | Free | No booking, any size group |
 | Woldenberg Park | Green space, river access, art installations | Free | No booking, any size group |
-| Algiers Ferry one-way | Commuter ferry, 15-minute crossing | Small fare per person | Check schedule, no booking |
+| Algiers Ferry one-way | Commuter ferry, 15-minute crossing | $2 per person | Check schedule, no booking |
 | Algiers Point walk | Residential neighborhood, historic architecture | Free | Self-guided |
 | Neighborhood bar stop, Algiers | 1-2 bars near landing, local atmosphere | Normal bar pricing | No booking needed for most |
 | [Steamboat Natchez cruise](/guides/nola-group-steamboat-natchez-guide/) | Organized river cruise, jazz, narration | Paid per person | Booking required |

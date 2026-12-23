@@ -1,13 +1,13 @@
 ---
 title: "Algiers Point: The Other Side of the River"
-description: "Algiers Point neighborhood guide for large groups visiting New Orleans: the free ferry from the French Quarter, historic architecture, what to do on the West Bank, and whether it's worth the trip."
+description: "Algiers Point neighborhood guide for large groups visiting New Orleans: the $2 ferry from the French Quarter, historic architecture, what to do on the West Bank, and whether it's worth the trip."
 category: "Neighborhoods"
 date: 2026-09-04
 ---
 
-Algiers Point is the only part of New Orleans that sits on the West Bank of the Mississippi River. Take the Canal Street ferry from the French Quarter, cross the Mississippi in seven minutes for free, and you step off into a neighborhood that feels entirely different from the city you just left.
+Algiers Point is the only part of New Orleans that sits on the West Bank of the Mississippi River. Take the Canal Street ferry from the French Quarter, cross the Mississippi in seven minutes for $2, and you step off into a neighborhood that feels entirely different from the city you just left.
 
-It's quieter. The blocks of historic Creole cottages and Victorian shotguns are well-maintained. The streets are shaded by enormous live oaks. The view back across the river to the Downtown New Orleans skyline is one of the best in the region — and it costs you nothing to experience it.
+It's quieter. The blocks of historic Creole cottages and Victorian shotguns are well-maintained. The streets are shaded by enormous live oaks. The view back across the river to the Downtown New Orleans skyline is one of the best in the region — and it costs you a $2 ferry ride to experience it.
 
 For large groups, Algiers Point is not a full-day anchor. It's an experience that fits naturally into a specific kind of day: the afternoon where you want something that isn't another bar or another restaurant, something that gives you a real sense of what New Orleans is made of outside the obvious tourist corridors.
 
@@ -25,13 +25,13 @@ The neighborhood itself is the second-oldest in New Orleans, predating the Ameri
 
 ## The Ferry
 
-**The Canal Street Ferry is free.**
+**The Canal Street Ferry costs $2 each way.**
 
-This is the move. Walk to the ferry terminal at the foot of Canal Street, board the ferry (pedestrian boarding is free, vehicle boarding has a small fee), cross the Mississippi River in approximately seven minutes, and arrive at the Algiers Point ferry landing.
+This is the move. Walk to the ferry terminal at the foot of Canal Street, pay $2 (the RTA's Le Pass app handles it; the boat takes pedestrians and bikes, not cars), cross the Mississippi River in approximately seven minutes, and arrive at the Algiers Point ferry landing.
 
-**Schedule:** The ferry runs on a regular schedule during the day and early evening, approximately every 30 minutes. Check the current schedule before you go — hours vary by day of week and time of year. The last ferry back to the French Quarter runs in the evening; missing it means either a long drive around (there's no pedestrian bridge across the river in this stretch) or waiting for the first morning ferry.
+**Schedule:** The ferry runs on a regular schedule during the day and early evening, approximately every 30 minutes. Check the current schedule before you go — hours vary by day of week and time of year. The last boat back has recently been listed at 8:30pm Sunday through Thursday and 10:30pm on Friday and Saturday; missing it means a rideshare over the bridge.
 
-**For large groups:** The ferry accommodates pedestrians without any special arrangement needed. A group of 20 can board the same ferry crossing together. No tickets, no reservation — you walk up and get on.
+**For large groups:** The ferry accommodates pedestrians without any special arrangement needed. A group of 20 can board the same ferry crossing together. No reservation. Have everyone load the fare in the app before you reach the terminal, or you will be the reason for the line.
 
 ---
 
@@ -109,7 +109,7 @@ Algiers Point works best as a component of a larger day structure, not as a stan
 | Feature | Detail |
 |---------|--------|
 | Location | West Bank of the Mississippi, directly across from the French Quarter |
-| Access | Free Canal Street Ferry, 7-minute crossing |
+| Access | Canal Street Ferry, $2 each way, 7-minute crossing |
 | Character | Historic residential, quiet, architecturally significant |
 | Main draw | Panoramic river view of the Downtown skyline |
 | Best time | Morning or late afternoon, October through May |
@@ -137,7 +137,7 @@ Algiers Point works best as a component of a larger day structure, not as a stan
 
 2. **Time the crossing for dusk if your schedule allows.** The skyline view at dusk with the city lights coming on across the river is legitimately beautiful. Worth planning around if you can.
 
-3. **Make it a morning activity.** Cross early, walk the levee, walk the residential blocks, return in time for lunch. The crossing is free, the time investment is 90 minutes, and your group has done something genuinely different.
+3. **Make it a morning activity.** Cross early, walk the levee, walk the residential blocks, return in time for lunch. The crossing is $2, the time investment is 90 minutes, and your group has done something genuinely different.
 
 4. **Don't stay more than 2 hours unless you're deeply interested in the architecture.** The point is made quickly. See the view, walk the streets, have a drink, come back. Overstaying in a small neighborhood without much to do generates diminishing returns fast.
 

@@ -11,7 +11,7 @@ The Mississippi River made New Orleans. The city exists because of it — the po
 
 Most visitors barely see it. They pass it on the way to the French Quarter and don't stop. They see it from the Moonwalk for five minutes and move on. Large groups, especially first-timers, often miss the riverfront entirely beyond a quick glance.
 
-That's a mistake. The riverfront has one of the better half-day structures of any area in the city — walkable, free (mostly), varied, and genuinely interesting. The Mississippi is the widest and deepest thing most visitors will ever stand next to. The barge traffic is constant. The scale is industrial and dramatic. And you can cross to the other side on a ferry and see the whole skyline from the water for free.
+That's a mistake. The riverfront has one of the better half-day structures of any area in the city — walkable, free (mostly), varied, and genuinely interesting. The Mississippi is the widest and deepest thing most visitors will ever stand next to. The barge traffic is constant. The scale is industrial and dramatic. And you can cross to the other side on a ferry and see the whole skyline from the water for $2.
 
 Here's how to build a real riverfront half-day for a large group.
 
@@ -72,15 +72,15 @@ Woldenberg Park is a narrow green strip that runs along the riverfront between t
 
 ## The Algiers Ferry
 
-The Algiers Ferry is the best free activity in New Orleans, and most visitors don't use it.
+The Algiers Ferry is the best $2 activity in New Orleans, and most visitors don't use it.
 
-**What it is:** A public ferry that crosses the Mississippi from the Canal Street landing (near the foot of Canal Street) to Algiers Point on the West Bank. Pedestrian service is free. It runs throughout the day, with service intervals that vary by time of day and season.
+**What it is:** A public ferry that crosses the Mississippi from the Canal Street landing (near the foot of Canal Street) to Algiers Point on the West Bank. The fare is $2 each way, payable in the RTA's Le Pass app, and it carries pedestrians and bikes, not cars. It runs throughout the day, with service intervals that vary by time of day and season.
 
 **The experience:** A 10-15 minute crossing each way. You're on the river, looking back at the New Orleans skyline from the water. On the return, you're watching the skyline approach. The perspective is unlike anything you get from land — the CBD towers, the Superdome, the historic structures of the French Quarter, all framed by the river curve.
 
-**For large groups:** The ferry can handle a group of 20 without issue. Buy pedestrian tickets (or use the fare system as applicable) and board as a group. On the Algiers side, Algiers Point is a small historic neighborhood with a quiet, residential character — worth 30-45 minutes of walking, but it's not a destination for an extended group visit.
+**For large groups:** The ferry can handle a group of 20 without issue. Get everyone's fare sorted before the terminal and board as a group. On the Algiers side, Algiers Point is a small historic neighborhood with a quiet, residential character — worth 30-45 minutes of walking, but it's not a destination for an extended group visit.
 
-**The round-trip:** Most groups do the ferry crossing and come back on the next boat. Total time: 30-60 minutes depending on ferry timing. The cost for 20 people round-trip is almost nothing. This is a worthwhile add to any riverfront morning.
+**The round-trip:** Most groups do the ferry crossing and come back on the next boat. Total time: 30-60 minutes depending on ferry timing. Twenty people round-trip is $80. This is a worthwhile add to any riverfront morning.
 
 ---
 
@@ -154,7 +154,7 @@ The riverfront is perfectly positioned to combine with adjacent neighborhoods.
 
 ## Pro Tips
 
-1. **The ferry is the best free activity in New Orleans.** Full stop. The skyline view from midstream is worth the 10-minute crossing. Almost no one in your group will regret it. Almost no one has done it before.
+1. **The ferry is the best $2 you can spend in New Orleans.** Full stop. The skyline view from midstream is worth the 10-minute crossing. Almost no one in your group will regret it. Almost no one has done it before.
 
 2. **Beignets are mandatory.** Yes, Café Du Monde is touristy. Yes, the lines can be long. Go anyway, on the right morning, with the full group. Watching 20 people get powdered sugar on their clothes at 9am is a specific kind of group bonding.
 

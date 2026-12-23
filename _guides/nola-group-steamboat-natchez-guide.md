@@ -113,13 +113,13 @@ The Natchez doesn't stand alone well as a half-day activity — two hours on a b
 | 2:00pm | Board the Natchez at the foot of Toulouse Street |
 | 2:30pm | Cruise departure |
 | 4:30pm | Return to dock |
-| 5:00pm | Walk to the free Algiers Ferry terminal at Canal Street |
-| 5:15pm | Ferry crossing to Algiers Point (15-20 minute crossing, free to walk-on passengers) |
+| 5:00pm | Walk to the Algiers Ferry terminal at Canal Street |
+| 5:15pm | Ferry crossing to Algiers Point (15-20 minute trip, $2 each way) |
 | 5:30pm | Explore Algiers Point — levee park, neighborhood walk, cold beer at a local bar |
 | 6:30pm | Ferry back to the French Quarter |
 | 7:00pm | Evening begins |
 
-This combines three free or low-cost experiences (the Moonwalk walk, the Algiers Ferry, Algiers Point) with the Natchez cruise and produces a full afternoon with variety.
+This combines three free or cheap experiences (the Moonwalk walk, the Algiers Ferry, Algiers Point) with the Natchez cruise and produces a full afternoon with variety.
 
 ### Option B: Quick Natchez Add-On
 
@@ -146,13 +146,13 @@ For groups: use it as the assembly point before the cruise and the decompression
 
 ---
 
-## The Algiers Ferry: The Best Free Activity in the City
+## The Algiers Ferry: The Best $2 in the City
 
-The Algiers Ferry runs between the Canal Street ferry terminal and the Algiers Point neighborhood. Walk-on passengers cross for free. The crossing takes about 15-20 minutes each way.
+The Algiers Ferry runs between the Canal Street ferry terminal and the Algiers Point neighborhood. The fare is $2 each way, payable in the RTA's Le Pass app. The crossing takes about 15-20 minutes each way.
 
 From the ferry deck, you see the entire New Orleans skyline, the curve of the Mississippi, and the port infrastructure that made New Orleans one of the largest ports in North America. The view is better than most viewpoints accessible without a boat.
 
-Algiers Point itself has a walkable riverfront park, a levee path, and a small neighborhood bar scene. For groups that cross over: spend 30-60 minutes, get a drink at a neighborhood bar, walk the levee park, take the return ferry. It costs nothing, and most groups love it.
+Algiers Point itself has a walkable riverfront park, a levee path, and a small neighborhood bar scene. For groups that cross over: spend 30-60 minutes, get a drink at a neighborhood bar, walk the levee park, take the return ferry. It costs $4 a head round-trip, and most groups love it.
 
 ---
 

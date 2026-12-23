@@ -138,7 +138,7 @@ For groups walking from the Marigny: the upper entrance on Chartres and Elysian 
 |----------------------|----------|-----------|----------|
 | Crescent Park / Piety wharf | Bywater | Local, no crowds, real river access | Groups wanting the genuine experience |
 | Moonwalk / Woldenberg Park | French Quarter | Tourist, views of Algiers across the river | Groups who want the classic view |
-| Algiers Point ferry crossing | Free ferry from Canal St. | Short river crossing, working ferry | Groups who want river movement |
+| Algiers Point ferry crossing | $2 ferry from Canal St. | Short river crossing, working ferry | Groups who want river movement |
 | Steamboat Natchez | French Quarter docks | Ticketed cruise, live jazz | Groups wanting a structured river experience |
 | Rivertown / St. Bernard | East; 25 min from FQ | Suburban, quiet, heritage museum | Day trips; not typical group tourism |
 

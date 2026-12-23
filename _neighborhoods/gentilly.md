@@ -85,7 +85,7 @@ Several local tour operators run comprehensive post-Katrina tour routes that inc
 |-------------|-----------|-------------|------------------------------|
 | Gentilly | Residential, post-Katrina recovery, HBCU campus | Dillard, bayou, authentic neighborhood fabric | 3–5 miles |
 | Lower Ninth Ward | Post-Katrina history, Holy Cross, community resilience | Katrina memorial, Make It Right houses | 4–6 miles |
-| Algiers Point | Historic district across the river, free ferry access | Architecture, levee views, French Quarter sightline | 15-minute ferry |
+| Algiers Point | Historic district across the river, $2 ferry access | Architecture, levee views, French Quarter sightline | 15-minute ferry |
 | [Mid-City](/neighborhoods/mid-city/) | Transitional neighborhood, local restaurants, Bayou St. John | City Park, restaurant scene, Lafitte Greenway | 2–4 miles |
 | Tremé | Oldest Black neighborhood in America, live music | Congo Square, Backstreet Cultural Museum, jazz roots | Walkable from Quarter |
 

@@ -208,7 +208,7 @@ A boat trip is rarely the entire day — it's a 2-3 hour window in a larger stru
 
 5. **Ask the captain for the best photo spots.** The bend in the river near the French Quarter, the view of the Crescent City Connection bridge from water level, and the angle back at the skyline at sunset are all worth positioning for. A good captain knows where to put the boat.
 
-6. **Combine with the Algiers Ferry.** If your group wants to get on the water without booking a charter, the Algiers Point ferry from the French Quarter riverfront is free and runs throughout the day. It's not a party boat, but it crosses the Mississippi and the return trip on a clear evening with the city skyline behind you is legitimately beautiful. Worth doing as a 45-minute add-on even if you have a separate charter booked.
+6. **Combine with the Algiers Ferry.** If your group wants to get on the water without booking a charter, the Algiers Point ferry from the French Quarter riverfront is $2 each way and runs throughout the day. It's not a party boat, but it crosses the Mississippi and the return trip on a clear evening with the city skyline behind you is legitimately beautiful. Worth doing as a 45-minute add-on even if you have a separate charter booked.
 
 7. **A big crew at full headcount may require a larger vessel.** Not all charter boats hold a large group comfortably. When booking for the whole trip, ask specifically about the boat's capacity and whether it handles that group comfortably in terms of seating and deck space, not just legal maximum capacity.
 
