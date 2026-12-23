@@ -98,7 +98,7 @@ Rain day = excellent cooking class day. You're indoors, engaged, learning someth
 
 **Bowling at Mid-City Lanes Rock 'n Bowl** — This is a New Orleans institution. Live music + bowling + food + drinks. Unusual anywhere else, completely normal here. Works for large groups.
 
-**Poker or casino** — Harrah's Casino is in the CBD. If gambling is your group's thing, this is the rain-day option; the [casino guide](/guides/nola-casino-guide/) has the rest.
+**Poker or casino** — Caesars New Orleans (the former Harrah's) is at the foot of Canal Street. If gambling is your group's thing, this is the rain-day option; the [casino guide](/guides/nola-casino-guide/) has the rest.
 
 **Cooking at the villa** — Underrated option. Do a big grocery run, put on music, cook a massive group meal. Sometimes the best day of the whole trip.
 

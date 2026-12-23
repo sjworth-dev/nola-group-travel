@@ -33,7 +33,7 @@ This is the guide for doing it right. If you're still deciding whether to bolt a
 
 The Convention Center runs along the riverfront upriver of the French Quarter, on the edge of the [Warehouse District](/neighborhoods/warehouse-district/). It's one of the largest convention facilities in the United States — over a million square feet of exhibit space, which is a polite way of saying wear real shoes.
 
-**Physical orientation:** The building backs onto the river; the entrances face Convention Center Boulevard. The Warehouse District (restaurants, galleries, hotels) is on the lake side. Head downriver toward Poydras Street for the Outlet Collection at Riverwalk, Harrah's, and Canal Street beyond; head inland for the [CBD](/neighborhoods/cbd/) proper and the Superdome.
+**Physical orientation:** The building backs onto the river; the entrances face Convention Center Boulevard. The Warehouse District (restaurants, galleries, hotels) is on the lake side. Head downriver toward Poydras Street for the Outlet Collection at Riverwalk, Caesars New Orleans (the former Harrah's), and Canal Street beyond; head inland for the [CBD](/neighborhoods/cbd/) proper and the Superdome.
 
 **What's nearby:**
 - Warehouse District restaurants and bars: a short walk from most Convention Center exits

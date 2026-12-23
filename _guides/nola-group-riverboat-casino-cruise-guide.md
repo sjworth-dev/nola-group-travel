@@ -1,6 +1,6 @@
 ---
 title: "New Orleans Riverboat Casino Cruise & Waterfront Gambling Guide for Large Groups"
-description: "Casino cruises, poker nights, and waterfront gambling experiences for large groups in New Orleans: the riverboat vs. Harrah's decision, villa poker tournament setup, and full evening structure for the whole crew."
+description: "Casino cruises, poker nights, and waterfront gambling experiences for large groups in New Orleans: the riverboat vs. Caesars decision, villa poker tournament setup, and full evening structure for the whole crew."
 category: "Activities & Day Trips"
 card_title: "Riverboat Cruises & Casino Nights"
 card_description: "Waterfront gambling, the Steamboat Natchez dinner cruise, and villa poker tournaments for the whole crew — what's real, what's worth it, and how to structure the evening."
@@ -9,7 +9,7 @@ date: 2026-08-24
 
 The Mississippi riverboat gambling tradition is part of New Orleans's history. The paddlewheelers of the 19th century, the legal gaming boats of the 20th century, and the waterfront gaming options available today all trade on that story. For large group trips, the question is whether an actual water-based gambling experience is the right move — or whether the romance of a riverboat cruise is better experienced separately from the gambling component.
 
-Here's the honest version: New Orleans's casino boat landscape has changed significantly in recent years. The land-based Harrah's on Canal Street is the major casino in the city proper. What exists on the water is different from what visitors sometimes expect. Understanding the distinction before you book saves disappointment.
+Here's the honest version: New Orleans's casino boat landscape has changed significantly in recent years. The land-based Caesars New Orleans on Canal Street (Harrah's until October 2024) is the major casino in the city proper. What exists on the water is different from what visitors sometimes expect. Understanding the distinction before you book saves disappointment.
 
 We'll also cover the alternative that often beats any venue: building your own group poker tournament at the villa. Sometimes the best casino experience for a large group is the one you construct yourself, on your own schedule, with your own people.
 
@@ -32,11 +32,11 @@ We'll also cover the alternative that often beats any venue: building your own g
 
 ### What "Riverboat Casino" Means in Modern New Orleans
 
-The Louisiana riverboat casino industry has evolved significantly. The city's primary gaming destination — Harrah's New Orleans — operates on land, not water. The riverboat gaming licenses that once had vessels physically docked along the river have largely transitioned to or been replaced by land-based operations in Louisiana's gaming regulatory history.
+The Louisiana riverboat casino industry has evolved significantly. The city's primary gaming destination — Caesars New Orleans — operates on land, not water. The riverboat gaming licenses that once had vessels physically docked along the river have largely transitioned to or been replaced by land-based operations in Louisiana's gaming regulatory history.
 
 For visitors specifically seeking to gamble on a moving vessel on the Mississippi, options are limited and vary seasonally. Research current scheduling directly with New Orleans waterfront tourism operators before committing to this specific experience.
 
-**Practical takeaway:** If your group's goal is gambling in New Orleans, the answer is Harrah's (see our [casino guide](/guides/nola-casino-guide)). If the goal is being on the water, the Steamboat Natchez dinner cruise is excellent but is not a casino boat. These are different products, and the distinction matters.
+**Practical takeaway:** If your group's goal is gambling in New Orleans, the answer is Caesars (see our [casino guide](/guides/nola-casino-guide)). If the goal is being on the water, the Steamboat Natchez dinner cruise is excellent but is not a casino boat. These are different products, and the distinction matters.
 
 ### The Steamboat Natchez: Water Without the Gambling
 
@@ -62,7 +62,7 @@ You hire a professional poker dealer (or two, for larger groups), rent or bring 
 
 **Why this beats the casino for a group:**
 
-- **Everyone plays together.** At Harrah's, a group of 20 fractures across the gaming floor within 15 minutes. At the villa, 20 people are all in the same tournament.
+- **Everyone plays together.** At Caesars, a group of 20 fractures across the gaming floor within 15 minutes. At the villa, 20 people are all in the same tournament.
 - **Stakes are whatever you decide.** You can run a $20 buy-in tournament with a winner-take-all pot, a points-based system with no money involved, or something more serious. The casino has fixed minimums.
 - **The social dynamic stays controlled.** You're playing against your group, not anonymous casino regulars. Trash talk is calibrated. The person who bluffs badly for three rounds becomes the evening's running story.
 - **No loss chasing.** When someone busts out of a villa tournament, they're done. There's no machine three feet away asking them to reload.
@@ -101,7 +101,7 @@ For groups where players who bust out early need something to do: set up a side 
 
 ## Casino-Themed Evening vs. Actual Gambling
 
-There's a category of group experience that sits between "go to Harrah's" and "play real poker": the casino-themed evening with professional equipment but no real financial stakes.
+There's a category of group experience that sits between "go to Caesars" and "play real poker": the casino-themed evening with professional equipment but no real financial stakes.
 
 **Casino night event companies** bring professional equipment, dealers, and "house money" for a private group. Players receive a set starting amount of chips and compete for prizes at the end based on who accumulated the most. No real money changes hands.
 
@@ -121,7 +121,7 @@ For groups who want the water experience separately from any gambling component:
 
 **Moonwalk and Woldenberg Park:** The French Quarter riverfront park is free, accessible, and worthwhile for 30 minutes. Groups can walk along the river, watch the ships, and take in the scale of the Mississippi at night. Good as an add-on to a French Quarter evening, not as a primary destination.
 
-**The Algiers Ferry:** Free, 7 minutes, runs across the river to Algiers Point. The ride itself is the attraction — views of the NOLA skyline from the water are excellent. The Algiers side has bars and restaurants for a shorter stop. Good for afternoon outings; the ferry schedule winds down in the evening.
+**The Algiers Ferry:** $2 each way, 7 minutes, runs across the river to Algiers Point. The ride itself is the attraction — views of the NOLA skyline from the water are excellent. The Algiers side has bars and restaurants for a shorter stop. Good for afternoon outings; the ferry schedule winds down in the evening.
 
 **Private Pontoon Charters:** For groups who want controlled water time, private pontoon or boat charters on the river or Lake Pontchartrain are available. See our [booze cruise guide](/guides/nola-group-booze-cruise-guide) for the full breakdown.
 
@@ -131,7 +131,7 @@ For groups who want the water experience separately from any gambling component:
 
 | Option | Actual Gambling? | On Water? | Group Cohesion | Cost Level | Best For |
 |--------|-----------------|-----------|----------------|------------|----------|
-| Harrah's Casino | Yes | No | Low | $ (depends on play) | General gambling, mixed format |
+| Caesars New Orleans | Yes | No | Low | $ (depends on play) | General gambling, mixed format |
 | Steamboat Natchez dinner cruise | No | Yes | High | $$ | Waterfront experience, jazz dinner |
 | Villa poker tournament | Yes (real stakes) | No | Highest | $-$$ | Competitive poker, full-group format |
 | Casino night event company | Fake stakes | No | High | $$ | Corporate, mixed-age, family-friendly |
@@ -143,7 +143,7 @@ For groups who want the water experience separately from any gambling component:
 
 ### Structure A: Dinner Cruise Night
 
-**6:30pm** — Group assembles at the Canal Street Wharf for the Steamboat Natchez
+**6:30pm** — Group assembles at the Toulouse Street dock (times here are an example; use the ones on your ticket)
 
 **7:00pm** — Boarding; the pre-dinner dock experience has good photo opportunities
 
@@ -165,11 +165,11 @@ For groups who want the water experience separately from any gambling component:
 
 **9:30pm** — Dinner or late-night Frenchmen Street
 
-### Structure C: Harrah's with Structure
+### Structure C: Caesars with Structure
 
 **7:00pm** — Group dinner near Canal Street
 
-**8:30pm** — Group walks to Harrah's together; game format pre-assigned (who's doing table games, who's doing poker room, who's spectating)
+**8:30pm** — Group walks to Caesars together; game format pre-assigned (who's doing table games, who's doing poker room, who's spectating)
 
 **9:00pm** — Set a 10:30pm "regroup" point at the main bar
 
@@ -201,6 +201,6 @@ For groups who want the water experience separately from any gambling component:
 
 A waterfront or gambling evening typically ends at a specific time, and where you land after matters — especially for a villa poker night, which needs real indoor living space for a couple of tables.
 
-Hotel Perle's CBD group suites put the group within walking distance of Harrah's, the French Quarter waterfront, and the Steamboat Natchez dock at the Canal Street Wharf, with a rooftop pool for the post-casino recovery day. The Mazant, a Bywater guesthouse that sleeps 18, is a short rideshare away. Heirloom's large-format homes across the Lower Garden District and Central City add more inventory for a bigger crew or a shorter booking window. A hotel room block (The Roosevelt, Hotel Peter & Paul) works for groups who'd rather split by floor and bill separately.
+Hotel Perle's CBD group suites put the group within walking distance of Caesars, the French Quarter waterfront, and the Steamboat Natchez dock at the foot of Toulouse Street, with a rooftop pool for the post-casino recovery day. The Mazant, a Bywater guesthouse that sleeps 18, is a short rideshare away. Heirloom's large-format homes across the Lower Garden District and Central City add more inventory for a bigger crew or a shorter booking window. A hotel room block (The Roosevelt, Hotel Peter & Paul) works for groups who'd rather split by floor and bill separately.
 
 For the largest selection, book 6+ months out. [See where to stay for large groups →](/where-to-stay/)

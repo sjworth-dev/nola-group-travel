@@ -166,7 +166,7 @@ Often done as separate trips, but sometimes combined with the wedding weekend. T
 - Golf at TPC Louisiana or City Park
 - Fishing charter in the morning
 - Frenchmen Street at night
-- Gambling at Harrah's
+- Gambling at [Caesars New Orleans](/guides/nola-casino-guide/), the former Harrah's
 
 **Bachelorette options:**
 - Pool day at the rental
