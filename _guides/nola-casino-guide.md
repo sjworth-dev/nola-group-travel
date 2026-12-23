@@ -1,13 +1,13 @@
 ---
 title: "New Orleans Casino Guide for Large Groups"
-description: "Harrah's Casino, poker rooms, table strategy, and how to structure a casino evening that actually works for a mixed, big New Orleans group."
+description: "Caesars New Orleans (formerly Harrah's), poker rooms, table strategy, and how to structure a casino evening that actually works for a mixed, big New Orleans group."
 category: "Nightlife & Music"
 card_title: "Casino Night Guide"
 card_description: "How to do a casino evening right with a large group — table strategy, poker rooms, who plays what, and how to keep everyone engaged."
 date: 2026-08-28
 ---
 
-New Orleans has exactly one major casino: Harrah's, right on Canal Street across from the French Quarter. It is large, it is open 24 hours, and it can absolutely anchor a night out for a big group.
+New Orleans has exactly one major casino: Caesars New Orleans, right on Canal Street across from the French Quarter. It was Harrah's until October 2024, and half the city still calls it that. It is large, it is open 24 hours, and it can absolutely anchor a night out for a big group.
 
 But a casino evening with a large group is not something you just walk into. Groups fragment immediately. Budget differences surface fast. Some people want poker, some want roulette, some want to sit at a slot machine with a drink and people-watch. Without a light structure, you lose your group within 15 minutes of walking through the door.
 
@@ -26,13 +26,13 @@ Here's how to do it right. (If the casino night is one stop on a bigger trip you
 
 ---
 
-## Harrah's New Orleans: What You're Walking Into
+## Caesars New Orleans: What You're Walking Into
 
-Harrah's is the only land-based casino in New Orleans proper. It sits at the foot of Canal Street, about a five-minute walk from [Bourbon Street](/guides/nola-bourbon-street-guide/) and walking distance from the major downtown hotels.
+Caesars is the only land-based casino in New Orleans proper. It sits at the foot of Canal Street, about a five-minute walk from [Bourbon Street](/guides/nola-bourbon-street-guide/) and walking distance from the major downtown hotels.
 
 **The basics:**
 - Open 24 hours, 365 days a year
-- No hotel attached (unusual for a Harrah's — this is a standalone gaming floor)
+- Nearly 800 hotel rooms across two towers, if part of the crew wants to sleep upstairs from the bad decisions
 - Multiple restaurants and bars on-site
 - Dress code is relaxed — casual is fine
 - Free entry; no cover
@@ -97,7 +97,7 @@ Often misunderstood and underused. Baccarat is actually one of the simplest game
 
 If a few people in your group play poker seriously, the poker room is where they need to be. This is a different experience from table games — you're playing against other players, not the house.
 
-**How it works:** Harrah's runs cash games at multiple stake levels. You buy in at the table, play Texas Hold'em against other players, and the house takes a small rake from each pot. Tournaments are sometimes available; check the schedule before you go.
+**How it works:** The 20-table World Series of Poker room runs cash games. You buy in at the table, play Texas Hold'em against other players, and the house takes a small rake from each pot. Tournaments are sometimes available; check the schedule before you go.
 
 **For group trips:** Poker is a solo activity within the group. The players disappear into the poker room and may not surface for a while. That's fine — plan for it. Set a "check-in" time via group chat so nobody goes off the radar for three hours.
 
@@ -176,17 +176,17 @@ Decide together whether you're heading to [Frenchmen Street or another nightlife
 
 ## The Group Comp Question
 
-Casinos track player activity through players cards. The more your group plays, the more your individual accounts accumulate points that can become food, drink, and hotel credits at Caesars-owned properties (Harrah's is a Caesars property).
+Casinos track player activity through players cards. The more your group plays, the more your individual accounts accumulate points that can become food, drink, and hotel credits at other Caesars-owned properties.
 
 **For group trips:** Sign up for the rewards card if you're going to play for more than an hour. It costs nothing and earns points on play. There's no reason not to.
 
-**Group rates:** Harrah's does not typically offer group gaming packages for small groups, but if you're planning a large corporate outing or event where 20+ people are going to be actively playing, it's worth calling the casino's events line in advance. They do comps based on play.
+**Group rates:** Caesars does not typically offer group gaming packages for small groups, but if you're planning a large corporate outing or event where 20+ people are going to be actively playing, it's worth calling the casino's events line in advance. They do comps based on play.
 
 ---
 
 ## What to Do If You're Not Gambling
 
-Being in a casino when you're not gambling is surprisingly fine. The Harrah's floor has bars embedded throughout — you can sit, drink, watch, and people-watch for hours without spending a dollar on games.
+Being in a casino when you're not gambling is surprisingly fine. The casino floor has bars embedded throughout — you can sit, drink, watch, and people-watch for hours without spending a dollar on games.
 
 **Options for non-gamblers:**
 - Station yourself at the bar near the craps table — craps is the most entertaining game to spectate
@@ -225,7 +225,7 @@ The best casino evenings for large groups happen on lighter nights when you can 
 
 6. **Pick up any winnings in chips, not cash.** Chips feel less real. If someone in your group is prone to giving money back, have them cash out a portion of any profit and put it in their pocket away from the table.
 
-7. **Harrah's is an easy walk to Bourbon Street and a short Uber to Frenchmen.** Plan what Act 3 of the evening looks like before you walk in — it's easier to make that decision before the casino has had its way with your decision-making.
+7. **Caesars is an easy walk to Bourbon Street and a short Uber to Frenchmen.** Plan what Act 3 of the evening looks like before you walk in — it's easier to make that decision before the casino has had its way with your decision-making.
 
 ---
 
@@ -243,15 +243,15 @@ The challenge is keeping the group coherent enough to still feel like a group. H
 
 **The regroup dinner:** If a big enough group wants a shared dining experience that the casino doesn't interrupt, consider ending at a nearby restaurant rather than the casino bar. The Canal Street area has options. This gives everyone a reason to exit at the same time.
 
-**Getting there and back:** Harrah's sits on Canal Street, so [getting the group there and home again](/guides/transportation-guide/) is usually a short rideshare or a streetcar ride, not a logistics project — save the real planning for the exit, when a scattered group needs to reassemble before heading home.
+**Getting there and back:** Caesars sits on Canal Street, so [getting the group there and home again](/guides/transportation-guide/) is usually a short rideshare or a streetcar ride, not a logistics project — save the real planning for the exit, when a scattered group needs to reassemble before heading home.
 
 ---
 
 ## Where to Stay for a Casino Night
 
-For a casino evening, the question isn't just proximity to Harrah's — it's what kind of home base your group wants to return to at 1am.
+For a casino evening, the question isn't just proximity to the casino — it's what kind of home base your group wants to return to at 1am.
 
-Hotel Perle's CBD/Warehouse District group suites are the closest genuine fit: it's a short walk from Harrah's, the suites split across 2-7 bedrooms so the group can settle separate bills, and there's a rooftop pool for the next day. If your group wants a full villa instead, Heirloom's inventory spans dozens of large-format homes across several neighborhoods, which helps if you're booking late or need a specific headcount. For mixed budgets or a group that wants to book on separate cards, a room block at one of the downtown hotels — the Roosevelt, Hotel Saint Vincent, the Pontchartrain — keeps everyone a short ride from Canal Street without splitting one bill nineteen ways.
+Hotel Perle's CBD/Warehouse District group suites are the closest genuine fit: it's a short walk from the casino, the suites split across 2-7 bedrooms so the group can settle separate bills, and there's a rooftop pool for the next day. If your group wants a full villa instead, Heirloom's inventory spans dozens of large-format homes across several neighborhoods, which helps if you're booking late or need a specific headcount. For mixed budgets or a group that wants to book on separate cards, a room block at one of the downtown hotels — the Roosevelt, Hotel Saint Vincent, the Pontchartrain — keeps everyone a short ride from Canal Street without splitting one bill nineteen ways.
 
 Whichever base you pick, confirm the walk or ride to Canal Street before you book — for the largest selection, book 6+ months out.
 
