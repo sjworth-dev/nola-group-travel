@@ -9,7 +9,7 @@ date: 2026-09-16
 
 Milestone birthdays deserve more than a dinner reservation. They deserve a destination.
 
-New Orleans is perfect for this. It's celebratory by nature—a city that knows how to throw a party. And unlike [Vegas](/guides/nola-group-new-orleans-vs-las-vegas-guide/) or [Miami](/guides/nola-group-new-orleans-vs-miami-guide/), it has soul. The memories you make here will actually mean something.
+New Orleans is perfect for this. It's celebratory by nature—a city that knows how to throw a party. And unlike [Vegas](/guides/nola-group-new-orleans-vs-las-vegas-guide/) or [Miami](/guides/nola-group-new-orleans-vs-miami-guide/), it has soul. The memories you make here will actually mean something. If you're the one organizing, [plan the trip in this order](/guides/plan-a-group-trip/) and the birthday part gets much easier.
 
 ## Why New Orleans for Milestone Birthdays
 

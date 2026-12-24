@@ -9,7 +9,7 @@ date: 2026-09-12
 
 Most group travel guides are written for groups of 10 to 15. The moment you cross 25 people, the entire logistics stack changes. Transportation doesn't scale the same way. Restaurant reservations work differently. A single rental stops being enough.
 
-This guide is for the people planning the big trips. Milestone birthdays with 40 attendees. Family reunions that take over a street. Corporate offsites for full departments. Wedding weekends with 50 guests flying in from everywhere. If you're trying to manage 25 to 50 people in New Orleans, this is the only guide that addresses your actual problems.
+This guide is for the people planning the big trips. Milestone birthdays with 40 attendees. Family reunions that take over a street. Corporate offsites for full departments. Wedding weekends with 50 guests flying in from everywhere. If you're trying to manage 25 to 50 people in New Orleans, this page covers the logistics that break at your size. The [group trip planning hub](/guides/plan-a-group-trip/) covers the order to make the decisions in.
 
 ## Quick Checklist
 

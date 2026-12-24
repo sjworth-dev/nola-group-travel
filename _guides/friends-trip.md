@@ -7,7 +7,7 @@ card_description: "Girls trips, guys weekends, college reunions, the annual crew
 date: 2026-09-16
 ---
 
-The group chat has been talking about "doing a trip" for years. Someone finally picked a date. Now you need to actually make it happen.
+The group chat has been talking about "doing a trip" for years. Someone finally picked a date. Now you need to actually make it happen. The [step-by-step planning hub](/guides/plan-a-group-trip/) has the order of operations; this page is about what kind of trip to build.
 
 New Orleans is perfect for this — and if the group is still arguing over where to go, the [Nashville](/guides/nola-group-new-orleans-vs-nashville-guide/), [Savannah](/guides/nola-group-new-orleans-vs-savannah-guide/) and [Las Vegas](/guides/nola-group-new-orleans-vs-las-vegas-guide/) comparisons settle it fast. It's the rare city where you can do absolutely nothing and still have a great time—or pack every hour with activities. The vibe adjusts to whatever your group wants.
 

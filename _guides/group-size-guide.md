@@ -9,7 +9,7 @@ date: 2026-09-08
 
 Group travel doesn't scale linearly. Adding 5 more people doesn't just mean more coordination — at certain thresholds, you need a completely different approach to accommodations, restaurants, transportation, and activities.
 
-This guide breaks it down by size. Find your number and read that section.
+This guide breaks it down by size. Find your number and read that section. If the number is still a rumor, the [group trip planning hub](/guides/plan-a-group-trip/) covers how to turn it into deposits first.
 
 ## Quick Planning Checklist
 
