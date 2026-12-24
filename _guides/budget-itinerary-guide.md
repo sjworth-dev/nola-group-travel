@@ -55,7 +55,7 @@ Timing moves the accommodation line more than any coupon ever will.
 | When | What it does to the budget |
 |------|----------------------------|
 | January | The year's lowest rates. Cold snaps are possible. Pack a jacket and enjoy the discount. |
-| June through August | Low rates, thin crowds, serious heat and afternoon storms. Essence Fest weekend around July 4 is the exception. |
+| June through August | Low rates, thin crowds, serious heat and afternoon storms. Fourth of July weekend is the exception. |
 | Late August to mid-September | The real value window. Still hot, and inside hurricane season. |
 | October | Peak, not shoulder. Best weather of the year, priced accordingly. |
 | February through May | Peak. Mardi Gras, French Quarter Fest, and Jazz Fest all live here. |

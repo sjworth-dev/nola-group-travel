@@ -21,7 +21,7 @@ This guide covers all three formats with the specific logistics for the whole cr
 
 ## Quick Checklist
 
-- [ ] Confirm event type before planning: Saints game vs. concert vs. college football vs. Essence Fest has dramatically different crowd dynamics, timing, and surrounding bar scenes
+- [ ] Confirm event type before planning: Saints game vs. concert vs. college football has dramatically different crowd dynamics, timing, and surrounding bar scenes
 - [ ] Book group transportation to the Dome in advance — rideshares for 20 people at game-day surge pricing are expensive; a charter van is often cheaper and more reliable
 - [ ] For the parking lot tailgate, designate a single driver per vehicle and confirm parking structure entry rules — not all lots allow outside food and drink
 - [ ] For the bar pre-game, call ahead — the bars near the Dome are well-used for pre-games and can be overwhelmed by walk-in groups of 20 who did not reserve

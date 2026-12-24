@@ -157,7 +157,7 @@ The demand spikes follow the city's calendar, not the usual Friday-night rush.
 | Carnival parade days (main week Feb 3–8, 2027; Fat Tuesday Feb 9, 2027) | Streets close along and around the routes for hours. Drivers can't reach houses near them | Stock the house, eat before the parade, or pick up from the side of the route away from the parade. Check routes in the [parade calendar](/guides/nola-group-carnival-season-parade-calendar/) |
 | Saints home games | Kitchens and drivers are slammed around game time, especially downtown | Order before kickoff or cook; the [Saints game-day guide](/guides/saints-gameday-mega-guide/) has the timeline |
 | French Quarter Fest and Jazz Fest weekends (April) | Downtown restaurants are packed and traffic backs up toward the venues | Pickup from your own neighborhood, or eat at the festival and order lightly at night |
-| Essence weekend (Fourth of July) | A big demand spike in an otherwise slow summer | Same as festival weekends |
+| Fourth of July weekend | A big demand spike in an otherwise slow summer | Same as festival weekends |
 | Ordinary Friday and Saturday nights in peak season (October, February–May) | App time estimates run optimistic | Order earlier than you think, or call for pickup |
 | Summer afternoons | Thunderstorms slow everything | Order before the storm, not during it |
 

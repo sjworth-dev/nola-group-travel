@@ -36,7 +36,7 @@ A two-night trip has no slack, so the calendar matters more than it does on a lo
 |------|----------------------------------|
 | January | The year's lowest rates and thin crowds. Cold snaps happen, so the pool may be decorative. |
 | February through May | Peak. Mardi Gras, French Quarter Fest, and Jazz Fest live here. Great weekends, full prices, and parade or festival traffic that eats hours you don't have. |
-| June through August | Soft season: low rates, real heat, afternoon storms. Move the outdoor activity earlier. Essence Fest weekend around July 4 is the exception to "quiet." |
+| June through August | Soft season: low rates, real heat, afternoon storms. Move the outdoor activity earlier. Fourth of July weekend is the exception to "quiet." |
 | Late August to mid-September | The value window. Still hot, and inside hurricane season. |
 | October | Peak, not shoulder. The best weather of the year, priced like it. |
 

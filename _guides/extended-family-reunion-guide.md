@@ -34,7 +34,7 @@ Reunions tend to land in summer because that's when school is out. In New Orlean
 |--------|-----------------|-----------------|
 | January | Soft — lowest rates of the year | Cheap and mild, but cold snaps happen and schools are in session |
 | February–May | Peak — Mardi Gras, French Quarter Fest, crawfish season, Jazz Fest | Best weather; expensive and crowded, and Carnival crowds are hard on grandparents and strollers |
-| June–August | Soft — heat, humidity, afternoon storms (Essence Fest spikes the Fourth of July weekend) | Works only if the schedule is built around air conditioning and a pool |
+| June–August | Soft — heat, humidity, afternoon storms (Fourth of July weekend spikes) | Works only if the schedule is built around air conditioning and a pool |
 | Late August–mid September | Value window | Cheapest warm-weather option, but it sits in hurricane season — buy flexible bookings |
 | October | Peak — the year's best weather, Halloween in the Quarter | Ideal for all ages if you can pay peak rates |
 | November–December | Busy holiday stretch | Mild, festive, and a natural fit for Thanksgiving or holiday reunions |

@@ -110,7 +110,7 @@ For groups staying at a private villa, the villa-based format is almost always w
 | Standard spring or fall | 8-10 weeks out |
 | Jazz Fest, French Quarter Fest (late April-May) | 12-16 weeks out |
 | Mardi Gras season (Feb-early March) | 12-16 weeks; many providers booked |
-| Essence Fest (late June/early July) | 10-12 weeks out |
+| Fourth of July weekend | 10-12 weeks out |
 | New Year's Eve / holiday weekend | 16+ weeks; assume best providers are already gone |
 
 Working musicians are busy. The instructors who do this well have gig calendars that fill up months in advance during peak season. Treat a music workshop like a restaurant reservation, not an Uber — you don't book it the day before.

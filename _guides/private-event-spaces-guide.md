@@ -143,7 +143,7 @@ Minimums climb and the good rooms disappear on the same dates the whole city fil
 | February to May | Tight | Carnival (Fat Tuesday is February 9, 2027), French Quarter Fest and Jazz Fest in April, crawfish season, wedding season |
 | October | Tight | The year's best weather, Halloween in the Quarter, a full wedding and convention calendar |
 | Saints home game weekends | Tight near downtown | The CBD and Warehouse District fill up; see the [Saints gameday guide](/guides/saints-gameday-mega-guide/) |
-| June to August | Softer | Heat and storms thin the crowds; Essence Festival over Fourth of July weekend is the exception |
+| June to August | Softer | Heat and storms thin the crowds; Fourth of July weekend is the exception |
 | January | Softest | Post-holiday lull before Carnival ramps up |
 | Late August to mid-September | Value window | Still hot, but before October's demand |
 

@@ -19,7 +19,7 @@ The practical challenge for large groups is that a single carriage holds 4-6 peo
 
 - [ ] Book private carriage tours (your group, your carriages) rather than joining public tours — public tours seat 4-6 people and can't accommodate a big group
 - [ ] For a full-headcount group, you'll need 3-6 carriages depending on carriage capacity — ask operators about their multi-carriage fleet capacity before booking
-- [ ] Contact operators 2-4 weeks ahead for regular weekends; 6-8 weeks for Mardi Gras, Jazz Fest, and Essence Fest
+- [ ] Contact operators 2-4 weeks ahead for regular weekends; 6-8 weeks for Mardi Gras, Jazz Fest, and Fourth of July weekend
 - [ ] Confirm whether all carriages in a multi-carriage booking depart simultaneously or in sequence
 - [ ] Decide on the timing: arrival-day orientation, evening tour, or morning second-day activity
 - [ ] Ask about route options — most operators offer French Quarter routes; some extend into the Tremé or Marigny edges

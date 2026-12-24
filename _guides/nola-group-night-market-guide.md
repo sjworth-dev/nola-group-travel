@@ -44,7 +44,7 @@ New Orleans doesn't have a single night market in the formal sense of a permanen
 
 **Second Saturday markets on the St. Claude Arts District corridor** — St. Claude Second Saturdays (as distinct from the French Quarter's own gallery events) bring gallery openings, pop-up vendors, and street market energy to the St. Claude corridor on the second Saturday of each month. This is an event-specific market that combines art, food, and vendor browsing in a neighborhood context — the [St. Claude Arts District guide](/neighborhoods/st-claude-arts-district/) covers the gallery scene the market plugs into.
 
-**Festival markets** — During major festivals (Jazz Fest, Essence Fest, French Quarter Fest), vendor markets expand dramatically. The Jazz Fest grounds themselves include an extensive Louisiana crafts market that is separate from the music programming and one of the better artisan markets in the South. Festival timing dramatically expands market options.
+**Festival markets** — During major festivals (Jazz Fest, French Quarter Fest), vendor markets expand dramatically. The Jazz Fest grounds themselves include an extensive Louisiana crafts market that is separate from the music programming and one of the better artisan markets in the South. Festival timing dramatically expands market options.
 
 **Holiday markets** — Between Thanksgiving and Christmas, New Orleans runs seasonal market events in multiple neighborhoods. Holiday markets are a consistent December fixture.
 

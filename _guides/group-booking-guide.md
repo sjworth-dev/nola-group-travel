@@ -68,7 +68,7 @@ New Orleans demand runs on its own calendar — October is peak here, not should
 |------|------------------|-----------------------|
 | October | Peak | Best weather of the fall, Halloween in the Quarter, conference season. Private rooms go fast. |
 | February–May | Peak | Mardi Gras (Fat Tuesday is Feb 9, 2027), French Quarter Fest, crawfish season, Jazz Fest. The hardest stretch of the year to book anything for a crowd. |
-| June–August | Soft | Rates drop and crowds thin; Essence Festival over Fourth of July weekend is the exception. Plan indoor backups for afternoon storms. |
+| June–August | Soft | Rates drop and crowds thin; Fourth of July weekend is the exception. Plan indoor backups for afternoon storms. |
 | January | Soft | The post-holiday lull before Carnival ramps up. The easiest month to get a private room. |
 | Late Aug–mid Sep | Value window | Still hot, before October's ramp — but inside hurricane season's statistical peak. Read the [hurricane season guide](/guides/nola-group-hurricane-season-guide/) before you pay deposits. |
 

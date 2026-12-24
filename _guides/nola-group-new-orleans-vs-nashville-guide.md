@@ -108,7 +108,7 @@ Both cities have weekends that quietly double the crowd. These are the ones to k
 | February | Mardi Gras: main parade week Feb 3–8, Fat Tuesday Feb 9, 2027 | Cold, quieter |
 | March–May | Peak: best spring weather, crawfish, French Quarter Fest and Jazz Fest | Pleasant, and bachelorette season is on |
 | June | Soft season starts: hot, humid, better rates | CMA Fest, June 10–13, 2027, takes over downtown |
-| July–August | Soft season, except Essence Festival around July 4th | Hot, busy |
+| July–August | Soft season, except Fourth of July weekend | Hot, busy |
 | Late Aug–mid Sept | The real value window, still hot | Football season begins |
 | October | Peak: the year's best weather, plus Halloween | Pleasant fall weather |
 

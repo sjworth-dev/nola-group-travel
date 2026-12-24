@@ -54,7 +54,7 @@ New Orleans' calendar runs backwards from most destinations. October is peak, no
 |------|--------|-----------------|
 | October | Peak | The year's best weather at full price. Halloween weekends are crowded and booked. |
 | February–May | Peak | Mardi Gras (Fat Tuesday is February 9, 2027), French Quarter Fest, crawfish season, Jazz Fest. Beautiful and expensive; parade routes can cut your shuttle off from the venue. |
-| June–August | Soft | Lower rates, serious heat, afternoon thunderstorms. Essence Festival over Fourth of July weekend is a sharp exception to the cheap part. |
+| June–August | Soft | Lower rates, serious heat, afternoon thunderstorms. Fourth of July weekend is a sharp exception to the cheap part. |
 | Late August–mid September | Value window | Still hot and still cheap, before October's ramp — and inside the statistical peak of hurricane season. See the [hurricane season guide](/guides/nola-group-hurricane-season-guide/) and tell guests to insure the trip. |
 | January | Soft | The year's lowest rates and the occasional cold snap. Carnival season starts January 6, but the crowds come later. |
 | November–December | Mixed | Mild weather; holiday and big-game weekends fill on their own schedule. |

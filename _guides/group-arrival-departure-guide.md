@@ -186,7 +186,7 @@ Every group has a 7 AM flight and a 6 PM flight. Write the rule into the packet:
 
 **Mardi Gras:** parade routes close streets for hours, and rideshares can't get to you if your house is on the wrong side of St. Charles. For 2027, the superkrewe stretch runs February 3–8 with Fat Tuesday on February 9. Time arrivals and departures around the parade schedule, not the other way around; the [Mardi Gras group guide](/guides/mardi-gras-group-guide/) has the details.
 
-**Jazz Fest and other big weekends:** Jazz Fest 2027 runs April 22–25 and April 29–May 2 (announced; check the official site). Expect surge pricing and slower rides around the Fair Grounds and on the Sunday exodus. The same goes for French Quarter Fest (April 8–11, 2027) and Essence Fest over the Fourth of July weekend. If your dates overlap, book the charter early and treat the [Jazz Fest group guide](/guides/jazz-fest-group-guide/) as required reading.
+**Jazz Fest and other big weekends:** Jazz Fest 2027 runs April 22–25 and April 29–May 2 (announced; check the official site). Expect surge pricing and slower rides around the Fair Grounds and on the Sunday exodus. The same goes for French Quarter Fest (April 8–11, 2027) and Fourth of July weekend. If your dates overlap, book the charter early and treat the [Jazz Fest group guide](/guides/jazz-fest-group-guide/) as required reading.
 
 **Hurricane season:** flights get cancelled, sometimes days ahead. From June through November, have a backup plan for late arrivals and early departures, and read the [hurricane season guide](/guides/nola-group-hurricane-season-guide/) if your trip lands August through October.
 

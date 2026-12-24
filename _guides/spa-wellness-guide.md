@@ -180,7 +180,7 @@ On a five-night trip: you may need two recovery cycles, usually around day three
 
 6. **The best recovery activity for a big group is often nothing at all.** Tell people where you'll be (the pool), leave the schedule open, and let people self-organize. The organic version of a recovery day — people coming and going, some napping, some walking, a few heading out for coffee — is often more restorative than a structured program.
 
-7. **A good massage is hard to find on short notice in a tourist city.** Book before the trip. Festival weekends fill appointment books fast: [Mardi Gras](/guides/mardi-gras-group-guide/), [Jazz Fest](/guides/jazz-fest-group-guide/), and [Essence Festival](/guides/essence-festival/) are the obvious ones.
+7. **A good massage is hard to find on short notice in a tourist city.** Book before the trip. Festival weekends fill appointment books fast: [Mardi Gras](/guides/mardi-gras-group-guide/), [Jazz Fest](/guides/jazz-fest-group-guide/), and [Fourth of July weekend](/guides/essence-festival/) are the obvious ones.
 
 ---
 

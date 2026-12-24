@@ -3,7 +3,7 @@ title: "New Orleans Festival Calendar: Group Planning Guide"
 description: "Every major New Orleans festival and event season, with group planning windows, accommodation demand levels, and logistics for the whole crew."
 category: "Planning & Logistics"
 card_title: "Festival Season Calendar"
-card_description: "Mardi Gras, Jazz Fest, Essence, Southern Decadence, and every major event — when to go, when to book, what to expect."
+card_description: "Mardi Gras, Jazz Fest, ONYX Festival, Southern Decadence, and every major event — when to go, when to book, what to expect."
 date: 2026-11-02
 ---
 
@@ -166,7 +166,7 @@ The weekend before Fat Tuesday (Bacchus on Sunday, Orpheus on Lundi Gras Monday)
 - Summer heat is brutal — plan accordingly
 - Group impact: Weekend-level demand bump; book ahead the same as any other summer weekend
 
-**Essence Festival (Fourth of July weekend):** the biggest demand spike of the summer, and the hardest weekend of the year to find big-group lodging. Superdome concerts sell out; the [Essence Festival group guide](/guides/essence-festival/) covers tickets, transport, and a four-day plan.
+**ONYX Festival (July 1–4, 2027, new):** Essence Festival held this weekend for three decades and has moved to Atlanta for 2027. New Orleans is launching ONYX in its place. Lineup, venues, and tickets weren't announced as of December 2026; the [Essence and ONYX group guide](/guides/essence-festival/) covers what's known and how to book around what isn't.
 
 **Tales of the Cocktail (mid-to-late July, dates move):** a spirits-industry trade festival with a public side. It's a sharp demand spike inside an otherwise soft month; the [Tales of the Cocktail group guide](/guides/nola-group-tales-of-the-cocktail-guide/) covers which badges are worth buying. Confirm dates on the official site.
 

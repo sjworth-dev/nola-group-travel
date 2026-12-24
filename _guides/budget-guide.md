@@ -207,7 +207,7 @@ Every total above assumes a normal weekend. The calendar moves the accommodation
 |------|---------------------------|---------|
 | February–May | Carnival (Fat Tuesday is Feb 9, 2027), crawfish season, French Quarter Fest and Jazz Fest in April — peak demand, peak rates | Budget toward the top of your tier, or a tier up |
 | October | The year's best weather plus Halloween in the Quarter | Peak, not shoulder. Price it like spring |
-| June–August | Heat, humidity, afternoon storms; rates soften and crowds thin | Value — except Essence Fest weekend around July 4th, which spikes |
+| June–August | Heat, humidity, afternoon storms; rates soften and crowds thin | Value — except Fourth of July weekend, which spikes |
 | Late August–mid-September | Still hot, before October's ramp | The genuine value window. Hurricane season runs June–November, so favor refundable bookings |
 | January | Post-holiday lull, cold snaps possible | The year's lowest rates. Carnival season starts Jan 6, but the big parade weekends come later |
 
@@ -265,7 +265,7 @@ Incremental cost for 5 nights vs. 3 nights (per person, additional 2 nights):
 
 **Over-paying for activities.** Many of the best things here are free. Don't spend $80/person on something you could do for $15. The [budget itinerary](/guides/budget-itinerary-guide/) lays out four days built around the free stuff.
 
-**Festival weekend surprise.** Check the [event calendar](/events/) for your dates. Booking into Essence Festival, Jazz Fest, or Mardi Gras by accident is how a mid-range budget turns into a luxury one.
+**Festival weekend surprise.** Check the [event calendar](/events/) for your dates. Booking into Fourth of July weekend, Jazz Fest, or Mardi Gras by accident is how a mid-range budget turns into a luxury one.
 
 **Not designating a financial coordinator.** Without one person handling the main expenses and reconciling, your group will have an uncomfortable money conversation at some point. Solve this on day one.
 
@@ -279,7 +279,7 @@ Incremental cost for 5 nights vs. 3 nights (per person, additional 2 nights):
 
 3. **The accommodation is the biggest lever.** Spend time getting this right before optimizing anything else.
 
-4. **Time your trip strategically.** January, summer, and late August through mid-September are the value windows — cheaper rates, thinner crowds (Essence weekend aside). October and February–May run at peak demand and peak pricing; don't budget for them like a shoulder season. The [shoulder season guide](/guides/shoulder-season-guide/) breaks down the real value calendar.
+4. **Time your trip strategically.** January, summer, and late August through mid-September are the value windows — cheaper rates, thinner crowds (Fourth of July weekend aside). October and February–May run at peak demand and peak pricing; don't budget for them like a shoulder season. The [shoulder season guide](/guides/shoulder-season-guide/) breaks down the real value calendar.
 
 5. **Expensive wine at restaurants is optional.** New Orleans has a strong cocktail culture, and some restaurants will let you bring your own bottle for a corkage fee. Ask when you book — policies vary.
 

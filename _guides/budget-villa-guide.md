@@ -94,9 +94,9 @@ The catch: someone has to shop and cook. The [grocery and cooking guide](/guides
 
 ### Season and Dates
 
-New Orleans villa pricing varies significantly by season and event dates. Mardi Gras, French Quarter Fest, Jazz Fest, Essence Festival, and October's Voodoo Fest/Halloween stretch command premium pricing — this city's demand calendar runs opposite most of the country, with October and February through May the genuine peak, not a shoulder season. The real value window is summer (June–August) and January, plus a shorter true-shoulder stretch from late August into mid-September.
+New Orleans villa pricing varies significantly by season and event dates. Mardi Gras, French Quarter Fest, Jazz Fest, Fourth of July weekend, and October's Halloween stretch command premium pricing — this city's demand calendar runs opposite most of the country, with October and February through May the genuine peak, not a shoulder season. The real value window is summer (June–August) and January, plus a shorter true-shoulder stretch from late August into mid-September.
 
-**The move:** If your dates are flexible, booking outside October and the February–May run — in favor of a summer or January date — is where the real villa savings show up. See the [festival season calendar](/guides/festival-season-calendar/) before you lock anything in, and the [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) for the month-by-month verdicts. One summer caveat: Essence Festival, over the Fourth of July weekend, prices like peak season inside an otherwise soft month.
+**The move:** If your dates are flexible, booking outside October and the February–May run — in favor of a summer or January date — is where the real villa savings show up. See the [festival season calendar](/guides/festival-season-calendar/) before you lock anything in, and the [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) for the month-by-month verdicts. One summer caveat: Fourth of July weekend can price like peak season inside an otherwise soft month.
 
 ### Cleaning Fee
 

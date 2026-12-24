@@ -11,7 +11,7 @@ You pull up the Uber app for a group of 20 at 11pm on a Saturday night in New Or
 
 This situation happens to every group that doesn't plan transportation before they arrive.
 
-Rideshare works in New Orleans — most of the time. But the city has specific patterns that punish groups who treat it like they would a normal night out in a mid-sized city. Parade route closures are real and they happen on schedule. Post-event surges at Jazz Fest and Essence Fest are brutal. The XL inventory at MSY airport is limited. And the math on five simultaneous cars for a group of 20 adds up fast.
+Rideshare works in New Orleans — most of the time. But the city has specific patterns that punish groups who treat it like they would a normal night out in a mid-sized city. Parade route closures are real and they happen on schedule. Post-event surges at Jazz Fest and the Superdome are brutal. The XL inventory at MSY airport is limited. And the math on five simultaneous cars for a group of 20 adds up fast.
 
 This guide is the complete rideshare playbook for a big group. It covers the arrival and departure strategy, the XL math, when surge pricing hits and by how much, the split-and-reconvene model, and the exact decision point where a charter van beats Uber. For context on the full transportation picture — streetcars, biking, walking distances between neighborhoods — see the [group transportation overview](/guides/transportation-guide/).
 
@@ -67,7 +67,7 @@ Louis Armstrong New Orleans International Airport (MSY) is 15 miles west of down
 
 **Staggered arrivals: meet at the rental first.** If flights are arriving more than 2 hours apart, first arrivals should head to the rental independently. Don't hold everyone at the airport while you wait for the last flight.
 
-**Festival weekends: don't rely on rideshare at MSY.** During Jazz Fest, Essence Fest, and Mardi Gras, charter your airport ground transport. The surge pricing and inventory constraints at MSY during peak festival arrival windows make rideshare genuinely unreliable as a group strategy.
+**Festival weekends: don't rely on rideshare at MSY.** During Jazz Fest, Fourth of July weekend, and Mardi Gras, charter your airport ground transport. The surge pricing and inventory constraints at MSY during peak festival arrival windows make rideshare genuinely unreliable as a group strategy.
 
 ---
 
@@ -100,14 +100,14 @@ New Orleans has predictable surge patterns that large groups should build into t
 | Saturday night, 11pm-1am | Every weekend | 1.8-2.5x |
 | After French Quarter Fest headliner ends | April | 2-4x for 30-45 min |
 | After Jazz Fest gates close (5:30-7pm) | April/May | 2.5-4x for 45-60 min |
-| After Essence Fest Superdome show ends | July 4th weekend | 3-5x for 60-90 min |
+| After a big Superdome show ends | Any night | 3-5x for 60-90 min |
 | After major parade ends (Endymion, Bacchus, etc.) | Feb/March | 2-4x for 45 min |
 | After Saints home game (CBD, Superdome area) | Sept-Jan game nights | 2-3x for 30-45 min |
 | MSY arrivals: Friday 3-7pm | Year-round | 1.5-2.5x |
 
 ### Managing Surge as a Group
 
-**Time-shift your departure.** If a festival ends at 6pm, don't order cars at 6:01pm. Go back to the rental, eat, decompress for an hour. Order cars at 7:15pm when the surge has cleared. This works for Jazz Fest — it doesn't work for Essence Fest Superdome shows because the group is ready to leave at the same time as 50,000 other people. For post-festival logistics specifically, see the [festival exit strategy guide](/guides/nola-group-festival-exit-strategy-guide/).
+**Time-shift your departure.** If a festival ends at 6pm, don't order cars at 6:01pm. Go back to the rental, eat, decompress for an hour. Order cars at 7:15pm when the surge has cleared. This works for Jazz Fest — it doesn't work for Superdome shows because the group is ready to leave at the same time as 50,000 other people. For post-festival logistics specifically, see the [festival exit strategy guide](/guides/nola-group-festival-exit-strategy-guide/).
 
 **Pre-order for fixed events.** Before a Saints game, before a headliner show, before an airport departure — pre-order your cars rather than ordering in the moment. You lock in pre-surge pricing and a confirmed vehicle rather than competing for inventory at peak demand.
 
@@ -182,7 +182,7 @@ The charter decision has a real crossover point. Below it, rideshare is cheaper 
 - Your group is 14+ and you're all going to the same place
 - You're heading out during a known surge window (post-parade, post-festival)
 - You're doing airport arrival or departure
-- You're at Mardi Gras, Jazz Fest, or Essence Fest
+- You're at Mardi Gras, Jazz Fest, or Fourth of July weekend
 - It's Saturday night after 10pm and you want predictable cost
 
 **Rideshare makes sense when:**
@@ -193,7 +193,7 @@ The charter decision has a real crossover point. Below it, rideshare is cheaper 
 
 ### Booking Charter Locally
 
-For event weekends and Mardi Gras, book at least a week in advance — often longer. During peak weekends (Jazz Fest, Essence Fest, Mardi Gras), van and bus charter inventory gets absorbed quickly.
+For event weekends and Mardi Gras, book at least a week in advance — often longer. During peak weekends (Jazz Fest, Fourth of July weekend, Mardi Gras), van and bus charter inventory gets absorbed quickly.
 
 When you book, confirm: drop-off address, pickup window, driver's phone number for day-of coordination, and whether the driver is familiar with parade route closures. A local driver who knows the current road conditions is worth the premium over a national booking platform that sources regional operators without that local knowledge.
 
@@ -211,7 +211,7 @@ When you book, confirm: drop-off address, pickup window, driver's phone number f
 
 5. **Have the charter number in the group chat before night one.** Even if you never use it, having a fallback removes the 11pm scramble when rideshare math breaks down.
 
-6. **Post-parade surge clears faster than post-festival surge.** A 30-minute wait after a parade ends is usually enough. Post-Jazz Fest or post-Essence Fest surge can persist for 90 minutes — plan accordingly.
+6. **Post-parade surge clears faster than post-festival surge.** A 30-minute wait after a parade ends is usually enough. Post-Jazz Fest or post-Superdome surge can persist for 90 minutes — plan accordingly.
 
 7. **Walk from the Bywater to Frenchmen Street.** If you're staying at a Bywater villa, Frenchmen Street is a 10-15 minute walk. Skip the app entirely.
 

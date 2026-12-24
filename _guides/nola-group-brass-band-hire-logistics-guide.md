@@ -99,7 +99,7 @@ This is where groups get into trouble. The short version:
 
 **Public streets: permit required.** A second line parade on a public street in New Orleans requires a city permit from the Special Events office. The permit specifies the route, the date, the time, the number of participants, and requires coordination with NOPD for an escort. If you're weighing whether to go permitted-and-public or keep it private, the [private vs. public second line breakdown](/guides/nola-group-private-second-line-vs-public-guide/) walks through the tradeoffs before you commit to a route.
 
-The permit process takes time — typically several weeks minimum. If you're planning a permitted street second line, start this process at least 4–6 weeks out, more if your trip falls during peak season (Mardi Gras season, Jazz Fest, Essence Fest, major holidays).
+The permit process takes time — typically several weeks minimum. If you're planning a permitted street second line, start this process at least 4–6 weeks out, more if your trip falls during peak season (Mardi Gras season, Jazz Fest, Fourth of July weekend, major holidays).
 
 The band or their booking contact will often know the permit process and may handle it for you, for a fee. Ask directly: "Do you handle the permit, or do we?" Either way is workable; just know going in who's responsible.
 

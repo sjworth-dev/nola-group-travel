@@ -92,7 +92,7 @@ This is the tradeoff that matters most once you get past logistics. Philadelphia
 
 The tradeoff is a genuine Northeast winter and a nightlife scene split across two neighborhoods that don't share a walking radius. New Orleans asks more to get there for most of the country — a flight or a long drive, more planning around [the actual demand calendar](/guides/festival-season-calendar/) since October and February through May are the genuine high-demand stretch here, not the fall shoulder season most cities have (the [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) goes month by month) — but it delivers a trip where the whole night happens within walking distance, built around a music and food culture that's centuries deep, without a Center-City-to-Fishtown commute cutting into the evening.
 
-If budget is setting the dates, New Orleans' value windows are January and the summer months — late August through mid-September is the sweet spot before October's ramp — with Essence Festival over Fourth of July weekend as the big exception. Philadelphia's cheap stretch is the dead of winter, which is cheap for a reason.
+If budget is setting the dates, New Orleans' value windows are January and the summer months — late August through mid-September is the sweet spot before October's ramp — with Fourth of July weekend as the big exception. Philadelphia's cheap stretch is the dead of winter, which is cheap for a reason.
 
 ---
 

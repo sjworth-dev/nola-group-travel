@@ -121,7 +121,7 @@ New Orleans runs hotter on the same months, and 2027 starts early:
 | Feb 3–8 | Mardi Gras main week — the superkrewes | The most expensive, most crowded week of the year |
 | Feb 9 | Fat Tuesday | See the [Mardi Gras group guide](/guides/mardi-gras-group-guide/) before committing |
 | April | French Quarter Fest, then Jazz Fest | Peak demand; confirm dates on the official sites |
-| June–August | Heat, storms, thinner crowds | The value window, Essence weekend excepted |
+| June–August | Heat, storms, thinner crowds | The value window, Fourth of July weekend excepted |
 | October | Best weather of the year, Halloween | Peak pricing, not a shoulder deal |
 
 Fat Tuesday on February 9 means late January is parade season in 2027, not the sleepy value month it usually is. The [festival season calendar](/guides/festival-season-calendar/) and the [events page](/events/) keep the running list.

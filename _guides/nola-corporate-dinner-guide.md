@@ -141,7 +141,7 @@ The dinner is only as easy to book as the night you've picked. Check the retreat
 | January | Soft season and the year's lowest rates. Good rooms are easier to get. Watch the Sugar Bowl (Jan 15, 2027, announced). |
 | Carnival season (Jan 6 → Fat Tuesday) | Parade nights close streets and swallow transport. 2027's biggest parade nights run Feb 3–8, with Fat Tuesday on Feb 9. Avoid the last two weeks entirely. See the [Mardi Gras guide](/guides/mardi-gras-group-guide/). |
 | March–May | Peak. French Quarter Fest (Apr 8–11, 2027, announced) and both [Jazz Fest](/guides/jazz-fest-group-guide/) weekends (Apr 22–25 and Apr 29–May 2, 2027, announced) put private rooms at a premium. |
-| June–August | Soft season: heat, afternoon storms, better availability. Essence Festival over the Fourth of July weekend is the exception. |
+| June–August | Soft season: heat, afternoon storms, better availability. Fourth of July weekend is the exception. |
 | Late August–mid September | The genuine value window, still hot. Hurricane season is live; read the [hurricane season guide](/guides/nola-group-hurricane-season-guide/) and get the cancellation terms in writing. |
 | October | Peak: the best weather of the year and Halloween in the Quarter. Not a bargain month. |
 | November–December | Busy around Thanksgiving and holiday party season. Corporate holiday parties compete for the same private rooms in December. |

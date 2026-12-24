@@ -51,7 +51,7 @@ Most U.S. destinations follow a simple rhythm: summer is peak, spring and fall a
 | April | Peak | Warm, 70s–80s | [French Quarter Fest](/guides/french-quarter-fest/), Jazz Fest weekend one, Zurich Classic | Among the busiest, most expensive months of the year |
 | May | Peak | Warm, 70s–80s | Jazz Fest weekend two, crawfish season winding down | Same story as April — book far ahead |
 | June | Soft | Hot, 80s–90s, humid | Creole Tomato Festival, Bayou Boogaloo, hurricane season begins | First real value month; heat is the tradeoff |
-| July | Soft | Hottest, 90s+, humid | Independence Day, Essence Festival (Fourth of July weekend spike) | Cheap and quiet, except the [Essence Fest weekend](/guides/essence-festival/) |
+| July | Soft | Hottest, 90s+, humid | Independence Day, the new ONYX Festival (July 1–4, 2027; Essence moved to Atlanta) | Cheap and quiet, except [Fourth of July weekend](/guides/essence-festival/) |
 | August | Soft | Hottest, 90s+, humid | [Satchmo SummerFest](/guides/nola-group-satchmo-summerfest-guide/) early in the month, [Red Dress Run](/guides/nola-group-red-dress-run-guide/) mid-month | Deep-value month; the crowd spike comes with Labor Day weekend |
 | September | Transitional | Still hot, easing late in month | [Southern Decadence](/guides/lgbtq-southern-decadence-guide/) over Labor Day weekend (September 2–6, 2027), Saints season kicks off | Late August through mid-September is the real shoulder window, Decadence weekend excepted |
 | October | Peak | Best of the year, 60s–70s | [Halloween week](/guides/halloween-guide/), Krewe of Boo, best weather stretch | Peak pricing for peak weather — no discount here |
@@ -72,7 +72,7 @@ If you're picking dates for 2027, these are the fixed points to plan around (or 
 | Feb 10 onward | Ash Wednesday — the city exhales | Crowds thin; still peak season, but a calmer version of it |
 | Mar 28 | Easter Sunday | Easter parades in the Quarter; brunch tables go fast |
 | April | French Quarter Fest and Jazz Fest | Peak of the peak — confirm exact dates on each festival's official site |
-| Jul 3–4 | Essence Festival weekend and Fourth of July | A sharp spike inside the summer lull |
+| Jul 1–4 | [ONYX Festival](/guides/essence-festival/) (new; replaces Essence, now in Atlanta) and Fourth of July | Treat it as a busy weekend inside the summer lull |
 | Sep 2 – Sep 6 | Southern Decadence (Labor Day weekend) | The one crowded weekend in the value window |
 | Oct 31 | Halloween | Caps the peak month |
 
@@ -102,7 +102,7 @@ June through November also carries hurricane risk, which is a separate considera
 
 If the question is purely comfort: mid-July through mid-August. The heat index regularly clears 100°F, midday outdoor plans dissolve, and afternoon thunderstorms are a daily appointment. It's survivable — the [summer group trip guide](/guides/nola-group-summer-trip-guide/) shows how to build a trip around pool hours and air conditioning — but nobody should book it *unaware*.
 
-The sneakier worst time is a festival weekend you didn't know about. Landing on Mardi Gras, Jazz Fest, or Essence by accident means peak pricing, booked-out restaurants, and closed parade-route streets for a group that just wanted a normal weekend. Two minutes on the [events calendar](/events/) before locking dates prevents the whole category of mistake. And if the dates are already set and the trip is close, the [last-minute booking guide](/guides/nola-group-last-minute-booking-guide/) covers what's still open.
+The sneakier worst time is a festival weekend you didn't know about. Landing on Mardi Gras, Jazz Fest, or Fourth of July weekend by accident means peak pricing, booked-out restaurants, and closed parade-route streets for a group that just wanted a normal weekend. Two minutes on the [events calendar](/events/) before locking dates prevents the whole category of mistake. And if the dates are already set and the trip is close, the [last-minute booking guide](/guides/nola-group-last-minute-booking-guide/) covers what's still open.
 
 ## Don't Confuse Risk Season With Value Season
 

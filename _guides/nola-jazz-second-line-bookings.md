@@ -97,7 +97,7 @@ This is where most groups get into trouble. Brass bands with good reputations ar
 | Jazz Fest weekend (late April/early May) | 12-16 weeks |
 | Mardi Gras season (dates move with Easter; always check the current year's Fat Tuesday) | 12-16 weeks; many top bands book out entirely |
 | New Year's Eve | 16+ weeks; assume the best bands are already booked |
-| Essence Festival weekend (Fourth of July weekend) | 10-12 weeks |
+| Fourth of July weekend | 10-12 weeks |
 
 For a licensed street second line with NOPD escort, add 2-4 weeks to these windows on the permitting side. The city's Special Events Office processes permit applications and has its own timeline.
 

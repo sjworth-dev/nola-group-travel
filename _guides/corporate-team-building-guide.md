@@ -130,7 +130,7 @@ Corporate calendars and New Orleans' calendar don't line up the way most planner
 |--------|------------------|-------------------------------|
 | January | Soft — the year's lowest rates | Strong value pick; cold snaps possible, outdoor activities still fine |
 | February–May | Peak — Mardi Gras, French Quarter Fest, Jazz Fest | Great weather and energy, full pricing; avoid Mardi Gras itself unless the parades *are* the point |
-| June–August | Soft, hot, afternoon storms | Cheap; schedule outdoor activities early and keep afternoons indoors. Watch Essence Fest over July Fourth weekend |
+| June–August | Soft, hot, afternoon storms | Cheap; schedule outdoor activities early and keep afternoons indoors. Watch Fourth of July weekend |
 | Late Aug–mid Sept | The real value window | Good rates before the fall ramp; still hot, and inside hurricane season |
 | October | Peak — best weather, Voodoo Fest, Halloween | Lovely and expensive; book accordingly |
 | November–December | Varies by weekend | Check for major events before committing |

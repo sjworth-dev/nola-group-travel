@@ -45,7 +45,7 @@ The verdict: the weather is best exactly when the city is most expensive. If the
 | January | Soft — the year's lowest rates | Best for focused work retreats; cold snaps possible, so plan indoor sessions |
 | Carnival (main week Feb 3–8, Fat Tuesday Feb 9, 2027) | Peak, and parades close streets | Skip. Nobody works, and getting a team across town is a project |
 | Late Feb–May | Peak — spring weather, crawfish season, French Quarter Fest and Jazz Fest in April | Great trip, full pricing; avoid the April festival weekends unless the festival *is* the reward |
-| June–August | Soft — heat, humidity, afternoon storms | Cheap and fine if the agenda is mostly indoors; watch Fourth of July weekend (Essence Festival) |
+| June–August | Soft — heat, humidity, afternoon storms | Cheap and fine if the agenda is mostly indoors; watch Fourth of July weekend |
 | Late Aug–mid Sept | The real value window | Still hot and inside hurricane season — get flexible cancellation terms in writing |
 | October | Peak — best weather of the year, Halloween in the Quarter | The ideal offsite month if the budget allows |
 | November–December | Varies by weekend | Check for Saints home games and big Superdome events before signing |

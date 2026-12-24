@@ -88,6 +88,12 @@ For groups renting a private villa instead of splitting hotel rooms, the [budget
 
 ---
 
+## If the Trip Was Going to Be Essence
+
+This one just got settled for you. Essence Festival moved from New Orleans to Atlanta for 2027, July 1–4. New Orleans is launching the ONYX Festival on the same dates. If your group goes for Essence, go to Atlanta. If your group goes for New Orleans and Essence was the excuse, the [Essence and ONYX guide](/guides/essence-festival/) covers what's known about the replacement, and the [group trip planning hub](/guides/plan-a-group-trip/) helps you pick a different weekend.
+
+---
+
 ## Pro Tips
 
 1. **Don't let "easy direct flight" decide it for you.** Both cities are major air hubs — that part of the comparison is close to a wash, so let the actual trip experience decide instead.

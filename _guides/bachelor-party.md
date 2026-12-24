@@ -43,7 +43,7 @@ The date decides the price and the vibe before anything else does. Check the wee
 | February–May | Carnival, crawfish season, French Quarter Fest and Jazz Fest in April; best energy, full pricing, tight dinner books | Peak. Worth it if the groom wants the city at full volume |
 | Carnival main week (Feb 3–8, 2027) and Fat Tuesday (Feb 9, 2027) | Parades block streets, rideshares crawl, every room in town is spoken for | A Mardi Gras trip, not a bachelor party. Pick one — the [Mardi Gras group guide](/guides/mardi-gras-group-guide/) covers it if the answer is both |
 | October | The year's best weather and Halloween in the Quarter | Peak, not shoulder. Priced like it |
-| June–August | Heat, humidity, afternoon storms; lower rates and thinner crowds (Essence Fest weekend around July 4th is the exception) | Value, if the house has a pool and the crew respects the sun |
+| June–August | Heat, humidity, afternoon storms; lower rates and thinner crowds (Fourth of July weekend is the exception) | Value, if the house has a pool and the crew respects the sun |
 | Late August–mid-September | Still hot, before October's ramp | The genuine value window. Hurricane season runs June–November, so buy the refundable options |
 | January | Post-holiday lull, cold snaps possible, the year's lowest rates | Cheapest weekend in the calendar; Carnival season starts Jan 6 |
 

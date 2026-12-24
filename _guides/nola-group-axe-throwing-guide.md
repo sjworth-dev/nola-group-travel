@@ -127,7 +127,7 @@ For pure "everyone's engaged and competitive at the same time" performance with 
 
 For weekend slots, book 1-2 weeks in advance for a smaller group. Once the trip goes double-digit, book 2-3 weeks out and confirm your tournament format request in writing.
 
-Festival weekends — Mardi Gras, Jazz Fest, Essence Fest — book 6+ weeks ahead. Venues fill and walk-in groups get turned away.
+Festival weekends — Mardi Gras, Jazz Fest, Fourth of July weekend — book 6+ weeks ahead. Venues fill and walk-in groups get turned away.
 
 ### What to Confirm in Writing
 

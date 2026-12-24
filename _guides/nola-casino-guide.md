@@ -205,7 +205,7 @@ If you have a confirmed non-gambler in the group, don't force the casino evening
 | Sunday-Wednesday | Light | Fewer people, easier to get tables, more room at craps |
 | Thursday | Medium | Getting busy, especially around Mardi Gras and festival weeks |
 | Friday-Saturday | Heavy | Peak crowd; tables fill fast; more energy but more competition for seats |
-| Major events (Sugar Bowl, Mardi Gras, Essence Fest) | Very heavy | Plan around it or lean into the energy — your choice |
+| Major events (Sugar Bowl, Mardi Gras, Fourth of July weekend) | Very heavy | Plan around it or lean into the energy — your choice |
 
 The best casino evenings for large groups happen on lighter nights when you can actually anchor a craps table together without fighting for space.
 

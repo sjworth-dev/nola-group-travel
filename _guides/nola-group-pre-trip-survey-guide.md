@@ -104,7 +104,7 @@ Know your split. Trying to please all three in the same schedule fails everyone.
 
 **How do you feel about unplanned schedule changes?**
 
-This is the parade question without calling it the parade question. New Orleans has second line parades, spontaneous brass bands blocking routes, and during festival season, rolling street closures that change everything with an hour's notice. Some people love the chaos. Some people get genuinely anxious when plans dissolve. If your trip overlaps with Mardi Gras season, Jazz Fest, or Essence Fest, unplanned disruptions are not a maybe — they're a given.
+This is the parade question without calling it the parade question. New Orleans has second line parades, spontaneous brass bands blocking routes, and during festival season, rolling street closures that change everything with an hour's notice. Some people love the chaos. Some people get genuinely anxious when plans dissolve. If your trip overlaps with Mardi Gras season, Jazz Fest, or Fourth of July weekend, unplanned disruptions are not a maybe — they're a given.
 
 **What kind of music are you hoping to hear?**
 

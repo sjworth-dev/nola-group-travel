@@ -21,7 +21,7 @@ This guide cuts through both narratives and gives you an honest decision framewo
 
 - [ ] Decide whether this is a "chef does everything" occasion or a "we cook together" occasion before you start pricing anything
 - [ ] Know your villa kitchen capacity — not just "full kitchen" but: how many burners, size of the oven, refrigerator volume for a large group, counter space
-- [ ] If going private chef: book at least two to three weeks out for quality chefs in peak season; longer for Mardi Gras, Jazz Fest, Essence weekends
+- [ ] If going private chef: book at least two to three weeks out for quality chefs in peak season; longer for Mardi Gras, Jazz Fest, Fourth of July weekend
 - [ ] If cooking yourselves: assign the grocery lead and the cook lead before the trip — do not attempt to crowdsource these on the day
 - [ ] Build in the cleanup plan before you decide on private chef vs. self-catering — cleanup for 25 people is a different problem than dinner prep
 - [ ] Compare the real cost per person before assuming one option is significantly cheaper than the other

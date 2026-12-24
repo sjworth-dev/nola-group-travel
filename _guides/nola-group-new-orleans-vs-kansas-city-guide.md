@@ -91,7 +91,7 @@ This is the tradeoff that matters most once you get past logistics. Kansas City'
 
 The tradeoff is that once you arrive, Kansas City is a comfortable, spread-out Midwest metro built around one entertainment district and one culinary specialty. New Orleans asks more to get there — a flight or a long drive for most of the region, more planning around [the actual demand calendar](/guides/festival-season-calendar/) since October and February through May are the genuine high-demand stretch here, not the fall shoulder season most cities have (the [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) goes month by month) — but it delivers a trip where the whole night happens within walking distance, built around a music and food culture that's centuries deep.
 
-If budget is setting the dates, New Orleans' value windows are January and the summer months — late August through mid-September is the sweet spot before October's ramp — with Essence Festival over Fourth of July weekend as the big exception. Kansas City's cheap stretch is the dead of winter, which is cheap for a reason.
+If budget is setting the dates, New Orleans' value windows are January and the summer months — late August through mid-September is the sweet spot before October's ramp — with Fourth of July weekend as the big exception. Kansas City's cheap stretch is the dead of winter, which is cheap for a reason.
 
 ---
 

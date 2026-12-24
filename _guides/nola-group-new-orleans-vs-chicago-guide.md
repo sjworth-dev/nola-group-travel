@@ -72,7 +72,7 @@ This is the most useful thing to know about the matchup. Chicago's best months a
 | January | Value season, lowest rates; Carnival parades start late in the month in 2027 | Deep winter |
 | February | Mardi Gras — main week Feb 3–8, Fat Tuesday Feb 9, 2027 | Still deep winter |
 | March–May | Peak: spring weather, crawfish, French Quarter Fest (April), Jazz Fest (late April–early May) | Thawing out; good by late spring |
-| June–August | Soft season: hot, humid, stormy afternoons; better rates (Essence Fest spikes July 4th weekend) | Peak: lakefront, rooftops, festivals — Lollapalooza typically lands late July or early August |
+| June–August | Soft season: hot, humid, stormy afternoons; better rates (Fourth of July weekend spikes) | Peak: lakefront, rooftops, festivals — Lollapalooza typically lands late July or early August |
 | Late Aug–mid Sept | The genuine value window, still hot | Still excellent |
 | October | Peak: best weather of the year, Halloween in the Quarter | Good, cooling fast |
 | November–December | Mild, holiday-lit | Cold, holiday markets |

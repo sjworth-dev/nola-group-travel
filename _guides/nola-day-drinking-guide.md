@@ -178,7 +178,7 @@ Season matters more than the bar list. Check this before you plan anything outdo
 | November – December | Pleasant afternoons, early sunsets. Move the signature stop earlier if you want daylight |
 | January | Soft season and the year's lowest rates. Cold snaps happen — have an indoor backup for the afternoon bar |
 | February – May | Peak. Carnival runs into Fat Tuesday on Feb 9, 2027, then French Quarter Fest and Jazz Fest (scheduled for April 2027; confirm on the official sites). Crowds everywhere; parade days rewrite the route entirely — see the [Mardi Gras group guide](/guides/mardi-gras-group-guide/) |
-| June – August | Soft season: heat, humidity, afternoon storms. Essence Festival over the Fourth of July weekend is the exception. Shorten the outdoor phases and lengthen the reset |
+| June – August | Soft season: heat, humidity, afternoon storms. Fourth of July weekend is the exception. Shorten the outdoor phases and lengthen the reset |
 | Late August – mid-September | The closest thing to a value window. Still hot. Hurricane season runs June through November, so watch the forecast |
 
 ---

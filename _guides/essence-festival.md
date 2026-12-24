@@ -1,224 +1,125 @@
 ---
-title: "Essence Festival New Orleans: Plan a Group Trip"
-description: "Essence Fest is the hardest weekend of the year to book in New Orleans. Tickets, transport, rooms and a 4-day plan for the whole crew."
+title: "Essence Festival 2027 Left New Orleans: What to Do Now"
+description: "Essence Festival moves to Atlanta for July 1–4, 2027. New Orleans is launching ONYX Festival the same weekend. What's confirmed, and how a group should book."
 category: "Festivals & Events"
-card_title: "Essence Festival"
-card_description: "The biggest weekend in New Orleans. How to plan a group trip to Essence Fest the right way."
-date: 2026-10-21
+card_title: "Essence & ONYX Festival"
+card_description: "Essence moved to Atlanta for 2027. New Orleans is launching ONYX the same weekend. Which one your group wants, and how to book it."
+date: 2026-12-23
 ---
 
-Essence Festival is worth the premium, but only if you book early and plan the transport. Wing it and you get surge pricing, scattered hotel rooms and a sold-out Superdome.
+**Essence Festival is not in New Orleans in 2027.** It has moved to Atlanta, July 1–4, 2027. New Orleans is launching a new event, the ONYX Festival, on the same dates. If your crew books New Orleans expecting Essence, you'll be in the wrong city.
 
-It is the largest music festival in New Orleans and one of the largest annual events in the United States. Every year around the Fourth of July holiday weekend, the city transforms around a celebration of Black culture, music, and community that draws hundreds of thousands of visitors to the city from across the country.
+Essence started here in 1995 and defined the Fourth of July weekend for three decades. In late 2026 the festival and the city failed to agree on a new contract, and in December Essence announced Atlanta as its new home. A day earlier, the city announced ONYX with the Black Promoters Collective, a national concert promoter.
 
-For groups, Essence Fest is both an extraordinary opportunity and a logistical challenge. July is otherwise the soft, value stretch of the New Orleans calendar; Essence weekend is a sharp demand spike inside it, so rates jump while the rest of the month stays quiet. Check the official Essence Festival site for the 2027 dates (expected around the Fourth of July weekend). The city is at peak capacity. Accommodations go fast. Concerts sell out. Crowds are massive. Done right, it's one of the best weekends any group can have in New Orleans. Done wrong, it's an expensive, chaotic, overpriced version of the city.
-
-This guide is for groups who want to do it right. If you're still deciding which weekend to build the trip around, the [festival season calendar](/guides/festival-season-calendar/) lays out the year, and [how to plan a group trip to New Orleans](/guides/plan-a-group-trip/) sequences the decisions from there. Weighing it against the other big weekends? The [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) and the [summer trip guide](/guides/nola-group-summer-trip-guide/) put July in context.
+So the group chat has a decision to make: follow the festival, or keep the city. Here's how to settle it.
 
 ## Quick Checklist
 
-- [ ] For the largest selection, book accommodations 6+ months out — large-group properties are the first thing to sell out for Essence weekend
-- [ ] Buy Superdome concert tickets the moment they go on sale — they sell out
-- [ ] Plan transportation ahead: rideshares are difficult during peak Essence weekend, have backup plans
-- [ ] Make restaurant reservations before the trip — every good restaurant will be fully booked during Essence weekend
-- [ ] Know which events are free (daytime programming, neighborhood events) vs. ticketed (Superdome concerts)
-- [ ] Build in morning/afternoon recovery time — Essence festival days are long
-- [ ] Check the official Essence Festival website for the current year's lineup and schedule
+- [ ] Ask the group whether the trip is about Essence or about New Orleans
+- [ ] If it's Essence, stop pricing New Orleans hotels and look at Atlanta
+- [ ] If it's New Orleans, confirm ONYX dates on official channels before anyone pays for flights
+- [ ] Book lodging with cancellation terms you've actually read
+- [ ] Don't buy "ONYX" or "Essence New Orleans 2027" tickets from any site the festivals don't link to
+- [ ] Hold off on concert-night transport until venues are announced
+- [ ] Plan the daytime hours around July heat, not around a schedule that doesn't exist yet
 
 ---
 
-## What Essence Festival Actually Is
+## What's Confirmed and What Isn't
 
-Essence Festival started in 1995 as a one-time event celebrating Essence magazine's 25th anniversary. It kept going. It's now the defining annual event of New Orleans summer, drawing visitors who plan their entire year's travel around this weekend.
+This is the state of play as of late December 2026. It will change; the festivals' and the city's own announcements outrank this page.
 
-**The two components:**
+| | Essence Festival | ONYX Festival |
+|---|---|---|
+| **2027 city** | Atlanta | New Orleans |
+| **2027 dates** | July 1–4 | July 1–4 |
+| **Track record** | Since 1995 | First year |
+| **Who runs it** | Essence | Black Promoters Collective, with the City of New Orleans |
+| **Lineup** | Not announced | Promised after Mardi Gras (February 9, 2027) |
+| **Venues** | Details due in the new year | Not announced |
+| **Tickets** | Check Essence's own site | Not on sale |
 
-**Superdome Concerts (Ticketed):** The main stage concerts happen at Caesars Superdome. Multiple nights, multiple acts. This is where the headliners perform. These shows sell out. Tickets go on sale months before the event and sell quickly.
-
-**Daytime Programming (Largely Free or Low-Cost):** During the day, the New Orleans Ernest N. Morial Convention Center hosts the Essence Festival grounds with panels, workshops, beauty and wellness programming, sponsor activations, and cultural events. Much of this is free or lower-cost to attend. This is where the community-building and cultural programming happens.
-
-Beyond the official venues, the city itself is part of the festival: pop-up events at clubs and venues across the city, second line parades, neighborhood events, and the general energy of hundreds of thousands of people in the city together.
-
----
-
-## Why It Works for Groups
-
-**Shared excitement:** Essence Fest draws people with genuine enthusiasm. The energy in the city during this weekend is different from the rest of the year. For groups who want to be part of something larger than their own trip, this weekend delivers.
-
-**The combination:** Multiple days, multiple event types, multiple price points. A group can split: some people do the Superdome shows every night while others do the Convention Center programming and neighborhood events. You don't all have to do the same thing — see the [group size sweet spot guide](/guides/nola-group-group-size-sweet-spot-guide/) for how to plan when not everyone wants the same itinerary.
-
-**New Orleans in summer:** Yes, it's hot, and it's also squarely in hurricane season (see the [hurricane season guide](/guides/nola-group-hurricane-season-guide/)). The city in July is genuinely warm (high 80s-90s, very humid). Evening concerts at the Superdome are air-conditioned. But you need to plan for the heat in daytime activities — the [outdoor festival heat management guide](/guides/nola-group-outdoor-festival-heat-management/) covers the specifics. The Superdome also has a bag policy that surprises people at the door; the [festival packing list](/guides/nola-music-festival-packing-guide/) has what to bring for the stadium nights.
-
-**For groups staying together at a villa:** The large-group property experience is excellent during Essence weekend. Coming back to your own pool and house between events, having a common space to gather between sessions, being able to host your own pre- or post-show gathering — all of this makes the group trip significantly better than scattered hotel rooms.
+Old listings still show Essence 2027 at the Superdome. They're stale. Ignore any calendar that hasn't caught up.
 
 ---
 
-## Accommodations: The Critical Variable
+## Which One Does Your Group Actually Want?
 
-This is where Essence Festival trips succeed or fail for groups.
+**Follow Essence to Atlanta if** the festival was the point: the panels, the brand activations, the reunion of people who go every year. That's the thing that moved.
 
-**Book early.** Hotel inventory in New Orleans during Essence Festival weekend sells out, often months in advance. Large-group properties are even more limited — there are very few that can house the whole crew together, and during Essence weekend they're in extremely high demand.
+**Stay with New Orleans if** half your group's favorite Essence memories happened outside the festival anyway: Frenchmen Street at midnight, the long lunch, the second line you followed for six blocks. None of that went to Georgia.
 
-**What the field looks like:** the [Bywater](/neighborhoods/bywater/) has private-pool villas built around total seclusion — the kind of setup where a big crew gets a real bed each and a pool nobody else is using. The [Lower Garden District](/neighborhoods/lower-garden-district/) has villas with a shared heated pool and hot tub, one block from the St. Charles Streetcar — useful when rideshares are at surge pricing during peak Essence hours. Central City has both deep same-week villa inventory and apartment-style floors with separate billing, and the CBD has full-service hotels running Essence-weekend room blocks for groups who want their own keys and mixed budgets. Match the property to what your group actually needs — seclusion, a shared pool scene, walkability, or split checks — rather than defaulting to the first name you hear.
+**Pick another weekend if** you wanted a big, proven New Orleans festival with a lineup you can see before you pay. [Jazz Fest](/guides/jazz-fest-group-guide/) has already announced its 2027 dates and lineup: April 22–25 and April 29–May 2. [French Quarter Fest](/guides/french-quarter-fest/) is free and scheduled for April 8–11.
 
-**Whatever you book, book it early.** Essence Festival weekend rates run well above standard pricing across the board — that's true of every large-group property in the city this particular weekend, not a quirk of one. Budget accordingly.
-
----
-
-## The Concerts: Ticketing Strategy
-
-Superdome concert tickets are the primary expense of an Essence Festival trip for most groups.
-
-**When tickets go on sale:** Typically several months before the festival. Sign up for Essence Festival email alerts to know the exact sale date. Tickets sell quickly — some packages and early releases sell out within hours.
-
-**What's available:**
-- General admission floor tickets
-- Reserved seating (multiple levels)
-- VIP packages (often include dedicated entrances, seating, and sometimes hospitality)
-- Multi-night packages vs. single-night tickets
-
-**For groups:**
-- Coordinate ticket buying so everyone gets the same section. Buying 15 tickets independently risks your group being scattered across the venue.
-- One person should lead the ticket-buying effort with everyone's credit card information ready before the sale opens.
-- VIP packages can be worth it for large groups — the logistics of managing the whole crew through general admission lines are real.
-
-**Note:** Essence Festival lineup is announced by the festival organizers. Research the current year's lineup at the official Essence Festival website to understand who's performing when you're planning.
+Still torn between the two cities? The [New Orleans vs. Atlanta comparison](/guides/nola-group-new-orleans-vs-atlanta-guide/) covers nightlife, food, and what a big group pays in each.
 
 ---
 
-## The Daytime Programming
+## Should You Book ONYX Weekend Now?
 
-The Convention Center programming is often overlooked by first-time Essence visitors focused on the Superdome shows. It shouldn't be.
+Book the beds, not the rest. That's the verdict for any first-year festival.
 
-The daytime Essence programming is where the cultural substance of the festival lives: panels with authors, entrepreneurs, activists, and entertainers; wellness and beauty activations; brand experiences; community discussions.
+Lodging is the scarce piece for a big group, and it doesn't depend on who's headlining. For the largest selection, book 6+ months out. Read the cancellation terms first, because you'd be committing before the lineup drops.
 
-**For groups:** Not everyone needs to be at the Convention Center all day. It's a good anchor for a few hours, especially if your group has specific interests in the panels or wellness programming. Check the current year's schedule for what's being offered.
+Everything else can wait for facts:
 
-**The Convention Center is air-conditioned.** In July, this matters.
+| Piece | When to commit |
+|---|---|
+| Lodging | Once the group agrees on the weekend, with terms you can live with |
+| Flights | Once lodging is locked |
+| Festival tickets | When official sales open, through the official link |
+| Concert-night van | When venues are announced |
+| Big dinners | Once you know which nights have shows |
 
----
-
-## Logistics: Moving Around the City During Essence Weekend
-
-This is where most groups get surprised.
-
-**The reality:** During peak Essence Festival hours (evening before concerts, concert end times), rideshare availability in New Orleans is extremely strained. Surge pricing can be significant. Wait times can be long.
-
-**Solutions:**
-
-**The St. Charles Streetcar:** If your base is in the [Lower Garden District](/neighborhoods/lower-garden-district/), the streetcar is a short walk away. The streetcar runs to Canal Street, putting you walking distance from the Convention Center and a short distance from the Superdome. It doesn't surge. It's slow but reliable.
-
-**Walking:** For groups with energy, the walk from the French Quarter area to the Superdome is about 20-25 minutes. After concerts, walking in a large group is sometimes faster than waiting for rideshares.
-
-**Chartered van:** For Essence weekend specifically, booking a chartered 12-15 passenger van for the full weekend is worth considering. It guarantees your group moves together and eliminates surge pricing anxiety. Book this well in advance — they go fast for Essence weekend.
-
-**Pre-plan concert night logistics:** Before you go to the show, have a meeting point, a backup plan, and everyone's phones charged. Post-concert logistics for a big group require coordination, and the [festival exit strategy guide](/guides/nola-group-festival-exit-strategy-guide/) is the playbook.
-
-| Situation | Recommended Transport |
-|-----------|----------------------|
-| Pre-concert | Chartered van, rideshare in advance |
-| Post-concert | Walk (if possible), pre-booked van |
-| Convention Center daytime | Streetcar, rideshare during off-peak hours |
-| Neighborhood exploring | Rideshare (off-peak hours better) |
-| Emergency / late night | Rideshare (have backup apps) |
+**Will it be as crowded as Essence?** Nobody knows. Fourth of July weekend is a holiday either way, and July is otherwise the [soft, cheap stretch](/guides/nola-group-summer-trip-guide/) of the New Orleans year. Anyone quoting you Essence-sized surge pricing for a festival that hasn't happened yet is guessing.
 
 ---
 
-## Beyond the Official Programming
+## The Weekend That Works With or Without a Headliner
 
-Essence Festival weekend in New Orleans is not just what's in the official schedule. The city programs around it.
+Build the trip so that a disappointing lineup costs you one evening, not four days.
 
-**Frenchmen Street:** Frenchmen Street during Essence weekend is exceptional. The clubs book strong lineups to capture the increased city traffic. Every night is a full street of music. For groups who've seen the Superdome shows, Frenchmen Street is the natural late-night follow.
+**Thursday: land and settle.** Groceries, pool, dinner close to the house. Walk [Frenchmen Street](/guides/live-music-guide/) for an hour while everyone still has energy.
 
-**Neighborhood events:** Various venues and neighborhoods run their own Essence weekend programming — day parties, pop-up events, sponsored experiences, private parties. Some of these are ticketed, some are open. Follow local New Orleans event sources in the weeks before the festival.
+**Friday: one indoor thing, one big dinner.** The [WWII Museum](/guides/nola-group-wwii-museum-guide/) eats a hot afternoon whole. Reserve the group dinner before you travel.
 
-**Second line parades:** Second lines happen throughout the year in New Orleans. Essence weekend often sees organized second line activity. If there's one happening during your visit, join it — the [second line guide](/guides/second-line-guide/) covers how to do it without getting in the way.
+**Saturday: the flexible day.** If ONYX has the show you want, this slot is probably where it goes. If not, it's a slow brunch, the pool, and a late night out.
 
-**Restaurant scene:** Every top restaurant in the city is fully booked during Essence weekend. The experience of eating in New Orleans during this weekend is excellent — the city is operating at full energy. Make reservations before you travel. This is not a week to walk up to Commander's Palace and hope for a table.
-
----
-
-## Sample Itinerary: 4-Day Essence Festival Weekend
-
-### Thursday: Arrivals and City Energy
-
-- Afternoon: Arrivals, settle in, groceries
-- Evening: Neighborhood dinner (something close to your property)
-- Night: Frenchmen Street preview — the city is starting to fill up
-
-### Friday: Convention Center + Night One
-
-- Morning: Late start, breakfast at house
-- Midday: Convention Center programming — check the schedule ahead
-- Afternoon: Pool / rest / prep for the show
-- Evening: Pre-show dinner (reservation required — make it ahead)
-- Night: Superdome show, Night 1
-- After-show: Frenchmen Street or back to the villa
-
-### Saturday: Day Party + Night Two
-
-- Morning: Slow start — you were out late
-- Late morning: Convention Center (check schedule for panels you care about)
-- Afternoon: Day party or neighborhood event (check local listings)
-- Afternoon: Pool, rest, prep
-- Evening: Pre-show dinner
-- Night: Superdome show, Night 2
-- After-show: Frenchmen Street, which peaks on Saturday during Essence weekend
-
-### Sunday: Wind Down and Last Looks
-
-- Late morning: Brunch (reserve ahead, everywhere is full)
-- Afternoon: Pool, pack, decompress
-- Evening: Final dinner (neighborhood restaurant near your base)
-- Night: Early rest or last Frenchmen Street visit
+**Sunday the Fourth: the river.** Fireworks go off over the Mississippi. Pick a riverfront spot early, bring water, and agree on a meeting point before the crowd forms.
 
 ---
 
-## Budget Considerations
+## Surviving Early July
 
-Essence Festival weekend is more expensive than a standard New Orleans trip. Budget accordingly.
+The heat is the one part of this weekend that's guaranteed. Highs run around 90 with humidity that makes it feel worse, and afternoon thunderstorms are routine.
 
-| Category | Standard Weekend | Essence Weekend |
-|----------|-----------------|-----------------|
-| Accommodations | Baseline | 1.5-2.5x baseline |
-| Restaurant reservations | Normal | More difficult, similar prices |
-| Rideshare (during peak hours) | $15-30 | $40-80+ with surge |
-| Concert tickets | N/A | Significant; varies by package |
-| Total premium vs. off-peak trip | — | Meaningful increase |
-
-**How to control costs:**
-- Book accommodations early (before peak pricing kicks in)
-- Coordinate concert ticket buying to avoid premium resale
-- Charter a van for weekend transportation (fixes surge problem)
-- Plan 2-3 meals at the house across the weekend
-- Attend free/low-cost daytime programming instead of all ticketed events
+- Do outdoor things before late morning or after dinner
+- Put the pool or a nap between 2pm and 6pm
+- Keep water and electrolytes at the house, not just beer
+- Read the [heat management guide](/guides/nola-group-outdoor-festival-heat-management/) if anyone in the crew is older, pregnant, or stubborn
+- It's also hurricane season; the [hurricane guide](/guides/nola-group-hurricane-season-guide/) explains what to insure and what to stop worrying about
 
 ---
 
 ## Pro Tips
 
-1. **Book everything months in advance.** For the largest selection, book 6+ months out — and the difference between buying concert tickets at release and buying on resale is substantial too.
-
-2. **Designate a logistics coordinator.** Essence weekend with a large group requires more coordination than a standard trip. One person handles the concert ticket strategy, the transportation plan, and the restaurant reservations.
-
-3. **The Convention Center is worth a few hours.** First-time visitors go for the concerts and skip the daytime programming. The daytime is where the community experience actually lives.
-
-4. **Plan for heat.** July in New Orleans is hot and humid. Morning and evening activities are fine. Midday in the sun is miserable. The Superdome and Convention Center are air-conditioned; plan for time there during peak heat.
-
-5. **The villa pool saves you.** Whether it's a private pool or a shared one, having water to come back to during Essence weekend is not a luxury — it's a recovery essential. You'll use it more than on any other type of trip.
-
-6. **Follow Frenchmen Street even if you're tired.** After-show Frenchmen Street during Essence weekend is one of the best live music experiences in the city. Push through the tiredness at least once.
-
-7. **Keep your group together for concert logistics.** Have a meeting point at the Superdome entrance before the show. Have a post-show meeting point at a specific exit. Losing track of your group in a post-concert crowd of tens of thousands is a real possibility.
+1. **Say "Atlanta" out loud in the group chat.** Somebody hasn't heard. Better now than after they've booked a nonrefundable flight.
+2. **Check the city on every ticket.** Two festivals, same dates, same audience, two cities. That's a scammer's favorite setup.
+3. **Wait for the venue before choosing a neighborhood on commute alone.** Until it's announced, pick the area you'd want for the rest of the trip.
+4. **Set a decision date.** "If the lineup doesn't do it for us by mid-March, we go anyway" is a plan. So is "we cancel." Silence isn't.
+5. **If a show lands at the Superdome, plan the exit first.** Clear bags going in, a meeting point coming out. The [festival exit strategy guide](/guides/nola-group-festival-exit-strategy-guide/) has the playbook.
+6. **Run the house like a base camp.** The [July 4th weekend base camp guide](/guides/nola-group-essence-festival-base-camp-guide/) covers midday returns, pre-show dinner, and late arrivals.
 
 ---
 
-## For Large Groups: The Right Property Makes the Weekend
+## Where a Big Group Should Stay
 
-Essence Festival is the weekend when your choice of accommodation matters most. Hotels scatter your group across different rooms and floors. You come back after shows to your individual rooms instead of a shared space.
+With no venue announced, choose by how your group wants to live, not by distance to a stage.
 
-With a large-format villa or a shared floor, you come back to one place. Everyone's there. The pool is going. Music is playing. You debrief the show, you stay up late talking, you have one of the best nights of the trip — and none of it was planned. If your group is treating the villa as the whole strategy for the weekend, not just a place to sleep, the [Essence Festival base camp guide](/guides/nola-group-essence-festival-base-camp-guide/) goes deep on running it that way.
+- **One roof, one kitchen:** a large house or guesthouse. The Mazant is a single historic Bywater property for a crew that fits in eighteen beds; Heirloom has many large homes across the Lower Garden District and Central City.
+- **Together, but with separate bills:** group suites or apartment floors. Hotel Perle in the CBD and The Revelry in Central City both work this way.
+- **Mixed budgets and early sleepers:** a hotel room block downtown.
 
-Whatever you land on, book it early — Essence weekend is the single hardest weekend of the year to find large-group inventory in New Orleans, and for the largest selection you want to be looking 6+ months out, not 6 weeks out.
+The [neighborhood comparison](/guides/nola-group-neighborhood-comparison-guide/) handles the location half, and the [group trip planning hub](/guides/plan-a-group-trip/) puts the rest of the decisions in order.
 
 [See where to stay for large groups →](/where-to-stay/)

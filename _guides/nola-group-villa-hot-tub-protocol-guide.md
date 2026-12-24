@@ -97,7 +97,7 @@ Most groups treat the hot tub as a social amenity. That's fine. It's also a genu
 - Hydrostatic pressure from the water reduces ankle and foot swelling — relevant after festival days where you've been standing for eight hours
 - Core temperature elevation followed by cooling accelerates sleep onset — the reason a 20-minute soak before bed produces better sleep than going straight from bar to bed
 
-The practical implication: a 20-minute hot tub session after a festival day (Jazz Fest, Essence Fest, FQF) before dinner does more for the evening energy level than an extra hour of rest. It's recovery infrastructure, not a luxury item.
+The practical implication: a 20-minute hot tub session after a festival day (Jazz Fest, FQF) before dinner does more for the evening energy level than an extra hour of rest. It's recovery infrastructure, not a luxury item.
 
 **The morning soak:**
 

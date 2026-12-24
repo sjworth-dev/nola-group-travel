@@ -18,7 +18,7 @@ The key is understanding where nightclubs fit in the city's ecosystem — and wh
 ## Quick Checklist
 
 - [ ] Decide whether you want a VIP table, a private room, or a guest list reservation — these are different products at different price points
-- [ ] Contact venues 3-6 weeks out for regular weekends; 8-12 weeks for Jazz Fest, Mardi Gras, and Essence Fest
+- [ ] Contact venues 3-6 weeks out for regular weekends; 8-12 weeks for Jazz Fest, Mardi Gras, and Fourth of July weekend
 - [ ] Ask about the minimum spend structure before committing — most VIP tables are minimums, not flat fees
 - [ ] Confirm whether the minimum spend applies to alcohol only or food and non-alcoholic items too
 - [ ] Get the capacity for your group confirmed in writing — VIP tables often accommodate fewer people than you think
@@ -197,7 +197,7 @@ None of this means skip clubs entirely. It means use them intentionally, for the
 |-----------|-----------|
 | Regular weekend (Fri/Sat), off-season | 2-4 weeks |
 | Regular weekend, peak fall or spring | 4-6 weeks |
-| Any Jazz Fest, Mardi Gras, or Essence Fest weekend | 8-12 weeks |
+| Any Jazz Fest, Mardi Gras, or Fourth of July weekend | 8-12 weeks |
 | New Year's Eve or Sugar Bowl | 12+ weeks; prime tables are often sold out earlier |
 | Holiday weekends (MLK, Memorial Day, Labor Day) | 6-8 weeks |
 

@@ -17,7 +17,7 @@ This guide is the orientation to read before you land: what to do, what to skip,
 - [ ] Make 2-3 dinner reservations before you arrive (don't try to walk in to popular spots with 20 people)
 - [ ] Download a map that works offline — French Quarter streets are confusing
 - [ ] Know your neighborhoods: French Quarter ≠ all of New Orleans
-- [ ] Check the [festival calendar](/guides/festival-season-calendar/) for what's happening that weekend (Mardi Gras Day 2027 is Feb. 9) — [Mardi Gras](/guides/mardi-gras-group-guide/), [Jazz Fest](/guides/jazz-fest-group-guide/), and [Essence Fest](/guides/essence-festival/) change everything
+- [ ] Check the [festival calendar](/guides/festival-season-calendar/) for what's happening that weekend (Mardi Gras Day 2027 is Feb. 9) — [Mardi Gras](/guides/mardi-gras-group-guide/), [Jazz Fest](/guides/jazz-fest-group-guide/), and [Fourth of July weekend](/guides/essence-festival/) change everything
 - [ ] Set a realistic budget — the [budget guide](/guides/budget-guide/) runs the real per-person math
 - [ ] Tell someone they're the trip point person before you land
 

@@ -37,7 +37,7 @@ Ten days means you'll feel the season far more than a weekend crowd does. Price 
 |------|------------------------|---------|
 | January | The year's lowest rates, post-holiday quiet, occasional cold snaps; king cake season starts Jan 6 | Best value for a long stay |
 | February–May | Peak: Carnival (Fat Tuesday is Feb 9, 2027), French Quarter Fest, crawfish season, Jazz Fest | Best energy, full pricing — plan around the festivals below |
-| June–August | Soft season: heat, humidity, afternoon storms; Essence Fest spikes Fourth of July weekend | Cheap, but plan every day around indoor middays |
+| June–August | Soft season: heat, humidity, afternoon storms; Fourth of July weekend spikes | Cheap, but plan every day around indoor middays |
 | Late August–mid-September | The closest thing to a true value window | Good rates, peak hurricane risk — know your cancellation terms |
 | October | Peak: the year's best weather, Halloween in the Quarter | The best ten days on the calendar, at full price |
 | November–December | Thanksgiving and holiday events; Bayou Classic weekend | Workable; check the calendar for big weekends |

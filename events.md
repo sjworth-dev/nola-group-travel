@@ -1,7 +1,7 @@
 ---
 layout: guide
 title: "New Orleans Festivals & Events 2026–2027: Every Date"
-description: "Exact dates for Mardi Gras 2027, Jazz Fest, Essence, Southern Decadence, and every festival worth planning a group trip around — plus the weekends to book early."
+description: "Exact dates for Mardi Gras 2027, Jazz Fest, ONYX, Southern Decadence, and every festival worth planning a group trip around — plus the weekends to book early."
 category: "Events"
 date: 2026-01-14
 permalink: /events/
@@ -36,13 +36,13 @@ permalink: /events/
   {
     "@context": "https://schema.org",
     "@type": "Festival",
-    "name": "Essence Festival 2027",
+    "name": "ONYX Festival 2027",
     "startDate": "2027-07-01",
     "endDate": "2027-07-04",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "eventStatus": "https://schema.org/EventScheduled",
-    "location": {"@type": "Place", "name": "Caesars Superdome and citywide venues", "address": {"@type": "PostalAddress", "addressLocality": "New Orleans", "addressRegion": "LA", "addressCountry": "US"}},
-    "description": "July 4th weekend celebration of Black music and culture, anchored at the Superdome.",
+    "location": {"@type": "Place", "name": "New Orleans (venues to be announced)", "address": {"@type": "PostalAddress", "addressLocality": "New Orleans", "addressRegion": "LA", "addressCountry": "US"}},
+    "description": "New July 4th weekend celebration of Black excellence, music and culture, launching after Essence Festival moved to Atlanta.",
     "url": "https://nolagrouptravel.com/events/"
   }
 ]
@@ -54,9 +54,9 @@ This guide covers every major event with exact dates, what to expect, and how to
 
 ---
 
-## What's Coming Up in 2026
+## What's Coming Up Next
 
-The first half of 2026 is behind us (Mardi Gras, French Quarter Fest, and Jazz Fest details for those are kept below for reference — see the [2027 calendar](#2027-event-calendar) for the next editions). Here's what's still ahead this year: Essence Fest over July 4th weekend, Satchmo Summerfest in August, Southern Decadence over Labor Day, Halloween weekend, and Saints season. Big-group housing for all of these books out months ahead — if your dates are set, [lock in where you're staying](/where-to-stay/) first.
+New Year's Eve closes out 2026, then Carnival opens on January 6 and moves fast: Fat Tuesday is **February 9, 2027**, with the big St. Charles parades starting January 29. French Quarter Fest and Jazz Fest follow in April. The 2026 entries below are kept for reference; the [2027 calendar](#2027-event-calendar) is the one to plan from. Big-group housing fills on roughly the same clock all year, so if your dates are set, [lock in where you're staying](/where-to-stay/) first.
 
 ## 2026 Event Calendar
 
@@ -120,7 +120,7 @@ The New Orleans Jazz & Heritage Festival. 12 stages, 500+ artists, legendary foo
 
 ---
 
-### Essence Festival 2026
+### Essence Festival 2026 *(passed — moved to Atlanta for 2027; see [ONYX Festival 2027](#onyx-festival-2027))*
 
 **July 2-5, 2026** (July 4th weekend)
 
@@ -134,7 +134,7 @@ The largest African American cultural event in the country. Major R&B, hip-hop, 
 
 ---
 
-### Satchmo Summerfest 2026
+### Satchmo Summerfest 2026 *(passed)*
 
 **August 6-8, 2026**
 
@@ -144,7 +144,7 @@ A smaller festival honoring Louis Armstrong. Traditional jazz, brass bands, and 
 
 ---
 
-### Southern Decadence 2026
+### Southern Decadence 2026 *(passed)*
 
 **September 3-7, 2026** (Labor Day weekend)
 
@@ -210,16 +210,18 @@ Earlier Mardi Gras than 2026—carnival season will be compressed.
 
 ### Jazz Fest 2027
 
-**April 22 - May 2, 2027** (two weekends, dates tentative)
+**April 22 - May 2, 2027** (two weekends)
 
 **Weekend 1:** April 22-25
 **Weekend 2:** April 29 - May 2
 
 ---
 
-### Essence Festival 2027
+### ONYX Festival 2027
 
-**July 1-4, 2027** (July 4th weekend)
+**July 1-4, 2027** (July 4th weekend, first year)
+
+Essence Festival is **not** in New Orleans in 2027; it has moved to Atlanta for the same dates. The city is launching the ONYX Festival with the Black Promoters Collective in its place. Lineup, venues, and tickets hadn't been announced as of December 2026. The [Essence and ONYX group guide](/guides/essence-festival/) covers what's known.
 
 ---
 
@@ -233,7 +235,7 @@ Earlier Mardi Gras than 2026—carnival season will be compressed.
 | **April** | French Quarter Fest, Jazz Fest begins |
 | **May** | Jazz Fest concludes, New Orleans Wine & Food Experience |
 | **June** | Creole Tomato Festival, Pride Festival |
-| **July** | Essence Festival, Running of the Bulls (San Fermin) |
+| **July** | ONYX Festival (new in 2027), Running of the Bulls (San Fermin) |
 | **August** | Satchmo Summerfest, White Linen Night |
 | **September** | Southern Decadence, Saints season begins |
 | **October** | Halloween weekend, Krewe of Boo, Boo at the Zoo |
@@ -258,7 +260,6 @@ Expect premium pricing during major events:
 |-------|---------------|
 | Mardi Gras | 2-3x normal |
 | Jazz Fest | 1.5-2x normal |
-| Essence Festival | 1.5-2x normal |
 | French Quarter Fest | 1.25x normal |
 | Halloween weekend | 1.5x normal |
 | Regular weekends | Baseline |

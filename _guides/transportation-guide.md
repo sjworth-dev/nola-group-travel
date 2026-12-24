@@ -42,7 +42,7 @@ The underrated airport option, because the price is set by the city: a **flat $3
 
 For groups of 10+, this is usually the right answer. Several companies offer group airport transfers with vans, SUVs, or small buses. You know your cost in advance, everyone travels together or in coordinated vehicles, and you don't have to manage surge pricing.
 
-Book these in advance — same day availability is not guaranteed, especially during Jazz Fest, Mardi Gras, or Essence Festival weekends.
+Book these in advance — same day availability is not guaranteed, especially during Jazz Fest, Mardi Gras, or Fourth of July weekend.
 
 **Party bus or charter coach**
 
@@ -100,7 +100,7 @@ Every rideshare car takes 4 passengers maximum. A group of 20 needs 5 cars. Disp
 - **After Jazz Fest:** Same problem, every evening. Build 45 minutes of buffer into your post-festival logistics — the [festival exit strategy guide](/guides/nola-group-festival-exit-strategy-guide/) covers rideshare timing and pickup zones for Jazz Fest, Voodoo Fest, and French Quarter Fest specifically.
 - **Parade route closures:** Drivers literally cannot cross active parade routes. Your car cannot pick you up from the other side of St. Charles Avenue while the parade is running.
 - **Major game nights:** Saints games at the Superdome draw 70,000 people. Post-game rideshare is chaotic.
-- **Festival weekends generally:** Essence Fest, Jazz Fest, Mardi Gras, French Quarter Fest — expect 2-4x normal prices at peak times.
+- **Festival weekends generally:** Fourth of July weekend, Jazz Fest, Mardi Gras, French Quarter Fest — expect 2-4x normal prices at peak times.
 
 ### Rideshare Best Practices for Groups
 

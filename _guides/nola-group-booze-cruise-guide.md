@@ -115,7 +115,7 @@ If your group wants to see the Louisiana landscape from the water, the swamp tou
 
 - **October through April** is the best window for outdoor water time. Temperatures are comfortable and humidity is manageable.
 - **May through September**, especially July and August, puts your group in direct sun on a boat deck in deep Louisiana summer heat. Cruises during these months should be timed for late afternoon or evening when the sun is lower, and sunscreen is not optional.
-- **Festival season** (Jazz Fest, Essence Fest, Mardi Gras) compresses availability fast. If your trip falls during a major festival weekend, book the Natchez and any private charters early — they're popular group itinerary items and they fill.
+- **Festival season** (Jazz Fest, Fourth of July weekend, Mardi Gras) compresses availability fast. If your trip falls during a major festival weekend, book the Natchez and any private charters early — they're popular group itinerary items and they fill.
 
 ---
 

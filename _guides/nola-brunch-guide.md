@@ -163,7 +163,7 @@ The timing rule is simple: book the brunch as soon as the trip dates are locked.
 | January | Soft — the post-holiday lull | Easiest month to land a big table |
 | Carnival season (main week Feb 3–8, Fat Tuesday Feb 9, 2027) | Peak, and parades close streets | Book early; check the parade schedule before picking a neighborhood |
 | March–May (French Quarter Fest and Jazz Fest in April; Easter Sunday March 28, 2027) | Peak | Easter and Mother's Day Sundays are among the hardest brunch tables of the year |
-| June–August | Soft, except Essence Fest over the Fourth of July | Easier booking; pick a room with serious air conditioning |
+| June–August | Soft, except Fourth of July weekend | Easier booking; pick a room with serious air conditioning |
 | Late August–mid-September | The value window | Still hot, but tables open up; watch hurricane forecasts |
 | October | Peak — best weather of the year, Halloween in the Quarter | Patio brunch season; book like it's spring |
 | November–December | Busy around holidays and Réveillon menus | Holiday weekends fill; ordinary weekends are workable |

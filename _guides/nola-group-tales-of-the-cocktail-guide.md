@@ -60,7 +60,7 @@ The smart move for a mixed group: a few people buy full access, everyone else ru
 
 ## The Season Reality: July in New Orleans
 
-Here's the thing most out-of-town groups get wrong. July is New Orleans' soft season — heat, humidity, afternoon thunderstorms, and generally the lowest rates and thinnest crowds of the year. But Tales week is a sharp demand spike inside that soft month, the same way Essence Fest spikes the Fourth of July weekend.
+Here's the thing most out-of-town groups get wrong. July is New Orleans' soft season — heat, humidity, afternoon thunderstorms, and generally the lowest rates and thinnest crowds of the year. But Tales week is a sharp demand spike inside that soft month, the same way the holiday spikes Fourth of July weekend.
 
 What that means practically:
 

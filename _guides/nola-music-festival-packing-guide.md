@@ -1,15 +1,15 @@
 ---
-title: "New Orleans Festival Packing List: Jazz Fest, FQF, Essence"
+title: "New Orleans Festival Packing List: Jazz Fest, FQF, ONYX"
 description: "Jazz Fest and French Quarter Fest are cashless, the Superdome wants a clear bag, and hard coolers get turned away. What to pack for each festival, as a group."
 category: "Festivals & Events"
 card_title: "Festival Packing Guide"
-card_description: "What to bring to Jazz Fest, French Quarter Fest, and Essence — and what gets turned away at the gate. Bags, coolers, rain gear, and the stuff groups forget."
+card_description: "What to bring to Jazz Fest, French Quarter Fest, and Superdome shows — and what gets turned away at the gate. Bags, coolers, rain gear, and the stuff groups forget."
 date: 2026-12-03
 ---
 
 Verdict: pack less than you think, and pack for the gate, not for the day. Most festival-day disasters in New Orleans aren't about what a group forgot. They're about what it brought — the hard cooler, the wagon, the big backpack, the wad of cash — that the festival doesn't allow or doesn't take.
 
-The three big ones run on three different rulebooks. [Jazz Fest](/guides/jazz-fest-group-guide/) is a ticketed field with bag and cooler limits. [French Quarter Fest](/guides/french-quarter-fest/) is free, in the streets, and wants you buying food from its vendors. [Essence Fest](/guides/essence-festival/) puts its concerts in an NFL stadium with a clear-bag policy. One packing list does not cover all three.
+Three kinds of festival day run on three different rulebooks. [Jazz Fest](/guides/jazz-fest-group-guide/) is a ticketed field with bag and cooler limits. [French Quarter Fest](/guides/french-quarter-fest/) is free, in the streets, and wants you buying food from its vendors. A Superdome concert night, the format Essence Festival used before [it moved to Atlanta](/guides/essence-festival/), means an NFL stadium with a clear-bag policy. One packing list does not cover all three.
 
 This guide is the list, by festival. If you're still choosing which one to build a trip around, the [festival season calendar](/guides/festival-season-calendar/) shows how the year stacks up, and the [planning hub](/guides/plan-a-group-trip/) puts the decisions in order.
 
@@ -34,16 +34,16 @@ This guide is the list, by festival. If you're still choosing which one to build
 
 Rules below reflect recent years' published policies. Festivals revise them, so treat this as the shape of the thing and confirm on the official site.
 
-| | Jazz Fest | French Quarter Fest | Essence Fest |
+| | Jazz Fest | French Quarter Fest | Superdome concert night |
 |---|---|---|---|
-| **2027 dates** | April 22–25 and April 29–May 2 | Announced for April 8–11 | Fourth of July weekend; confirm dates on the official site |
-| **Where** | Fair Grounds Race Course | Streets and riverfront of the French Quarter | Convention Center by day, Caesars Superdome at night |
+| **2027 dates** | April 22–25 and April 29–May 2 | Announced for April 8–11 | Any time; the new ONYX Festival is July 1–4, venues not yet announced |
+| **Where** | Fair Grounds Race Course | Streets and riverfront of the French Quarter | Caesars Superdome |
 | **Ground** | Grass and dirt; mud after rain | Pavement, uneven sidewalks | Indoors, air-conditioned |
 | **Paying** | Cashless; cash exchange booths on site | Cashless; cash can be loaded onto a festival card | Cards |
 | **Bags** | Small bags and backpacks only | No formal gate, but small is smarter | Clear bag or small clutch for the Superdome |
 | **Coolers** | Small soft-sided only; no hard or rolling coolers | Not allowed | No |
 | **Chairs** | Single folding chairs; blankets and tarps up to a set size | Folding chairs are common at the riverfront stages | No |
-| **Weather risk** | Sun and thunderstorms | Sun and thunderstorms | July heat on the walk in |
+| **Weather risk** | Sun and thunderstorms | Sun and thunderstorms | Whatever the walk in throws at you |
 
 ---
 
@@ -167,11 +167,11 @@ The [French Quarter Fest guide](/guides/french-quarter-fest/) has the stage stra
 
 ---
 
-## Essence Fest: Pack for a Stadium
+## Superdome Nights: Pack for a Stadium
 
-Essence Festival of Culture lands on Fourth of July weekend. Daytime programming is at the Ernest N. Morial Convention Center; the evening concerts are at Caesars Superdome and run late. Both are indoors. What you're packing for is the hot walk between them and the stadium's bag rule.
+Essence Festival has moved to Atlanta for 2027, and its New Orleans replacement, the ONYX Festival (July 1–4, 2027), hadn't named venues as of December 2026. What hasn't changed is the Superdome: if ONYX or any other big concert puts your crew in there, this is the list. You're packing for the hot walk over and the stadium's bag rule.
 
-See the [Essence Fest guide](/guides/essence-festival/) and the [base camp guide](/guides/nola-group-essence-festival-base-camp-guide/) for the fuller picture.
+See the [Essence and ONYX guide](/guides/essence-festival/) for what's confirmed and the [July 4th base camp guide](/guides/nola-group-essence-festival-base-camp-guide/) for running the weekend from a house.
 
 ### What to bring
 
@@ -179,7 +179,7 @@ See the [Essence Fest guide](/guides/essence-festival/) and the [base camp guide
 |------|-------|
 | Clear bag | The Superdome has enforced a clear-bag policy with a size limit; a small clutch is the usual alternative |
 | Shoes that pass for "going out" and survive a mile | You'll walk in the heat, then stand in an arena |
-| A light layer | July outside, aggressive air conditioning inside |
+| A light layer | Hot outside, aggressive air conditioning inside |
 | Battery pack | The concerts end late and the ride home needs a working phone |
 | Earplugs | It's an arena show |
 | An outfit you thought about | This crowd dresses. Nobody wants to be the one in cargo shorts |
@@ -190,7 +190,7 @@ See the [Essence Fest guide](/guides/essence-festival/) and the [base camp guide
 - Coolers and outside food or drink
 - Chairs, blankets, and everything else from the Jazz Fest list
 
-### Essence group logistics
+### Stadium group logistics
 
 **Have the bag conversation before the trip.** Finding out about the clear-bag rule at the stadium door, with twenty people and one compliant bag between you, is a bad way to start the night.
 
@@ -198,12 +198,12 @@ See the [Essence Fest guide](/guides/essence-festival/) and the [base camp guide
 
 **Split by taste, meet by plan.** Not everyone wants the same acts or the same seats. Set a post-show meeting point outside the stadium, because phone service gets patchy when the building empties.
 
-### What Essence groups forget
+### What stadium groups forget
 
 1. The clear bag
 2. The wardrobe conversation
 3. Comfortable shoes for the walk, not just the photo
-4. That July is July — water and shade for the daytime stretch
+4. That summer is summer — water and shade before the doors open
 
 ---
 
@@ -232,7 +232,7 @@ Short version: the cooler mostly stays at the house.
 
 - **Jazz Fest:** a small soft-sided cooler has been allowed, a hard or wheeled one has not. Use it for sealed water, frozen water bottles that double as ice, and snacks. Don't plan on bringing your own beer.
 - **French Quarter Fest:** leave it. No coolers, and the festival wants you eating from the booths.
-- **Essence Fest:** no.
+- **Superdome concerts:** no.
 
 The better use of a big cooler is at the house. Stock it the night before with water, sports drinks, and cold fruit, and it's waiting when the crew drags itself back at dusk. The [festival pre-game guide](/guides/nola-group-festival-pre-game-guide/) covers the morning-of routine.
 
@@ -264,7 +264,7 @@ The better use of a big cooler is at the house. Stock it the night before with w
 
 ## Where to Stay for Festival Season
 
-Jazz Fest and French Quarter Fest sit inside the city's February-through-May peak. Essence weekend is a sharp demand spike in an otherwise soft July. None of them is a quiet time to look for beds for a big group. For the largest selection, book 6+ months out.
+Jazz Fest and French Quarter Fest sit inside the city's February-through-May peak. Fourth of July weekend is the busy stretch of an otherwise soft July. None of them is a quiet time to look for beds for a big group. For the largest selection, book 6+ months out.
 
 Pick the shape of the stay for the festival:
 
@@ -272,7 +272,7 @@ Pick the shape of the stay for the festival:
 |----------|-------------|-----------------|
 | Jazz Fest | A kitchen for the cooler run, a pool for the recovery, an easy ride to the Fair Grounds | A large rental house, or apartment-style units with a shared pool |
 | French Quarter Fest | Walking distance, or a short ride that doesn't need a parking space | A hotel room block near the Quarter, or CBD group suites |
-| Essence Fest | Being able to walk to the Superdome and Convention Center | CBD and Warehouse District suites or room blocks |
+| Superdome concerts | Being able to walk to the stadium | CBD and Warehouse District suites or room blocks |
 
 For a sense of the field: Heirloom runs dozens of large-format homes in the Lower Garden District and Central City, Hotel Perle has multi-bedroom group suites in the CBD/Warehouse District, and hotels like The Roosevelt take room blocks for groups that want their own keys and their own bills. Which fits depends on the festival and on how much the crew actually wants to share a kitchen.
 

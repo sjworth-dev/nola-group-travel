@@ -35,7 +35,7 @@ Vendor availability follows the city's calendar, not a generic travel calendar. 
 | Mardi Gras main week (superkrewe parades Feb 3–8, 2027; Fat Tuesday Feb 9, 2027) | Charters, bands, and photographers are at their scarcest; parade route closures dictate every pickup and drop-off |
 | French Quarter Fest (scheduled Apr 8–11, 2027) or Jazz Fest (first weekend scheduled Apr 22–25, 2027) | Musicians are booked across the city; confirm dates on the official festival sites |
 | Any spring or October weekend | High season — expect less flexibility on pricing and fewer open slots |
-| Essence Festival (Fourth of July weekend) | A sharp demand spike in an otherwise soft month |
+| Fourth of July weekend | A sharp demand spike in an otherwise soft month |
 | June–August or January | Soft season — the easiest time to get your first-choice vendor, with heat (summer) or cold snaps (January) as the trade-off |
 | August–October | Hurricane-risk peak. Not a pricing season — a contract-reading season. Know each vendor's weather and cancellation terms |
 

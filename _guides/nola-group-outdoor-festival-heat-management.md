@@ -1,6 +1,6 @@
 ---
 title: "Outdoor Festival Heat Management for NOLA Groups"
-description: "The medical reality of a group in 95°F+ heat at Jazz Fest, Essence Fest, or any outdoor NOLA event. Hydration logistics, shade strategy, rotation schedules, and what to do when someone goes down."
+description: "The medical reality of a group in 95°F+ heat at Jazz Fest, French Quarter Fest, or any outdoor NOLA event. Hydration logistics, shade strategy, rotation schedules, and what to do when someone goes down."
 category: "Festivals & Events"
 card_title: "Festival Heat Management"
 card_description: "95°F, 85% humidity, direct sun, and a group of 20 who haven't eaten since this morning. Heat management at outdoor NOLA festivals isn't optional — it's the logistics challenge that determines whether you have a great day or a medical emergency."
@@ -9,7 +9,7 @@ date: 2026-08-27
 
 New Orleans in festival season is hot in a specific way that visitors from the rest of the country are not prepared for. It's not Arizona heat — 95°F with 85% humidity and direct sun on a festival fairground with no shade and 80,000 people around you is a different physical experience than anything with lower humidity. Add alcohol, early starts, and a group of 20 people with different hydration habits, different physical baselines, and different levels of willingness to admit they're struggling, and you have the conditions for a serious problem.
 
-Heat illness happens at [Jazz Fest](/guides/jazz-fest-group-guide/). It happens at [Essence Fest](/guides/essence-festival/). It happens on Second Line Sundays in July. It happens on any hot Saturday afternoon when a group of visitors has been outside, drinking, not eating, not drinking water, for six hours. The fix is not complicated — it's just boring, and groups resist the boring fix because they're on vacation.
+Heat illness happens at [Jazz Fest](/guides/jazz-fest-group-guide/). It happens at [French Quarter Fest](/guides/french-quarter-fest/). It happens on Second Line Sundays in July. It happens on any hot Saturday afternoon when a group of visitors has been outside, drinking, not eating, not drinking water, for six hours. The fix is not complicated — it's just boring, and groups resist the boring fix because they're on vacation.
 
 This guide treats heat management as the logistics problem it is. Plan for it the same way you plan for transportation or food.
 
@@ -61,7 +61,7 @@ Brands that work: Liquid I.V., LMNT, Nuun tablets. Get them at a drugstore the n
 
 ### Reusable Water Bottles vs. Buying Water Inside
 
-Jazz Fest and Essence Fest both have water stations. BYOB water containers are allowed (check the specific festival policy each year). Bringing a filled 32oz insulated bottle in means you're starting the day ahead.
+Check the festival's current policy on refillable bottles and water stations. Where bottles are allowed, bringing in a filled 32oz insulated one means you're starting the day ahead.
 
 **The economics:** Water at festival concession booths is more expensive than water from the grocery store. More importantly, having to buy water every time you're thirsty creates a friction that makes people drink less water than if they have easy access. The bottle solves the friction.
 
@@ -88,11 +88,11 @@ The Fair Grounds is one of the least shaded major festival venues in the country
 
 **What doesn't work:** Standing in the center of the infield near the main stage at 2pm. No shade, maximum sun exposure, maximum crowd density. If you're watching a stage at peak sun hours, you're choosing that.
 
-### Essence Fest (Various Venues, primarily outdoor stages)
+### Fourth of July Weekend (ONYX Festival, New in 2027)
 
-Essence Fest's outdoor stages have better tent structures and overhead coverage than Jazz Fest in some configurations. The Superdome daytime marketplace is air-conditioned. Use it.
+Essence Festival has moved to Atlanta, and the [ONYX Festival](/guides/essence-festival/) takes over the weekend on July 1–4, 2027. Its venues hadn't been announced as of December 2026, so plan for heat first and be pleased if it turns out to be indoors. Early July is the hottest festival weather on this list.
 
-**The Superdome break:** This is the most underused shade/cool strategy at Essence. The daytime marketplace inside the Superdome is air-conditioned and has programming. During peak heat (noon to 3pm), rotating through the Superdome for an hour resets the body significantly.
+**The air-conditioning break:** wherever the stages land, pick one indoor stop before you go and rotate through it between noon and 3pm. An hour in real air conditioning resets the body.
 
 ### French Quarter Festival
 
@@ -167,15 +167,15 @@ The most important thing: don't minimize symptoms and don't wait.
 
 ## Festival Heat Management Comparison
 
-| Factor | Jazz Fest | Essence Fest | French Quarter Fest | Second Line |
-|--------|-----------|-------------|---------------------|-------------|
-| Shade availability | Low | Medium | Medium | Variable |
-| Crowd density | Very high | Very high | High | High |
-| Air-conditioned escape | None on site | Superdome available | None on site | None on route |
-| Festival duration (typical day) | 10am–7pm | Noon–11pm | 11am–9pm | 1–3 hours |
-| Alcohol availability | High | High | High | Limited |
-| Medical tent visible? | Yes | Yes | Yes | No |
-| Peak heat window | 11am–3pm | 12pm–4pm | 12pm–4pm | Varies |
+| Factor | Jazz Fest | French Quarter Fest | Second Line |
+|--------|-----------|---------------------|-------------|
+| Shade availability | Low | Medium | Variable |
+| Crowd density | Very high | High | High |
+| Air-conditioned escape | None on site | None on site | None on route |
+| Festival duration (typical day) | 10am–7pm | 11am–9pm | 1–3 hours |
+| Alcohol availability | High | High | Limited |
+| Medical tent visible? | Yes | Yes | No |
+| Peak heat window | 11am–3pm | 12pm–4pm | Varies |
 
 ---
 
@@ -201,7 +201,7 @@ The most important thing: don't minimize symptoms and don't wait.
 
 The villa rotation model works because the villa is worth coming back to. A hotel room that sleeps three and has one bathroom isn't much of a recovery space for a group of 20; a private rental with a real kitchen and its own outdoor space is.
 
-The field varies by neighborhood and what it fits. Heirloom's larger-format homes in the [Lower Garden District](/neighborhoods/lower-garden-district/) and Central City offer the deepest inventory if dates are tight. The Revelry's apartment-style floors share a saltwater pool for post-festival cooldowns, and Hotel Perle's CBD suites keep a downtown festival like Essence Fest within reach. Hotel room blocks work too if the crew wants separate keys and bills. Whichever you book, confirm the AC and the pool situation directly — don't assume amenities a listing doesn't state.
+The field varies by neighborhood and what it fits. Heirloom's larger-format homes in the [Lower Garden District](/neighborhoods/lower-garden-district/) and Central City offer the deepest inventory if dates are tight. The Revelry's apartment-style floors share a saltwater pool for post-festival cooldowns, and Hotel Perle's CBD suites keep downtown events within reach. Hotel room blocks work too if the crew wants separate keys and bills. Whichever you book, confirm the AC and the pool situation directly — don't assume amenities a listing doesn't state.
 
 [See where to stay for large groups →](/where-to-stay/)
 

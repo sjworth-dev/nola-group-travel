@@ -147,7 +147,7 @@ Once the crew outgrows the bar, a hotel bar is the easiest late-night landing sp
 | When | What the night looks like |
 |------|---------------------------|
 | October, February–May (peak) | Best weather, biggest crowds. Festival weekends and Carnival pack every zone; the "arrive early or not at all" rooms mean it. |
-| June–August (soft season) | Hot and sticky even at midnight, with thinner crowds outside Essence Festival weekend. Nightlife is the part of a summer trip the heat hurts least. |
+| June–August (soft season) | Hot and sticky even at midnight, with thinner crowds outside Fourth of July weekend. Nightlife is the part of a summer trip the heat hurts least. |
 | January (soft season) | Quietest month. Easy to walk a big group into almost anywhere; bring a jacket for the walk between zones. |
 
 During Carnival, parade routes and street closures rewrite all of this — plan around the [Mardi Gras guide](/guides/mardi-gras-group-guide/), not this page.

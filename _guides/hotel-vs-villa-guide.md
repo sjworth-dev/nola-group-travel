@@ -205,7 +205,7 @@ Whichever property fits, the villa argument holds across the field: private outd
 
 6. **Read recent villa reviews specifically for group trips.** A villa with glowing reviews from couples may have completely different reviews from groups of 20. Look for reviews that specifically mention large groups.
 
-7. **For peak event dates, book the villa first, then everything else.** During Mardi Gras, Jazz Fest, and Essence Festival, villa inventory in New Orleans disappears months ahead. Lock the accommodation before you plan anything else.
+7. **For peak event dates, book the villa first, then everything else.** During Mardi Gras, Jazz Fest, and Fourth of July weekend, villa inventory in New Orleans disappears months ahead. Lock the accommodation before you plan anything else.
 
 ---
 

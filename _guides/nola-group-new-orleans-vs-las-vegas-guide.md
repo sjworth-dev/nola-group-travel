@@ -109,7 +109,7 @@ The two cities' good months overlap more than you'd think, and their bad months 
 | January | Value season, lowest rates; Carnival parades start late in the month in 2027 | Cool, mild days |
 | February | Mardi Gras — main week Feb 3–8, Fat Tuesday Feb 9, 2027 | Mild |
 | March–May | Peak: spring weather, crawfish, French Quarter Fest (April), Jazz Fest (late April–early May) | Pleasant; pool season opens |
-| June–August | Soft season: hot, humid, stormy afternoons, better rates (Essence Fest spikes July 4th weekend) | Brutal dry heat; dayclub season in full swing |
+| June–August | Soft season: hot, humid, stormy afternoons, better rates (Fourth of July weekend spikes) | Brutal dry heat; dayclub season in full swing |
 | Late Aug–mid Sept | The genuine New Orleans value window, still hot | Still very hot |
 | October | Peak: best weather of the year, Halloween in the Quarter | Pleasant |
 | November–December | Mild, holiday-lit | Cooling off |

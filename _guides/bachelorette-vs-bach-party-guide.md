@@ -123,7 +123,7 @@ Season changes both trips the same way, so pick dates together even if you plan 
 | **February–May** (peak) | Best weather, crawfish season, festival energy | Full pricing; Carnival weekends (main parade stretch Feb 3–8, Fat Tuesday Feb 9, 2027) take over the city |
 | **October** (peak) | The year's best weather, Halloween in the Quarter | Peak demand and full pricing — not a "shoulder" month here |
 | **Late August–mid-September** | The genuine value window | Hot, and inside hurricane season — buy the travel insurance |
-| **June–August, January** (soft) | Lowest rates, thinner crowds | Summer heat and storms; Essence Fest weekend (Fourth of July) spikes demand |
+| **June–August, January** (soft) | Lowest rates, thinner crowds | Summer heat and storms; Fourth of July weekend spikes demand |
 
 French Quarter Fest (scheduled April 8–11, 2027) and Jazz Fest (scheduled April 22–25, 2027 — check the official sites) are great for a shared Saturday and miserable for finding two places to stay. The [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) has the month-by-month verdicts.
 

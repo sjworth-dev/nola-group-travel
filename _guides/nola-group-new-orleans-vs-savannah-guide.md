@@ -147,7 +147,7 @@ The weather won't break the tie. Both cities are hot, sticky, and stormy in summ
 | February | Carnival: main parade week Feb 3–8, Fat Tuesday Feb 9, 2027 | Cool, warming late |
 | March | Peak season; Irish Channel parade March 13, 2027 | St. Patrick's Day, March 17, 2027: the city's biggest party |
 | April–May | Peak: French Quarter Fest, Jazz Fest, crawfish | Prime weather; Savannah Music Festival April 2–17, 2027 |
-| June–August | Soft season, apart from Essence Festival around July 4th | Hot; beach season on Tybee |
+| June–August | Soft season, apart from Fourth of July weekend | Hot; beach season on Tybee |
 | Late Aug–mid Sept | The real value window, still hot | Still hot |
 | October | Peak: the year's best weather, plus Halloween | Pleasant fall weather |
 

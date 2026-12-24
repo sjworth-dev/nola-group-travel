@@ -140,7 +140,7 @@ Ranges vary enough that specific numbers would mislead more than help — venue 
 
 **Courtyard and club buyouts** in higher-demand locations and on weekends carry meaningful rental fees in addition to minimums. Budget for both the space and the bar commitment as separate line items.
 
-**Festival season premiums** are real. Mardi Gras, Jazz Fest, Essence Fest, and French Quarter Fest all push venue pricing into a different category. If your trip falls during a major festival weekend, budget more and book earlier.
+**Festival season premiums** are real. Mardi Gras, Jazz Fest, Fourth of July weekend, and French Quarter Fest all push venue pricing into a different category. If your trip falls during a major festival weekend, budget more and book earlier.
 
 **The time factor:** Every hour you add to a buyout adds cost. A 3-hour buyout may cost significantly more than half the price of a 2-hour buyout, because the extra hour represents potential lost business on a busy night. Know your ideal window and stick to it.
 
@@ -153,7 +153,7 @@ Ranges vary enough that specific numbers would mislead more than help — venue 
 | Weeknight, off-season | 4-6 weeks out |
 | Weekend, shoulder season | 8-10 weeks out |
 | Weekend, peak fall or spring | 10-12 weeks out |
-| Any event during Jazz Fest, Mardi Gras, or Essence Fest | 12-16 weeks out |
+| Any event during Jazz Fest, Mardi Gras, or Fourth of July weekend | 12-16 weeks out |
 | New Year's Eve or holiday weekend | 16+ weeks; assume best venues are gone |
 
 The venues with the nicest courtyards and the most organized event programs are the first to fill. Going early is not cautious — it's the only way to get your first choice.

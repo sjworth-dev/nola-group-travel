@@ -32,7 +32,7 @@ The group that understands NOLA summers has the city largely to itself at the be
 
 The honest case for an August trip is primarily financial.
 
-Summer is New Orleans' value season. Rates peak around Mardi Gras and Jazz Fest (February–May) and again in October, and run soft from June through August. Essence Fest over July Fourth is the one sharp spike. For a group that needs square footage and private outdoor space, that spread is meaningful.
+Summer is New Orleans' value season. Rates peak around Mardi Gras and Jazz Fest (February–May) and again in October, and run soft from June through August. Fourth of July weekend is the one sharp spike. For a group that needs square footage and private outdoor space, that spread is meaningful.
 
 | Metric | Peak Season (Feb–May, Oct) | August |
 |--------|----------------------|--------|

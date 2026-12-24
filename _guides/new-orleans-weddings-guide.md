@@ -46,7 +46,7 @@ Pick the month before you fall for a venue. New Orleans runs on an inverted cale
 |--------|----------------|---------|-----------------|
 | October | Peak — full pricing | The year's best: first real relief from summer | The prime wedding month. Expect competition for everything. |
 | February–May | Peak — Mardi Gras, French Quarter Fest, Jazz Fest, crawfish season | Mild to warm, rising humidity by May | Beautiful, busy, expensive. Check festival weekends before you sign. |
-| June–August | Soft — rates drop, crowds thin | Heat, humidity, afternoon thunderstorms | Indoor receptions only, and budget for a rain plan. Essence Fest (Fourth of July weekend) is a spike. |
+| June–August | Soft — rates drop, crowds thin | Heat, humidity, afternoon thunderstorms | Indoor receptions only, and budget for a rain plan. Fourth of July weekend is a spike. |
 | Late August–mid September | The genuine value window | Still hot | Cheapest warm-weather window, but it sits in the statistical heart of hurricane season. |
 | January | Soft — the year's lowest rates | Cold snaps possible | Underrated for indoor weddings. King cake season starts January 6. |
 

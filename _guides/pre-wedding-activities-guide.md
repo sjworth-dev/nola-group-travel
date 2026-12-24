@@ -55,7 +55,7 @@ Every event below gets easier or harder depending on what else the city is doing
 |------|--------|-------------------------------|
 | October | Peak | The year's best weather and full pricing. Halloween and festival weekends compete hard for private rooms, bands, and vans. |
 | February–May | Peak | Mardi Gras (Fat Tuesday is Feb 9, 2027), French Quarter Fest, crawfish season, Jazz Fest. Gorgeous, crowded, expensive. Parade weekends can block your shuttle routes entirely. |
-| June–August | Soft | Lower rates, real heat, afternoon thunderstorms. An outdoor second line at 3 p.m. in July is an endurance event. Essence Festival (Fourth of July weekend) is a sharp spike. |
+| June–August | Soft | Lower rates, real heat, afternoon thunderstorms. An outdoor second line at 3 p.m. in July is an endurance event. Fourth of July weekend is a sharp spike. |
 | Late Aug–mid Sep | Value window | Still hot, before October's ramp — but inside the statistical peak of hurricane season. Buy the travel insurance. |
 | November–December | Mixed | Pleasant weather; holiday weekends and big-game weekends fill fast. |
 | January | Soft | The year's lowest rates, possible cold snaps, quieter restaurants. |

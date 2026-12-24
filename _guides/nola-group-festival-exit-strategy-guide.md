@@ -11,7 +11,7 @@ date: 2026-10-05
 
 Leave before the last set or well after it. Both beat the middle by a mile.
 
-The exit is a logistics problem, and it rewards the person who solves it at noon instead of at 5:15 with a dying phone and a half-finished beer in hand. This guide covers [Jazz Fest](/guides/jazz-fest-group-guide/), [Voodoo Fest](/guides/nola-voodoo-fest-guide/), [French Quarter Fest](/guides/french-quarter-fest/), and [Essence](/guides/essence-festival/). The mechanics are the same everywhere.
+The exit is a logistics problem, and it rewards the person who solves it at noon instead of at 5:15 with a dying phone and a half-finished beer in hand. This guide covers [Jazz Fest](/guides/jazz-fest-group-guide/), [Voodoo Fest](/guides/nola-voodoo-fest-guide/), [French Quarter Fest](/guides/french-quarter-fest/), and big Superdome nights. ([Essence has moved to Atlanta](/guides/essence-festival/) for 2027.) The mechanics are the same everywhere.
 
 ---
 
@@ -64,7 +64,7 @@ Festival footprints differ in ways that matter for exits:
 - **Jazz Fest** is one big fairgrounds with limited street access around it. The early exit is the real solution.
 - **French Quarter Fest** is spread across the Quarter, so crowds disperse across several stages. That helps with the exit, but it makes the rendezvous point matter more.
 - **Voodoo Fest** is a park setting, and costumes add a layer of slow-moving chaos. Budget extra time for the walk out.
-- **Essence** centers on downtown venues. Hotel guests walking back to their rooms thin the queue a bit, but the volume is still enormous. The early exit is especially worth it here.
+- **Superdome concerts** let out downtown. Hotel guests walking back to their rooms thin the queue a bit, but the volume is still enormous. The early exit is especially worth it here.
 
 ---
 
@@ -129,6 +129,6 @@ Five people can decide in two minutes. Twenty, in a noisy crowd with spotty serv
 
 The groups that exit cleanly aren't the ones who execute perfectly. They're the ones whose plan doesn't need perfection.
 
-A rental with common space is a good post-festival anchor, since the destination is already settled and the early-leavers are already there. Where you sleep changes the ride home. Downtown options like Hotel Perle or The Revelry in Central City sit close to Essence and the Quarter, while a Bywater base such as The Mazant puts you a rideshare away from most festival grounds. Check current ride times for your dates. For the largest selection, book 6+ months out.
+A rental with common space is a good post-festival anchor, since the destination is already settled and the early-leavers are already there. Where you sleep changes the ride home. Downtown options like Hotel Perle or The Revelry in Central City sit close to the Superdome and the Quarter, while a Bywater base such as The Mazant puts you a rideshare away from most festival grounds. Check current ride times for your dates. For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)

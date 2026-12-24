@@ -39,7 +39,7 @@ Strip away the dresses and it's a charity pub crawl with a costume requirement a
 
 **The charity angle.** Registration and on-site donations support local causes — check the current year's beneficiaries on the official site. It's a real fundraiser wrapped in an absurd costume, which is a very New Orleans combination.
 
-> Compare it with the other summer anchor: [Essence Festival](/guides/essence-festival/) is the sharper demand spike. Don't lock in a specific date, start time, or route from memory — confirm all of it on the official Hash House Harriers New Orleans site before you build a trip around it.
+> The other summer anchor is [Fourth of July weekend](/guides/essence-festival/), where the new ONYX Festival replaces Essence in 2027. Don't lock in a specific date, start time, or route from memory — confirm all of it on the official Hash House Harriers New Orleans site before you build a trip around it.
 
 ---
 

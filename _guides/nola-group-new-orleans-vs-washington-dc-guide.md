@@ -94,7 +94,7 @@ The tradeoff is museum fatigue. A group that spends two full days walking the Ma
 
 If someone in the group will mourn the museums, they don't have to: New Orleans has a serious [museum day](/guides/nola-group-museum-day-guide/) of its own, led by the [National WWII Museum](/guides/nola-group-wwii-museum-guide/). It just isn't free, and it isn't the reason anyone books.
 
-If budget is setting the dates, New Orleans' value windows are January and the summer months — late August through mid-September is the sweet spot before October's ramp — with Essence Festival over Fourth of July weekend as the big exception. DC's priciest, most crowded stretch is cherry blossom season in early spring, which lands squarely inside New Orleans' own peak. Neither city is the bargain in April.
+If budget is setting the dates, New Orleans' value windows are January and the summer months — late August through mid-September is the sweet spot before October's ramp — with Fourth of July weekend as the big exception. DC's priciest, most crowded stretch is cherry blossom season in early spring, which lands squarely inside New Orleans' own peak. Neither city is the bargain in April.
 
 ---
 

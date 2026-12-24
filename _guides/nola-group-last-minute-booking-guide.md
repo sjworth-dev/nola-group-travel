@@ -37,7 +37,7 @@ Before anything else, look up what's happening on your dates. A handful of event
 | Mardi Gras | Carnival season ends on Fat Tuesday (Feb 9, 2027) | Don't. Big-group lodging is gone |
 | French Quarter Fest | Expected Apr 8-11, 2027 (check the official site) | Tight. Lodging thin, daytime music free |
 | Jazz Fest | Expected Apr 22-25 plus the following weekend, 2027 (check the official site) | Don't. See the [Jazz Fest guide](/guides/jazz-fest-group-guide/) |
-| Essence Festival | Fourth of July weekend | A sharp spike inside an otherwise soft summer |
+| [ONYX Festival](/guides/essence-festival/) (new in 2027) | July 1–4, 2027 | Plan for a busy weekend inside an otherwise soft summer |
 | Saints home games | Check the schedule | One game weekend is manageable. Playoffs, no |
 | Big conventions | Check the convention center calendar | Hotel blocks vanish; houses are often unaffected |
 
@@ -160,7 +160,7 @@ Short notice does not automatically mean expensive here. Timing matters more.
 |--------|----------------|
 | January | Lowest rates of the year; good availability |
 | February-May | Peak season; prices and availability are tough |
-| June-August | Soft season; easier on price (Essence weekend excepted) |
+| June-August | Soft season; easier on price (Fourth of July weekend excepted) |
 | Late August-mid September | Best value window; still hot |
 | October | Peak season; expect full pricing |
 | Mardi Gras / Jazz Fest | Not a short-notice target |

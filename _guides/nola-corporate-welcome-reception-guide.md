@@ -116,7 +116,7 @@ New Orleans' calendar is inverted from most destinations: October is peak, not s
 |------|--------|--------------------------------|
 | January | Soft — the year's lowest rates | Best venue availability; cold snaps possible, so have heaters or an indoor room for courtyards |
 | February–May | Peak | Carnival, French Quarter Fest, crawfish season, Jazz Fest — venues book up and minimums rise; courtyard weather is usually at its best |
-| June–August | Soft, with heat and afternoon storms | Better pricing, but outdoor receptions start after the heat breaks or move inside; Essence Festival (Fourth of July weekend) is a sharp spike |
+| June–August | Soft, with heat and afternoon storms | Better pricing, but outdoor receptions start after the heat breaks or move inside; Fourth of July weekend is a sharp spike |
 | Late August–mid-September | The real value window | Still hot; good availability before October's ramp |
 | October | Peak | The year's best courtyard weather and full pricing; Halloween weekend in the Quarter is its own crowd |
 | November–December | Varies by week | Holiday party season competes for private rooms in December — ask early |

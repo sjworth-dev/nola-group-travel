@@ -39,7 +39,7 @@ New Orleans runs on an unusual calendar, and it changes what your offsite costs 
 |------|--------------------------|-------------|
 | January | The post-holiday lull before Carnival ramps up; the year's lowest rates, occasional cold snaps | Strong — cheap, quiet, good for heads-down work |
 | February–May | Peak: Mardi Gras, French Quarter Fest, crawfish season, Jazz Fest | Great energy, full pricing, tight availability. Avoid Carnival weekends unless the parade *is* the team event |
-| June–August | Soft season: heat, humidity, afternoon storms. Essence Fest spikes Fourth of July weekend | Good value if the schedule keeps people indoors midday |
+| June–August | Soft season: heat, humidity, afternoon storms. Fourth of July weekend spikes | Good value if the schedule keeps people indoors midday |
 | Late August–mid-September | The closest thing to a true value window | Hot, and hurricane season is at its peak — have a contingency plan |
 | October | Peak: the year's best weather and Halloween in the Quarter | Ideal conditions, full pricing |
 | November–December | Holiday calendars and conference season compete for space | Workable; check for big citywide events first |

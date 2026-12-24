@@ -177,7 +177,7 @@ An escape room or murder mystery event is a 90-120 minute anchor. You need to de
 | Groups of 10-15 | 2-3 weeks for regular weekends |
 | Groups of 15-22 | 3-4 weeks; ask about multi-room availability |
 | Groups of 22-30 | 4-6 weeks; confirm simultaneous room capacity first |
-| Any Mardi Gras, Jazz Fest, Essence Fest weekend | 8-12 weeks minimum |
+| Any Mardi Gras, Jazz Fest, Fourth of July weekend | 8-12 weeks minimum |
 
 ### What to Confirm in Writing
 

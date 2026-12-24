@@ -23,7 +23,7 @@ This is the summer guide that doesn't pretend the heat isn't real.
 - [ ] Build the pool into your daily plan as a feature, not a fallback
 - [ ] Identify your outdoor activity windows: before 11am and after 5:30pm. Protect them.
 - [ ] Have explicit shade and hydration plans for any outdoor event
-- [ ] Check whether Essence Fest falls on your dates — it changes the city significantly
+- [ ] Check whether your dates hit Fourth of July weekend — the new ONYX Festival takes over from Essence in 2027
 - [ ] Lock any must-do restaurant reservations in advance anyway — the good places still fill
 - [ ] Bring lightweight, breathable clothing; nothing cotton, nothing dark
 - [ ] Plan for afternoon thunderstorms — they are common in July and August, usually brief but intense
@@ -109,21 +109,17 @@ Some outdoor things in summer are worth doing. Others are not.
 
 ---
 
-## Essence Fest: The Summer Anchor
+## Fourth of July Weekend: ONYX In, Essence Out
 
-Essence Festival typically runs around the Fourth of July weekend, a sharp demand spike inside an otherwise soft month. If your dates overlap, you're in New Orleans for one of the biggest Black music and culture festivals in the country, with arena-level headliners and an energy unlike anything else the city produces.
+Essence Festival anchored this weekend for three decades. It isn't coming back in 2027: it has moved to Atlanta. New Orleans is launching the ONYX Festival in its place, July 1–4, 2027, produced by the Black Promoters Collective with the city.
 
-Check the official Essence Fest site for current-year dates before you build an itinerary around it. For a quieter, cheaper summer festival, see the [Satchmo SummerFest guide](/guides/nola-group-satchmo-summerfest-guide/).
+As of December 2026 there was no lineup, no venue list, and no tickets on sale. Nobody knows yet how big a first-year festival will be, so don't let anyone quote you Essence-sized numbers as fact.
 
-**The case for planning your summer trip around Essence Fest:**
+**The case for building the trip around it:** you'd be there for year one of something the city is putting real money behind, over a holiday weekend that already has fireworks on the river.
 
-Evening concerts are at the Superdome and daytime programming is at the Convention Center. A group that picks its headliners and pairs them with the daytime panels has a multi-day structure built in.
+**The case against:** you'd be booking before you know who's playing. If the festival isn't the point for your group, the weekends on either side are the sweet spot: summer pricing, summer quiet, the city fully operational.
 
-**The case against:**
-
-Essence Fest weekend has what normal summer doesn't: high demand, tight availability, higher pricing, and harder restaurant reservations. If the festival itself isn't the point for your group, plan around it rather than into it. The weekends before and after Essence Fest are the sweet spot: summer pricing, summer quiet, the city fully operational.
-
-For a deeper rundown of the festival logistics, the [Essence Festival group guide](/guides/essence-festival/) covers tickets and logistics.
+The [Essence and ONYX group guide](/guides/essence-festival/) has the full state of play. For a quieter, cheaper summer festival, see the [Satchmo SummerFest guide](/guides/nola-group-satchmo-summerfest-guide/).
 
 ---
 
@@ -131,7 +127,7 @@ For a deeper rundown of the festival logistics, the [Essence Festival group guid
 
 Large-group pricing in New Orleans follows a clear seasonal pattern. June–August is the soft season, and January is the other trough. Check specifics with your own quotes, but expect summer rates to sit well below Mardi Gras, Jazz Fest, and October.
 
-The reason is demand. Many leisure travelers avoid the heat, and the festival calendar thins out outside Essence Fest and Satchmo SummerFest. For a group that can plan around the weather, the soft season is the product. Splitting a big rental in July often lands near hotel-room cost per person, with a pool included. The [budget guide](/guides/budget-guide/) has the math.
+The reason is demand. Many leisure travelers avoid the heat, and the festival calendar thins out outside Fourth of July weekend and Satchmo SummerFest. For a group that can plan around the weather, the soft season is the product. Splitting a big rental in July often lands near hotel-room cost per person, with a pool included. The [budget guide](/guides/budget-guide/) has the math.
 
 For the largest selection, book 6+ months out. Soft rates do not mean unlimited inventory.
 
@@ -157,7 +153,7 @@ A summer trip that builds its schedule around this reality — pool afternoon, e
 | Restaurant reservations | Easy to get | Book weeks in advance |
 | Crowds | Thinner outside festival weekends | French Quarter is genuinely hard to navigate |
 | Weather | Predictably hot; plan around it | Spring and October are the pleasant stretches; Mardi Gras can be cold |
-| Essence Fest | Around July 4th weekend: sharp demand spike | N/A |
+| Fourth of July weekend | The busy exception; new ONYX Festival in 2027 | N/A |
 | Locals vs. tourists | More local | Heavily tourist-weighted |
 | Nightlife quality | Excellent | Excellent, more crowded |
 | Pool value | Essential | Nice but not critical |

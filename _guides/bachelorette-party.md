@@ -43,7 +43,7 @@ The date sets the price and the vibe before anything else does. Check the weeken
 | February–May | Carnival, crawfish season, French Quarter Fest and Jazz Fest in April; spring weather, full energy, full pricing | Peak. The classic bach window — just know you're paying for it |
 | Carnival main week (Feb 3–8, 2027) and Fat Tuesday (Feb 9, 2027) | Parades block streets, rideshares crawl, every room in town is spoken for | A Mardi Gras trip with a bride in it. Great if that's the plan; overwhelming if it isn't |
 | October | The year's best weather and Halloween in the Quarter | Peak, not shoulder. Priced like it |
-| June–August | Heat, humidity, afternoon storms; lower rates and thinner crowds (Essence Fest weekend around July 4th is the exception) | Value — if the house has a pool and the afternoons go indoors |
+| June–August | Heat, humidity, afternoon storms; lower rates and thinner crowds (Fourth of July weekend is the exception) | Value — if the house has a pool and the afternoons go indoors |
 | Late August–mid-September | Still hot, before October's ramp | The genuine value window. Hurricane season runs June–November, so favor refundable bookings |
 | January | Post-holiday lull, cold snaps possible, the year's lowest rates | Cheapest weekend on the calendar; Carnival season opens Jan 6 |
 

@@ -101,7 +101,7 @@ The rehearsal dinner date is usually fixed by the wedding. But check it against 
 |---------------|------------------------------|
 | February–May (Mardi Gras, French Quarter Fest, Jazz Fest) | Peak. Private rooms and buyouts are hardest to get and priciest. In 2027 the superkrewe parades run Feb 3–8 and Fat Tuesday is Feb 9; Jazz Fest is announced for Apr 22–25 and Apr 29–May 2. Check the official sites. |
 | October | Peak, not shoulder. Best weather of the fall and busy Halloween weekends. Treat it like spring. |
-| June–August | Soft season. Better restaurant availability and pricing, but plan for heat and afternoon storms, so think twice about the courtyard. Essence Fest weekend (around July 4) is the exception. |
+| June–August | Soft season. Better restaurant availability and pricing, but plan for heat and afternoon storms, so think twice about the courtyard. Fourth of July weekend is the exception. |
 | Late August–mid September | The real value window. Still hot, and it's hurricane season, so build a backup plan. |
 | January | The year's lowest rates and an easy month for buyouts. Cold snaps are possible. |
 
