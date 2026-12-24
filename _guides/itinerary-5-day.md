@@ -95,7 +95,7 @@ Several good spots within walking distance of Frenchmen Street. Hit one on the w
 
 ### 7:00 PM — Dinner
 
-Thursday doesn't need to be the big reservation. Marigny Brasserie handles a group well, or any of the Frenchmen Street restaurants before the music starts.
+Thursday doesn't need to be the big reservation. Eat on or near Frenchmen Street before the music starts, and split into smaller tables, because most rooms on the street are small. If you'd rather sit together, the [restaurant guide](/guides/restaurant-guide/) has the places built for it.
 
 ### 9:30 PM — Frenchmen Street
 

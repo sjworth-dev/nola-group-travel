@@ -18,7 +18,7 @@ This is the itinerary. Steal it. Adjust for your group. Run it. If you're still 
 - [ ] Book the villa early — for the largest selection, book 6+ months out
 - [ ] Assign one person as "trip lead" — final decision maker, no committee votes
 - [ ] Book the activity (golf, fishing, or airboat) at the same time you book the villa
-- [ ] Make Saturday night dinner reservation 3-4 weeks out
+- [ ] Make the Saturday night dinner reservation as soon as dates are set
 - [ ] Agree on an airport pickup plan before anyone books flights
 - [ ] Create the group chat, share the itinerary, set expectations
 - [ ] Pre-order a grocery/bar delivery for arrival morning
@@ -129,7 +129,7 @@ Friday is the big night. Two acts.
 
 **Act 1: Dinner**
 
-Book this in advance. At full headcount, get reservations locked in 3-4 weeks out.
+Book this as soon as the dates are set. The [restaurant guide](/guides/restaurant-guide/) covers which kitchens have a room for your number and what to say when you call.
 
 | Restaurant | Notes | Group Size |
 |------------|-------|------------|
@@ -152,7 +152,7 @@ This is what you're here for. The structure matters more than you'd think.
 
 4. **Go to [Frenchmen Street](/guides/live-music-guide/).** Seriously. Live music is better here. Less tourist-thick. The Spotted Cat, d.b.a., Snug Harbor. Pick a venue and catch a set.
 
-5. **Late-night food.** Mandatory. Grease is necessary. Café Du Monde for beignets is the classic, but any po-boy shop at 2am works.
+5. **Late-night food.** Mandatory. Grease is necessary. Café Du Monde for beignets is the classic, but it closes at midnight on weekends. After that, it's a round-the-clock takeout deli like Verti Marte.
 
 ---
 

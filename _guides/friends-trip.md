@@ -187,6 +187,8 @@ The whole point is being together. You need one rental, not scattered hotel room
 
 ### Dinner (Make Reservations)
 
+These are the friend-trip picks. The [restaurant guide](/guides/restaurant-guide/) sorts the wider field by headcount.
+
 | Restaurant | Vibe | Group size |
 |------------|------|------------|
 | Compère Lapin | Caribbean-influenced, stylish | 15-20 |

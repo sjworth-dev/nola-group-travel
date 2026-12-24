@@ -109,7 +109,7 @@ Bourbon Street is real, and you should walk it at least once. But staying there 
 
 ### Not Making Reservations
 
-With a group of 20, you can't just walk into popular restaurants. The ones worth going to are booked. Make reservations before you arrive, not after you land.
+With a group of 20, you can't just walk into popular restaurants. The ones worth going to are booked. Make reservations before you arrive, not after you land. The [restaurant guide](/guides/restaurant-guide/) sorts them by how many people they can seat together.
 
 ### Underestimating the Heat
 

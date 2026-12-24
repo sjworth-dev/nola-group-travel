@@ -35,7 +35,7 @@ New Orleans is perfect for this. It's celebratory by nature—a city that knows 
 - Pool day at the house or The Country Club
 - Big dinner (Commander's Palace if you want fancy)
 - Frenchmen Street until late
-- Beignets at 3am at Café Du Monde
+- Beignets at Café Du Monde before it closes (midnight on weekends, 11 PM otherwise)
 
 ---
 
@@ -172,7 +172,7 @@ Cost: $100-200/person including food and service. The [private chef vs. villa co
 
 ## Restaurant Options
 
-For groups over 15, a private dining room or pre-arranged large-group seating isn't optional — it's the difference between a real celebration dinner and a chaotic table-cramming situation. The [large group seating strategy guide](/guides/nola-group-large-group-seating-strategy-guide/) covers exactly what to ask when you call ahead, and the [private event spaces guide](/guides/private-event-spaces-guide/) covers the step up to a bar buyout or courtyard party.
+The [restaurant guide](/guides/restaurant-guide/) lists which restaurants have a private room for your number. For groups over 15, a private dining room or pre-arranged large-group seating isn't optional — it's the difference between a real celebration dinner and a chaotic table-cramming situation. The [large group seating strategy guide](/guides/nola-group-large-group-seating-strategy-guide/) covers exactly what to ask when you call ahead, and the [private event spaces guide](/guides/private-event-spaces-guide/) covers the step up to a bar buyout or courtyard party.
 
 ### Upscale (The Big Night)
 

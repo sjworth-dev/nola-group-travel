@@ -203,7 +203,7 @@ Come back to the house. This is the unplanned hour that often becomes a highligh
 
 ### 7:00 PM — The Signature Dinner
 
-Saturday dinner is the main event. This is the reservation you made weeks ago, and the one everyone will mention in the group chat afterward. It should be somewhere special.
+Saturday dinner is the main event. This is the reservation you made weeks ago, and the one everyone will mention in the group chat afterward. It should be somewhere special. The [restaurant guide](/guides/restaurant-guide/) matches private rooms to headcounts if none of these fits yours.
 
 **Options for the signature group dinner:**
 
@@ -219,7 +219,7 @@ Saturday dinner is the main event. This is the reservation you made weeks ago, a
 Options:
 - **French Quarter (Bourbon Street):** One proper [Bourbon Street](/guides/nola-bourbon-street-guide/) night. Walk it, get a drink in a plastic cup, absorb the chaos. You'll need this story.
 - **Back to Frenchmen Street:** Better music, better vibe, cheaper drinks.
-- **Late-night beignets at Café Du Monde:** Open 24 hours. At 1 AM, it's perfect.
+- **Late-night beignets at Café Du Monde:** A nightcap, not a last stop. It closes at midnight on Friday and Saturday, 11 PM the rest of the week.
 - **House party:** Sometimes the best ending is coming home and staying up late at the villa. The pool at midnight is genuinely excellent.
 
 ---
