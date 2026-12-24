@@ -162,7 +162,7 @@ This is one of the things that can't be planned and shouldn't be. The structure 
 
 **Before:** Dinner is the natural lead-in. A restaurant in the Marigny, the French Quarter, or the Bywater — nearby, substantial, with a reservation. End dinner by 7:00-7:30pm and walk to Frenchmen from there.
 
-**After:** The crawl either continues to [Bourbon Street](/guides/nola-bourbon-street-guide/) (the reliable 2am+ option) or pivots to late-night food (Café Du Monde, a taco truck, Dat Dog near the Marigny). For groups based at a villa, the post-crawl return is when the villa pool deck or living room becomes the night's finale.
+**After:** The crawl either continues to [Bourbon Street](/guides/nola-bourbon-street-guide/) (the reliable 2am+ option) or pivots to late-night food (Café Du Monde if you make it before closing, a taco truck, Dat Dog near the Marigny). For groups based at a villa, the post-crawl return is when the villa pool deck or living room becomes the night's finale.
 
 ---
 

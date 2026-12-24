@@ -81,17 +81,17 @@ Not technically a crawl, but worth naming: delivery apps run late in New Orleans
 
 ## The Beignets at Midnight Question
 
-Café Du Monde runs 24 hours. It is always there. And at some point on every NOLA group trip, someone suggests beignets at midnight.
+At some point on every New Orleans group trip, someone suggests beignets at midnight. Café Du Monde used to run 24 hours. It doesn't anymore: the French Market stand closes at 11 PM Sunday through Thursday and at midnight on Friday and Saturday.
 
-This is not a bad idea. It is, however, a crowded and somewhat chaotic idea:
+So beignets come early in the night or not at all. If you're going:
 
-- Café Du Monde at midnight on a weekend is operating at volume; waits exist even at 1am
+- Get there well before closing; the last hour on a weekend is busy
 - For a group of 15, getting everyone seated is not guaranteed quickly
 - The beignets are covered in powdered sugar; this is the right moment to be wearing something you don't care about
 
-The alternative that local groups often use: Morning Call at City Park, if it's running, or waiting until an early morning visit when the lines are manageable. For the late-night crawl specifically, a walk-up beignet window (several exist in the French Quarter) handles the group faster than a full Café Du Monde sit.
+The better answer is usually the morning. The stand opens at 7 AM, and the line is shortest then. For a crawl that starts after midnight, swap the beignet stop for something sweet you bought that afternoon, like a box of pralines.
 
-That said: if the group wants the Café Du Monde midnight experience specifically, go. It's worth doing at least once in a trip's lifetime.
+That said: if the group wants powdered sugar at night specifically, make it the first stop and go. It's worth doing at least once in a trip's lifetime.
 
 ---
 

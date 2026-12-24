@@ -176,9 +176,9 @@ If you're using rideshare, split into sub-groups of 4-5, each calling their own 
 
 **Late-night food options near the Quarter end point:**
 
-- Café Du Monde (open 24 hours, beignets, coffee)
+- Café Du Monde (beignets, coffee; closes at 11 PM Sunday–Thursday, midnight Friday and Saturday)
 - Dat Dog on Frenchmen (good late-night)
-- Various 24-hour spots on Decatur
+- Verti Marte on Royal Street (24-hour takeout deli) and Clover Grill on Bourbon Street (24-hour diner, small)
 
 ---
 

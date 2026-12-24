@@ -160,7 +160,7 @@ A guys trip where nobody eats well is a waste. New Orleans is one of the best fo
 |------|---------------|-----|
 | Lunch | A neighborhood po-boy shop (Uptown has several) | You're in New Orleans, eat a proper po-boy |
 | Nice dinner | Cochon, Pêche, or Compère Lapin | Make the reservation |
-| Late night | Dat Dog, Killer PoBoys, Café Du Monde at 2 AM | |
+| Late night | Dat Dog or Killer PoBoys earlier on, Verti Marte's takeout counter at 2 AM | |
 | Breakfast / hangover food | Camellia Grill, Slim Goodies | Counter service, fast, exactly what you need |
 
 ---

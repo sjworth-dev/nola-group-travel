@@ -20,10 +20,10 @@ This is a mistake, but only for the right group. Not every big group is the righ
 ## Quick Checklist
 
 - [ ] Contact the restaurant directly for groups of 10 or more — OpenTable and Resy typically cannot handle true large-group reservations for landmark restaurants
-- [ ] For private dining rooms, contact the restaurant's events or catering department specifically; private room requirements (minimums, menus, lead times) are separate from the main dining room; for a work dinner, the [corporate group dinner guide](/guides/nola-corporate-dinner-guide/) covers minimums, service charges and A/V
+- [ ] For private dining rooms, contact the restaurant's events or catering department specifically; private room requirements (minimums, menus, deposits) are separate from the main dining room; for a work dinner, the [corporate group dinner guide](/guides/nola-corporate-dinner-guide/) covers minimums, service charges and A/V
 - [ ] Check dress code requirements before booking; confirm with every group member before arrival — enforced dress codes at these restaurants are real and a group arriving in violation will not be seated at some
 - [ ] Prix fixe menus for large groups are common at these restaurants; confirm whether the group must commit to a prix fixe format or can order à la carte
-- [ ] Lead times for private dining: Commander's and Antoine's can require 4-8 weeks for large party private room bookings during peak season
+- [ ] Call about the private room as soon as your dates are set, before you plan anything around it
 - [ ] Budget for the full experience: cocktails, appetizers, main courses, desserts, tax, and gratuity — the all-in cost for a 15-person large-format dinner at one of these restaurants is substantially higher than group estimates usually account for
 - [ ] Assign a single group member to handle the booking communication; restaurant event departments deal with one point of contact
 
@@ -69,19 +69,17 @@ Galatoire's is New Orleans in a way that Commander's Palace is not, which is to 
 
 The restaurant is on Bourbon Street, in a room that has barely changed since the mid-20th century. The waiters have been there for decades. The menu is mostly the same as it was fifty years ago. The Friday lunch service — a multi-hour affair that often extends into late afternoon — is a New Orleans institution, the gathering point of the city's social and professional class, and the most NOLA thing you can do at a restaurant table.
 
-For out-of-town groups, the Friday lunch experience is the most accessible format. It requires patience — Galatoire's does not take reservations for the main first floor dining room (there is an upstairs with reservations, but the experience is on the first floor) — and the waits for first-floor seating can be significant on Fridays.
+For out-of-town groups, the Friday lunch experience is the most accessible format. Galatoire's now accepts Friday lunch reservations for its downstairs dining rooms, the main room and the adjoining Galatoire's 33, so the old sidewalk wait is no longer the only way in. Ask for the main room; that's where the show is.
 
 **For the whole crew:**
 
-The first-floor wait model makes Galatoire's challenging for large groups. The upstairs reservations room is the practical solution for a party of 15-25, but the upstairs experience is different from the main floor experience.
+A very large table in the main dining room is a lot to ask on a Friday, so call and find out what they can do together or side by side. The private rooms are the practical solution at full headcount, though they trade away the main-floor theater.
 
-For groups with flexibility and patience, the option of sending a couple of group members to wait in line while the rest arrive closer to the seating is a known approach. It requires timing and coordination that may not be worth the effort for groups with limited trip time.
-
-Galatoire's does have event space and a group reservations process; contact their events department for the current terms.
+Private events run from 10 to 170 seated, each room with its own food and beverage minimum. Contact the events team for current terms.
 
 **The dress code:**
 
-Jackets required for men after 5pm on Friday and all day Saturday and Sunday. Business casual during other times. The dress code at Galatoire's is one of the most consistently enforced in the city.
+In the main and second-floor dining rooms, jackets are required for men after 5 PM every day and all day Sunday, with collared shirts and long pants at other times. Loaner jackets are available, and Galatoire's 33 doesn't require one. The dress code at Galatoire's is one of the most consistently enforced in the city.
 
 **What it actually delivers:**
 
@@ -89,7 +87,7 @@ The main floor on a Friday lunch is one of the most singular dining experiences 
 
 **When to skip it:**
 
-If the group has no tolerance for waiting, or if the trip itinerary is tight. Galatoire's on a Friday is a half-day commitment, not a dinner reservation.
+If the trip itinerary is tight. Galatoire's on a Friday is a half-day commitment, not a dinner reservation.
 
 ---
 
@@ -98,7 +96,7 @@ If the group has no tolerance for waiting, or if the trip itinerary is tight. Ga
 **Location:** French Quarter (St. Louis Street)
 **Tradition:** French Creole, founded 1840, the oldest continuously operating restaurant in the United States.
 
-Antoine's founding date requires a moment: 1840. The restaurant was founded by Antoine Alciatore, a Marseille immigrant, fifteen years before the Civil War. It has been in continuous operation through every major event in American history since. The building's 15 dining rooms and various private spaces are literally an archive of the people who have eaten there.
+Antoine's founding date requires a moment: 1840. The restaurant was founded by Antoine Alciatore, a Marseille immigrant, two decades before the Civil War. It has been in continuous operation through every major event in American history since. The building's private rooms, more than a dozen of them, are literally an archive of the people who have eaten there.
 
 Oysters Rockefeller was invented at Antoine's in 1899. The menu still serves them. This is the kind of historical continuity that distinguishes Antoine's from the other institutions on this list: it is genuinely old in a way that very few American restaurants are.
 
@@ -139,9 +137,9 @@ For an out-of-town group, Dooky Chase's is the restaurant that most requires kno
 
 **For the whole crew:**
 
-Dooky Chase's has a dining room that can accommodate larger groups, but the restaurant is not primarily set up as a private event space in the way Antoine's is. Contact the restaurant directly for large group accommodations.
+Dooky Chase's has real private rooms: the Gold Room seats up to 30 and the Victorian Room seats 60, with full buyouts for up to 160. Menus are customized, and you can choose plated, buffet, or a family-style Creole feast.
 
-The restaurant's lunch service has been the most reliable format for a traditional Dooky Chase's experience; dinner service hours and format should be confirmed in advance.
+Lunch runs Tuesday through Friday. Dinner is Friday and Saturday only, so build the itinerary around those days.
 
 **The dress code:**
 
@@ -159,12 +157,12 @@ Never, actually. Every group that comes to New Orleans should eat at Dooky Chase
 
 ## Comparison Table
 
-| Restaurant | Founded | Neighborhood | Dress Code | Best for Groups | Group Price Tier | Advance Lead Time |
-|------------|---------|--------------|------------|-----------------|------------------|-------------------|
-| Commander's Palace | 1880 | Garden District | Business casual minimum | Private room bookings | High | 4-8 weeks for private room |
-| Galatoire's | 1905 | French Quarter | Jacket required F/Sa/Su | Small groups; Friday lunch culture | High | Variable |
-| Antoine's | 1840 | French Quarter | Smart casual+ | Large group private rooms | High | 2-6 weeks |
-| Dooky Chase's | 1941 | Tremé | Business casual | Lunch service; milestone dinners | Medium-high | 1-2 weeks |
+| Restaurant | Founded | Neighborhood | Dress Code | Best for Groups | Group Price Tier |
+|------------|---------|--------------|------------|-----------------|------------------|
+| Commander's Palace | 1880 | Garden District | Business casual minimum | Private room bookings | High |
+| Galatoire's | 1905 | French Quarter | Jacket after 5 PM and all day Sunday | Small groups; Friday lunch culture | High |
+| Antoine's | 1840 | French Quarter | Smart casual+ | Large group private rooms | High |
+| Dooky Chase's | 1941 | Tremé | Business casual | Lunch service; milestone dinners | Medium-high |
 
 ---
 
@@ -193,15 +191,9 @@ Large party bookings at these restaurants typically require:
 
 The per-person minimum for a private room at Commander's Palace or Antoine's can be $80-120+ before tax and gratuity, depending on the format and the season. This is not the right dinner for a group on a tight budget.
 
-### Lead Times
+### When to Call
 
-The lead times above are approximate and vary by season:
-
-- Jazz Fest (April/May): 6-10 weeks for private room bookings
-- Mardi Gras (February-March): 8-12 weeks
-- Off-season (January, August, September): 2-3 weeks
-
-Book early. These restaurants do not hold reservation capacity speculatively — if you call with a group of 20 and ask about availability the week before the trip, the answer is likely no.
+Call once your dates and beds are settled, before the rest of the itinerary exists. These restaurants do not hold reservation capacity speculatively — if you call with a group of 20 and ask about availability the week before the trip, the answer is likely no.
 
 ---
 
@@ -215,7 +207,7 @@ Book early. These restaurants do not hold reservation capacity speculatively —
 
 4. **Budget for the full cost before the trip.** A Commander's Palace dinner for 20 people at $100 per person before tax and gratuity is $2,000+ before tip. That is not a surprise to manage at the table. Set the per-person cost expectation in advance and collect it before the reservation is made.
 
-5. **Friday lunch at Galatoire's is a different category.** It requires patience and flexibility, but a three-hour Friday lunch at Galatoire's first floor is a NOLA experience that nothing else replicates. For groups with a free Friday and the willingness to commit, it is worth the planning.
+5. **Friday lunch at Galatoire's is a different category.** It takes most of an afternoon, but a three-hour Friday lunch at Galatoire's first floor is a NOLA experience that nothing else replicates. For groups with a free Friday and the willingness to commit, it is worth the planning.
 
 6. **Dooky Chase's needs a pre-trip context conversation.** Before taking 20 people to Dooky Chase's, share the context of the restaurant with the group. Read about Leah Chase. Know why the gumbo z'herbes is what you order. Arrive with knowledge and it will be the best meal of the trip.
 

@@ -154,7 +154,7 @@ A 7pm dinner reservation, one bar after, and a 1am villa return is a better even
 
 New Orleans has a specific morning-after infrastructure that most cities lack:
 
-**Café Du Monde (24 hours):** Beignets and café au lait at any hour. Walking distance from the French Quarter; a short rideshare from anywhere else. The powdered sugar requires accepting that you'll be covered in it. This is fine.
+**Café Du Monde (from 7 AM):** Beignets and café au lait, early enough to beat the headache. Walking distance from the French Quarter; a short rideshare from anywhere else. The powdered sugar requires accepting that you'll be covered in it. This is fine.
 
 **The po-boy:** The roast beef po-boy is one of the better recovery meals in the American South. Gravy, bread, protein — the combination works. Many po-boy shops open by 10am or earlier.
 

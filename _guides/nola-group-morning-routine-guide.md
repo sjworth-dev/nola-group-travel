@@ -148,7 +148,7 @@ Write this in the trip doc and mention it the night before. A thirty-second mess
 
 Some mornings are worth building the whole day structure around a specific NOLA experience.
 
-**Cafe Du Monde for beignets (early):** One morning of a NOLA trip should include beignets and cafe au lait at Cafe Du Monde or the nearby alternatives. This is not a full breakfast — it's a ritual. Go early (7-8am on weekdays, before the tourist surge) or late night (after midnight). For a large group, be prepared for a wait or consider it a casual drift experience rather than a seated group event.
+**Cafe Du Monde for beignets (early):** One morning of a NOLA trip should include beignets and cafe au lait at Cafe Du Monde or the nearby alternatives. This is not a full breakfast — it's a ritual. Go early (7-8am on weekdays, before the tourist surge) or late evening (it closes at 11 PM most nights, midnight Friday and Saturday). For a large group, be prepared for a wait or consider it a casual drift experience rather than a seated group event.
 
 **City Park and the Sculpture Garden:** A morning walk or bike ride through City Park before the city heats up is one of the more under-done NOLA group experiences. The park is beautiful in the morning, the Sculpture Garden is free and open, and the cafe at the park serves coffee. Works as a 90-minute low-key morning activity before returning to the villa for a real breakfast.
 

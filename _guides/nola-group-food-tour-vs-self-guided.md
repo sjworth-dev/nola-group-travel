@@ -97,7 +97,7 @@ This route covers four neighborhoods and the core of the New Orleans culinary ca
 
 **Stop 1: Beignets**
 
-The beignet is the opening act. It's specifically New Orleans — the square fried dough coated in enough powdered sugar that a white shirt is a mistake. Café Du Monde is the institution. Jackson Square location, open 24 hours, a line but a fast one, and café au lait with chicory coffee that has its own flavor distinct from any other coffee.
+The beignet is the opening act. It's specifically New Orleans — the square fried dough coated in enough powdered sugar that a white shirt is a mistake. Café Du Monde is the institution. Jackson Square location, open from early morning until late evening, a line but a fast one, and café au lait with chicory coffee that has its own flavor distinct from any other coffee.
 
 For a group of 20: the Café Du Monde line moves. You're not waiting 20 minutes. Order in clusters. The powdered sugar goes everywhere and that's part of it.
 

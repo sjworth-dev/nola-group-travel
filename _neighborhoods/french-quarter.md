@@ -79,10 +79,10 @@ The French Quarter has some of New Orleans' most celebrated restaurants—alongs
 
 | Name | Vibe | Notes |
 |------|------|-------|
-| Café Du Monde | Beignets, café au lait | Open 24/7. Go early morning or very late night to beat lines. |
+| Café Du Monde | Beignets, café au lait | Opens 7 AM; closes 11 PM, or midnight Friday and Saturday. Go early to beat the line. |
 | Brennan's | Classic New Orleans, bananas foster | Legendary brunch. Reserve well ahead for large groups. |
 | Galatoire's | Old-school Creole, jackets required at dinner | Friday lunch is a tradition. A full New Orleans experience. |
-| Antoine's | Historic, classic French-Creole | Oldest restaurant in the US. Worth it once. |
+| Antoine's | Historic, classic French-Creole | Open since 1840, the city's oldest restaurant. Worth it once. |
 | Central Grocery | Muffuletta sandwiches | Counter service, great for a casual group lunch. |
 | Cane & Table | Rum cocktails, Caribbean-influenced | Good pre-dinner drinks. More manageable for groups than the big dining rooms. |
 

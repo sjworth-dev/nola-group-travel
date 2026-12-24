@@ -59,8 +59,6 @@ The Marigny has genuine restaurants—not tourist traps, not chains. Most are sm
 
 **Adolfo's** — Upstairs on Frenchmen Street, right above a bar. A neighborhood institution. Italian-Creole, small room, no reservations. Arrive early or expect to wait. Worth it for groups of 6-10; less practical for 15+.
 
-**Marigny Brasserie** — On Frenchmen, more capacity than most of the street. Creole-influenced menu. Reasonable starting point for large groups—call ahead.
-
 **Port of Call** — On Esplanade Avenue at the edge of the Quarter/Marigny. Burgers and baked potatoes. Sounds simple, is genuinely great. The bar is a classic New Orleans institution and serves serious cocktails. Expect a wait.
 
 ### Casual

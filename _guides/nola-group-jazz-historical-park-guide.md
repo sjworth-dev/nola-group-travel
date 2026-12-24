@@ -174,7 +174,7 @@ If the museum is open, stop here for 30-45 minutes. Rotate the group in shifts i
 
 The group arrives on Frenchmen Street as lunch service is underway at the restaurants and the afternoon performers are beginning.
 
-**Lunch on Frenchmen Street:** Several Frenchmen Street restaurants have the capacity for a big group. The Marigny Brasserie and other sit-down options on the block have history with large groups; call ahead or arrive early for the best placement.
+**Lunch near Frenchmen Street:** Restaurants on the street are mostly small and many lean toward evenings, so check who's serving lunch, call ahead, and be ready to split into two or three tables.
 
 ### 1:00pm onward: Frenchmen Street and Marigny
 
