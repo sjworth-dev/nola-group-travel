@@ -4,59 +4,94 @@ description: "Where big groups actually get a table in New Orleans — private r
 category: "Food & Drink"
 card_title: "Restaurant Guide"
 card_description: "Where to eat with large groups. The restaurants that handle large groups well—and the ones to skip."
-date: 2026-08-20
+date: 2026-12-24
 ---
 
-Feeding a group of 15 in New Orleans is not hard. Feeding a group of 25 at the right restaurant, without a two-hour wait or a prix-fixe trap, requires knowing where to go.
+**The short answer:** call Antoine's if you want a private room in almost any size, Cochon if you want the food to be the point, Commander's Palace if it's the big night, and Dooky Chase's if you want dinner to mean something. For lunch, skip the reservation and go to a po-boy counter. For everything else, the size of your party decides more than your taste does.
 
-New Orleans has world-class restaurants. It also has a lot of restaurants built for couples and small parties who absolutely cannot handle a group of 20 showing up on a Friday night. The good news: the restaurants that work for large groups are genuinely excellent. You don't have to compromise on quality to get the logistics right.
+New Orleans has world-class restaurants. It also has a lot of rooms built for couples, and those rooms cannot help you when twenty people show up on a Friday. The good news is that the places that handle a crowd are some of the best in the city. You don't have to eat badly to sit together.
 
-This guide is organized by how your group will actually use it — by occasion, by neighborhood, and by what you need to know before you call.
+This guide goes in the order you'll need it: which room fits your number, which restaurants earn the big night, where to eat by neighborhood, and what to say when you call.
 
 ## Quick Checklist
 
-- [ ] For any group of 8+, call ahead — don't just walk in
-- [ ] For groups of 15+, ask specifically about private dining rooms or reserved sections
-- [ ] For groups of 20+, expect a set menu or limited prix-fixe at fine dining spots
-- [ ] Confirm whether the restaurant can split the check or requires one bill
-- [ ] Book weekend reservations at least 2 weeks in advance; peak festival weekends, 2+ months
-- [ ] For really important dinners (anniversaries, the celebratory night), book the restaurant first, then plan the rest of the trip around it
+- [ ] Settle the real headcount before you call anyone. "Fourteen to twenty" is not a number a kitchen can use
+- [ ] Pick two or three dinners that matter and book those first
+- [ ] Phone the restaurant; most booking apps stop well short of a big table
+- [ ] Ask about set menus, spending minimums, deposits, and split checks on that first call
+- [ ] Check the dress code before anyone packs
+- [ ] Check which days each place is closed, because several of the best lunch counters skip at least one
+- [ ] Leave at least one meal a day unplanned
 
 ---
 
-## The Big Occasion Restaurants
+## Start With Your Headcount
+
+Capacities below are what the restaurants publish for their own rooms. Setups change, so treat them as a guide to who's worth calling first.
+
+| Your party | Call first | Why |
+|---|---|---|
+| Up to 12 | Antoine's (1840 or Escargot room), Restaurant August (Chef's Tasting Room) | Small private rooms, no spillover |
+| 11 to 16 | Herbsaint | Semi-private room with a limited à la carte menu, so nobody is locked into one dish |
+| 8 to 18 | Cochon | The large-party table runs on a "Feed Me" menu: the chef picks, you eat |
+| Around 28 | GW Fins | One private dining room, seafood-first |
+| Up to 30 | Dooky Chase's (Gold Room), Antoine's (Mystery Room) | A real room at the size where most places give up |
+| 17 to 34 | Herbsaint | You take the whole restaurant, with a pre-set menu |
+| 40 to 60 | Antoine's (Rex, Capitol, or Maison Verte), Dooky Chase's (Victorian Room) | Private, seated, no buyout needed |
+| Up to 100 | Restaurant August (upstairs), Antoine's (Main) | Corporate dinners and rehearsal dinners |
+| Up to 150 and beyond | Calcasieu, Galatoire's, Antoine's (Large Annex) | Event territory; you're planning a party, not a dinner |
+
+Calcasieu is the private event space above Cochon, run by the same restaurant group. If Cochon, Pêche, or Herbsaint can't fit you, that's where they'll point you.
+
+Need the whole place, a courtyard, or a room with a stage? That's a different search. The [private event spaces guide](/guides/private-event-spaces-guide/) covers it.
+
+---
+
+## The Restaurants Worth the Big Night
 
 ### Commander's Palace (Garden District)
 
-The benchmark for New Orleans fine dining. Creole cuisine, impeccable service, and a dining room that has hosted every significant occasion in the city for over a century. The bread pudding soufflé is ordered at the start of the meal, not the end. Do it.
+The benchmark. Creole cooking, polished service, and private rooms that see big parties constantly. Order the bread pudding soufflé at the start of the meal, not the end. It takes time, and you'll regret skipping it.
 
-**For groups:** Commander's has private dining rooms and extensive experience with large parties. A big table is routine here. The famous 25-cent martinis at lunch are a legend for a reason.
+**The group move:** lunch. The famous 25-cent martinis are poured at lunch Wednesday through Friday, with an entrée, up to three each. It's the same restaurant for less money, and nobody has to be anywhere afterward.
 
-**Best for:** The marquee dinner of the trip. Bachelorette parties, milestone birthdays, corporate dinners, wedding rehearsal dinners (the [rehearsal dinner planning guide](/guides/nola-group-rehearsal-dinner-guide/) covers how to run one).
+**Know before you go:** business attire, jackets preferred. Shorts and flip-flops will not make it.
 
-**Booking:** Reserve well in advance. Weeks for normal weekends, months for Jazz Fest or holiday periods.
-
----
+**Best for:** milestone birthdays, [rehearsal dinners](/guides/nola-group-rehearsal-dinner-guide/), the one night everyone dresses up.
 
 ### Galatoire's (French Quarter)
 
-One of the oldest fine dining rooms in the country. White tablecloths, jackets required at dinner, and a Friday lunch tradition that has been going on for generations. The regulars are a show in themselves.
+White tablecloths, a Bourbon Street address, and a Friday lunch that can swallow the afternoon. The regulars are a show in themselves.
 
-**For groups:** The main dining room can accommodate larger parties; private dining is available upstairs. The Friday lunch is where to take a group if you want a full, old-school New Orleans experience — it routinely goes until 4 PM.
+**The group move:** Friday lunch, if you have the day to give it. The restaurant now takes reservations for its downstairs dining rooms on Fridays, so you no longer have to build the plan around a line on the sidewalk. For a private room, the events team seats parties from 10 to 170.
 
-**Best for:** The group that wants to understand old New Orleans restaurant culture, not just eat well.
+**Know before you go:** in the main and second-floor dining rooms, men need jackets after 5 PM and all day Sunday, and collared shirts and long pants the rest of the time. The house has loaner jackets. The adjoining Galatoire's 33 dining room doesn't require one, which makes it the fallback for whoever packed badly.
 
-**Booking:** Call ahead for groups of 8+. Friday lunch is especially popular — book 2-3 weeks out minimum.
+**Best for:** a crew that wants to understand old New Orleans, not just eat in it.
 
----
+### Antoine's (French Quarter)
+
+Open since 1840, the oldest restaurant in the city, still run by the founder's descendants. More than a dozen private rooms, from a table for six to a hall for a couple of hundred, several of them decorated with Carnival memorabilia.
+
+**The honest verdict:** you book Antoine's for the room and the history. If your crew cares most about the cooking, Cochon or Herbsaint is a better use of the night. If you need forty people behind one closed door in the French Quarter, nobody else makes it this easy.
+
+**Best for:** [family reunions](/guides/family-reunion/), anniversaries, [corporate dinners](/guides/nola-corporate-dinner-guide/).
+
+### Dooky Chase's (Tremé)
+
+Leah Chase's restaurant fed the leaders of the civil rights movement when it was illegal for them to eat together nearly anywhere else. The fried chicken and gumbo would earn the trip on their own.
+
+**The group move:** a private room, with the food served family-style. The Gold Room seats 30 and the Victorian Room seats 60.
+
+**Know before you go:** lunch runs Tuesday through Friday, and dinner is Friday and Saturday only. Plan around that, not the other way round. Pair it with a day in [Tremé](/guides/nola-group-treme-culture-immersion-guide/).
 
 ### Brennan's (French Quarter)
 
-The birthplace of bananas Foster and the gold standard for New Orleans brunch. A pink building on Royal Street that has been a New Orleans institution for decades.
+The pink building on Royal Street, home of bananas Foster, and the most reliable answer to "where's the fancy brunch." It has eight private dining rooms, so a big party isn't stuck being split across the main floor.
 
-**Best for:** The signature brunch of the trip. Morning celebrations.
+**Best for:** the celebratory morning. For the other ways to do it, see the [group brunch guide](/guides/nola-brunch-guide/).
 
-**Booking:** Reserve well in advance. Groups get seated in sections, and large parties may have timing requirements.
+For the booking details on Commander's, Galatoire's, Antoine's, and Dooky Chase's, read the [landmark restaurant guide](/guides/nola-group-landmark-restaurant-booking-guide/).
 
 ---
 
@@ -64,193 +99,138 @@ The birthplace of bananas Foster and the gold standard for New Orleans brunch. A
 
 ### French Quarter
 
-The Quarter has some of the city's most celebrated restaurants alongside some of its most tourist-oriented traps. The distinction is usually obvious once you're there.
+The [Quarter](/neighborhoods/french-quarter/) has some of the city's best rooms and most of its worst ones. If a host is on the sidewalk waving a laminated menu, keep walking.
 
-| Restaurant | What It Is | Group Notes |
-|------------|------------|-------------|
-| Antoine's | Oldest restaurant in the US, classic French-Creole | Multiple private dining rooms, good for large groups |
-| Brennan's | Classic brunch, bananas Foster | Best for brunch, book ahead for groups |
-| Galatoire's | Old-school Creole, white tablecloths | Private dining upstairs, Friday lunch is the move |
-| Central Grocery | Counter-service muffulettas | Great casual lunch for large groups, no reservations needed |
-| Café Du Monde | Beignets, café au lait, 24/7 | Walk-up, no reservations, good for informal group stop |
-| GW Fins | Upscale seafood, excellent wine list | Can accommodate large groups with advance booking |
-| Cane & Table | Rum cocktails, Caribbean-influenced small plates | Better for cocktail hour than full group dinner |
-
----
+| Restaurant | What it is | With a group |
+|---|---|---|
+| Antoine's | Classic French-Creole, since 1840 | Private rooms in nearly every size |
+| Brennan's | Brunch, bananas Foster | Private rooms; book the morning ahead of the evening |
+| Galatoire's | Old-school Creole | Friday lunch, or a private room |
+| GW Fins | Upscale seafood | One private room, just under 30 seats |
+| Cane & Table | Rum cocktails, Caribbean-leaning plates | Drinks first, dinner elsewhere |
+| Central Grocery | The muffuletta | Counter service, daytime only. One whole sandwich feeds several people |
+| Café Du Monde | Beignets, café au lait | No reservations. Closes at 11 PM most nights, midnight Friday and Saturday |
 
 ### Warehouse District / CBD
 
-The neighborhood around the Convention Center and Superdome has some of the city's most acclaimed modern restaurants. For groups coming to the city for conventions or events at the Superdome, this is the most convenient fine dining zone.
+The strongest dinner neighborhood for a crowd, and an easy walk from the convention hotels. The [Warehouse District dining guide](/guides/nola-group-warehouse-district-dining-guide/) goes deeper.
 
-| Restaurant | What It Is | Group Notes |
-|------------|------------|-------------|
-| Cochon | Southern, pork-focused, farm-to-table | Excellent for groups of 20+, communal-table format works well |
-| Pêche Seafood Grill | Wood-fired seafood, shared plates | Communal format ideal for groups |
-| Herbsaint | Wine-focused, French-influenced, excellent | Better for groups of 12-15 than 20+ |
-| August | Upscale New American/Creole | Private dining available, good for corporate dinners |
-| Compère Lapin | Caribbean-Creole, stylish, highly acclaimed | Groups of 15-20 with advance booking |
+| Restaurant | What it is | With a group |
+|---|---|---|
+| Cochon | Cajun and Southern, pork-forward | "Feed Me" menu for the big table; you can add a whole roasted suckling pig |
+| Pêche | Wood-fired seafood | Made for sharing; bigger parties get sent to Calcasieu |
+| Herbsaint | French-Southern, quieter | Semi-private room, or take the whole place |
+| Restaurant August | Polished, special-occasion | Upstairs private dining for a large party |
+| Compère Lapin | Caribbean-Creole, stylish | Call. Listings disagree on private dining, so get it from the restaurant |
 
-**Note on Cochon and Pêche:** Both are from the same James Beard-winning kitchen group, both do shared-plate formats, and both are among the best restaurants in the city. If your group is comfortable sharing dishes, these are as good as it gets for 15-25 people. Call ahead.
+**If you book one dinner here, make it Cochon.** Handing the menu to the kitchen removes the worst fifteen minutes of any group meal.
 
----
+### Garden District, Irish Channel, and Uptown
 
-### Lower Garden District / Magazine Street
-
-The Magazine Street corridor has strong options that are more neighborhood-focused than the Quarter restaurants — locals eat here. Less tourist-trap risk.
-
-| Restaurant | What It Is | Group Notes |
-|------------|------------|-------------|
-| Commander's Palace | Creole institution, Garden District | Reserve well ahead, extensive group experience |
-| Turkey and the Wolf | Magazine Street sandwich shop | Counter service — no reservations, great for casual group lunch |
-| Atchafalaya | Neighborhood favorite, strong brunch | Call for group reservations, excellent Bloody Mary bar |
-| Parasol's | Neighborhood dive, legendary roast beef po-boy | Cash only, counter service, great for informal lunches |
-
----
+| Restaurant | What it is | With a group |
+|---|---|---|
+| Commander's Palace | The marquee dinner | Private rooms, long practice with big parties |
+| Atchafalaya | Neighborhood brunch and dinner | Small private room, plus an upstairs space for bigger private meals |
+| Turkey and the Wolf | Serious sandwiches, unserious room | Counter service, lunch only, closed Tuesdays |
+| Parasol's | Irish Channel bar with roast beef po-boys | Casual, no ceremony; don't bring all twenty at noon |
+| Domilise's | Uptown po-boy landmark | Closed Sundays, and shuts mid-afternoon early in the week |
 
 ### Bywater / Marigny
 
-Groups staying in the [Bywater](/neighborhoods/bywater/) are already in one of the best restaurant neighborhoods in the city for a low-key, high-quality meal.
+| Restaurant | What it is | With a group |
+|---|---|---|
+| Bacchanal Wine | Wine shop, courtyard, live music, kitchen | No reservations for anyone, large parties included |
+| Adolfo's | Italian-Creole, upstairs on Frenchmen Street | About 30 seats in the whole room and cash only. Six of you, sure. Not sixteen |
 
-| Restaurant | What It Is | Group Notes |
-|------------|------------|-------------|
-| Bacchanal Wine | Wine bar, live jazz courtyard, full kitchen | Ideal for groups — order wine, find seats in the courtyard, food comes out. No reservations, arrival strategy: before 6 PM |
-| Adolfo's | Italian-Creole, upstairs on Frenchmen Street | Small room, no reservations, great for 6-10 not 20+ |
-| Marigny Brasserie | Creole-influenced, on Frenchmen | More capacity, call ahead for groups |
+**The Bacchanal plan:** send three people early to claim courtyard tables and open a bottle. Everyone else drifts in. It works because nobody expects you to sit down at the same moment, and it falls apart if you arrive as a parade at 8 PM. More nearby in the [Bywater guide](/neighborhoods/bywater/).
 
-**Bacchanal note:** This is one of the best group dining options in the city. Arrive as a group, grab a table in the wine garden, order bottles, and share plates from the kitchen. No reservations. Works because the format is relaxed and the outdoor space absorbs large groups well.
+### Mid-City
 
----
-
-### Mid-City / Broader City
-
-Beyond the tourist neighborhoods, there are places locals drive to because they're worth it.
-
-| Restaurant | What It Is | Group Notes |
-|------------|------------|-------------|
-| Dooky Chase's | Soul food institution, civil rights history | A New Orleans landmark. Reservations essential, significant for groups who want cultural history with their food |
-| Parkway Bakery & Tavern | Best po-boy shop in the city, Mid-City | Counter service, cash-preferred, no reservations needed — just arrive and order |
-| Domilise's | Uptown po-boy institution | Counter service, old-school, worth the trip Uptown |
+**Parkway Bakery & Tavern** is the po-boy stop to build a lunch around: counter service, plenty of room to spread out, open 10 to 6, closed Monday and Tuesday. Go before noon or after two. If one shop isn't enough, there's a whole [po-boy crawl](/guides/nola-po-boy-crawl-guide/).
 
 ---
 
-## Private Dining Rooms for Large Groups
+## Which Restaurant for Which Dinner
 
-The phrase you want on the phone is "private dining room." New Orleans' grand old restaurants were built for exactly this — big family occasions in their own room, with their own server, on one menu. It solves every large-group problem at once: no shouting across three tables, no split-check chaos, no strangers at elbow distance.
-
-From the restaurants covered above, these are the proven private-room options:
-
-| Restaurant | Neighborhood | What you get | How to book |
-|-----------|--------------|--------------|-------------|
-| Commander's Palace | Garden District | Private dining rooms; large parties handled routinely | Reserve weeks out; months for festival periods |
-| Galatoire's | French Quarter | Private dining upstairs, old-school service | Call for parties of 8+ |
-| Antoine's | French Quarter | Historic private rooms, formal | Call ahead for private rooms |
-| August | CBD | Private dining, polished and corporate-friendly | Book through the restaurant directly |
-
-If every private room in town is taken — festival weekends do that — the fallback is a reserved section at a restaurant from the neighborhood lists above, booked by phone with a manager, not through an app.
-
-## Group Dining by Occasion
-
-### The Bachelorette Dinner
-
-You want: a beautiful room, good cocktails, and a kitchen that doesn't blink at a table of 14 women celebrating.
-
-**Top picks:** Commander's Palace (classic, full experience), Compère Lapin (stylish, modern), August (elegant, CBD location).
-
-**Avoid:** Anything without a reservation policy for large groups, anywhere on Bourbon Street.
-
-### The Corporate or Team Dinner
-
-You want: private dining or a reserved section, professional service, a good wine list, and ideally the ability to put the whole table on one card.
-
-**Top picks:** August (private dining, professional atmosphere), Antoine's (private rooms, formal), Commander's Palace (always appropriate).
-
-### The Casual Group Lunch
-
-You want: somewhere that can handle a group without reservations, good food, manageable prices.
-
-**Top picks:** Central Grocery (muffulettas, counter service), Parkway Bakery (po-boys), Turkey and the Wolf (Magazine Street, counter service, James Beard recognition), Café Du Monde (beignets, outdoor, walk-up). String all four into one afternoon and you have the [self-guided food tour](/guides/culinary-tour-guide/).
-
-### The Late-Night Food Run
-
-No kitchen in New Orleans ever closes early. A few reliable options after midnight:
-
-- Café Du Monde is open 24 hours — beignets and café au lait at 2 AM is a New Orleans rite of passage
-- Waffle House (multiple locations) — unpretentious, reliable, always open
-- Many diners and po-boy shops in the Quarter and CBD run late or overnight
+| The occasion | Book | Skip |
+|---|---|---|
+| [Bachelorette](/guides/bachelorette-party/) dinner | Commander's for the classic version, Compère Lapin for the stylish one | Anything on Bourbon Street with a hurricane special |
+| [Bachelor party](/guides/bachelor-party/) dinner | Cochon, with the pig | Anywhere that needs jackets from men who packed one shirt |
+| [Work dinner](/guides/nola-corporate-dinner-guide/) | Restaurant August upstairs, or Herbsaint | A shared courtyard where nobody can hear the toast |
+| Three generations at one table | Dooky Chase's or Antoine's | Small plates |
+| Lunch with no plan | Parkway, Turkey and the Wolf, Central Grocery | Any place with a host stand |
+| Half vegetarian, one celiac, one liar | Read the [mixed-diet plan](/guides/nola-group-mixed-diet-restaurant-strategy-guide/) first | Chef's-choice menus nobody warned the chef about |
 
 ---
 
-## Booking Strategy for Large Groups
+## The Late-Night Problem
 
-### The call you need to make
+New Orleans bars run until morning. Its kitchens mostly don't. **Café Du Monde is no longer open all night**, whatever your friend who came in 2015 says: the French Market stand closes at 11 PM Sunday through Thursday and midnight on Friday and Saturday.
 
-Most New Orleans restaurants don't have a great online system for groups of 15+. Call. Talk to a manager or events coordinator if possible. This is the same logic as booking the rest of the trip — see the [group booking guide](/guides/group-booking-guide/) for how restaurant reservations fit into your overall timeline. The questions to ask:
+After that, two French Quarter standbys still keep round-the-clock hours: **Clover Grill**, a small Bourbon Street diner, and **Verti Marte**, a takeout deli on Royal Street. Neither will seat a crowd. Order at Verti Marte, walk it home, and see the [late-night food guide](/guides/nola-group-late-night-food-guide/) for the rest of the plan.
 
-1. Can you accommodate a group of [X] at [time]?
-2. Is there a private room or reserved section?
-3. Is there a prix-fixe or set menu requirement for groups?
-4. Do you split checks, or do you require one bill?
-5. What's your deposit or cancellation policy?
+---
 
-### Timeline
+## How to Make the Call
 
-| Group Size | How Far Out to Book |
-|------------|---------------------|
-| 8-12 | 1-2 weeks for regular nights; 3-4 weeks for weekends |
-| 13-20 | 2-4 weeks; 2+ months for festival weekends |
-| 21-30 | 4-6 weeks minimum; 3+ months for peak periods |
+Ring mid-afternoon, between lunch and dinner service, and ask for the manager or the events person. Then say something like this:
 
-### What Will Go Wrong (and How to Handle It)
+> "Hi, I'm looking for dinner for twenty-two on Saturday the 16th, around seven. Do you have a private or semi-private room? And is there a set menu or a minimum spend at that size?"
 
-**They want a set menu.** Common for groups of 15+. The set menus at New Orleans' better restaurants are usually good — they're designed to show off the kitchen. Accept it.
+Then get answers to these, in writing:
 
-**They want one check.** Also common. Use Venmo, Splitwise, or a group pool. Don't ask the restaurant to split 20 ways.
+1. What does the minimum cover, and do tax and gratuity count toward it?
+2. When is the final headcount due, and what happens if two people drop out?
+3. What's the deposit, and when does it stop being refundable?
+4. One check, or several?
+5. Who do I tell about allergies, and by when?
 
-**Someone has a dietary restriction.** Call ahead, and for a crew with several restrictions read the [mixed-diet dinner plan](/guides/nola-group-mixed-diet-restaurant-strategy-guide/). Any restaurant worth eating at will accommodate. Surprises at the table cause problems for everyone.
+**When to call:** once your dates and beds are settled, before anything else goes on the itinerary. If you're coming for Carnival, French Quarter Fest, or Jazz Fest, call the same day you lock the dates. The [events calendar](/events/) shows what you're competing with, and December visitors should look at [Réveillon menus](/guides/nola-group-reveillon-dinner-guide/).
 
-**The reservation time isn't being honored.** Walk-ins push things back. Be patient. Have drinks at the bar while you wait.
+### What Goes Wrong, and the Fix
+
+| What happens | What to do |
+|---|---|
+| They insist on a set menu | Take it. The food arrives together and nobody holds up the table |
+| They'll only do one check | One card pays, everyone settles up that night. Decide whose card before you sit down |
+| Every private room is taken | Ask for a reserved section, an early seating, or lunch instead |
+| You can't get one table | Take two adjacent ones and swap seats at dessert. Honestly, it's often better |
+| Half the crew is late | Order for the table on time. They'll learn |
 
 ---
 
 ## Eating at the House
 
-For groups staying in a villa-style rental with a real kitchen, one or two meals at the house often make the whole trip run more smoothly than a restaurant reservation would. Not every meal needs to be a restaurant production — see the [private chef vs. villa cooking guide](/guides/nola-group-private-chef-vs-villa-cooking-guide/) for how to decide between hiring help and cooking it yourselves.
+If you're staying somewhere with a real kitchen, plan one meal there. It costs less, nobody has to put on shoes, and it's often the night people talk about later.
 
-Grocery stores in New Orleans are well-stocked and local grocery culture is strong. For a group cooking at home:
-
-- **Whole Foods / Rouse's** for quality ingredients
-- **Central Grocery** for Italian provisions and muffuletta fixings
-- **French Market** for produce and local goods
-- Local seafood shops for gulf shrimp, oysters, and fish — much cheaper than restaurants and excellent quality
-
-A backyard crawfish boil or a big pot of red beans and rice at the house is often the meal people remember most from the trip.
+- **[A crawfish boil](/guides/nola-crawfish-boil-guide/)** in spring, when the crawfish are worth it
+- **Red beans and rice**, which feeds a crowd for very little and forgives every cook
+- **[A private chef](/guides/private-chef-guide/)**, for restaurant food without moving twenty people. The [chef-versus-cooking comparison](/guides/nola-group-private-chef-vs-villa-cooking-guide/) helps you decide
+- **[Delivery](/guides/nola-food-delivery-guide/)**, for the night the plan collapses
 
 ---
 
 ## Pro Tips
 
-1. **Make the important reservation before you finalize travel dates.** If Commander's Palace on a Saturday night matters to your group, check their availability first. Then book your flights.
-
-2. **Brunch is competitive on weekends.** Many of the best brunch spots don't take reservations or have long waits. Arrive at opening time or accept a wait — or use the [group brunch guide](/guides/nola-brunch-guide/) to pick a format (sit-down, crawl, or brunch at the house) that fits your crew.
-
-3. **Po-boys are a meal, not a snack.** A full dressed po-boy from Parkway or Domilise's is one of the best things you'll eat. Don't make the mistake of treating it as a side trip.
-
-4. **Happy hour is serious here.** Many excellent restaurants run half-price oysters and drink specials from 3-6 PM. This is one of the best deals in the city for groups.
-
-5. **Tip well.** New Orleans hospitality workers are skilled professionals. The service culture here is world-class. Recognize it — and read the check first, because big tables usually carry [automatic gratuity](/guides/group-tipping-etiquette/) already.
-
-6. **Don't judge by the exterior.** Some of the best restaurants in the city look like nothing from the outside. The dive bar with the line is usually the right move.
+1. **If one dinner is the reason for the trip, check the room before you buy flights.** It's easier to move a weekend than a private dining room.
+2. **Trade dinner for lunch.** The grand restaurants are easier to book at midday, often cheaper, and much more fun with nowhere to be afterward.
+3. **Read the check before you tip.** Big tables often carry an automatic gratuity already. The [tipping guide](/guides/group-tipping-etiquette/) explains what's still expected.
+4. **Split up for casual meals.** Four tables of five get fed. One party of twenty at a lunch counter gets stared at.
+5. **Book the ride with the table.** Twenty people need several cars, and they won't all arrive together. The [transportation guide](/guides/transportation-guide/) covers when a van makes sense.
+6. **Reconfirm the headcount the week of the trip.** Someone always drops out, and most minimums don't care.
 
 ---
 
-## For Large Groups: Home Base Matters
+## For Large Groups: Where You Sleep Decides Where You Eat
 
-Having a good kitchen changes how you eat during a trip. A private villa with a full kitchen and outdoor space — the kind found across the Bywater and the [Lower Garden District](/neighborhoods/lower-garden-district/) — makes at-home meals practical for a group instead of a logistical headache. Larger-format home rentals and apartment-style properties elsewhere in the city offer the same advantage at different price points and group sizes. See the [Bywater vs. Lower Garden District comparison](/guides/nola-group-bywater-vs-lgd-deep-comparison/) for how the two core group neighborhoods stack up, including proximity to the restaurants in this guide.
+Dinner is easier when it's a walk away. A few honest pairings:
 
-Whichever neighborhood you land in, you're a short walk or rideshare from some of the best food in the country. You're not fighting tourist-trap menus just because your group is big.
+| If dinner matters most in | Lodging that fits | Trade-off |
+|---|---|---|
+| The Warehouse District and CBD | Group suites such as Hotel Perle, or a room block at The Roosevelt | Best restaurant access, little or no cooking |
+| The Garden District and Uptown | A room block at The Pontchartrain, or a large-format Heirloom home nearby | Commander's is close; the Quarter is a ride |
+| The Bywater and Marigny | The Mazant, one historic house for up to 18 | Bacchanal and a kitchen, but a ride to the grand dining rooms |
 
-## See Where to Stay
-
-Choosing where your group sleeps also decides which restaurant neighborhoods are a five-minute walk instead of a twenty-minute Uber. For a full breakdown of large-group accommodation options across New Orleans' neighborhoods:
+Whatever you choose, a kitchen and a big table are worth more to a crowd than one more restaurant on the list. For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
