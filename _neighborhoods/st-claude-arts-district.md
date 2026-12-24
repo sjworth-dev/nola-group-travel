@@ -79,7 +79,7 @@ Many of the most interesting spaces in the district are working studios — arti
 
 Several businesses anchor the St. Claude arts scene without being galleries themselves:
 
-**The Bywater American Bar** — The neighborhood bar that the arts community gravitates toward. Long bar, pool table, jukebox, cheap drinks, entirely local crowd. A group can end up here and spend two hours.
+**Neighborhood bars** — The corridor has several casual bars and small music rooms. Most suit half a dozen people better than twenty, so pick one near your first gallery and treat it as a meeting point, not a group reservation.
 
 **Euclid Records** — Independent record shop a block off St. Claude. Deep inventory of Louisiana music, jazz, brass band, and funk. One of the better record shops in the city. Essential stop for music-focused groups.
 
@@ -120,12 +120,12 @@ St. Claude Avenue is not beautiful in a conventional way. It's a two-lane arteri
 1. **Start at Euclid Records** — give the group 20 minutes to browse, buy Louisiana music
 2. **Walk the St. Claude corridor** toward the Bywater core — visit 3-4 open galleries
 3. **Detour onto the numbered cross streets** — wander a block or two off St. Claude on Clouet or Bartholomew; find the studio open signs
-4. **Stop at Bacchanal Wine** (900 Poland Ave, in the heart of the Bywater, a 5-minute walk from the corridor) — live music in the backyard, natural wine, communal tables; excellent for a large group, no reservations needed before 6pm
+4. **Stop at Bacchanal Wine** (600 Poland Ave, in the heart of the Bywater, a 5-minute walk from the corridor) — live music in the backyard, natural wine, communal tables; excellent for a large group, no reservations at any hour, so arrive before 6pm
 5. **Walk the levee** — 10 minutes from Bacchanal, a quiet end to the afternoon
 
 **Second Saturday evening version:**
 
-1. **Arrive by 5:30pm** — get a drink at the Bywater American Bar before the galleries open
+1. **Arrive by 5:30pm** — get a drink at a bar along the corridor before the galleries open
 2. **Split into groups of 4-6** and cover different galleries during the 6-9pm window
 3. **Reconvene at a central gallery** at 8pm — text the meeting point in the morning before you split
 4. **Move to Frenchmen Street** for live music at 9pm — it's a 10-minute walk from the St. Claude core
@@ -142,7 +142,7 @@ St. Claude Avenue is not beautiful in a conventional way. It's a two-lane arteri
 | Hours | Second Saturday: 6-9pm; otherwise varies by gallery — call ahead |
 | Parking | Difficult on Second Saturday; rideshare is easier |
 | Walking distances | Core area is compact — 6-8 blocks on St. Claude + cross streets |
-| Bar stops | Multiple options; groups of 20 fit at the Bywater American Bar and Bacchanal |
+| Bar stops | Several small bars on the corridor; Bacchanal's courtyard is the best fit for the whole crew |
 | Evening extension | Frenchmen Street is 10 minutes on foot from the St. Claude core |
 
 ---
@@ -161,7 +161,7 @@ Second Saturdays occur monthly, year-round. The art walk is not affected by weat
 
 ## Pro Tips
 
-1. **The Bywater American Bar is the unofficial social hub before and after the art walk.** Before the galleries open, you'll find artists getting ready. After the galleries close, you'll find them debriefing. For a large group, this is the anchor bar on both ends of the evening.
+1. **Pick the meeting bar before you go.** Phones die and twenty people drift. Name one spot on the corridor for the start and the regroup, and nobody spends the art walk texting "where are you."
 
 2. **Bacchanal is not to be missed regardless of the art walk.** Even if your trip doesn't fall on a Second Saturday, Bacchanal — the wine bar and live music venue in a converted grocery store — is worth a stop on any Bywater afternoon. No reservations, communal tables in the backyard, excellent cheese and charcuterie, live music starting in the late afternoon.
 
