@@ -1,255 +1,214 @@
 ---
-title: "How to Build a Custom NOLA Group Itinerary"
-description: "The decision framework, how to handle mixed interests, the scheduling order, and what to lock first for large group trips to New Orleans."
+title: "New Orleans Itinerary Planner for Groups: Build Your Own"
+description: "Skip the shared doc with 40 restaurants in it. Plan New Orleans by neighborhood and day of the week, two anchors a day, with templates you can steal."
 category: "Planning & Logistics"
 card_title: "Group Itinerary Builder"
-card_description: "Build your custom NOLA group itinerary from scratch — the decision framework, what to lock first, and how to handle a group with mixed interests."
-date: 2026-08-21
+card_description: "Two anchors a day, one side of town at a time, and the day-of-week traps that wreck a big group's plan. Build your own New Orleans itinerary from the parts."
+date: 2026-12-25
 ---
 
-Everyone has built an itinerary by doing this: spend 20 minutes putting together a Google Doc with every restaurant and activity they want to do, share it with the group, get 14 conflicting opinions, and then show up to New Orleans with nothing actually booked.
+**The short answer:** build a New Orleans group itinerary out of two anchors a day, one in the daytime and one at night. Keep each day on one side of town, check what's closed that day of the week, and leave one afternoon completely empty. Everything else is decoration.
 
-This guide is the alternative.
+The usual method goes like this. Somebody makes a shared doc, lists every restaurant they've ever seen on television, and invites opinions. Fourteen arrive. Nothing gets booked, and the group lands in New Orleans with a beautiful document and no dinner.
+
+This is the other method. If you'd rather copy a finished plan, take the [48-hour](/guides/itinerary-weekend-warrior/), [3-day](/guides/itinerary-3-day/), or [5-day itinerary](/guides/itinerary-5-day/) and go outside. If you haven't picked dates or booked beds, you're early: the [planning hub](/guides/plan-a-group-trip/) puts those first, and it's right.
 
 ---
 
 ## Quick Checklist
 
-- [ ] Define the trip type before building anything else
-- [ ] Establish the group's composition (ages, interests, mobility, budget)
-- [ ] Lock accommodation first — every other decision flows from where you're staying
-- [ ] Book the two or three things that require advance reservations (see below)
-- [ ] Build a skeleton day-by-day structure — not hour-by-hour, just anchors
-- [ ] Communicate the plan in one place, not a thread of 40 messages
-- [ ] Build in unscheduled time — at least one full free afternoon
-- [ ] Confirm dietary restrictions and flag them before any restaurant reservations
+- [ ] Write down the arrival and departure times you actually have, not the ones people intend
+- [ ] Name the trip's one unmissable event and put it on the calendar first
+- [ ] Give each full day two anchors: one daytime, one evening
+- [ ] Keep each day's anchors on the same side of town
+- [ ] Check every anchor against the day of the week
+- [ ] Give every outdoor anchor an indoor understudy
+- [ ] Leave one afternoon blank and defend it
+- [ ] Send one page, once
 
 ---
 
-## Step 1: Define the Trip Type
+## Step 1: Count Your Real Days
 
-Before you plan anything, answer this question: **What is this trip actually for?**
+A Friday-to-Sunday trip is not three days. It's one day with two airports attached.
 
-Not "to have fun in New Orleans." More specific than that.
+| Your trip | Full days you really have | Anchors to plan |
+|---|---|---|
+| Friday to Sunday | 1 | 3–4 |
+| Thursday to Sunday | 2 | 5–6 |
+| Thursday to Monday | 3 | 7–8 |
+| A full week | 5 | 10–11, plus a day off from each other |
 
-| Trip type | What it means for planning |
-|-----------|---------------------------|
-| Bachelorette / bachelor | Night-heavy. Leans toward bars, pool days, nightlife experiences. Don't over-schedule daytime. |
-| Birthday milestone | Mix of nice dinners and experiences. The guest of honor's preferences override the group's. |
-| Family reunion | Activity split between age groups. Afternoon downtime. One shared meal per day. |
-| Corporate retreat | Balance of structured programming and free time. Usually shorter trip, tighter schedule. |
-| Friends trip | Loosely structured. Needs one anchor activity per day, not a minute-by-minute plan. |
-| Wedding weekend | Every event needs a clear start time. People are managing multiple obligations. |
-
-The answer to this question determines which elements need to be locked tightly and which should stay flexible.
+That count gives arrival night one anchor (dinner, nearby, easy) and departure day one at most. Resist adding a third to a full day. A big group takes an hour to leave a house and another to pay a check, and those hours have to come from somewhere.
 
 ---
 
-## Step 2: Know Your Group
+## Step 2: Place the One Thing That Can't Move
 
-The itinerary that works for 12 people in their late 20s with no dietary restrictions is not the itinerary that works for a 22-person multigenerational group with three vegetarians, one mobility limitation, and two people who don't drink.
+Every trip has one event it exists for. Put that down first and build around it.
 
-Map these before you build:
+| The trip | What goes on the calendar first | What to protect it from |
+|---|---|---|
+| [Bachelorette](/guides/bachelorette-party/) or [bachelor](/guides/bachelor-party/) | The big night out | An early tour the next morning |
+| [Milestone birthday](/guides/milestone-birthday/) | The dinner | A pool day that runs long |
+| [Family reunion](/guides/family-reunion/) | One shared meal and the group photo | Late nights and long walks |
+| [Friends trip](/guides/friends-trip/) | A night of live music | Over-planning, mostly |
+| [Wedding weekend](/guides/wedding-weekend-guide/) | The ceremony, obviously | Everything within three hours of it |
+| [Corporate retreat](/guides/corporate-retreat/) | The working session | Bourbon Street the night before |
 
-**Numbers:**
-- How many people total?
-- What's the final headcount you're planning against? (Plan for confirmed attendees, not maybes.)
-
-**Range:**
-- Age spread: all-adult vs. mixed generations
-- Activity level: active vs. sedentary preference
-- Budget: aligned vs. mismatched
-- Alcohol: everyone drinks vs. mixed
-
-**Restrictions:**
-- Dietary restrictions (not just preferences — confirmed restrictions)
-- Mobility considerations
-- Medical considerations that affect scheduling
-
-You do not need to design every moment around the most restricted person in the group. But you do need to know the shape of the group before you start booking restaurants and activities.
+Put it on your first full night if you can. That's when everyone has arrived, slept, and not yet started a feud. The [energy guide](/guides/nola-group-night-two-energy-management-guide/) explains why night three is a bad place for anything important.
 
 ---
 
-## Step 3: Lock Accommodation First
+## Step 3: One Side of Town Per Day
 
-Everything else in the itinerary depends on where you're staying.
+This is where most New Orleans itineraries break. Each stop looks close on the map, and each move costs a big group far more time than the drive. Beignets, then the Garden District, then City Park, then dinner in the Bywater is four regroupings pretending to be a day.
 
-Your accommodation determines:
-- Which neighborhood you're based in (and therefore which restaurants and activities are convenient)
-- Whether you have a kitchen (which determines how many meals you're cooking vs. eating out)
-- Whether you have a pool (which determines whether "pool day" is a real option)
-- How much space you have (which determines whether group gatherings happen at the villa or elsewhere)
+Pick one row per day:
 
-When the trip goes double-digit, large-group villas are almost always better than scattered hotel rooms. The villa is where the trip actually happens. The bars and restaurants are where you go between returning to the villa — see the full [hotel vs. villa breakdown](/guides/hotel-vs-villa-guide/) if you're still weighing the two.
+| Side of town | Daytime anchor | Evening anchor | The easy add-on |
+|---|---|---|---|
+| **French Quarter and Marigny** | [Royal Street galleries](/guides/nola-art-gallery-guide/) and Jackson Square | [Live music](/guides/live-music-guide/) on Frenchmen Street | Beignets, at an hour without a line |
+| **Garden District and Uptown** | [Garden District walk](/guides/nola-group-garden-district-walking-tour-guide/) | Dinner on or near [Magazine Street](/guides/nola-group-magazine-street-full-day-guide/) | The [St. Charles streetcar](/guides/nola-group-st-charles-streetcar-itinerary/) |
+| **Mid-City** | [City Park](/guides/nola-group-mid-city-city-park-full-day-guide/), the art museum, or both | A neighborhood dinner | A po'boy lunch |
+| **Warehouse District** | The [WWII Museum](/guides/nola-group-wwii-museum-guide/), half a day at least | [Dinner within a few blocks](/guides/nola-group-warehouse-district-dining-guide/) | A [hotel bar](/guides/nola-group-hotel-bar-guide/) |
+| **Bywater** | [Crescent Park](/guides/nola-group-crescent-park-riverside-guide/) and a slow lunch | Wine and music in a backyard | Frenchmen Street, next door in the Marigny |
+| **Out of town** | A [swamp tour](/guides/nola-swamp-tour-guide/) or [day trip](/guides/day-trips/) | Dinner close to where you're sleeping | A nap. That's the add-on |
 
-The field has a few different shapes of it. Bywater houses like The Mazant put the group in one private structure with its own heated pool — Bacchanal Wine, the Marigny, and the French Quarter are all within easy reach. Heirloom's large-format homes across the LGD and Central City are worth checking for the deepest inventory and short-notice availability. The Natchez Vacation Rentals put the group in apartment-style units sharing a saltwater pool and hot tubs — a fit for groups that want their own unit and a pool scene. If the group needs separate bills instead of one shared house, hotel room blocks (The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) work too.
-
-Lock accommodation first — for the largest selection, book 6+ months out. Without it, you're building a schedule that might not work for your actual base. Once it's locked, the [villa arrival and setup guide](/guides/villa-arrival-setup-guide/) covers turning it into a functioning base camp from hour one.
-
----
-
-## Step 4: Identify What Needs Advance Booking
-
-Not everything in New Orleans requires a reservation. But some things do, and the ones that do are usually the anchor experiences.
-
-### Book These Early (6-8 Weeks Out for Peak Season, 2-4 Weeks for Off-Peak)
-
-| Category | What it is | Why it fills |
-|----------|-----------|-------------|
-| Commander's Palace | Classic NOLA fine dining, celebratory | Consistently booked, group tables especially |
-| Large private dining rooms | Any restaurant's private room for 15+ — the [landmark restaurant booking guide](/guides/nola-group-landmark-restaurant-booking-guide/) covers how far ahead the marquee names actually need | One per restaurant, limited inventory |
-| Preservation Hall | Jazz venue, ticketed, capacity is small | Sells out weeks ahead |
-| [Swamp tours](/guides/nola-swamp-tour-guide/) | Private or guided airboat tours | Limited boats and guides |
-| [Second line hire](/guides/second-line-guide/) | Private brass band for a group second line | Best bands book fast |
-| [Cooking classes](/guides/nola-cooking-class-guide/) | Group cooking experiences | Limited class sizes |
-| [Spa days](/guides/spa-wellness-guide/) | Block bookings for a bigger group | Limited appointment windows |
-| Steamboat Natchez | Dinner jazz cruise on the river | Popular, limited group seating |
-
-### Book 1-2 Weeks Out
-
-- Most restaurants for groups of 10-15 (some require this only)
-- Guided neighborhood tours
-- Plantation tours (multiple operators, usually available)
-- Bike or scooter rentals
-
-### Walk-In / No Booking Required
-
-- Most bars and music venues (Frenchmen Street clubs)
-- Jazz in neighborhood bars
-- Café Du Monde
-- Cemetery tours (multiple operators, plenty of availability)
-- Jackson Square
-- Most daytime activities in the neighborhoods
-
-The mistake groups make is booking everything or nothing. Book the things that sell out. Leave the rest flexible.
+One crossing a day is fine: out in the morning, back for the evening. Two is a commute. The [getting-around guide](/guides/transportation-guide/) has the walk times and the van math.
 
 ---
 
-## Step 5: Build the Day Structure
+## Step 4: Check the Day of the Week
 
-Don't build hour-by-hour. Build anchor points per day.
+A perfect plan on the wrong day is a locked door with eighteen people in front of it.
 
-**The 3-anchor model:**
-- **Morning anchor:** Brunch spot, cooking class, a neighborhood walk, recovery pool morning
-- **Afternoon anchor:** Activity, tour, poolside, free explore time
-- **Evening anchor:** The dinner reservation, the music venue, the crawl route
+| Day | Good for | Watch out for |
+|---|---|---|
+| Monday | Red beans and rice, an old wash-day habit that menus still honor | The New Orleans Museum of Art is closed, and so is Parkway's po'boy counter |
+| Tuesday | Swamp tours, the WWII Museum | Parkway and Turkey and the Wolf are both closed |
+| Wednesday | The art museum in the afternoon | It recently listed noon to 7 PM on Wednesdays, so don't send anyone at ten |
+| Thursday | Zydeco night at Rock 'n' Bowl, a long tradition; confirm the band | Not much. Thursday is underrated |
+| Friday | The long lunch, if everyone has landed | Everyone has not landed |
+| Saturday | The big dinner, the late night | The hardest big table of the week |
+| Sunday | [Jazz brunch](/guides/nola-group-jazz-brunch/) and, in season, a neighborhood [second line](/guides/second-line-guide/) | Some restaurants close; so does your window to the airport |
 
-One anchor per time block is enough. What fills the space between anchors takes care of itself. A group of 15 adults will find plenty to do in New Orleans without you scheduling every 20-minute window.
+Hours change, so confirm anything you're building a day around. The WWII Museum opens daily, 9 to 5, except Mardi Gras Day, Thanksgiving, Christmas Eve, and Christmas Day.
 
-### Sample 3-Day Skeleton Structure
-
-**Day 1: Arrival**
-
-| Block | What's happening |
-|-------|-----------------|
-| Afternoon | Arrivals. Grocery run. Villa setup. |
-| Evening | Low-key dinner near the villa or cookout. Everyone's tired from travel. Keep it easy. |
-| Night | Walk the neighborhood. Low-key drinks. Not the big night. |
-
-**Day 2: Full Day**
-
-| Block | What's happening |
-|-------|-----------------|
-| Morning | Late start. Brunch at the villa or a nearby spot. |
-| Afternoon | The anchor activity — neighborhood tour, pool day, swamp tour, whatever fits the group. |
-| Evening | The anchor dinner reservation. Book this ahead. |
-| Night | Frenchmen Street, or wherever the music takes you. |
-
-**Day 3: Wind Down**
-
-| Block | What's happening |
-|-------|-----------------|
-| Morning | The final brunch. This is worth making good. |
-| Afternoon | Free time. Final pool session. Magazine Street if that's the group. |
-| Night | Departures or one more low-key evening. |
-
-This skeleton works for nearly any group. Adjust the specific contents for your trip type.
+Then check the date itself. A parade can put a closed street between you and dinner, and in 2027 the big Carnival parades start January 29 and run through Fat Tuesday, February 9. The [events calendar](/events/) has the rest.
 
 ---
 
-## Handling Mixed Interests
+## Step 5: Book Only What Can Say No
 
-The group that wants to do everything together and the group that allows split afternoons have very different trips.
+Some things will turn a big group away. Book those. The rest of the city is happy to be improvised.
 
-### When Everyone Has Different Preferences
+| Book it | Why | Leave it loose |
+|---|---|---|
+| [Two or three big dinners](/guides/restaurant-guide/) | One long table, everybody wants it | Neighborhood lunches at a counter |
+| Preservation Hall | Small room, tickets sold online only, 45-minute sets | Frenchmen Street clubs |
+| [Swamp tour](/guides/nola-swamp-tour-guide/) | Boats have a seat count | Crescent Park, Jackson Square, City Park |
+| [Cooking class](/guides/nola-cooking-class-guide/) | So do kitchens | The grocery run |
+| [Brass band for a private second line](/guides/nola-jazz-second-line-bookings/) | The band has other plans | The public ones on Sundays |
+| [Cemetery tour](/guides/nola-group-cemetery-tour-guide/) | St. Louis No. 1 requires a licensed guide, and Lafayette No. 1 reopened in October 2026 by booked tour | Looking through the gates |
 
-**The hub-and-spoke model:** The villa is the hub. Every morning and every evening, the group is together. Afternoons are spokes — subgroups do different things and reconvene for dinner.
-
-This is how you handle the situation where half the group wants to do a swamp tour and the other half wants to walk Magazine Street. Both groups go. They're back at the villa by 6. Dinner is at 7:30. Everyone's happy.
-
-The mistake is trying to find the activity that everyone wants to do equally. It doesn't exist for groups larger than 6.
-
-### Non-Negotiables vs. Group Decisions
-
-Before the trip, identify:
-
-1. **Non-negotiables:** Things everyone is expected to attend. The wedding rehearsal. The birthday dinner. The group second line. These are on the calendar and attendance is assumed.
-
-2. **Optional anchors:** Things on the schedule that people can opt out of without it mattering. The afternoon tour. The morning activity.
-
-3. **Fully free time:** No plans. People do what they want. Essential for every trip longer than 48 hours.
-
-Knowing which category each activity falls into prevents resentment. Nobody feels obligated to attend an optional swamp tour. But everyone knows the birthday dinner is non-negotiable.
+Preservation Hall catches people out. It usually posts shows about two weeks before the month begins, so the tickets may not exist yet when you go looking. Put a reminder in your phone and check again. All sales are final, so buy for the people who have paid, not the people who are "ninety percent."
 
 ---
 
-## The Scheduling Order
+## Step 6: Give the Weather an Understudy
 
-Do this in sequence. Getting out of sequence creates conflicts that are hard to unwind.
+From May through September, an afternoon thunderstorm is less a risk than an appointment. Put outdoor anchors in the morning and indoor ones after lunch.
 
-1. **Lock dates and headcount** (the actual, confirmed number)
-2. **Book accommodation**
-3. **Identify the non-negotiable anchor events** (the big dinner, the milestone activity, the ceremony if applicable)
-4. **Book those anchor events** — restaurants, venues, tours
-5. **Build the day skeleton** around the locked anchors
-6. **Fill in optional activities** with the understanding they can flex
-7. **Communicate the plan** in one clean document (not a 40-message thread)
-8. **Do one pre-trip group check-in** — confirm who's flying when, what vehicles are needed, who's handling which logistics
+| If the plan was | Swap in |
+|---|---|
+| Swamp tour | Ask the operator first; many run in light rain. Otherwise, the WWII Museum |
+| Garden District walk | A [cocktail bar](/guides/nola-group-craft-cocktail-bar-strategy-guide/) with enough chairs |
+| Pool afternoon | A [cooking class](/guides/nola-cooking-class-guide/), or cards and somebody's playlist |
+| City Park | The art museum, which is already in it |
 
-### The Clean Communication Rule
-
-Send one document or shared note with the plan. Not a Google Doc that everyone edits into chaos. A clear plan: Here's where we're staying, here's the address, here's arrival day process, here are the reservations I've booked and what they cost, here are the nights that are free.
-
-One source of truth prevents the 2am "what are we doing tomorrow?" WhatsApp spiral — the [group communication guide](/guides/group-communication-guide/) goes deeper on keeping a big group aligned without drowning everyone in messages.
+The [rainy day guide](/guides/rainy-day-guide/) has more. Pick the understudy at home, because eighteen wet people on a sidewalk have never agreed on anything.
 
 ---
 
-## When to Be Flexible
+## Three Skeletons to Steal
 
-The schedule you build at home is not the schedule you'll follow in New Orleans.
+Swap any anchor for another in the same row of the neighborhood table, and the day still works.
 
-**Plan for drift:** Every group runs late. Brunches take longer than expected. People are tired the day after the big night. Build buffer time — at least one afternoon that has nothing on it.
+### The loud weekend (bachelor, bachelorette, birthday)
 
-**Weather pivot:** NOLA has genuine summer rainstorms (afternoon thunderstorms are common May through September) — check the [weather guide](/guides/nola-weather-guide/) before locking outdoor anchors. Have a default indoor option for each afternoon so bad weather doesn't strand the group with no plan.
+| Day | Daytime anchor | Evening anchor |
+|---|---|---|
+| Friday | Arrivals, groceries | Dinner nearby, then Frenchmen Street |
+| Saturday | Late brunch, [pool](/guides/nola-pool-day-guide/) | The big dinner, then the French Quarter |
+| Sunday | Jazz brunch | Airport, quietly |
 
-**Energy management:** The group that went hard on night two may not be ready for the morning activity on day three. Don't schedule anything important before 10am on the morning after a big night.
+### The mixed-age weekend (reunion, family birthday)
+
+| Day | Daytime anchor | Evening anchor |
+|---|---|---|
+| Thursday | Arrivals | Dinner at the house |
+| Friday | City Park and the sculpture garden | Early dinner, music for whoever's still up |
+| Saturday | Streetcar and a Garden District walk | The one big shared meal |
+| Sunday | Group photo, brunch | Departures |
+
+### The first-timers' long weekend
+
+| Day | Daytime anchor | Evening anchor |
+|---|---|---|
+| Thursday | Arrivals | Neighborhood dinner |
+| Friday | French Quarter on foot | Frenchmen Street |
+| Saturday | Swamp tour in the morning | The big dinner |
+| Sunday | Empty. On purpose | A second line if there is one, a porch if there isn't |
+| Monday | One last long breakfast | Departures |
+
+---
+
+## When Half the Group Wants Something Else
+
+Stop hunting for the activity everyone wants equally. It doesn't exist. Sort the plan into three kinds of time and say which is which:
+
+1. **Everyone.** The birthday dinner, the second line, the thing in Step 2. Attendance is assumed.
+2. **Opt-in.** The swamp tour, the museum. Nobody has to explain why they skipped it.
+3. **Nothing.** No plan and no apology.
+
+Split in the daytime and regroup at dinner. Give the regroup a time and a place, not "later." The [split schedule guide](/guides/nola-group-split-schedule-guide/) covers the mechanics, and the [mixed-budgets guide](/guides/multi-group-trip-guide/) covers what to do when the divide is money.
+
+---
+
+## The One-Page Version You Actually Send
+
+One person writes it. Everyone else gets view-only access, which is a kindness. For each day, list:
+
+- The two anchors, with start time and address
+- Whether it's everyone or opt-in
+- What's already paid, and what isn't
+- What time to be ready, which is fifteen minutes before the truth
+- Who to call that isn't you ([hand out roles](/guides/nola-group-trip-roles-assignment-guide/) so this person exists)
+
+Leave the empty afternoon on the page, labeled as empty. Otherwise somebody will helpfully fill it. The [group communication guide](/guides/group-communication-guide/) covers keeping the chat from eating the plan.
 
 ---
 
 ## Pro Tips
 
-1. **Lock accommodation before asking the group's opinion on activities.** Once you know where you're staying, a third of the activity decisions make themselves.
-
-2. **One coordinator makes decisions. Group can advise.** The itinerary built by committee never gets built. One person has final call.
-
-3. **Schedule one night as a "stay in" night.** A cookout at the villa, everyone in at 9pm, conversation and card games. Every group trip has at least one night like this organically — build it in instead of watching it happen accidentally.
-
-4. **Don't plan the last day tightly.** Departures are chaos. People are tired. The morning of checkout is not the time for a 10am swamp tour.
-
-5. **Text confirmations matter.** For every reservation made, confirm it again 48 hours out and save the confirmation number somewhere accessible.
-
-6. **Build in the grocery run as a scheduled item on arrival day.** It's not optional and it takes 60-90 minutes. If it's not on the schedule, it gets deferred and then you're short on supplies for the whole first evening.
-
-7. **Send a one-page summary, not a 20-page itinerary.** The group will not read 20 pages. They'll read one page. Be useful, not comprehensive.
+1. **Plan evenings firmly and mornings loosely.** Dinner has a reservation. Nobody has ever had a reservation for getting out of bed.
+2. **Nothing before 10 AM after the big night.** If the swamp tour only runs early, move the big night.
+3. **Schedule the grocery run.** Arrival afternoon, two people, one list. Unscheduled, it happens at 11 PM and consists of chips.
+4. **Do the music before the crowd-pleaser.** Frenchmen Street first, Bourbon Street second. The reverse order makes Bourbon look worse than it is, which takes some doing.
+5. **Reconfirm every big booking two days out.** Give them the new headcount. There is always a new headcount.
+6. **Cut one thing before you send it.** You already know which one.
 
 ---
 
-## The Anchor Point That Makes Everything Else Work
+## Your Base Decides Half the Itinerary
 
-Your accommodation is the most important planning decision you make. It's where the trip actually lives — the [group booking guide](/guides/group-booking-guide/) walks through locking the rest of the reservations around it once it's set.
+For a big group, where you sleep sets which row of the neighborhood table is free and which ones cost you a caravan. It also decides whether "pool afternoon" and "dinner at the house" are real plans or wishful thinking.
 
-The Revelry's apartment-style floors in Central City work well when subgroups want separate billing under one roof, and hotel room blocks (The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) suit mixed budgets and groups that want their own key.
+- **One shared house** makes nights in and slow breakfasts easy. It also means one front door and a lot of people looking for their shoes.
+- **Apartment-style units or group suites** let the early risers leave without waking anyone. Roami's downtown units and Hotel Perle's suites are examples.
+- **A hotel room block** suits mixed budgets and a plan built around walking out the door. You'll need to find somewhere else to gather.
 
-Lock your accommodation — for the largest selection, book 6+ months out — and the itinerary becomes a lot more straightforward.
+Most ordinary rentals run out of beds well before a big group does, so settle this before you draw up a single day. The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) runs the trade-offs. For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
