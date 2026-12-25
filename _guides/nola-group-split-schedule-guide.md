@@ -11,7 +11,7 @@ The fantasy version of a group trip is everyone doing everything together, the w
 
 In a group of 20 people, you will have night owls and early risers. Budget-constrained and expense-account. People who want swamp tours and people who want pool days. One person who's been to New Orleans six times and one person who's never left their home state. Forcing all of them onto the same schedule makes everyone unhappy to some degree.
 
-The split schedule model acknowledges this reality and plans around it instead of against it.
+The split schedule model acknowledges this reality and plans around it instead of against it. Build the shared parts first with the [itinerary planner](/guides/group-itinerary-builder-guide/), then use this page to split the rest.
 
 ---
 

@@ -11,7 +11,7 @@ Verdict: five days is the right length for a big group in New Orleans. Three day
 
 Groups that land on five days usually fall into two camps: the ones who planned it that way on purpose, and the ones who booked three nights and realized at checkout they'd shortchanged themselves. This itinerary is built for either — it's the extended version of the [3-day itinerary](/guides/itinerary-3-day/), for a group with the extra time to actually settle in rather than just visit. Got more than five days? The [10-day itinerary](/guides/itinerary-10-day/) adds a midpoint day trip and a built-in split day. Still choosing dates? The [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) has the month-by-month verdicts, and the [group trip planning hub](/guides/plan-a-group-trip/) sequences the rest of the decisions.
 
-Wednesday arrival through Sunday departure is the classic format, and the extra two days change the shape of the trip more than you'd expect. By day three you stop feeling like a tourist. That's the whole point of the extra nights.
+Wednesday arrival through Sunday departure is the classic format, and the extra two days change the shape of the trip more than you'd expect. By day three you stop feeling like a tourist. That's the whole point of the extra nights. If you'd rather assemble your own five days, the [itinerary planner](/guides/group-itinerary-builder-guide/) sorts the city by neighborhood and by what's closed on which day.
 
 ---
 
@@ -117,7 +117,7 @@ Royal Street for galleries and street musicians, Jackson Square for the Cathedra
 
 ### 3:00 PM — Garden District
 
-St. Charles Streetcar uptown, off at Washington Avenue. Walk the [Garden District](/neighborhoods/garden-district/): the mansions, the live oak alleys, Lafayette Cemetery No. 1, genuinely atmospheric and reported reopened for guided tours in fall 2026 after a long closure (check current access before counting on getting inside). Streetcar back, or walk Magazine Street on the way.
+St. Charles Streetcar uptown, off at Washington Avenue. Walk the [Garden District](/neighborhoods/garden-district/): the mansions, the live oak alleys, Lafayette Cemetery No. 1, genuinely atmospheric and open again since October 2026, by booked guided tour only. Streetcar back, or walk Magazine Street on the way.
 
 ### 7:00 PM — Dinner
 

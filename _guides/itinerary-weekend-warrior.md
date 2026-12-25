@@ -13,7 +13,7 @@ Most weekend crews lose it anyway. They go out hard Friday, surface at noon Satu
 
 The fix is boring and it works: a quiet Friday at the house, one Saturday morning activity instead of three, one real dinner, and Frenchmen Street as the only big night. Fly in Friday evening, fly out Sunday afternoon, and you get roughly 44 usable hours.
 
-If the group can find another day, the [3-day itinerary](/guides/itinerary-3-day/) breathes better and the [5-day version](/guides/itinerary-5-day/) is the deep dive. If the trip is still at the dates-and-headcount stage, start with the [plan-a-group-trip hub](/guides/plan-a-group-trip/) and come back.
+If the group can find another day, the [3-day itinerary](/guides/itinerary-3-day/) breathes better and the [5-day version](/guides/itinerary-5-day/) is the deep dive. To swap pieces in and out yourself, the [itinerary planner](/guides/group-itinerary-builder-guide/) shows which stops share a side of town. If the trip is still at the dates-and-headcount stage, start with the [plan-a-group-trip hub](/guides/plan-a-group-trip/) and come back.
 
 ## Quick Checklist
 
@@ -132,7 +132,7 @@ Book in advance. Multiple operators run tours. Takes about 3 hours total with tr
 
 **Option B: Garden District Walk**
 
-One of the best free things you can do in New Orleans. Take the St. Charles Streetcar from Canal Street to the Garden District (it runs down St. Charles Avenue). Walk the neighborhood: grand mansions, oak-canopied streets, and Commander's Palace on its corner, worth a walk past even if you're not eating there. Lafayette Cemetery No. 1 across the street was closed for years of repairs and was reported to have reopened in fall 2026 for guided tours, so check current access before promising the group a wander inside. The [Garden District walking tour guide](/guides/nola-group-garden-district-walking-tour-guide/) has a fuller route if your group wants more than the highlights.
+One of the best free things you can do in New Orleans. Take the St. Charles Streetcar from Canal Street to the Garden District (it runs down St. Charles Avenue). Walk the neighborhood: grand mansions, oak-canopied streets, and Commander's Palace on its corner, worth a walk past even if you're not eating there. Lafayette Cemetery No. 1 across the street reopened in October 2026 by booked guided tour only, 16 people at a time, so without a slot you're looking through the gates. The [Garden District walking tour guide](/guides/nola-group-garden-district-walking-tour-guide/) has a fuller route if your group wants more than the highlights.
 
 2-3 hours, almost free ($1.25 streetcar fare each way, exact change), available any time, and genuinely beautiful.
 

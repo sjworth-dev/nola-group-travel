@@ -9,7 +9,7 @@ date: 2026-10-05
 
 New Orleans doesn't need to be sold as a bachelor party destination. You already know. The question is how to run three days well for the whole crew without the whole thing collapsing into chaos on Day 1 and everyone spending Day 2 in bed.
 
-This is the itinerary. Steal it. Adjust for your group. Run it. If you're still deciding dates and dividing up who's booking what, the [group trip planning hub](/guides/plan-a-group-trip/) sequences those decisions before you get to day-by-day mode. For the fuller playbook this itinerary is built from — group dynamics, budget scripts, the whole framework — see the [main bachelor party guide](/guides/bachelor-party/).
+This is the itinerary. Steal it. Adjust for your group (the [itinerary planner](/guides/group-itinerary-builder-guide/) shows what you can swap without crossing town twice). Run it. If you're still deciding dates and dividing up who's booking what, the [group trip planning hub](/guides/plan-a-group-trip/) sequences those decisions before you get to day-by-day mode. For the fuller playbook this itinerary is built from — group dynamics, budget scripts, the whole framework — see the [main bachelor party guide](/guides/bachelor-party/).
 
 ---
 
