@@ -4,6 +4,9 @@ Append-only history. The live ROADMAP.md keeps only the current backlog; every c
 
 ## Done
 
+- 2026-12-25 — `_guides/group-itinerary-builder-guide.md` (refresh)
+- 2026-12-25 — `_guides/nola-group-cemetery-tour-guide.md` (fix: rebuilt around current access rules)
+- 2026-12-25 — `_guides/nola-group-new-orleans-cemetery-picnic-guide.md` (fix: rebuilt around current access rules)
 - 2026-09-25 — `_guides/nola-group-crawfish-etiquette-guide.md` (refresh)
 - 2026-09-25 — `_guides/nola-group-new-orleans-vs-kansas-city-guide.md` (interlink)
 - 2026-09-25 — `_guides/nola-group-sunday-structure-guide.md` (property balance fix)
@@ -2733,3 +2736,11 @@ Append-only history. The live ROADMAP.md keeps only the current backlog; every c
 2026-12-25 02:03 UTC — seo: interlink `bachelorette-party.md`, `bachelor-party.md`, `mardi-gras-group-guide.md`, `itinerary-3-day.md`, `french-quarter-fest.md`, `family-reunion.md` → getting-around guide. Body only.
 2026-12-25 02:03 UTC — fix: property balance sweep — no-op; remaining Castleday/Syd hits are the neutral home-neighborhood mentions (bywater, bywater-deep-dive, lower-garden-district) plus the where-to-stay field page.
 2026-12-25 02:03 UTC — backlog: no changes; Up Next empty. For a human: recheck the St. Charles construction notes (transportation, streetcar itinerary, riverbend-carrollton) in early 2027. Whether the Blue Bikes service area reaches Audubon Park was not confirmed; one tourism page puts the hubs between Jackson Avenue and St. Roch. Other pages still give shorter Bywater-to-Frenchmen walk times (10–15 min). Jekyll isn't installed in the run environment, so pages were link-checked but not built. Next oldest: `group-itinerary-builder-guide.md` (2026-08-21).
+
+2026-12-25 14:03 UTC — note: `## Up Next` empty, so no new page (human-gated; ROADMAP.md governs over the runner prompt's new-page/backlog instruction). Refresh queue fully checked, oldest-dated fallback used.
+2026-12-25 14:03 UTC — expand: refresh `group-itinerary-builder-guide.md` (oldest, 2026-08-21) — rebuilt from generic scheduling advice into a New Orleans planner: anchors by trip length, one side of town per day, day-of-week closures, bookable vs. loose, rain swaps, three skeletons. Title/description now target "new orleans itinerary planner". Lead-time tables removed per the lead-time rule. Preservation Hall policy from its FAQ; NOMA and WWII Museum hours from their own pages (Dec 2026). Lodging neutral (no Castleday/Syd).
+2026-12-25 14:03 UTC — fix: Lafayette Cemetery No. 1 is guided-tour-only since reopening Oct 1, 2026 (WVUE via WLOX: six tours a day, 16 max; PRC page as quoted in search: $30 adults, $15 ages 6–12). `nola-group-cemetery-tour-guide.md` had called it "No. 4", free, no reservation; rebuilt. `nola-group-new-orleans-cemetery-picnic-guide.md` was premised on free entry and put Coliseum Square half a block away (it is in the Lower Garden District, roughly a mile by estimate); rebuilt, URL kept, title/description changed. Same correction in the Garden District walking tour, walking tour, haunted history, ghost tour, streetcar, architecture, jazz brunch, Quarter-vs-Garden-District, 3-day, 5-day and 48-hour guides, and `garden-district.md`, `garden-district-deep-dive.md`, `lower-garden-district.md`.
+2026-12-25 14:03 UTC — fix: `itinerary-3-day.md` still said Café Du Monde is open 24 hours; corrected.
+2026-12-25 14:03 UTC — seo: interlink `itinerary-3-day.md`, `itinerary-5-day.md`, `itinerary-weekend-warrior.md`, `bachelor-party-itinerary.md`, `nola-group-split-schedule-guide.md` → itinerary planner.
+2026-12-25 14:03 UTC — fix: property balance sweep — no-op; remaining Castleday/Syd hits are one neutral mention each on bywater, bywater-deep-dive, lower-garden-district, plus the where-to-stay field page. Proposal left in Up Next: Mazant, Heirloom, and Revelry are now the over-represented names.
+2026-12-25 14:03 UTC — backlog: no active items added. For a human: prcno.org blocked automated reads, so confirm Lafayette tour prices and private-group options there; the St. Louis No. 1 cap (20) and price range come from ticket resellers. Jekyll isn't installed in the run environment, so pages were link-checked but not built. Next oldest: `large-group-golf-guide.md` (2026-08-21).
