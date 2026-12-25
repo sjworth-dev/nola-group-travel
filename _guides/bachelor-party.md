@@ -196,7 +196,7 @@ Worked example for a crew of twelve at mid-range: roughly $725–1,075 each, so 
 
 3. **Bring some cash.** Tip jars, band buckets, and the occasional cash-preferred dive bar — and bar ATMs charge like they know it.
 
-4. **Rideshare everywhere.** Nobody drives. Open containers don't ride along either — that's a real violation, not a vibe.
+4. **Rideshare everywhere.** Nobody drives. The [getting-around guide](/guides/transportation-guide/) covers which nights deserve a van instead. Open containers don't ride along either — that's a real violation, not a vibe.
 
 5. **Activity first, then wrecked.** Golf, boats, and swamps happen morning of day 2, before anyone is a casualty.
 

@@ -104,7 +104,7 @@ Uber and Lyft operate during Mardi Gras but with major caveats:
 
 ### The Streetcar
 
-The St. Charles Streetcar runs through the heart of the parade action. It's slow, it stops during parade closures, but it works — and it doesn't surge price. For $1.25, a group can get along the parade route without fighting for rideshare.
+The St. Charles Streetcar runs through the heart of the parade action. It's slow, it stops during parade closures, but it works — and it doesn't surge price. For $1.25, a group can get along the parade route without fighting for rideshare. The [getting-around guide](/guides/transportation-guide/) has the lines, passes, and walking times.
 
 That said: streetcars get very crowded during peak periods. For a group of 20, it's not always practical.
 

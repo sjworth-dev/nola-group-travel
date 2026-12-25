@@ -184,7 +184,7 @@ Once the headcount passes ten, logistics change. Want a fancier night for the br
 
 - **Accommodations:** only a short list of properties legally fits a double-digit group — compare them in the [where-to-stay guide](/where-to-stay/) and book before anything else
 - **Restaurants:** Call ahead. A group this size needs private dining or a reserved section. The [large group seating strategy guide](/guides/nola-group-large-group-seating-strategy-guide/) covers what to ask when you call and how to seat the whole crew when there's no private room.
-- **Transportation:** Two rideshares minimum, always. Consider a party bus for the big night, and remember drinks don't ride along — open containers in vehicles are a real violation, not a vibe.
+- **Transportation:** Two rideshares minimum, always. Consider a party bus for the big night (the [getting-around guide](/guides/transportation-guide/) shows when one beats a string of cars), and remember drinks don't ride along — open containers in vehicles are a real violation, not a vibe.
 
 ## Pro Tips
 

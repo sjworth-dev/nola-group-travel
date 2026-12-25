@@ -223,7 +223,7 @@ If the crew needs a break from FQF crowds, the free, walkable [Freret Street Fes
 
 ### Getting Around
 
-The French Quarter is walkable from almost any city-center accommodation. You do not need to rent cars for FQF — in fact, don't. Parking is a disaster during the festival and you won't use a car.
+The French Quarter is walkable from almost any city-center accommodation. You do not need to rent cars for FQF — in fact, don't. Parking is a disaster during the festival and you won't use a car. The [getting-around guide](/guides/transportation-guide/) covers walking times and streetcar passes.
 
 **From downtown/CBD:** Walk
 **From the Marigny/Bywater:** Walk upriver across Esplanade Avenue, or take a rideshare

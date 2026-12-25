@@ -45,7 +45,8 @@ Adjust the activities to match your group's personality. If your group hates mus
 Most groups arrive Thursday afternoon or evening. Direct flights into Louis Armstrong New Orleans International Airport (MSY) take roughly 2.5-4 hours from many US cities. The full breakdown lives in the [airport transfer guide](/guides/nola-airport-transfer-guide/).
 
 **Airport transfer logistics:**
-- Individual rideshares: 20-25 minutes, roughly $35-50 each way, depending on demand
+- Individual rideshares: about half an hour in light traffic, and roughly $35-50 each way, depending on demand
+- Taxis: a fixed $15 a head for three or more to the CBD, with no surge. The [getting-around guide](/guides/transportation-guide/) compares the two for a full crew
 - For a bigger crew: charter a 12-15 passenger van. Easier, comparable cost. See the [ride-share master guide](/guides/nola-group-ride-share-master-guide/) for the full breakdown of when a van beats individual cars.
 - Early arrivals can get groceries while waiting for the rest of the group.
 

@@ -182,7 +182,7 @@ Not sure whether to hire a private chef or cook yourselves? The [private chef vs
 **Second biggest:** Cooking most meals at the house. Restaurant meals for 20 add up fast.
 
 **Free activities:**
-- Streetcar rides (a few dollars at most; check current fares)
+- Streetcar rides ($1.25 each, or $3 for an all-day pass; the [getting-around guide](/guides/transportation-guide/) explains the lines)
 - Walking tours (self-guided)
 - City Park (free)
 - French Quarter wandering (free)
