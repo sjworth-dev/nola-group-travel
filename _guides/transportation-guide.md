@@ -4,247 +4,245 @@ description: "Streetcars, rideshares, walking, and the airport run — how a big
 category: "Planning & Logistics"
 card_title: "Getting Around"
 card_description: "Streetcars, rideshare math, party buses. How to move large groups without losing anyone."
-date: 2026-08-20
+date: 2026-12-25
 ---
 
-**The short answer:** getting around New Orleans is walking plus a $1.25 streetcar plus rideshares — in that order. The core neighborhoods are flat and closer together than the map suggests, the streetcar covers the St. Charles and Canal corridors for pocket change ($3 buys an unlimited day pass), and rideshares fill the gaps. A big group adds two wrinkles: the airport run needs a plan, and a night out for the whole crew is charter-van math, not five-Ubers math.
+**The short answer:** getting around New Orleans is walking first, a $1.25 streetcar second, and rideshares for everything else. You don't need a rental car. The visitor neighborhoods are flat and close together, and a day of unlimited streetcars costs $3.
 
-Transportation is where group trips fall apart. Someone's always waiting. The Uber math doesn't work. You spend 20 minutes coordinating cars to go somewhere 10 minutes away. If you plan it right, you'll spend almost no time thinking about it. If you don't, you'll spend the whole trip in a group chat arguing about who's paying for the surge.
+A big group changes two things. The airport run needs a plan, and any night when everyone is going to the same place at the same time is a job for one van, not five Ubers.
+
+The rest is discipline. Groups don't lose an hour because the city is hard to cross. They lose it on a sidewalk, while four people order cars and one goes back for a phone charger.
 
 ## Quick Checklist
 
-- [ ] Book airport transfers in advance — don't assume rideshare will work for a group of 20
-- [ ] Load a transit card (Jazzy Pass) for streetcar use — saves per-ride fees for multiple days
-- [ ] If you're doing Mardi Gras or Jazz Fest, research parade route closures before you arrive
-- [ ] For groups of 15+, get a party bus or van charter quote — it's often cheaper than the Uber math
-- [ ] Establish a default meeting point for nights out when the group splits
-- [ ] Rent bikes for at least one day — New Orleans is flat and biking changes how you see the city
+- [ ] Put one person in charge of moving the group, before the trip
+- [ ] Collect everyone's flight times, then decide between cabs, cars, and a van
+- [ ] Have everyone download the Le Pass app for streetcar fares
+- [ ] Check the parade calendar if you're coming between early January and Fat Tuesday
+- [ ] Get a charter quote for any night the whole crew moves together
+- [ ] Name a meeting spot each night, for when the group splits
+- [ ] Leave the rental car out of the budget
 
 ---
 
-## Getting From the Airport (MSY) Into New Orleans
+## Which Ride for Which Trip
 
-Louis Armstrong New Orleans International Airport (MSY) is about 15 miles west of downtown. It's not walkable or streetcar-accessible from downtown. You need a plan.
+| The trip | Take | Why |
+|---|---|---|
+| Around the French Quarter, or on to Frenchmen Street | Your feet | Nothing with wheels is faster |
+| Garden District, Uptown, Audubon Park | St. Charles streetcar | The ride is half the point |
+| City Park and the art museum | Canal streetcar marked "City Park" | One seat from downtown |
+| Dinner across town, small party | Rideshare | Two cars, no thinking |
+| The whole crew, one venue, Saturday night | Chartered van or bus | One vehicle, one price, nobody left behind |
+| After a parade, Jazz Fest, or a Saints game | Walk first, then ride | The cars can't reach you anyway |
+| Swamp, River Road, the beach | Charter, or a tour with pickup | Nobody has to stay sober and drive |
 
-### Options
+---
 
-**Rideshare (Uber/Lyft)**
+## From the Airport (MSY) to the City
 
-Works fine for groups of 1-4. For a group of 15-30, you're looking at 4-8 cars dispatched to the same departure area, coordinating timing, and potentially waiting 20-30 minutes during peak periods.
+The airport is about 15 miles west of downtown, in Kenner. No streetcar goes there. Give it half an hour in light traffic and a good deal longer on a Friday afternoon.
 
-Cost: Roughly $35-55 per car under normal conditions. Multiply by number of cars. Surge pricing can push this significantly higher during holidays or festivals.
+### Taxi: The One Nobody Considers
 
-**Taxi**
+The fare to the Central Business District is fixed: **$36 for one or two passengers, $15 a head for three or more**. No surge, whatever the weekend. Cabs load on the arrivals curb outside baggage claim Door 7.
 
-The underrated airport option, because the price is set by the city: a **flat $36 from MSY to downtown for one or two passengers, or $15 per person for three or more**. No meter anxiety, no surge. Four people in one cab is $60, guaranteed, which routinely beats a surged rideshare. The taxi staging area at MSY is clearly marked.
+### Rideshare
 
-**Pre-arranged van or shuttle**
+Uber lists an average of about $44 for an UberX from the airport into the city. That's a year-round average, so expect more on a festival weekend. Pickup is on the middle curb outside baggage claim. A standard car takes four people on paper and rather fewer once everyone's luggage shows up.
 
-For groups of 10+, this is usually the right answer. Several companies offer group airport transfers with vans, SUVs, or small buses. You know your cost in advance, everyone travels together or in coordinated vehicles, and you don't have to manage surge pricing.
+### Van or Minibus
 
-Book these in advance — same day availability is not guaranteed, especially during Jazz Fest, Mardi Gras, or Fourth of July weekend.
+The right call when most of the crew lands within a couple of hours of each other. You know the price in advance and everyone arrives together. Tell the company how many bags you have, not just how many people.
 
-**Party bus or charter coach**
+### The Bus
 
-For groups of 20-30, chartering a vehicle for airport pickup is efficient and sometimes cost-competitive with multiple rideshares. You arrive together, you leave together. Worth pricing out.
+It exists, and it's $1.25. The RTA's **202 Airport Express** runs between the airport and downtown, roughly hourly, with stops along Poydras Street. Fine for one thrifty friend with a backpack. Not for twenty people with roller bags.
 
-### Airport Transfer Cost Comparison
+### What It Costs
 
-| Method | Group of 10 | Group of 20 | Group of 30 |
-|--------|-------------|-------------|-------------|
-| Rideshare (standard) | $105-165 (3 cars) | $210-330 (6 cars) | $280-440 (8 cars) |
-| Pre-arranged van | $120-200 (2 vehicles) | $200-350 | $300-500 |
-| Charter bus/coach | N/A | $250-400 | $300-450 |
+| Method | Ten people | Twenty people | Thirty people |
+|---|---|---|---|
+| Taxi, at $15 each | $150 | $300 | $450 |
+| UberX, at the $44 average | $132 (3 cars) | $220 (5 cars) | $352 (8 cars) |
+| Airport bus | $12.50 | $25 | $37.50 |
+| Van or minibus | Get a quote | Get a quote | Get a quote |
 
-*Ranges are estimates based on typical market rates; always get current quotes.*
+*Before tips. The rideshare row assumes four to a car and no surge, which is optimistic with checked bags. Get the van quote, then compare it with the taxi row, because the taxi price is the one that won't move.*
+
+Flights scattered across a whole day? Skip the van and let each wave take a cab. The [airport transfer guide](/guides/nola-airport-transfer-guide/) covers staggered arrivals, luggage math, and the trip home.
 
 ---
 
 ## Getting Around New Orleans by Streetcar
 
-The St. Charles Streetcar is one of the oldest continuously operating streetcar lines in the world, and it's a legitimate mode of transport — not just a tourist attraction.
+Cheap, slow, and lovely. Take it when the ride is part of the plan, not when you have a reservation in twenty minutes.
 
-### The Lines
+### The Lines Worth Knowing
 
-**St. Charles Line:** Runs from Canal Street through the Central Business District, up St. Charles Avenue through the Garden District, and out to Carrollton/Uptown. This is the most useful line for visitors, and it skirts the Lower Garden District — one reason that neighborhood works so well as a group base.
+| Line | Where it goes | Use it for |
+|---|---|---|
+| 12 St. Charles | Canal Street up St. Charles Avenue to the Riverbend | Garden District, Uptown, Audubon Park |
+| 47 Canal/Cemeteries | Length of Canal Street | Mid-City, the cemeteries |
+| 48 Canal/City Park | Canal Street, then up Carrollton Avenue | City Park, the art museum |
+| 49 Riverfront | French Market to the Convention Center | Saving tired feet along the river |
+| 46 Rampart | The edge of the Quarter and Tremé toward Elysian Fields | The back of the Quarter |
 
-**Canal Street Line:** Runs along Canal Street from the river into Mid-City. Connects to the French Quarter area at the river end.
+**Read the sign on the Canal cars.** The 47 and the 48 share most of their route and then split. Half of every group ends up at a cemetery when it wanted a sculpture garden.
 
-**Riverfront Line:** Short loop along the river near the French Quarter. More scenic than functional.
+**Construction on the St. Charles line:** as of this update, streetcars run between Canal Street and the Riverbend, and a bus covers the last stretch up Carrollton to Claiborne. Work was expected to take about six months from summer 2026, so it may be done by the time you arrive. It doesn't touch anything most visitors ride for. Check the RTA's alerts before you go.
 
-### Streetcar Logistics for Groups
+### Fares
 
-A full group doesn't fit on one car at once during peak hours. Plan for 2-3 boarding attempts, or use the streetcar for 2-4 people at a time while the rest walk or rideshare.
+| Fare | Price | Buy it if |
+|---|---|---|
+| Single ride | $1.25 | You're riding once or twice that day |
+| 1-day Jazzy Pass | $3 | You're riding three times or more |
+| 3-day Jazzy Pass | $8 | You're based near a line for a long weekend |
+| 7-day Jazzy Pass | $15 | You're staying the week |
 
-**Fares:** A single ride is **$1.25** (exact change — operators don't make change). The better move for a multi-day trip is a **Jazzy Pass**: $3 for one day, $9 for three days, $15 for five, unlimited rides on every streetcar, bus, and ferry. Buy it in the Le Pass app or at ticket machines at major stops — the app version means twenty people don't need twenty exact-change moments.
+Passes cover buses, streetcars, and ferries. You can pay cash on board, but it has to be exact, and drivers don't make change. Use the Le Pass app, and have everyone set it up before they reach the stop. Twenty people hunting for a quarter is how you make enemies of a whole streetcar.
 
-**Travel time:** The St. Charles line is slow. It stops at every block. Plan 30-45 minutes to get from the Lower Garden District to Canal Street — longer during rush hour or Mardi Gras season. It's beautiful and comfortable. It's not fast.
+### Riding With a Crowd
 
-**Best for:** Morning and daytime travel. Getting to the French Quarter. Reaching Commander's Palace or Magazine Street without a car.
+- **Split up.** Half the crew takes this car, half takes the next. Agree on the stop where you'll meet.
+- **Ride mid-morning on a weekday** if you want seats together.
+- **Give it 45 minutes** from Canal Street to the Riverbend, and more when it's busy.
+- **Anyone using a wheelchair** should plan around the red cars on the Canal and Riverfront lines. Most of the green St. Charles cars can't take a chair. The [accessible group guide](/guides/accessible-group-guide/) goes further.
 
----
-
-## Getting Around New Orleans by Rideshare
-
-Uber and Lyft work well in New Orleans during normal conditions. Several important caveats for large groups:
-
-### The Math Problem
-
-Every rideshare car takes 4 passengers maximum. A group of 20 needs 5 cars. Dispatching 5 cars at once from the same address usually works — apps allow this — but it takes coordination and adds up fast.
-
-**Strategy:** Designate one person to manage the rideshare queue. They order all cars, assign passengers, and track ETAs. One person doing this efficiently beats five people ordering simultaneously.
-
-### When Rideshare Breaks Down
-
-- **After parades (Mardi Gras):** Every car in the city is in demand when a major parade ends. Wait times spike, prices surge. Walk if you're within a mile. The [Mardi Gras group guide](/guides/mardi-gras-group-guide/) covers the parade calendar and viewing-spot logistics in more depth.
-- **After Jazz Fest:** Same problem, every evening. Build 45 minutes of buffer into your post-festival logistics — the [festival exit strategy guide](/guides/nola-group-festival-exit-strategy-guide/) covers rideshare timing and pickup zones for Jazz Fest, Voodoo Fest, and French Quarter Fest specifically.
-- **Parade route closures:** Drivers literally cannot cross active parade routes. Your car cannot pick you up from the other side of St. Charles Avenue while the parade is running.
-- **Major game nights:** Saints games at the Superdome draw 70,000 people. Post-game rideshare is chaotic.
-- **Festival weekends generally:** Fourth of July weekend, Jazz Fest, Mardi Gras, French Quarter Fest — expect 2-4x normal prices at peak times.
-
-### Rideshare Best Practices for Groups
-
-1. Pre-order rideshare for fixed-time events (airport departures, dinner reservations) rather than ordering on the fly
-2. Walk first, Uber second — in the core neighborhoods, most things are within 20 minutes on foot
-3. Use Uber XL or Lyft XL for groups of 5-6 to reduce the number of cars
-4. Budget surge pricing into your trip — 2x is typical on weekends, 4-5x is possible during major events
-
-For the full math on splitting a big group across multiple cars — dispatch order, who rides with whom, and when a charter van beats five separate rideshares — see the [rideshare master guide](/guides/nola-group-ride-share-master-guide/).
-
----
-
-## Charter Buses and Party Buses
-
-The [charter bus guide](/guides/nola-group-charter-bus-guide/) has the full cost-per-person math and the French Quarter loading-zone reality; the short version follows.
-
-For groups of 15-30, chartering a vehicle is often the right answer — not just for going out, but for the whole trip.
-
-### What's Available
-
-**Sprinter vans (8-14 passengers):** The workhorse option. Comfortable, fits most of a group, works for airport transfers, day trips, and nights out.
-
-**Party buses (15-30+ passengers):** Full entertainment setup — usually sound system, lighting, bar setup. More expensive, more fun for the right occasion. Common for Mardi Gras, bachelorette parties, and groups who want to move as a single unit.
-
-**Charter coaches:** For 30+ people or day trips out of the city (plantation tours, swamp tours, casino day trips). Most day-tour operators can accommodate large groups with coach booking.
-
-### When to Charter
-
-| Occasion | Why Charter Makes Sense |
-|----------|------------------------|
-| Airport arrival/departure | Everyone together, known cost |
-| Mardi Gras parades | Gets group to route, avoids parking and rideshare issues |
-| Evening nights out | One vehicle, no one left behind, designated driver built in |
-| Day trips (swamp, plantation, etc.) | Most tour operators prefer or require it for 20+ |
-| Saints game | Drop-off close to Superdome, pick up after |
-
-### Booking Charters
-
-Book directly with local companies — not through generic national sites. Local operators know the streets, the parade routes, and the event schedules. For Mardi Gras specifically, charter buses book out months in advance.
-
----
-
-## Biking
-
-New Orleans is unusually bikeable for a Southern city. It's flat, the neighborhoods are compact, and several major streets have dedicated bike lanes.
-
-### Why Groups Should Bike At Least One Day
-
-Biking through the Bywater, the Garden District, or along Esplanade Avenue reveals a version of the city you don't see from a car window. Many of the best blocks in New Orleans are residential — the architecture, the front porches, the overgrown gardens — and biking lets you move through them at a pace that makes sense.
-
-**Blue Bikes (the city's bike share):** Stations throughout the core neighborhoods, reasonable day rates. Good for individuals and pairs, but coordinating fifteen bikes takes time.
-
-**Rental shops:** Several shops in the Quarter, Marigny, and elsewhere rent bikes by the day. For a group, call ahead to reserve enough bikes.
-
-**Best bike routes:**
-- St. Charles Avenue to Audubon Park (beautiful, mostly flat)
-- Esplanade Avenue from the French Quarter toward City Park
-- The river road in the Bywater toward the Lower Garden District
-- Magazine Street (bike lane, good for a long afternoon)
+To build a whole day on it, use the [St. Charles streetcar itinerary](/guides/nola-group-st-charles-streetcar-itinerary/).
 
 ---
 
 ## Getting Around New Orleans on Foot
 
-Do it more than you think you will.
+Do this more than you think you will. There are no hills, and the best parts of the city are between the places you were going.
 
-New Orleans' core neighborhoods are closer together than they look on a map. The city is also flat — no hills to account for.
+| From | To | Rough walk |
+|---|---|---|
+| French Quarter (Jackson Square) | Frenchmen Street | 10–15 min |
+| French Quarter (Canal Street side) | Superdome | 15–20 min |
+| Lower Garden District | Warehouse District museums | 10–15 min |
+| Lower Garden District | French Quarter (Canal Street side) | 25–30 min |
+| Bywater | Frenchmen Street | 15–20 min |
+| Bywater | French Quarter (Jackson Square) | 25–35 min |
 
-### Key Walking Distances from Central Neighborhoods
+*Measured from roughly the middle of each neighborhood. A big group walks slower than any of these.*
 
-| From | To | Walk Time |
-|------|-----|-----------|
-| Lower Garden District | French Quarter | 15-20 min |
-| Lower Garden District | Warehouse District | 10-15 min |
-| Bywater | Frenchmen Street | 10-15 min |
-| Bywater | French Quarter | 25-30 min |
-| French Quarter | Frenchmen Street | 5-10 min |
-| Garden District | Commander's Palace | 5 min |
-| CBD | Superdome | 10 min |
-
-Walking in New Orleans: watch the sidewalks. They're uneven. The city's root systems have pushed up pavement throughout the older neighborhoods. At night, stick to lit streets. The core neighborhoods are safe — exercise the same awareness you would in any major city.
+Two warnings. The sidewalks are a wreck, because oak roots always win, so save the heels for dinner. And late at night, stay on busy, lit streets and walk together; the [group safety guide](/guides/nola-group-safety-guide/) has the sensible version of that talk.
 
 ---
 
-## Driving Your Own Vehicles
+## Getting Around New Orleans by Rideshare
 
-If your group is driving to New Orleans rather than flying:
+Uber and Lyft work well here on an ordinary night. With a crowd, the trick is ordering fewer cars and ordering them in one go.
 
-**Parking near the French Quarter:** Expensive, limited, frustrating. Use a parking garage on the CBD/Quarter border rather than searching for street parking.
+- **One dispatcher.** They count heads, say who's in which car, and text the drop-off.
+- **Order the bigger car.** An UberXL is sold for up to six, which turns five cars into four for a party of twenty.
+- **Send the first car early.** Someone has to hold the table.
+- **Drinks stay behind.** Your go-cup is legal on the sidewalk and not in an Uber. The [open container guide](/guides/nola-group-open-container-law-guide/) explains the line.
 
-**Parking near a Lower Garden District rental:** Easier than downtown — street parking is generally available in the surrounding residential blocks.
+### When the Apps Let You Down
 
-**Parking near a Bywater rental:** The Bywater is a residential neighborhood with more available street parking than the tourist zones, though it varies block to block.
+| Situation | What happens | What to do |
+|---|---|---|
+| A parade is rolling | Drivers can't cross the route | Walk to the side you need before you order |
+| Jazz Fest lets out | Everyone orders at once | Linger, or use the official shuttle; see the [exit strategy guide](/guides/nola-group-festival-exit-strategy-guide/) |
+| A Saints game ends | Gridlock around the Superdome | Walk toward the Quarter, eat, then order |
+| Saturday, around midnight | Surge | Head home in small waves |
 
-**Game days and festival weekends:** Don't drive to the French Quarter or CBD. Seriously.
-
-**The rule:** Park once at your accommodation and leave the cars there. Walk, streetcar, and rideshare. Parking a large group's worth of vehicles in New Orleans for a weekend is expensive and unnecessary. The [parking guide](/guides/nola-group-parking-guide/) covers garage-vs-street tradeoffs, towing enforcement, and how event-day closures turn a legal spot into a tow-away zone.
+For who rides with whom, surge windows, and the point where a van wins, read the [rideshare master guide](/guides/nola-group-ride-share-master-guide/).
 
 ---
 
-## Day Trips from New Orleans
+## Vans, Party Buses, and Coaches
 
-For groups who want to leave the city for a day:
+If the whole crew is going to one place and coming back together, price a charter. It's often close to the cost of the cars, and you buy back the half hour of standing around.
 
-| Destination | Drive Time | What It Is |
-|-------------|-----------|------------|
-| Swamp tours (Honey Island, Jean Lafitte) | 30-60 min | Airboats, alligators, bayou wildlife |
-| River Road plantations | 45-75 min | Antebellum plantation history, several sites |
-| Avery Island | 2 hours | Tabasco factory, beautiful wildlife refuge |
-| Baton Rouge | 1 hour | State capital, LSU, different Louisiana flavor |
-| Gulf Coast beaches | 1-2 hours | Mississippi Gulf Coast, cleaner than you'd expect |
+| Vehicle | Roughly fits | Good for |
+|---|---|---|
+| Sprinter van | 8–14 | Airport runs, dinners, narrow streets |
+| Party bus | 15–30 | The big night, when the ride is part of it |
+| Coach | 30 and up | Weddings, day trips, conferences |
 
-For groups of 15+, chartering a coach or van for day trips is usually more practical than multiple cars.
+**Expect a minimum.** Three or four hours is common, so a ten-minute hop to dinner is a bad use of one. Save it for a night with several stops, a game, or a day out of town.
+
+**Ask where it can stop.** A full-size bus can't pull up on most French Quarter blocks. Agree on a corner with the driver first. The [charter bus guide](/guides/nola-group-charter-bus-guide/) has the loading rules and the questions to ask before you pay a deposit.
+
+---
+
+## Biking
+
+New Orleans is flat, which makes it easy riding, and potholed, which makes it interesting. For a couple of hours in good weather it's the best way to see the residential streets.
+
+**Blue Bikes**, the city's bike share, suits two or three people making short trips. It does not suit a crowd. It costs $1 to unlock plus 35 cents a minute, and each account can rent only one bike. An hour runs $22 a person, and all twenty of you need your own login.
+
+**A rental shop is the group answer.** Call ahead, reserve the number you need, and ask for helmets and locks. Or take a guided ride and let someone else count heads. The [group bike tour guide](/guides/nola-group-bike-tour-guide/) has routes.
+
+---
+
+## Should You Rent a Car?
+
+No. You'll pay to park it, you'll move it for a parade, and it will spend the weekend being looked at.
+
+If some of you are driving in anyway:
+
+- Park once, at your lodging, and ask the host exactly where that is
+- Use a garage near Canal Street for a Quarter visit; don't circle for a street spot
+- During Carnival, find out whether your block is on a parade route, or you'll meet the tow lot
+
+The [parking guide](/guides/nola-group-parking-guide/) has the garage-versus-street decision and how event closures work.
+
+---
+
+## Day Trips Out of Town
+
+| Destination | Drive | Get there by |
+|---|---|---|
+| Swamp tours | 30–60 min | Tour with hotel pickup, or a van |
+| River Road plantations | 45–75 min | Van or coach |
+| Baton Rouge | About 90 min | Van |
+| Mississippi beaches | 1–2 hours | Van |
+
+One vehicle beats a convoy. The [swamp tour guide](/guides/nola-swamp-tour-guide/) and [River Road guide](/guides/nola-group-nola-day-trip-river-road-guide/) cover the two best reasons to leave town, and the [day trips guide](/guides/day-trips/) has the rest.
+
+---
+
+## If You're Here for a Big Weekend
+
+Normal rules stop working when the city shuts streets.
+
+- **Carnival:** Fat Tuesday is February 9, 2027, and the big St. Charles parades start January 29. On parade days the streetcar stops for the route and cars can't cross it. Sleep on the side of the route where you plan to spend the day. The [Mardi Gras group guide](/guides/mardi-gras-group-guide/) has the details.
+- **French Quarter Fest:** April 8–11, 2027. Walk in, or ride a streetcar to Canal and walk from there.
+- **Jazz Fest:** April 22–25 and April 29–May 2, 2027, at the Fair Grounds. Going is easy. Leaving is the hard part, so decide how before you're standing on the curb with everyone else.
+
+The [events calendar](/events/) lists the rest of the year.
 
 ---
 
 ## Pro Tips
 
-1. **Walk during the day, rideshare at night.** Daytime walks are pleasant and free. Post-midnight, getting a group of 20 home is worth the Uber math.
-
-2. **One person manages group transportation.** Designate them before the trip, not in the moment.
-
-3. **Never try to cross an active parade route.** Wait for the float gap or go around.
-
-4. **Get on the streetcar at least once.** The St. Charles line is a genuine New Orleans experience. Do it on a weekday afternoon when it's not crowded.
-
-5. **Don't rent a car for the whole trip.** You won't use it. You'll pay to park it. Just don't.
-
-6. **Budget for surge pricing.** It's real, it's significant on weekends, and planning for it removes the stress.
-
-7. **Frenchmen Street is walkable from the Bywater.** If your group is based in the Bywater, the best music scene in the city is a 10-15 minute walk. That fact alone changes the transportation math for music nights.
+1. **Leave in waves.** Tell the slow half a time that's fifteen minutes earlier than the truth.
+2. **Walk there, ride home.** Everyone's cheerful at seven and useless at one.
+3. **Pin the address.** Send your lodging's exact location to the whole group on day one, for whoever's phone is at four percent.
+4. **Pick a corner, not a bar.** "Outside, at the corner" works even when the bar is full.
+5. **Use one card for the cars.** Settle up at the end. The [money guide](/guides/nola-group-money-management-guide/) covers how to do it without a feud.
+6. **Ride the St. Charles line once, even if you don't need to.** It's the best $1.25 in the city.
 
 ---
 
-## For Large Groups: Home Base Transportation Advantage
+## For Large Groups: Your Address Is Your Transport Plan
 
-Where you stay determines how much you spend on transportation, and it's the single biggest lever a group has over its own Uber math.
+Where you sleep decides how many cars you'll order all weekend.
 
-A Bywater villa rental puts you walking distance from Frenchmen Street, the Marigny's music scene, and the neighborhood bars that don't require a car at all. A Lower Garden District rental typically sits close to the St. Charles Streetcar line, which connects toward Canal Street, the French Quarter, and Uptown — useful for groups with plans spread across downtown or the Convention Center. Hotel room blocks in the CBD or Warehouse District put you within walking distance of the Superdome and the Quarter, at the cost of splitting the group across separate rooms rather than one house.
+| Base | You'll walk to | You'll ride to | Lodging that fits |
+|---|---|---|---|
+| Bywater / Marigny | Frenchmen Street, neighborhood bars | Garden District, Superdome | The Mazant, a historic guesthouse for up to 18 |
+| Lower Garden District / Central City | Magazine Street, the streetcar | Frenchmen Street | Heirloom's large-format homes, or a floor each at The Revelry |
+| CBD / Warehouse District | The Quarter, the Superdome, the museums | Uptown, the Bywater | Hotel Perle's group suites, or a room block at The Roosevelt |
 
-Pick your home base based on what your group actually plans to do each day. Transportation logistics sort themselves out from there — see the [bar crawl guide](/guides/bar-crawl-guide/) and [Mardi Gras group guide](/guides/mardi-gras-group-guide/) for how neighborhood choice plays out for specific occasions.
+If you want the fewest rides, stay in the CBD or Warehouse District, and accept that you may be on several floors instead of around one kitchen table. If you'd rather have the house, choose the neighborhood you'll go out in, not the one with the prettiest listing. The [neighborhood comparison](/guides/nola-group-neighborhood-comparison-guide/) lays out the trade-offs, and the [planning hub](/guides/plan-a-group-trip/) shows where this decision falls in the order of things.
 
-## See Where to Stay
-
-For a full breakdown of large-group accommodation options across New Orleans' neighborhoods, including how each one affects your transportation math:
+For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
