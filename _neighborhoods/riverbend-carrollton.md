@@ -29,9 +29,11 @@ Think of this as two overlapping neighborhoods at the far end of the St. Charles
 
 This is the move. The St. Charles Streetcar runs from Canal Street all the way to Carrollton Avenue — the full run takes about 45 minutes and costs a few dollars per person. For a group, it's the most scenic and cheapest way to get here. The ride through the Garden District, past Audubon Park, through the live oak canopy on St. Charles — this is the NOLA experience.
 
-**For large groups:** The streetcar has seating for 30–40 people on a standard car. If you're traveling as a group of 20, you may fill a significant portion of a car. Have Breeze cards or exact change ready; the driver doesn't make change.
+**For large groups:** The streetcar has seating for 30–40 people on a standard car. If you're traveling as a group of 20, you may fill a significant portion of a car. Have fares loaded in the RTA's Le Pass app or exact change ready; the driver doesn't make change.
 
-**The accessibility note:** St. Charles streetcars are historic and do not have lift accessibility equipment. For groups with mobility limitations, Uber or a private van is the better option.
+**The construction note:** as of December 2026, streetcars run from Canal Street to the Riverbend, and a bus covers the last stretch up Carrollton to Claiborne. You're getting off before that anyway.
+
+**The accessibility note:** Most St. Charles streetcars are historic and can't take a wheelchair. For groups with mobility limitations, Uber or a private van is the better option.
 
 ### By Rideshare
 

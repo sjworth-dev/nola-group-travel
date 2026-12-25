@@ -19,7 +19,7 @@ For the whole crew, the St. Charles Streetcar itinerary is the best low-logistic
 
 ## Quick Checklist
 
-- [ ] Download the Jazzy Pass app or have $1.25 in exact change per person per ride (the streetcar does not make change)
+- [ ] Download the RTA's Le Pass app or have $1.25 in exact change per person per ride (the streetcar does not make change)
 - [ ] Plan to board at Canal Street and St. Charles for the full Uptown experience from the start
 - [ ] Board in small clusters — the streetcar can hold a group of 20 but loading 20 people at once at a single stop creates chaos and delays departure
 - [ ] Sit on both sides of the car — the windows open, the breeze is the experience
@@ -32,14 +32,16 @@ For the whole crew, the St. Charles Streetcar itinerary is the best low-logistic
 
 ## The Streetcar Route: What You're Actually Riding
 
-The St. Charles line runs from Canal Street in the CBD up St. Charles Avenue through the Garden District and Uptown to Carrollton Avenue, where it turns and terminates at Palmer Park. The full one-way ride is about 45 minutes.
+The St. Charles line runs from Canal Street in the CBD up St. Charles Avenue through the Garden District and Uptown to the Riverbend, then turns up Carrollton Avenue and ends at Claiborne Avenue. Canal Street to the Riverbend takes about 45 minutes.
+
+**Construction note:** as of December 2026, the RTA lists streetcars running between Canal Street and the Riverbend, with a bus covering the last stretch along Carrollton to Claiborne. Everything in this itinerary is on the part that's running. Check the RTA's service alerts before you go.
 
 ### What You'll See From the Window
 
 | Segment | What to look for |
 |---------|-----------------|
-| Canal Street → Lee Circle | CBD skyline, the beginnings of the Avenue |
-| Lee Circle → Jackson Avenue | Garden District starts — Greek Revival mansions, cast iron fences |
+| Canal Street → Harmony Circle (formerly Lee Circle) | CBD skyline, the beginnings of the Avenue |
+| Harmony Circle → Jackson Avenue | Garden District starts — Greek Revival mansions, cast iron fences |
 | Jackson Avenue → Napoleon Avenue | The heart of the old money Garden District — the grandest houses |
 | Napoleon Avenue → Audubon Park | Uptown residential, Tulane and Loyola campuses on the left |
 | Audubon Park → Carrollton | The Riverbend, the levee visible at the end, the turn at Carollton |
@@ -56,9 +58,9 @@ Twenty people cannot board a streetcar simultaneously without creating a problem
 
 Split into groups of 4-5 and board in a loose cluster rather than a single file. The streetcar has multiple entry doors (front and back on older cars) — use both. Have everyone's fare ready before the car arrives. The streetcar stops for 45-60 seconds; 20 people fumbling for cash causes the car to be held and the operator to be unhappy.
 
-**Jazzy Pass vs. Cash:**
+**Le Pass App vs. Cash:**
 
-The Regional Transit Authority's Jazzy Pass app (available on iOS and Android) lets you load a day pass or individual ride credits and tap your phone at the fare box. For a group, this is dramatically smoother than coordinating cash. Buy the day pass ($3) for unlimited rides — if you're doing a round-trip and any additional riding, it pays off immediately.
+The Regional Transit Authority sells tickets and Jazzy Passes in its Le Pass app. For a group, this is dramatically smoother than coordinating cash. The 1-day Jazzy Pass ($3) covers unlimited rides and pays off on the third one. A single round trip is cheaper at $1.25 each way.
 
 **If the car is full:**
 
@@ -72,7 +74,7 @@ This is the itinerary that uses the streetcar as the spine and builds a full day
 
 ### 9:00am — Start at the Villa
 
-Breakfast or coffee at the villa. This is the earliest reasonable start — the streetcar runs from 6am, but the city does not particularly want you before 9.
+Breakfast or coffee at the villa. This is the earliest reasonable start — the streetcar runs earlier, but the city does not particularly want you before 9.
 
 ### 10:00am — Board at Canal Street
 
@@ -121,7 +123,7 @@ The Magazine Street restaurant strip runs parallel to St. Charles for most of th
 
 ### 2:30pm — Carrollton and the Riverbend (Optional Extension)
 
-If the group has the energy, ride the streetcar all the way to the Carrollton terminus. The Riverbend neighborhood at the far end of the line has the **Maple Leaf Bar** (live music in the afternoon and evening), several neighborhood restaurants, and the bend in the river that gives the neighborhood its name.
+If the group has the energy, ride the streetcar all the way to the Riverbend. The Riverbend neighborhood at the far end of the line has the **Maple Leaf Bar** (live music in the afternoon and evening), several neighborhood restaurants, and the bend in the river that gives the neighborhood its name.
 
 This adds 30-45 minutes of riding each way and another neighborhood. The Riverbend is quieter than the Garden District stops and gives a different view of how Uptown New Orleans actually functions as a residential neighborhood.
 
@@ -144,7 +146,7 @@ The day ends at the villa or at a dinner reservation. Groups that want to extend
 | CBD/Central Business District | Downtown, hotels, office | Board here |
 | [Garden District](/neighborhoods/garden-district/) | 19th-century mansions, the money | Jackson Ave stop + Lafayette Cemetery |
 | [Uptown](/neighborhoods/uptown/) | Universities, Magazine Street restaurants | Napoleon Ave to Audubon |
-| [Riverbend/Carrollton](/neighborhoods/riverbend-carrollton/) | Residential, neighborhood bars | Carrollton terminus |
+| [Riverbend/Carrollton](/neighborhoods/riverbend-carrollton/) | Residential, neighborhood bars | St. Charles at Carrollton |
 
 ---
 
@@ -152,19 +154,19 @@ The day ends at the villa or at a dinner reservation. Groups that want to extend
 
 ### Operating Hours
 
-The St. Charles line runs daily from approximately 6am to midnight, with 24-hour service on some nights. Frequency varies: every 7-12 minutes during peak times, every 20-30 minutes late at night.
+The city's tourism office lists the St. Charles line as running 24 hours a day. Service thins out late at night, so check live times in the app before you count on it to get everyone home.
 
 ### Fare Options
 
 | Option | Cost | Best for |
 |--------|------|---------|
-| Single ride | $1.25 (exact change or Jazzy Pass) | If you're only riding once |
-| Day pass (Jazzy Pass) | $3 | Two or more rides in a day |
-| 3-day pass | $9 | Groups staying multiple days who'll use transit |
+| Single ride | $1.25 (exact change or the app) | One or two rides in a day |
+| Day pass (Jazzy Pass) | $3 | Three or more rides in a day |
+| 3-day pass | $8 | Groups staying multiple days who'll use transit |
 
 ### Accessibility
 
-Newer cars on the line have ramps and ADA-compliant boarding. Older vintage cars (which run some hours) do not have ramps. If accessibility matters for your group, confirm the car type when planning. The newer Perley Thomas cars run the majority of daytime service.
+Most of the green St. Charles cars are historic and can't take a wheelchair. A few adapted cars have been reported on the line, boarding only at certain stops, so don't plan the day around catching one without confirming with the RTA first. The red cars on the Canal and Riverfront lines are the dependable choice. The [accessible group guide](/guides/accessible-group-guide/) has more.
 
 ### Weather Reality
 
@@ -176,11 +178,11 @@ The streetcar runs in most weather. New Orleans thunderstorms pass quickly. If i
 
 **Don't try to do this as a quick 30-minute experience.** The streetcar is not efficient transportation if your goal is to get somewhere fast. It's an experience. Give it a full morning or half-day.
 
-**Don't board at a mid-route stop if you want the full experience.** Start at Canal or Lee Circle for the full southbound run through the Garden District.
+**Don't board at a mid-route stop if you want the full experience.** Start at Canal Street for the full uptown run through the Garden District.
 
 **Don't skip getting off at Audubon Park.** The park is the payoff for the ride. Groups that stay on the streetcar and ride all the way to Carrollton and back without getting off miss the best part.
 
-**Don't try to move 20 people on the streetcar without fare ready.** The car doesn't wait. Have the Jazzy Pass or exact change organized before you reach the stop.
+**Don't try to move 20 people on the streetcar without fare ready.** The car doesn't wait. Have passes loaded or exact change organized before you reach the stop.
 
 ---
 

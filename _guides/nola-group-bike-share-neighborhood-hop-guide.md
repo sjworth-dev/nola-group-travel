@@ -19,8 +19,9 @@ This guide covers the logistics, the best routes for large groups, the helmet re
 
 ## Quick Checklist
 
-- [ ] Check Blue Bikes station availability before planning your route — stations in some neighborhoods have limited dock counts, and 20 bikes cannot always be obtained from a single station
+- [ ] Check Blue Bikes station availability before planning your route — stations in some neighborhoods have few bikes, and 20 bikes cannot always be obtained from a single station
 - [ ] Plan for a group that varies in cycling comfort: some members will be strong riders, some will be slower; the route and pace must work for the slowest member
+- [ ] Each account can rent only one bike, so every rider needs their own login
 - [ ] Helmets are not available through the bike share system; if the group wants helmets, someone needs to source them before the ride
 - [ ] Download the Blue Bikes app before the morning of the ride — setting up accounts at the station on the day creates a 30-minute delay for 20 people
 - [ ] Plan the return: either a one-way route (A to B) with rideshares home, or a loop that returns to the starting station
@@ -33,9 +34,9 @@ This guide covers the logistics, the best routes for large groups, the helmet re
 
 ### The station reality
 
-Blue Bikes stations are docked systems — bikes live at stations, you check one out, ride to another station, and dock it. The station count per location typically runs between 8 and 20 bikes, but availability varies by time of day and popularity of the station.
+Blue Bikes live at hubs, but there's no dock to click into. You scan the QR code on the handlebar, ride, then lock the tether to a rack at another hub and end the trip in the app. Locking up at a public rack away from a hub costs $2. Ending outside the service area costs $25. The number of bikes at any hub varies through the day.
 
-For a group of 10: one station can usually supply the whole group.
+For a group of 10: check the app first, since one hub may or may not cover you.
 
 For a group of 20: plan on using two stations within a few blocks of each other, or staging the departure so the first wave checks out while the second wave walks to an adjacent station.
 
@@ -45,11 +46,11 @@ For a group of 20: plan on using two stations within a few blocks of each other,
 
 ### Membership and checkout
 
-The Blue Bikes system offers single rides, day passes, and annual membership. For a group visiting New Orleans, the day pass is the relevant option — it gives unlimited 30-minute trips for one day.
+There is no day pass. Pay-as-you-go costs $1 to unlock plus 35 cents a minute. The monthly plan is $25, with no unlock fee and up to 60 minutes of riding a day included, then 15 cents a minute.
 
-**The 30-minute window matters.** A 30-minute trip window means you need to dock at a destination station within 30 minutes of checking out or you incur overage charges. For the routes described below, 30 minutes is sufficient between stations. What it does not accommodate is stopping for 20 minutes in the middle of a ride to take photos or wait for stragglers — if you do that, dock the bikes first.
+**The meter matters.** Half an hour costs $11.50 a person and an hour costs $22. Photo stops and waiting for stragglers are billed like riding, so end the trip at a hub before a long stop. If the plan is a whole afternoon, price a [rental shop](/guides/nola-group-bike-tour-guide/) before you commit.
 
-**The account setup issue:** Each rider needs an account or a day pass. Setting up accounts at the station on the morning of the ride with 20 people waiting is a 30-45 minute affair. Have everyone set up their accounts and payment before the morning of the ride.
+**The account setup issue:** Each account can rent only one bike, so all twenty riders need their own. Setting up accounts at the station on the morning of the ride with 20 people waiting is a 30-45 minute affair. Have everyone set up their accounts and payment before the morning of the ride.
 
 ---
 
@@ -82,7 +83,7 @@ This is the natural starting route for groups based in the Bywater. The bike inf
 
 Start at a Bywater station (check the app for the station nearest your villa). Ride the low-traffic residential streets west through the Marigny neighborhood, following the path that runs roughly parallel to the river. Cross into the Marigny proper and ride to the Frenchmen Street area for a food or coffee stop.
 
-The midpoint stop at Frenchmen Street serves as both a break and a destination — dock the bikes, spend 30-60 minutes at a café or breakfast spot, then either continue on bikes or return to Bywater on foot or by rideshare depending on group energy.
+The midpoint stop at Frenchmen Street serves as both a break and a destination — lock up at a hub, end the trip, spend 30-60 minutes at a café or breakfast spot, then either continue on bikes or return to Bywater on foot or by rideshare depending on group energy.
 
 **What the group sees:** The residential Bywater and Marigny neighborhoods — the shotgun houses, the front porch culture, the murals and art installations, the lived character of two of the city's most genuine neighborhoods. This is the interior of New Orleans that visitors miss if they never leave the tourist district.
 
@@ -99,7 +100,7 @@ The park path itself is multi-use (pedestrians and cyclists share it) and requir
 
 **The structure:**
 
-Start at a Bywater station. Ride to the Crescent Park entrance (the elevated pedestrian bridge approach at Mazant Street). Lock or dock bikes at the park entrance — the park is rideable on Blue Bikes but requires docking within the 30-minute window, which can be tight if the group stops at the park. Walk through the park, take in the river view, use the time as a break. Then check out new bikes on the way back to the starting neighborhood.
+Start at a Bywater station. Ride to the Crescent Park entrance (the elevated pedestrian bridge approach at Mazant Street). Lock or dock bikes at the park entrance — the meter runs while you admire the river, so end the trip before a long stop. Walk through the park, take in the river view, use the time as a break. Then check out new bikes on the way back to the starting neighborhood.
 
 **What the group sees:** The Mississippi River from an elevated levee path, with the downtown skyline to the west and the residential Bywater neighborhood to the east. The park has benches, shade trees, and the specific quality of a public space built for locals rather than tourists.
 
@@ -116,7 +117,7 @@ The Magazine Street corridor through the Garden District, Irish Channel, and int
 
 Start at a Lower Garden District station (check near St. Charles Avenue). Ride Magazine Street northward (upstream), using the Magazine Street dedicated lane where available and the parallel residential streets where Magazine gets busier. Stop at the midpoint of your choosing — the Garden District is a natural stop for walking, or the Irish Channel end of Magazine Street for a lunch spot — then continue to Audubon Park for the endpoint.
 
-Audubon Park has bike-friendly paths and substantial shade. It is the natural end of this route: dock the bikes at the Audubon area stations, spend 30-60 minutes in the park, then return to the Lower Garden District by streetcar (one block from St. Charles Avenue) — the [St. Charles streetcar itinerary](/guides/nola-group-st-charles-streetcar-itinerary/) covers that ride back in more detail.
+Audubon Park has bike-friendly paths and substantial shade. It is the natural end of this route: check the app's service-area map before you set out, because ending a trip outside it costs $25. If the park isn't covered, ride back to a hub or use rental-shop bikes for this route. Spend 30-60 minutes in the park, then return to the Lower Garden District by streetcar (one block from St. Charles Avenue) — the [St. Charles streetcar itinerary](/guides/nola-group-st-charles-streetcar-itinerary/) covers that ride back in more detail.
 
 **What the group sees:** Two hours of Magazine Street's evolving character, from the lower Garden District's galleries and design shops to the Irish Channel's neighborhood bars to the Uptown residential stretch, ending in the green expanse of Audubon Park.
 
@@ -197,7 +198,7 @@ The bike ride is better when it has a destination. Pick the food stop before you
 
 1. **Morning rides are better than afternoon rides in summer.** June through September in New Orleans, the afternoon heat index regularly exceeds 100°F. A bike ride that starts at 8am is a completely different physical experience than one starting at 2pm. Schedule accordingly.
 
-2. **Scout station availability before departure.** The Blue Bikes app shows real-time dock counts. A five-minute app check before the group arrives at the starting station saves 30 minutes of scrambling.
+2. **Scout station availability before departure.** The Blue Bikes app shows which bikes are available. A five-minute app check before the group arrives at the starting station saves 30 minutes of scrambling.
 
 3. **Padded shorts are more useful than helmets for this context.** Blue Bikes are comfortable-enough cruisers but not precision road bikes. The seat padding is not generous. Anyone in the group who cycles seriously enough to care about this detail should be aware.
 

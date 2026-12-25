@@ -20,21 +20,21 @@ This guide covers the real mechanics: what your options are, how to coordinate s
 - [ ] Inventory every flight in your group — arrival times, airlines, terminals — before planning any transportation
 - [ ] Identify which arrivals are within 2 hours of each other and which require separate pickup waves
 - [ ] Decide on your primary transport mode: charter van, rideshare, or private car service — before anyone books anything individually (and if anyone is renting a car, read the [parking guide](/guides/nola-group-parking-guide/) first)
-- [ ] If chartering vehicles, book at least 3-4 weeks out; popular periods require 6-8 weeks
+- [ ] If chartering vehicles, book as soon as the flights are settled
 - [ ] Create a shared document or group chat specifically for flight info and expected baggage claim times
 - [ ] Identify one person per arrival wave as the ground coordinator — they text the vehicle when bags are in hand
 - [ ] Build 30 minutes of buffer into every pickup estimate — baggage claim is rarely on schedule
 - [ ] Plan for the early birds: someone will land 4 hours before the last group. They need a plan that doesn't involve standing outside
-- [ ] Confirm vehicle pickup logistics at MSY — rideshares and car services use the ground transportation center, not the terminal curb
+- [ ] Confirm vehicle pickup logistics at MSY — rideshares load on the middle curb outside baggage claim, not the departures curb
 - [ ] On departure, coordinate checkout and bag collection so the group isn't running between rooms and vehicles
 
 ---
 
 ## MSY Airport: What You Need to Know
 
-The new terminal (opened 2019) consolidated everything under one roof. There are no separate terminal buildings you're navigating between. Domestic arrivals and international arrivals funnel into the same baggage claim level before exiting to the ground transportation center.
+The new terminal (opened 2019) consolidated everything under one roof. There are no separate terminal buildings you're navigating between. Domestic arrivals and international arrivals funnel into the same baggage claim level before exiting to the pickup curbs.
 
-**Baggage claim to pickup:** After collecting bags, passengers exit through the terminal doors and cross to the Ground Transportation Center (GTC) — a dedicated building connected to the terminal by a covered walkway. This is where your rideshares, car services, and charter vehicles will be. It's not complicated, but first-timers sometimes exit at the wrong level and stand on the departure curb looking confused.
+**Baggage claim to pickup:** Everything leaves from Level 1, outside baggage claim. The airport puts rideshares on the middle curb and taxis at the arrivals curb outside Door 7. For a car service or charter, ask the company for its exact door and curb. It's not complicated, but first-timers sometimes exit at the wrong level and stand on the departure curb looking confused.
 
 **Parking vs. pickup:** If someone is driving to meet passengers, cell phone lot use is worth it. Sitting on the curb is not — airport staff move vehicles constantly. Tell your driver to wait in the cell phone lot and text when bags are in hand.
 
@@ -63,7 +63,7 @@ Rush hour in New Orleans is 7-9am and 4-6:30pm. Friday afternoon is the worst. I
 | Rideshare coordination app | Whole group running through Uber/Lyft | Any | No prebook; works but requires staging discipline |
 | Hotel/villa shuttle | If your property offers it | Varies | Ask before assuming |
 
-The airport has no dedicated bus service to the city anymore — the public transit connection requires transfers and takes significantly longer than a direct vehicle. Groups of 10+ should not plan on public transit from MSY unless budget is the primary constraint and time is not.
+Two options the table leaves out. **Taxis** charge a fixed fare to the CBD: $36 for one or two passengers, $15 a head for three or more, with no surge. They load outside baggage claim Door 7. And there is a city bus: the RTA's **202 Airport Express** runs downtown for $1.25, roughly hourly, from outside Door 2. It works for one person with a backpack, not for a crew with checked bags.
 
 ---
 
@@ -182,7 +182,7 @@ For a well-run group arrival, here's the operational framework:
 
 - Create a shared doc or spreadsheet: name, flight number, arrival time, number of checked bags, dietary restrictions (for the car snacks, if applicable)
 - Assign a transportation coordinator — this is a real job, not a casual role
-- Book transportation at least 3-4 weeks out; festival weekends require 6-8 weeks
+- Book transportation as soon as the flights are settled
 - Share the accommodation address and any access instructions (door codes, key lockbox) with everyone in advance
 - Clarify check-in time and what the plan is if early arrivals can't access the property immediately
 

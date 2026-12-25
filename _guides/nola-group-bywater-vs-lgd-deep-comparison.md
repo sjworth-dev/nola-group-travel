@@ -94,7 +94,7 @@ The LGD's nightlife access is Magazine Street — which runs through the neighbo
 
 The thing Magazine Street is not: it's not the Frenchmen Street jazz corridor. If your group's primary evening is going to Frenchmen to hear brass bands and jazz, you're doing a rideshare from the LGD, and the ride is 15-20 minutes each way. The Bywater is the better call for music-forward groups.
 
-What the LGD gets you that Bywater doesn't: the St. Charles Streetcar runs one block north of most villa addresses. That's free public transit to Uptown, the Garden District proper, and a direct line back to the CBD. Groups who want to do the full streetcar day without coordinating rideshares have an edge in the LGD.
+What the LGD gets you that Bywater doesn't: the St. Charles Streetcar runs one block north of most villa addresses. That's $1.25 public transit to Uptown, the Garden District proper, and a direct line back to the CBD. Groups who want to do the full streetcar day without coordinating rideshares have an edge in the LGD.
 
 ### Morning Character
 

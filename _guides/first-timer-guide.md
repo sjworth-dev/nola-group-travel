@@ -142,7 +142,7 @@ The walk-around cups and no-last-call culture is real. But NOLA doesn't go hard 
 | Walking | French Quarter, Marigny, Bywater, Garden District | Flat city; everything in these areas is walkable |
 | Uber/Lyft | Getting between neighborhoods, late night | Surge pricing can be rough on big event nights |
 | St. Charles Streetcar | Uptown, Garden District | Scenic, cheap, slow — worth doing once |
-| Bikes | Exploring at your own pace | Blue Bikes rental system works well |
+| Bikes | Exploring at your own pace | Blue Bikes suit two or three people; a rental shop suits a crowd |
 | Taxi | Late night if Uber is surging | Still exists, useful backup |
 
 **For large groups:** A big crew can't efficiently pile into one or two cars — plan for several cars per move, or find neighborhoods where walking is the strategy. The [transportation guide](/guides/transportation-guide/) covers the full logistics of moving a large group around the city.

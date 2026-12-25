@@ -31,7 +31,7 @@ One of the best streets in New Orleans for eating, drinking, and wandering. Inde
 
 ### 3. Central to Everything
 
-- French Quarter: ~10-minute walk or one Streetcar stop
+- French Quarter: about 25-30 minutes on foot, or a short streetcar ride to Canal Street
 - Convention Center: ~15-minute walk
 - Superdome: ~15-minute walk
 - Warehouse District galleries: ~10-minute walk
