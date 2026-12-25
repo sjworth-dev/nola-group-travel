@@ -142,7 +142,7 @@ If your group needs to be somewhere at 1pm, you're either booking a different ac
 
 After a serious jazz brunch, the correct answer is not another major activity. The correct answer is the [villa pool](/guides/villa-pool-party-guide/), a slow walk through whichever neighborhood you're in, or a long sit on a porch somewhere with cold drinks. A group that does Commander's followed immediately by a swamp tour has made a scheduling error.
 
-The Garden District option: after Commander's, [the Magazine Street window](/guides/nola-group-magazine-street-full-day-guide/) (just walk it), the Lafayette Cemetery, and back to the hotel or villa for a few hours before evening plans.
+The Garden District option: after Commander's, [the Magazine Street window](/guides/nola-group-magazine-street-full-day-guide/) (just walk it), a look through the Lafayette Cemetery gates, and back to the hotel or villa for a few hours before evening plans.
 
 The French Quarter option: after a Quarter jazz brunch, wander down to the river, walk the Moonwalk, sit at a café, and ease into the afternoon. Frenchmen Street starts getting interesting in the evening — you have time.
 

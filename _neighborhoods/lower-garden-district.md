@@ -91,13 +91,11 @@ A mile-plus of independent shops, galleries, restaurants, and bars. No car neede
 
 ### Garden District Walking Tour
 
-Start at Washington Avenue and walk the Garden District. Antebellum mansions, enormous oak trees, and Lafayette Cemetery No. 1. This city has more above-ground cemeteries than anywhere in the country, and Lafayette is the most accessible.
-
-Free to do on your own. Guided tours available if your group wants context.
+Start at Washington Avenue and walk the Garden District. Antebellum mansions, enormous oak trees, and Lafayette Cemetery No. 1. The walk is free to do on your own; the cemetery isn't. Guided tours available if your group wants context.
 
 ### Lafayette Cemetery No. 1
 
-Right on Washington Avenue in the Garden District. Above-ground tombs, Spanish moss, genuine history. Quieter than St. Louis Cemetery and you don't need a tour guide to enter.
+Right on Washington Avenue in the Garden District. Above-ground tombs, Spanish moss, genuine history. It reopened in October 2026, by booked guided tour only and 16 people at a time. The [cemetery tour guide](/guides/nola-group-cemetery-tour-guide/) has the details.
 
 ### Catch a Saints Game
 

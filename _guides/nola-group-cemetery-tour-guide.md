@@ -1,178 +1,146 @@
 ---
-title: "New Orleans Cemetery Tour Guide for Large Groups"
-description: "Above-ground cemeteries as a group activity in New Orleans: St. Louis Cemetery logistics, Lafayette Cemetery in the Garden District, group entry requirements, guided vs. self-guided comparison, photography, and structuring a cemetery half-day."
+title: "New Orleans Cemetery Tours for Groups: The Current Rules"
+description: "You can't just wander in anymore. Both famous New Orleans cemeteries now require a tour, one caps groups at 16, and here is how to split a big crew."
 category: "Activities & Day Trips"
 card_title: "Cemetery Tour Guide"
-card_description: "New Orleans's above-ground cemeteries for groups — St. Louis Cemetery entry requirements, Lafayette Cemetery logistics, guided vs. self-guided, photography tips, and the full half-day structure."
-date: 2026-08-31
+card_description: "St. Louis No. 1 and Lafayette No. 1 both require a guided tour now, and both cap the group. How to book a big crew, split it, and build the half day around it."
+date: 2026-12-25
 ---
 
-New Orleans above-ground cemeteries are not a tourist gimmick. They exist because the city sits below sea level — historically, below-ground burials waterlogged and surfaced during floods. The above-ground tomb tradition developed as a practical engineering solution and evolved into one of the most architecturally distinctive burial cultures in the world.
+**The short answer:** both of the famous ones now require a guided tour. St. Louis Cemetery No. 1, by the French Quarter, admits visitors only with a licensed guide. Lafayette Cemetery No. 1, in the Garden District, reopened on October 1, 2026 after seven years shut, and the old stroll-in-for-free arrangement did not come back with it. Lafayette's tours stop at 16 people, so a big crew books two slots or stays outside.
 
-The resulting "cities of the dead" — dense, walled clusters of family tombs, mausoleums, and society vaults arranged in narrow stone corridors — are genuinely striking. For large groups, a cemetery visit is one of the more unusual half-day options in the city, combining history, architecture, and cultural context in a way that works for almost every group composition.
+Plenty of guidebooks, and at least one friend of yours, will say otherwise. They visited before 2019.
 
-The mistake is treating it as a quick walk-through. An hour is not enough. Structure the visit properly and it becomes one of the trip's more memorable experiences. If you're still working out where this fits in the trip, [how to plan a group trip to New Orleans](/guides/plan-a-group-trip/) has the full order of operations.
+It's still worth doing. These are walled neighborhoods of family tombs and society vaults, laid out like small stone streets, and there's nothing quite like them in the rest of the country. Go with a guide, go in the morning, and don't bring the go-cups.
 
 ---
 
 ## Quick Checklist
 
-- [ ] Identify which cemetery you're visiting — entry rules differ significantly between St. Louis #1 and Lafayette Cemetery
-- [ ] For St. Louis Cemetery No. 1: book a licensed guided tour through the Archdiocese of New Orleans — independent entry is no longer permitted
-- [ ] For Lafayette Cemetery No. 4 (Garden District): free, self-guided, no reservation required
-- [ ] Book the guided tour well in advance for large groups — tour capacity limits apply
-- [ ] Check tour times and availability during your dates before you build an itinerary around it
-- [ ] Dress appropriately: closed-toe shoes, sun protection, comfortable walking clothes
-- [ ] Brief the group on cemetery etiquette before entering — respect for an active burial site is non-negotiable
-- [ ] Plan the half-day structure: what comes before and after the cemetery visit
-- [ ] Decide whether you want a single cemetery or a multi-cemetery visit (different neighborhoods, different architectural character)
+- [ ] Pick one cemetery. Two in a day is one more than most groups want
+- [ ] Book tour slots before you build the day around them
+- [ ] Split the crew if it's over the cap, and decide what the other half does meanwhile
+- [ ] Get every name and the final headcount before you pay
+- [ ] Book the earliest slot you can get people out of bed for
+- [ ] Closed shoes, water, a hat. Shade is not guaranteed
+- [ ] Give the etiquette talk before the gate, not inside it
 
 ---
 
-## The Two Main Cemetery Options for Groups
+## St. Louis No. 1 vs. Lafayette No. 1
 
-### St. Louis Cemetery No. 1 (French Quarter)
+| | St. Louis Cemetery No. 1 | Lafayette Cemetery No. 1 |
+|---|---|---|
+| **Where** | Basin Street, at the edge of the French Quarter | Washington Avenue at Prytania, in the Garden District |
+| **Getting in** | Licensed guide required | Guided tour required, booked through the Preservation Resource Center |
+| **Group cap** | One ticket listing says 20 per tour; confirm it | 16 per tour, six tours a day |
+| **Length** | About 45 minutes | 75 to 90 minutes |
+| **Schedule** | Recently listed daily, every 15 minutes, 9:00 to 3:45 | Mornings are likeliest; times vary by season |
+| **Price** | Ticket sites list roughly $25–35 | Recently listed at $30 adults, $15 ages 6–12, free under 6 |
+| **What it's like** | Dense, bright, a maze of stone | Leafier, more orderly, on a grid |
+| **The famous part** | The tomb associated with Marie Laveau | The Garden District around it, and Anne Rice |
+| **Pairs with** | A French Quarter morning | A mansion walk and lunch |
 
-The oldest standing cemetery in New Orleans, established in the late 18th century, on the edge of the [French Quarter](/neighborhoods/french-quarter/). The most famous cemetery in the city, the most architecturally dense, and the most historically significant. This is where prominent Creole families, voodoo practitioners, civic leaders, and ordinary residents have been interred for over two centuries.
+Prices and times move. Check the official tour page for either one before you quote a number to the group chat.
 
-**The entry situation:** St. Louis No. 1 no longer allows independent entry. Visitors must join a licensed guided tour through the Archdiocese of New Orleans. This policy was put in place after years of vandalism — tombs were defaced and damaged by unsupervised visitors. The guided tour requirement is strictly enforced.
-
-**For large groups:** Contact the Archdiocese of New Orleans directly to book group tours. Tour groups are capped in size, so a big group may need to book multiple tour slots or a private group tour. Book well in advance — popular dates fill up.
-
-**What you see:** Dense rows of oven tombs (wall vaults), elaborate family mausoleums, the tomb commonly attributed to Marie Laveau. The space is compact and intimate — the cemetery feels like a labyrinth of stone corridors. The density is striking in a way photographs don't convey.
-
-**Time required:** A standard guided tour runs 45-60 minutes. Private group tours can be extended.
-
-### Lafayette Cemetery No. 4 (Garden District)
-
-Located in the [Garden District](/neighborhoods/garden-district/) near Washington Avenue, Lafayette Cemetery is a different experience from St. Louis No. 1. It's larger, more open, with significant tree cover — the live oaks create a canopy overhead that changes the atmosphere entirely. The cemetery is free, open to the public, and does not require a guided tour.
-
-**For large groups:** Lafayette is operationally simpler. You arrive, you enter, you explore. No reservation required. The larger footprint means your group of 20 isn't crowding into narrow corridors — there's room to spread out and self-organize.
-
-**What you see:** Victorian and antebellum above-ground tombs, Society tombs (organized by fraternal societies, occupational groups, or ethnic communities), notable historical figures. The tree canopy makes this cemetery visually distinct from the dense stone labyrinth of the French Quarter cemeteries.
-
-**Time required:** 45-60 minutes for a thoughtful self-guided visit. Allow more time if the group wants to explore every section.
-
-**The Anne Rice connection:** Anne Rice's famous New Orleans vampire fiction is deeply tied to the Garden District and its cemetery. Groups with Rice fans will find Lafayette Cemetery resonates with her work in a specific way.
+**The verdict:** St. Louis No. 1 for history and for easy scheduling, since tours leave constantly. Lafayette No. 1 if the group is already doing the Garden District and fits in one slot, or two.
 
 ---
 
-## Guided vs. Self-Guided: The Actual Comparison
+## How to Get a Big Group In
 
-| Factor | Guided Tour (St. Louis #1) | Self-Guided (Lafayette) |
-|--------|---------------------------|------------------------|
-| Entry requirement | Mandatory guide | No requirement |
-| Advance booking | Yes, required | No |
-| Historical depth | High — guides provide context | As deep as your research |
-| Group size flexibility | Capped; large groups need multiple tours | No cap |
-| Cost | Tour fee per person | Free |
-| Photography control | Some restrictions | Generally unrestricted |
-| Quality of experience | Consistently high with a good guide | Variable based on group preparation |
-| Time in cemetery | Fixed to tour duration | You control |
+The cap is the whole problem. Here's how it shakes out:
 
-**The honest assessment:** For groups that haven't done research, the guided tour at St. Louis #1 produces a better experience. The historical context the guide provides transforms the visit from "old gravestones" to "living record of the city's social and cultural history." Without that context, a cemetery is a cemetery.
+| Your headcount | St. Louis No. 1 | Lafayette No. 1 |
+|---|---|---|
+| Up to 16 | One tour | One tour, if you book early enough to get the whole slot |
+| 17 to 32 | Two departures close together | Two slots, with something for each half to do while it waits |
+| More than that | Ask the operator about a private group arrangement | Ask about private group tours, and have a plan B |
 
-At Lafayette, the trade-off is freedom and flexibility. You can move at your group's pace, stay longer at tombs that interest people, and avoid the tour-group pacing that can feel rushed for groups with slower walkers or people who want more time at specific sites.
+**Splitting at St. Louis is painless.** Departures come close together, so half the crew goes in, the other half gets coffee, and you swap. Tours check in at Basin St. Station, across the street from the cemetery. Arrive fifteen minutes early, which for a big group means telling everyone thirty.
 
-**The best option for most groups:** Do both. The St. Louis guided tour in the morning for historical context, Lafayette in the afternoon for independent exploration. The two cemeteries are in different neighborhoods, requiring transit between them — which creates a natural break and the opportunity for lunch in the Garden District between visits.
+**Splitting at Lafayette takes planning.** While half the crew is inside, send the rest on the [Garden District mansion walk](/guides/nola-group-garden-district-walking-tour-guide/). Then trade places. Everyone sees both, and nobody stands on a sidewalk for an hour and a half.
+
+**Don't count on walking up.** Same-day tickets can sell out, and "we have eighteen people" is not a phrase that opens doors.
 
 ---
 
-## Photography at NOLA Cemeteries
+## If You Can't Get In
 
-Photography is one of the reasons groups visit cemeteries, and the rules differ between locations.
+It happens. The options are better than you'd think:
 
-**St. Louis No. 1:** Photography is allowed on guided tours for personal use. Commercial photography, videography, or anything that requires special setups typically requires specific permissions from the Archdiocese. Check the current policy when booking.
-
-**Lafayette Cemetery:** Generally permissive for personal photography. The tree canopy creates excellent diffused light throughout the day — midday light that's harsh elsewhere is filtered here. Morning and late afternoon are still better for the warmest tones.
-
-**Group photography considerations:**
-- Stone surfaces in NOLA cemeteries are often fragile. No sitting or climbing on tombs.
-- The narrow corridors of St. Louis #1 require awareness of other visitors when setting up group shots.
-- Lafayette's open sections allow for full-group photos with tomb backgrounds at a respectful distance.
-- The best group photos in cemeteries are usually taken looking down a long corridor or under a tree canopy — perspectives that convey the scale.
+- **Look through the gates at Lafayette.** Five minutes, free, and you'll see more than you expect.
+- **Do the neighborhood instead.** The mansion blocks carry a morning on their own.
+- **Try a less famous cemetery with a guide.** The [haunted history guide](/guides/haunted-history-guide/) covers St. Louis No. 2 and St. Roch. Check access for each; rules differ and change.
+- **Take a ghost tour for the stories.** The [ghost tour booking guide](/guides/nola-group-ghost-tour-booking-guide/) covers those. Most stay on the street side of the wall.
 
 ---
 
-## Cemetery Etiquette for Large Groups
+## Two Half-Days That Work
 
-This is an active burial site, not a theme park attraction. These are real families, real graves, and for many New Orleans residents, real sacred space.
+### The French Quarter version
 
-**The standards:**
-- No touching or leaning on tombs. The above-ground structures are fragile and some are actively deteriorating.
-- No leaving offerings at specific tombs. The practice of leaving gifts at Marie Laveau's tomb was one of the behaviors that contributed to vandalism.
-- Quiet, measured group behavior. The contrast between the street energy of New Orleans and the cemetery's stillness is part of the experience. Don't import the street energy.
-- Follow the guide's instructions at guided sites without negotiation.
-- If you encounter a funeral or interment, give it full, complete space.
+| Time | What |
+|---|---|
+| 9:00 AM | Coffee, then walk to Basin Street |
+| 9:45 AM | Check in, in two waves if you need them |
+| 11:00 AM | [French Quarter](/neighborhoods/french-quarter/) on foot |
+| 12:30 PM | Lunch, sitting down, in air conditioning |
 
-Brief the group on these expectations before entering. Not because every group member would behave inappropriately without the briefing, but because a shared understanding of the space shapes how the group experiences it collectively.
+### The Garden District version
 
----
+| Time | What |
+|---|---|
+| 9:00 AM | [St. Charles streetcar](/guides/nola-group-st-charles-streetcar-itinerary/) or rideshares to Washington Avenue |
+| 9:30 AM | First half on the cemetery tour, second half on the mansion walk |
+| 11:00 AM | Swap |
+| 1:00 PM | Late lunch: Commander's Palace across the street if you reserved, Magazine Street if you didn't |
 
-## Full Half-Day Structure
-
-### Option A: Morning Cemetery + Garden District Afternoon
-
-**9:00am** — Guided tour of St. Louis Cemetery No. 1 (French Quarter) — book the first tour of the day
-
-**10:30am** — Walk through the French Quarter after the tour; coffee or beignets as a post-cemetery decompression
-
-**12:00pm** — Rideshare or streetcar to the Garden District for lunch on Magazine Street
-
-**1:30pm** — Self-guided visit to Lafayette Cemetery No. 4
-
-**2:30pm** — Garden District walking tour or Magazine Street exploration
-
-**4:00pm** — Return to villa or continue into the afternoon's free time
-
-**Why this works:** The guided French Quarter cemetery gives the group context and sets the tone for the day. Lunch transitions the group from the French Quarter to the Garden District. Lafayette in the afternoon is quieter and more spacious.
-
-### Option B: Single Cemetery as the Day's Cultural Anchor
-
-If your group only has time or energy for one cemetery:
-
-**Lafayette Cemetery** is the better single choice for groups that value freedom of movement and don't want to deal with tour booking logistics. The Garden District neighborhood provides excellent surrounding context — the mansion walking tour before or after is a natural pairing.
-
-**St. Louis No. 1** is the better choice for groups that want a genuine guided historical deep dive and are willing to manage the booking logistics.
+The times are a sketch. Set them around whichever tour slots you actually get.
 
 ---
 
-## What the Cemeteries Teach About New Orleans
+## Etiquette, Briefly
 
-The above-ground tomb tradition isn't just a visual curiosity. It tells you something real about the city.
+People are buried here, and their families still visit. Some tombs are still in use.
 
-**The geography:** Below sea level, water table near the surface — these are the engineering realities that shaped above-ground burial. Understanding the city's relationship with water is foundational to understanding New Orleans, and the cemetery makes it concrete.
+- Don't touch, lean on, or climb anything. The plaster is older than your state.
+- Don't leave offerings or marks. Vandalism is part of why St. Louis No. 1 requires a guide in the first place.
+- Keep your voices down and stay with the guide.
+- Give any funeral or family visit a wide berth.
+- Personal photos are generally fine. Ask the guide first about anything with a tripod, a costume, or a bride.
 
-**The social history:** Cemetery organization reflects the social hierarchies and community structures of the city's past. Society vaults for specific occupational groups. Segregated sections reflecting Jim Crow reality. Family mausoleums reflecting the Creole social structure. The physical layout is a map of the city's social geography.
+---
 
-**The religious and cultural syncretism:** NOLA's cemetery culture sits at the intersection of Catholicism (above-ground burial as a Catholic practice) and African and Caribbean spiritual traditions that influenced how families marked, visited, and honored graves. The voodoo practitioners buried at St. Louis No. 1 didn't exist separately from the Catholic structure — they were inside it and alongside it.
+## What You're Looking At
 
-**The impermanence:** The ovens (wall vaults) in New Orleans cemeteries are often rented, not owned. A family rents a vault for a year, and if remains aren't transferred to a deeper ossuary space, the vault is cleared and rented again. The city's relationship with burial is fundamentally different from the perpetual-care model most Americans know.
+**Why above ground?** Partly the water table, which sits close to the surface. Partly custom, since tomb burial was already the practice in the French and Spanish world that built the city. Guides will argue about the split.
+
+**Wall vaults** are the stacked rows that line the edges. They're often called oven vaults, for the shape.
+
+**Family tombs** get reused. By tradition a tomb stays sealed for at least a year and a day, after which the remains can be moved aside for the next relative. It's an efficient system, and everyone goes quiet when the guide explains it.
+
+**Society tombs** belonged to benevolent associations, which buried their members when families couldn't afford to. Read a few and you get a map of who came here: French, Italian, German, Irish, and the city's free people of color.
+
+**The dates cluster.** The yellow fever summer of 1853 killed thousands, and it shows on the stones.
 
 ---
 
 ## Pro Tips
 
-1. **Go on a weekday morning.** St. Louis No. 1 tour slots on weekend afternoons fill quickly and the experience is more rushed. A weekday morning tour has smaller groups and a more contemplative atmosphere.
-
-2. **Prepare the group with 5 minutes of context.** Before entering either cemetery, give the group a quick brief: what they're looking at, why the tombs are above ground, what "oven tomb" and "society vault" mean. This context doubles the value of the visit without requiring anyone to do research independently.
-
-3. **Don't rush.** The tendency with cemeteries is to move through quickly because there's an awkward energy about lingering. Resist it. The best experiences come from slowing down, examining specific tombs closely, reading inscriptions, and letting the atmosphere settle in.
-
-4. **Pair with a historically rich neighborhood context.** The French Quarter before St. Louis No. 1, the Garden District before Lafayette — visiting the neighborhoods that surround these cemeteries before entering them gives you cultural context that enriches the visit. For groups who want more of the region's history in the same trip, the [plantation tour guide](/guides/nola-group-plantation-tour-guide/) covers the half-day option outside the city.
-
-5. **The overcast days are often the best photography days.** The contrast between white stone tombs and a dark overcast sky produces dramatically different light than a sunny day. If you have flexibility about which day to visit, watch the weather and go on the overcast day.
-
-6. **Allow for emotional variation in the group.** Some people find cemetery visits deeply affecting; others find them purely architectural. Both responses are valid. Don't pressure everyone toward the same emotional register. The contemplative people and the architecturally curious people can coexist without everyone performing the same reaction.
-
-7. **Lafayette Cemetery + Commander's Palace = one of NOLA's best cultural half-days.** Lafayette Cemetery and Commander's Palace (the historic Garden District restaurant — see the [restaurant guide](/guides/restaurant-guide/) for group reservation strategy) are directly across the street from each other. A cemetery visit followed by lunch at Commander's, or Commander's brunch followed by a cemetery walk, is an efficient and genuinely excellent half-day.
+1. **Book the first tour of the day.** White stone reflects heat like it has a grudge.
+2. **Don't schedule it for the morning after the big night.** There is no shade for what those people are going through.
+3. **Hire for history, not capes.** The real stories don't need sound effects.
+4. **Make it opt-in.** Some people don't want to spend a vacation morning in a cemetery, and they shouldn't have to explain why.
+5. **Ask about accessibility when you book.** Paths are narrow and uneven.
+6. **Tip the guide.** They just kept your entire group quiet for an hour.
 
 ---
 
-## The Home Base for a Cemetery Day
+## For a Big Group: Where to Base
 
-Cemetery visits pair well with a Garden District base or a Bywater base — both neighborhoods have walking distance to cultural context.
+The two cemeteries sit on opposite sides of downtown, so no base is a short walk from both. A hotel room block or group suites in or near the French Quarter put St. Louis No. 1 closest; Hotel Perle and The Roosevelt are examples in the CBD. The Lower Garden District puts you nearest Lafayette, with the streetcar for backup.
 
-Lower Garden District lodging puts Lafayette Cemetery within a short walk or streetcar ride, about as close as group accommodation gets to the Garden District cemetery corridor. From the Bywater, **The Mazant** is a short rideshare to St. Louis No. 1 in the French Quarter. **Heirloom**'s large-format homes span the Lower Garden District and Central City for a group that wants the neighborhood without committing to one property, and a room block at a Garden District-adjacent hotel works for a crew that would rather split bills than share a kitchen. For the largest selection, book 6+ months out.
+It's one morning, though. Choose the bed for the rest of the trip. The [planning hub](/guides/plan-a-group-trip/) has the order to decide things in. For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)

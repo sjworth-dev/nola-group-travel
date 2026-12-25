@@ -140,7 +140,7 @@ See the [cocktail history tour guide](/guides/nola-cocktail-history-tour/) for t
 Some groups prefer to do a cemetery tour in the morning rather than at night. Lafayette Cemetery No. 1 in the Garden District is beautiful in the morning light, and a morning visit avoids the drama of artificial nighttime atmosphere while still delivering the genuine historical content.
 
 **Structure:**
-- Morning cemetery tour at Lafayette Cemetery (self-guided or with a guide, depending on access)
+- Morning tour at Lafayette Cemetery (booked guided tours only since it reopened in October 2026, 16 people at a time; see the [cemetery tour guide](/guides/nola-group-cemetery-tour-guide/))
 - Brunch at a Garden District restaurant nearby
 - Afternoon activities continue from there
 

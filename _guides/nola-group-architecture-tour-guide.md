@@ -110,10 +110,10 @@ Start at the corner of Washington Avenue and Prytania Street. Walk the Garden Di
 
 **Key stops:**
 - The mansion corridor on Prytania, Coliseum, and Camp Streets
-- Lafayette Cemetery No. 4 (Washington Avenue and Prytania) — see the [cemetery tour guide](/guides/nola-group-cemetery-tour-guide/) for group logistics on visiting
+- Lafayette Cemetery No. 1 (Washington Avenue and Prytania) — inside by booked guided tour only, 16 people at a time; the [cemetery tour guide](/guides/nola-group-cemetery-tour-guide/) covers splitting a bigger crew
 - Magazine Street at the Garden District's edge — the commercial strip that forms one border of the neighborhood; a [full day on Magazine Street](/guides/nola-group-magazine-street-full-day-guide/) works well tacked onto the back half of this route
 
-**The natural pairing:** Garden District mansion walk in the morning, Lafayette Cemetery after — a natural 3-4 hour half-day that uses the same rideshare pickup and shares architectural and cultural context. A dedicated [Garden District walking tour](/guides/nola-group-garden-district-walking-tour-guide/) goes deeper on stop-by-stop routing if you want more than the architectural framing here.
+**The natural pairing:** Garden District mansion walk in the morning, a booked Lafayette Cemetery tour after — a natural 3-4 hour half-day that uses the same rideshare pickup and shares architectural and cultural context. A dedicated [Garden District walking tour](/guides/nola-group-garden-district-walking-tour-guide/) goes deeper on stop-by-stop routing if you want more than the architectural framing here.
 
 ### Route 3: Marigny and Bywater Residential Vernacular (2 hours)
 

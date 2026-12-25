@@ -44,15 +44,15 @@ Walking the Garden District's residential streets is the main activity, and it n
 
 ### Lafayette Cemetery No. 1
 
-On Washington Avenue at the edge of the Garden District. One of the most beautiful and accessible above-ground cemeteries in the city.
+On Washington Avenue at the edge of the Garden District. One of the most beautiful above-ground cemeteries in the city, and newly reopened: it was closed from 2019 until October 1, 2026.
 
 Above-ground burial is a New Orleans necessity — the water table sits just below the surface, making traditional burial impractical. The result is a cityscape of whitewashed tombs, some dating to the early 1800s. Lafayette Cemetery is organized on a grid, which makes it navigable. The overgrown sections near the back walls are the most atmospheric.
 
-You don't need a tour guide to enter Lafayette Cemetery (unlike St. Louis Cemetery No. 1 in the French Quarter, which requires one). Walk in, walk the alleys, read the inscriptions. Several of the tombs are society vaults — family plots used by New Orleans' early social organizations. The dates on the stones tell the history of the city's epidemics.
+You need a guided tour to go inside, same as St. Louis Cemetery No. 1 by the French Quarter. The old walk-in days are over. Several of the tombs are society vaults — family plots used by New Orleans' early social organizations. The dates on the stones tell the history of the city's epidemics.
 
-**Hours:** Typically open during daylight hours. Check before you go as hours can change seasonally.
+**Getting in:** Tours are booked through the Preservation Resource Center and run 75 to 90 minutes. Times change by season, so check before you plan around one.
 
-**For groups:** Easy to enter as a group, no ticketing required. Quiet and shaded — a good mid-day stop when the heat is at its worst.
+**For groups:** Tours cap at 16 people, so a bigger crew books two slots and trades off with the mansion walk. The [cemetery tour guide](/guides/nola-group-cemetery-tour-guide/) covers the split.
 
 ---
 
@@ -100,9 +100,9 @@ The St. Charles Streetcar connects downtown/CBD to Canal Street at one end and t
 
 ### Option 1: The Walking Morning
 
-Start at Lafayette Cemetery. Spend 45 minutes walking the grounds. Cross to Commander's Palace for brunch (reservations required for groups). Walk off the meal by touring the residential streets — Prytania, First Street, Coliseum. End on Magazine Street for coffee and shopping.
+Start with a booked tour of Lafayette Cemetery, or five minutes at the gates if you didn't get one. Cross to Commander's Palace for brunch (reservations required for groups). Walk off the meal by touring the residential streets — Prytania, First Street, Coliseum. End on Magazine Street for coffee and shopping.
 
-This is a full morning for a group of any size.
+This is a full morning. Over 16 people, split the cemetery tour into two slots.
 
 ### Option 2: The Afternoon Architecture Walk
 
@@ -157,7 +157,7 @@ The Garden District itself has almost no large-group rental inventory — most o
 
 4. **Book Commander's before your trip is final.** It's the kind of meal that anchors a weekend. Don't treat it as an afterthought.
 
-5. **Walk into Lafayette Cemetery.** It's free, it's open, and it's one of the more haunting and beautiful spaces in the city. Don't skip it.
+5. **Book Lafayette Cemetery ahead.** You can't walk in anymore, and it's one of the more haunting and beautiful spaces in the city. If you miss out, look through the gates.
 
 6. **Magazine Street on a Saturday afternoon is a full activity.** Bring your group and let people wander independently. Pick a meeting spot and a time. The street will do the rest.
 

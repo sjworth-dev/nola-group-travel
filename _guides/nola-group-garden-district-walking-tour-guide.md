@@ -18,7 +18,7 @@ This guide covers the full walk: the mansion blocks, Lafayette Cemetery, the Com
 ## Quick Checklist
 
 - [ ] Start by 10am — the walk is best done before the afternoon heat builds; morning light on the white-painted mansions is better photography anyway
-- [ ] Check Lafayette Cemetery access before you go — after a closure that began in 2019 it was reported to have reopened in fall 2026 for guided tours, not free wandering; confirm current rules and book ahead if the group wants inside
+- [ ] Book the Lafayette Cemetery tour ahead if the group wants inside: it reopened in October 2026 by guided tour only, 16 people at a time
 - [ ] Wear comfortable shoes; the Garden District's brick sidewalks are uneven in stretches, and the full circuit involves 2-3 miles on foot
 - [ ] Bring water — there are limited public hydration options mid-walk; carry bottles or plan the Magazine Street section to include a café stop
 - [ ] Commander's Palace dining requires a reservation weeks in advance for groups; the walk passes the exterior and the courtyard view, which is the point for groups not dining
@@ -52,8 +52,8 @@ Rideshares drop reliably on Washington Avenue. The St. Charles Avenue Streetcar 
 Lafayette Cemetery No. 1 sits on Washington Avenue between Prytania and Coliseum Streets. It opened in 1833 and is the oldest American-founded cemetery in New Orleans.
 
 **Entry details:**
-- The city closed the cemetery to the public in 2019 for repairs. It was reported to have reopened in fall 2026, with entry by guided tour instead of the old walk-in-and-wander arrangement
-- Access rules have been in flux, so check the city's cemeteries page or the tour operator before you build the morning around it, and book ahead for a big group
+- The city closed the cemetery to the public in 2019 for repairs. It reopened October 1, 2026, and visitors now enter on a guided tour booked through the Preservation Resource Center
+- Tours are capped at 16 people and run 75 to 90 minutes, so a bigger crew needs two slots. The [cemetery tour guide](/guides/nola-group-cemetery-tour-guide/) covers the split
 - The main gate is on Washington Avenue
 - If you can't get in, the view through the gates still earns five minutes, and the mansion blocks carry the walk fine without it
 
@@ -63,9 +63,9 @@ The cemetery has above-ground tombs — the characteristic New Orleans burial fo
 
 Two of the society tomb buildings are particularly notable for their scale — the German Protestant Society tomb and the French Society tombs are substantial built structures that function more like small mausoleums than grave markers. Walk the central alley and the perimeter paths to see both the simple family tombs and these larger institutional structures.
 
-**Time budget:** 30-45 minutes for a group that moves at a reflective pace. Rushing through Lafayette Cemetery is missing the point — the atmosphere of the place, the inscriptions on the tombs (many in French and German), and the layering of burial culture over nearly two centuries rewards slow movement.
+**Time budget:** 75 to 90 minutes if you take the tour, five if you're looking through the gates. Rushing through Lafayette Cemetery is missing the point — the atmosphere of the place, the inscriptions on the tombs (many in French and German), and the layering of burial culture over nearly two centuries rewards slow movement.
 
-**Group logistics:** 20 people moving through a cemetery in a single cluster creates an awkward experience for everyone. If the tour caps its group size, split the crew across time slots and let the other half start on the mansion blocks. Reconvene at the Washington Avenue gate when done.
+**Group logistics:** 20 people moving through a cemetery in a single cluster creates an awkward experience for everyone. With tours capped at 16, split the crew across time slots and let the other half start on the mansion blocks. Reconvene at the Washington Avenue gate when done.
 
 ### Phase 2: Commander's Palace
 
@@ -114,7 +114,7 @@ Arrive on Magazine around noon or early afternoon. The group separates naturally
 
 | Time | Location | What You Do |
 |------|----------|-------------|
-| Hour 1 | Lafayette Cemetery + Commander's Palace | Cemetery walk (30 min), Commander's exterior and courtyard (10 min) |
+| Hour 1 | Lafayette Cemetery + Commander's Palace | Look through the cemetery gates (add 75–90 min for the booked tour), Commander's exterior and courtyard (10 min) |
 | Hour 2 | Prytania Street mansion walk | Walk Washington to First Street, looking at houses (45-60 min) |
 | Hour 3 | Magazine Street | Lunch, coffee, shops, neighborhood return (60 min) |
 

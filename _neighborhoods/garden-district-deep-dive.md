@@ -17,7 +17,7 @@ This guide runs the neighborhood section by section, covers the mansion walk by 
 
 **It's flat and walkable.** The whole district covers about 20 blocks. You can walk the full circuit without anyone suffering.
 
-**No admission fees.** The cemetery requires a small entrance fee (or a guide for tours), but the mansion walk is free.
+**Mostly free.** The cemetery requires a paid guided tour. The mansion walk costs nothing.
 
 **Something for everyone.** Architecture enthusiasts. Food people. History buffs. Cemetery curious. Foliage lovers who want to photograph magnolias.
 
@@ -75,17 +75,17 @@ At Camp Street you're at the northern edge of the residential Garden District. T
 
 Lafayette Cemetery is a New Orleans "city of the dead" — above-ground tombs in densely packed rows, tree canopy overhead, Spanish moss. It's genuinely beautiful in an unusual way.
 
-This is not a tourist trap. It's an active historic cemetery that happens to be open to visitors.
+This is not a tourist trap. It's a historic cemetery that reopened on October 1, 2026 after seven years closed, with new rules.
 
-**Tour vs. self-guided:**
+**Getting in:**
 
-Self-guided walks are free and easy for a group. You can download information about the cemetery's history beforehand. Guided tours run regularly and are worth the cost if any group members are into history or architecture — guides explain the above-ground burial system (New Orleans doesn't bury underground due to the water table), the yellow fever epidemics, and the social history of who's buried where.
+Guided tours only, booked through the Preservation Resource Center. Self-guided visits ended with the 2019 closure. The guides explain the above-ground burial system (New Orleans doesn't bury underground due to the water table), the yellow fever epidemics, and the social history of who's buried where.
 
-For large groups (15+), guided tours work best with advance booking.
+Tours cap at 16 people, so a bigger crew needs two slots. The [cemetery tour guide](/guides/nola-group-cemetery-tour-guide/) covers the split.
 
-**Time needed:** 30-45 minutes for a good walk-through. An hour with a guided tour.
+**Time needed:** 75 to 90 minutes for the tour. Five for a look through the gates.
 
-**Group logistics:** The cemetery is fairly large and not crowded in the morning. A big group can move through comfortably.
+**Group logistics:** Send half the crew on the tour and half on the mansion walk, then swap.
 
 ---
 
@@ -145,7 +145,7 @@ This gets you through the essentials without rushing.
 | Time | What |
 |------|------|
 | 10:00am | Arrive at Coliseum Square or Magazine/First intersection |
-| 10:00-11:30am | Prytania mansion walk, Lafayette Cemetery |
+| 10:00-11:30am | Prytania mansion walk, with a stop at the Lafayette Cemetery gates |
 | 11:30am | Commander's Palace (lunch or tour) |
 | 12:30pm | Magazine Street walk and lunch at a restaurant on Magazine |
 | 2:00pm | Done — pick up transportation back to villa |
@@ -158,8 +158,8 @@ A full Garden District day adds Uptown Magazine Street extension, Audubon Park, 
 |------|------|
 | 9:30am | Coffee on Magazine Street |
 | 10:00-11:30am | Prytania mansion walk |
-| 11:30am | Lafayette Cemetery |
-| 12:30pm | Lunch on Magazine Street |
+| 11:30am | Lafayette Cemetery tour, if you booked one |
+| 1:00pm | Lunch on Magazine Street |
 | 2:00-4:00pm | Continue up Magazine to Uptown shops, OR Audubon Park |
 | 4:00pm | Audubon Park and Zoo area (if traveling with kids or active groups) |
 | 6:00pm | Return to villa or head to evening plans |
@@ -184,7 +184,7 @@ A full Garden District day adds Uptown Magazine Street extension, Audubon Park, 
 
 **Street tours with large groups:** Walking tours that gather on public sidewalks with 20+ people can be logistically messy. If you're doing a guided tour, confirm the tour company can handle your group size.
 
-**Weekday vs. weekend Lafayette Cemetery:** The cemetery sees more traffic on weekends. Not crowded by any normal standard, but if your group wants more solitude, go on a weekday morning.
+**Lafayette Cemetery slots:** Six tours a day, 16 people each. If your group needs two of them back to back, a weekday is the safer bet.
 
 ---
 
@@ -198,7 +198,7 @@ A full Garden District day adds Uptown Magazine Street extension, Audubon Park, 
 
 4. **Grab coffee before the walk.** Magazine Street has coffee options. Start with caffeine, especially on a weekend morning.
 
-5. **The cemetery is better with a guide.** The self-guided walk is fine, but a good guide changes the experience. Worth it if half your group is history-inclined.
+5. **Book the cemetery or let it go.** There's no walking in anymore. If half your group is history-inclined, send that half.
 
 6. **Groups of 20+: spread out slightly on the sidewalk.** The Garden District is residential. Locals live here. Moving 20 people down the sidewalk in a tight cluster is disruptive. Walk in loose groups of 4-6 side by side.
 

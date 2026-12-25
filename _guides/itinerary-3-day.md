@@ -11,7 +11,7 @@ Three days is the right length for a big group in New Orleans: long enough to fe
 
 Still choosing dates? Start with the [best time to visit](/guides/nola-group-best-time-to-visit-guide/) and the [group trip planning hub](/guides/plan-a-group-trip/) first, then come back here to fill the days.
 
-This itinerary is written for a big group staying together at a large-format villa. It's structured to give your group the essential New Orleans experiences while building in the flexibility that large groups always need. It's a framework, not a schedule — for the version that stretches this into a longer stay, see the [5-day itinerary](/guides/itinerary-5-day/) (or the [10-day itinerary](/guides/itinerary-10-day/) if the crew can take the full stretch), and if the crew can only spare two nights, the [48-hour itinerary](/guides/itinerary-weekend-warrior/) is the compressed cut. First time in town? The [first-timer guide](/guides/first-timer-guide/) covers what to know before you land.
+This itinerary is written for a big group staying together at a large-format villa. It's structured to give your group the essential New Orleans experiences while building in the flexibility that large groups always need. It's a framework, not a schedule. To swap days around or build your own, use the [itinerary planner](/guides/group-itinerary-builder-guide/). For the version that stretches this into a longer stay, see the [5-day itinerary](/guides/itinerary-5-day/) (or the [10-day itinerary](/guides/itinerary-10-day/) if the crew can take the full stretch), and if the crew can only spare two nights, the [48-hour itinerary](/guides/itinerary-weekend-warrior/) is the compressed cut. First time in town? The [first-timer guide](/guides/first-timer-guide/) covers what to know before you land.
 
 Adjust the activities to match your group's personality. If your group hates museums, skip the ones marked optional and add more pool time. If half your group wakes up early and half doesn't, split and reconvene. The bones of the itinerary hold either way.
 
@@ -124,7 +124,7 @@ Best done in the afternoon before sunset. Book ahead — see the [swamp tour opt
 No plan, no tour guide. Walk from Canal Street down Royal Street (galleries, architecture, jazz on the street), through Jackson Square (St. Louis Cathedral, the Moonwalk), then Café Du Monde for beignets. 2-3 hours, free.
 
 **Option C: Garden District Walk**
-Take the St. Charles Streetcar to Washington Avenue. Walk the Garden District. St. Charles mansions, Commander's Palace (if you haven't been), and Lafayette Cemetery No. 1, which reopened in fall 2026 by guided tour after a long closure, so check access first. 2 hours, and the walk itself is free.
+Take the St. Charles Streetcar to Washington Avenue. Walk the Garden District. St. Charles mansions, Commander's Palace (if you haven't been), and Lafayette Cemetery No. 1, which reopened in October 2026 by booked guided tour only (16 people at a time; the [cemetery tour guide](/guides/nola-group-cemetery-tour-guide/) covers splitting up). 2 hours, and the walk itself is free.
 
 **Option D: Pool Day**
 It's your vacation. If half the group doesn't want to go anywhere, don't make them. Home base with a pool is a legitimate choice. The people who want to explore can go; the people who want to decompress can stay. The [pool day guide](/guides/nola-pool-day-guide/) keeps the decompressing from swallowing dinner.
@@ -192,7 +192,7 @@ Post-brunch, spend 2-3 hours in the French Quarter. This is the tourist experien
 
 The afternoon is flexible. Options:
 
-**Garden District:** Take the streetcar from Canal to Washington Avenue. Walk the neighborhood. St. Charles mansions, Lafayette Cemetery, Commander's Palace (worth seeing even if you're not eating there).
+**Garden District:** Take the streetcar from Canal to Washington Avenue. Walk the neighborhood. St. Charles mansions, the Lafayette Cemetery gates, Commander's Palace (worth seeing even if you're not eating there).
 
 **Pool time:** Multiple people in your group will want to go back to the house. Let them. The people who want to keep exploring can explore; the people who want the pool can have the pool.
 
@@ -235,7 +235,7 @@ Sunday morning at a New Orleans group house is one of the better things in life.
 
 If you haven't been yet, now is the time. Beignets and café au lait. It's $5/person and one of the most memorable 20 minutes you'll spend.
 
-**If the line is long (it usually is on weekends):** The café is open 24 hours, but mid-morning on Sunday is high traffic. If someone was up late, send them at 6 AM when it's quiet.
+**If the line is long (it usually is on weekends):** Mid-morning on Sunday is the worst of it. The café no longer runs all night, so go early instead: whoever is up first can check the opening time and go get a bag.
 
 **Alternative:** Many bakeries and cafes near your rental serve beignets. You don't have to do the Café Du Monde line.
 

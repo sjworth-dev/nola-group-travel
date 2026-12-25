@@ -99,7 +99,7 @@ This route covers the uptown neighborhood of large Victorian and Greek Revival m
 **Start:** Corner of Washington Avenue and Prytania Street
 
 **Stop 1: Lafayette Cemetery No. 1 (10 minutes)**
-Immediately at the corner of Washington and Prytania, Lafayette Cemetery is one of the oldest cemeteries in the city. Above-ground burial in brick wall vaults is the standard — the water table in New Orleans makes in-ground burial impractical. The cemetery opened in 1833 and the population of tombs represents the Irish, German, and American settler communities that developed the Garden District. It's open to walk through; be quiet and respectful.
+Immediately at the corner of Washington and Prytania, Lafayette Cemetery is one of the oldest cemeteries in the city. Above-ground burial in brick wall vaults is the standard — the water table in New Orleans makes in-ground burial impractical. The cemetery opened in 1833 and the population of tombs represents the Irish, German, and American settler communities that developed the Garden District. Since it reopened in October 2026, entry is by booked guided tour only, so on this walk you're looking through the gates. The [cemetery tour guide](/guides/nola-group-cemetery-tour-guide/) covers getting inside.
 
 **Stop 2: The Mansion Stretch on Prytania (15 minutes)**
 Walk south on Prytania Street. The houses on this stretch are the Garden District at full expression: massive Greek Revival and Italianate houses with full front galleries (the deep covered porches that New Orleans architecture uses to manage heat), elaborate ironwork, live oak trees growing over the sidewalk, gardens visible behind iron fences.

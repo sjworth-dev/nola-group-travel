@@ -55,9 +55,9 @@ Less visited than No. 1 and in the Tremé, within walking distance of the French
 
 In the Garden District, on Washington Avenue. This is the neighborhood cemetery for the 19th-century American sector — it's where the wealthy Protestant newcomers who settled upriver from the French Quarter buried their dead.
 
-It sits across from Commander's Palace on Washington Avenue. Access has changed over the years (a long restoration closure, then reopening with new entry rules), so check current visiting rules before you plan around a walk-in. It has a different character than the French Quarter cemeteries — larger trees, more space between structures, a Gothic atmosphere that feels genuinely different.
+It sits across from Commander's Palace on Washington Avenue. It reopened in October 2026 after a seven-year closure, and entry is now by booked guided tour only, so don't plan around a walk-in. It has a different character than the French Quarter cemeteries — larger trees, more space between structures, a Gothic atmosphere that feels genuinely different.
 
-**For large groups:** The Garden District tour that many operators run includes Lafayette Cemetery. This is the easiest option for getting cemetery context along with the broader neighborhood history.
+**For large groups:** Tours inside are booked through the Preservation Resource Center and capped at 16 people, so a bigger crew needs two slots. Other companies' Garden District tours may only stop at the gates; ask before you pay.
 
 ### St. Roch Cemetery and Chapel
 
@@ -128,7 +128,7 @@ If your group wants a guided ghost tour experience, not all operators are equal.
 | Neighborhood walking tour (French Quarter) | Evening walk | Most common format; quality varies |
 | Voodoo and history tour | Evening walk, thematic | Best for groups with actual historical interest |
 | Haunted bar tour | Stops at several historic bars | Doubles as a bar crawl; good for larger groups |
-| Garden District ghost walk | Covers Lafayette Cemetery and mansions | Good complement to a daytime Garden District visit |
+| Garden District ghost walk | Mansions, and Lafayette Cemetery from outside the gates | Good complement to a daytime Garden District visit |
 
 **For the whole crew:** Private ghost tours are the better option over joining a public tour. You control the pace, the guide focuses on your group's questions, and you avoid the situation of 25 people trying to hear a single guide on a crowded French Quarter sidewalk at 9pm.
 

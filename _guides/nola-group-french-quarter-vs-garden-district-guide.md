@@ -139,7 +139,7 @@ The per-person cost advantage grows as group size increases. Villas also give yo
 
 2. **You don't need to sleep in the French Quarter to experience it.** Every group ends up there for a night or two. A 10-minute Uber from Bywater gets you to Bourbon Street. The proximity advantage of staying in the Quarter is smaller than it sounds.
 
-3. **The Garden District is a daytime activity, not a nightlife base.** Walk the streets in the morning, have lunch on Magazine, visit Lafayette Cemetery — then go somewhere else for the evening. Treat it as a destination, not a home base for nightlife groups.
+3. **The Garden District is a daytime activity, not a nightlife base.** Walk the streets in the morning, have lunch on Magazine, book a Lafayette Cemetery tour if you want inside — then go somewhere else for the evening. Treat it as a destination, not a home base for nightlife groups.
 
 4. **The St. Charles Streetcar changes the LGD math.** $1.25 per person, runs until late, connects the entire upriver corridor. For a group doing multiple trips along the line, it's a real cost and logistics advantage over rideshares.
 

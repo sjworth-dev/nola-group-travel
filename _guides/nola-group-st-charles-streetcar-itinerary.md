@@ -86,7 +86,7 @@ Walk or rideshare to the Canal Street and St. Charles terminus. Board, pay the f
 
 This happens while you're sitting on the streetcar — no stop required. The ride from the CBD through the Garden District is the experience. Open windows, point out the mansions, let the group absorb the canopy.
 
-For groups that want to get off and walk: the **Jackson Avenue** or **Washington Avenue** stop puts you in the heart of the Garden District for a walking segment. This adds 30-45 minutes and gets you street-level access to the architecture. It also means you can check out **Lafayette Cemetery No. 1** (free, open to the public, the one from Interview with the Vampire) before re-boarding.
+For groups that want to get off and walk: the **Jackson Avenue** or **Washington Avenue** stop puts you in the heart of the Garden District for a walking segment. This adds 30-45 minutes and gets you street-level access to the architecture. It also puts you at the gates of **Lafayette Cemetery No. 1**, which you can look through for free. Going inside takes a booked guided tour; the [cemetery tour guide](/guides/nola-group-cemetery-tour-guide/) has the rules.
 
 ### 11:30am — Audubon Park
 
