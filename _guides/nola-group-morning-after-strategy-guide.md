@@ -21,7 +21,7 @@ The question is what you do with the morning. How you manage it determines wheth
 - [ ] Identify the day's one non-negotiable commitment before the night starts; everything else is flexible
 - [ ] Name who is making coffee in the morning, even casually — "someone will make coffee" means it doesn't happen
 - [ ] If there's a morning reservation that needs canceling, cancel it the night before, not at 9am when the restaurant is already expecting you
-- [ ] Have Tylenol or ibuprofen at the villa; this is a packing item, not an improvisation
+- [ ] Have ibuprofen at the villa; this is a packing item, not an improvisation. Read the label, and go carefully with Tylenol (acetaminophen) after heavy drinking, since the two together are hard on the liver
 - [ ] Agree that slow mornings don't need to be rescued with forced activity — sometimes doing less is the better group decision
 
 ---

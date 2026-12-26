@@ -60,7 +60,7 @@ This is the model that works best for most groups at full headcount. Mobile serv
 - **Mobile nail service** — A team of nail technicians arrives with everything they need. 4-5 technicians simultaneously means a group of 20 can all get gel manicures and pedicures within a 3-hour window.
 - **Float tank sessions** — Float centers don't come to you; you go to them. For the float component, schedule 2-3 waves of 4-5 people at a nearby float center while the rest of the group is receiving other services at the villa. See the float section below.
 - **Blowouts and hair** — Mobile blowout stylists are available in New Orleans. For an evening that requires polished hair, schedule a mobile stylist for the late afternoon. 2-3 stylists can service 12-15 people in a 2-hour window.
-- **Sauna / infrared sauna** — If the villa doesn't have one, portable infrared saunas can be rented and delivered. One person uses it at a time; it's a background option throughout the day rather than a scheduled activity.
+- **Sauna / infrared sauna** — If the villa doesn't have one, go to a studio. Private sauna rooms in town can take a few people at a time, which makes this one of the few off-site services that isn't strictly solo. Skip it for anyone who's hungover or has been drinking.
 
 **The villa advantage:**
 
@@ -104,7 +104,7 @@ Float tanks deserve their own section because they're the service that offers th
 
 **What floating is:**
 
-Sensory deprivation tanks filled with warm, highly saturated Epsom salt water. You float effortlessly. The water is body temperature. The tank is dark and quiet. An hour in a float tank produces a level of mental decompression that's different from any other spa service — it's restorative in a way that a massage, while excellent, isn't quite. Groups that do floating as part of their retreat day consistently describe it as the most memorable service.
+Sensory deprivation tanks filled with warm, highly saturated Epsom salt water. You float effortlessly. The water is body temperature. The tank is dark and quiet. An hour of real silence is a different thing from a massage, and on a group trip it may be the only one you get.
 
 **The logistics reality:**
 
@@ -204,7 +204,7 @@ For a group of 18, villa spa day with float component:
 
 | Time | Activity | Who | Notes |
 |------|----------|-----|-------|
-| 9:00am | Villa brunch | Everyone | Light spread; mimosas or mocktails |
+| 9:00am | Villa brunch | Everyone | Light spread; floaters hold the mimosas until they're back |
 | 10:00am | Logistics brief | Everyone | Confirm appointment order; share schedule |
 | 10:30am | Massage — group 1 (6 people) | Therapists at villa | 3 concurrent tables |
 | 10:30am | Float — wave 1 (4 people) | Float center | Rideshare there and back |

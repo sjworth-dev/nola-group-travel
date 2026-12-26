@@ -11,7 +11,7 @@ You want to run a wellness morning on a NOLA group trip. Half the group was out 
 
 This is the normal situation. Do it anyway. Here's why, and here's how.
 
-The case for a structured wellness morning isn't purity or discipline. It's that the groups that start day two (or day three) with a structured morning rather than an unstructured sleep-in consistently report better energy for the afternoon and evening than groups that free-float until noon. The morning isn't a sacrifice for the late-night crowd — it's the infrastructure that makes the late night possible the following evening.
+The case for a structured wellness morning isn't purity or discipline. It's that a morning with one planned thing in it tends to turn into a day, and a morning with nothing in it tends to turn into 2pm. The morning isn't a sacrifice for the late-night crowd — it's the infrastructure that makes the late night possible the following evening.
 
 Not everyone will participate. That's fine. You're not running a wellness retreat; you're offering an anchor for the people who want it. The goal is to create an optional structure that enough of the group engages with to make it worth doing. If a full session feels like too much, the [slow morning guide](/guides/nola-group-slow-morning-guide/) covers the lower-effort version of the same idea.
 
@@ -97,12 +97,12 @@ For a morning yoga session in December-February, the 7am outdoor temperature can
 After movement, the pool or cold plunge is the transition.
 
 **Cold plunge reality check:**
-Most group villas don't have a dedicated cold plunge. What they have is a pool, which can be kept at a cooler temperature or, practically, is just cooler than the air temperature in the morning. An early-morning pool in the 60-70°F range accomplishes a version of the cold plunge response — circulatory shock, cortisol release, mood elevation — without requiring a purpose-built facility.
+Most group villas don't have a dedicated cold plunge. What they have is a pool, which can be kept at a cooler temperature or, practically, is just cooler than the air temperature in the morning. An early-morning pool in the 60-70°F range is a perfectly good jolt without a purpose-built facility.
 
 If your group is genuinely interested in cold exposure and the villa doesn't have a purpose-built cold plunge, the practical alternative is:
 
-- **Cold shower:** Every villa bathroom has a shower that goes cold. Inelegant but physiologically effective.
-- **Ice bath setup:** For a group that's serious about it, a rental barrel or stock tank with bagged ice can be sourced and set up in the villa's outdoor area. This is a genuine setup, not a casual suggestion — if you're doing this, source the ice and the vessel the afternoon before.
+- **Cold shower:** Every villa bathroom has a shower that goes cold. Inelegant, free, and over quickly.
+- **Ice bath setup:** For a group that's serious about it, a rental barrel or stock tank with bagged ice can be sourced and set up in the villa's outdoor area. This is a genuine setup, not a casual suggestion — if you're doing this, source the ice and the vessel the afternoon before. Nobody gets in alone, nobody gets in still drunk, and anyone with a heart or blood pressure condition sits it out unless their doctor says otherwise.
 
 **What most people actually do:** 5-10 minutes in the pool, however cool it is. Morning pool time after movement is grounding and pleasant. The cold exposure science is secondary to the fact that people come out of it feeling better than they went in. Save the full [villa pool party guide](/guides/villa-pool-party-guide/) treatment for later in the day — the morning pool is a quiet reset, not a scene.
 
