@@ -101,6 +101,7 @@ Most group villas don't have a dedicated cold plunge. What they have is a pool, 
 
 If your group is genuinely interested in cold exposure and the villa doesn't have a purpose-built cold plunge, the practical alternative is:
 
+- **A studio:** Several in town rent cold plunges by the session. The [float tank and sauna guide](/guides/nola-group-float-tank-wellness-guide/) compares them.
 - **Cold shower:** Every villa bathroom has a shower that goes cold. Inelegant, free, and over quickly.
 - **Ice bath setup:** For a group that's serious about it, a rental barrel or stock tank with bagged ice can be sourced and set up in the villa's outdoor area. This is a genuine setup, not a casual suggestion — if you're doing this, source the ice and the vessel the afternoon before. Nobody gets in alone, nobody gets in still drunk, and anyone with a heart or blood pressure condition sits it out unless their doctor says otherwise.
 

@@ -172,7 +172,7 @@ New Orleans has a specific morning-after infrastructure that most cities lack:
 
 3. **The quiet leader is more valuable than the rally leader.** The person who makes coffee silently and puts it out is more helpful than the person who starts sending group texts at 9am. Slow mornings need less management, not more.
 
-4. **The pool is infrastructure, not a plan.** A pool at the villa on a slow morning isn't an "activity" in the planning sense — it's the thing that converts a flat, horizontal recovery into an ambient positive experience. Don't plan around the pool; just make sure the towels are out and it's accessible.
+4. **The pool is infrastructure, not a plan.** A pool at the villa on a slow morning isn't an "activity" in the planning sense — it's the thing that converts a flat, horizontal recovery into an ambient positive experience. Don't plan around the pool; just make sure the towels are out and it's accessible. (Leave the [sauna and the float tank](/guides/nola-group-float-tank-wellness-guide/) for a morning when nobody's hungover.)
 
 5. **The slow morning often produces the best afternoon.** Groups that fully accept a slow morning — no guilt, no forced activity — often find that by 3pm they're genuinely recovered and up for something good. Groups that tried to push through frequently find they're depleted by mid-afternoon and the evening suffers.
 

@@ -142,6 +142,8 @@ For a full day of pampering with a group:
 
 **Practical note:** Beauty and spa options in New Orleans, as in any city, vary in quality and availability. Research specific providers, read reviews, and call to verify group accommodations before booking.
 
+**The cheaper version:** a private infrared sauna on Magazine or Freret costs far less than a massage, and some rooms can be shared. The [float tank and sauna guide](/guides/nola-group-float-tank-wellness-guide/) has the prices.
+
 **Budget:** Plan for $100-200+ per person depending on services, and tip around 20%. Prices vary a lot, so get quotes when you call.
 
 ---

@@ -123,7 +123,7 @@ Not everyone needs to float. Float tanks require genuine willingness — some pe
 
 **What to tell first-timers:**
 
-The water is so dense with salt that floating requires no effort. The darkness and silence are by design — most people find them profound rather than unsettling once they stop fighting the quiet. Sessions get better in the second half; give it 20-30 minutes before forming an opinion. Come out slowly.
+The [float tank and sauna guide](/guides/nola-group-float-tank-wellness-guide/) has prices and the prep list. The water is so dense with salt that floating requires no effort. The darkness and silence are by design — most people find them profound rather than unsettling once they stop fighting the quiet. Sessions get better in the second half; give it 20-30 minutes before forming an opinion. Come out slowly.
 
 ---
 

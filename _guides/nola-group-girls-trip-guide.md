@@ -62,7 +62,7 @@ For a crew of twenty, **Bywater** or **Lower Garden District** is the move. Both
 
 This is usually the hardest logistic and the one groups most underplan. Day spas that can handle a whole crew in the same day are not abundant — call early or you're splitting the group across two different days.
 
-The [NOLA spa and wellness guide](/guides/spa-wellness-guide/) covers which spots handle large groups, how to structure a spa day so not everyone is waiting, and the float tank question (better as a small-group or solo activity than a 20-person block booking).
+The [NOLA spa and wellness guide](/guides/spa-wellness-guide/) covers which spots handle large groups, how to structure a spa day so not everyone is waiting, and the float tank question (better as a small-group or solo activity than a 20-person block booking). For a smaller splinter group, a [private sauna](/guides/nola-group-float-tank-wellness-guide/) can be shared.
 
 What actually works for a large group: a split-format spa morning. Half the group does massage or facial appointments in rotation while the other half does mani-pedis. Rotate. Done by noon, regroup for brunch. If nobody wants to leave the house, the [spa retreat day guide](/guides/nola-group-spa-retreat-day/) covers the other route: bringing the massage therapists to you.
 

@@ -126,7 +126,7 @@ At full headcount, nails need either a salon with enough stations that will hold
 
 **Facials:** great for a recovery day, tricky before a night out. Skin can stay pink for a few hours, so schedule them early, not right before makeup.
 
-**Infrared sauna:** offered at some wellness centers, runs in short sessions, and cheaper than a full massage. Same wave logic as floating.
+**Infrared sauna:** runs in short sessions, costs less than a massage, and at some studios [up to four people can share a room](/guides/nola-group-float-tank-wellness-guide/).
 
 **Yoga or a guided morning session:** some groups open with a class before brunch. The [wellness morning guide](/guides/nola-group-wellness-morning-guide/) covers that start.
 

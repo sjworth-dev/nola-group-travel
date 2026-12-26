@@ -78,7 +78,7 @@ New Orleans' structure lends itself naturally to four daily split windows. These
 **Second major split window.** After lunch, the group naturally fragments again around energy level and interest.
 
 - The golfers go [golf](/guides/large-group-golf-guide/)
-- The spa contingent does their spa day
+- The spa contingent does their spa day, or a few of them book a [float or a private sauna](/guides/nola-group-float-tank-wellness-guide/)
 - The shoppers hit Magazine Street
 - The nap contingent is back at the villa pool
 - The museum group goes to the WWII Museum
