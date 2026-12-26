@@ -127,8 +127,8 @@ New Orleans is exceptional value on activities. Most of the best things are free
 | Jazz cruise (Steamboat Natchez) | $45-85+ | Dinner option costs more; check current fares |
 | Plantation tour (Whitney) | $25-35 | Transport extra; check current admission |
 | Bike tour (guided) | $25-45 | |
-| Golf (city courses) | $20-50 | Audubon, City Park |
-| Golf (TPC Louisiana) | $100-200 | |
+| Golf (city courses) | $30-120 | Audubon and City Park's North Course at the low end, City Park's South Course at the top ([golf guide](/guides/large-group-golf-guide/)) |
+| Golf (TPC Louisiana) | $129-300 | Out-of-state rates; swings by season and hour |
 | Second line (private hire) | $30-70 | Depends on band/duration, split across group |
 
 ### Activity Budget Summary

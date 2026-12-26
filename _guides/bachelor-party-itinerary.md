@@ -92,10 +92,10 @@ Best for groups who want a structured morning. Book a tee time in the morning or
 | Course | Distance from Quarter | Vibe |
 |--------|----------------------|------|
 | TPC Louisiana | 30 min | Tournament course, challenging |
-| Audubon Golf Course | 15 min | Uptown, beautiful, easier |
+| Audubon Golf Course | 15 min | Par-62 short course in Uptown; quick and pretty |
 | City Park Golf | 15 min | Classic, affordable, fun |
 
-Golf works best for a manageable foursome or two. Once the group hits double digits, split into two tee times and stagger them.
+Every four golfers is another tee time, so twelve players means three in a row. Call the pro shop rather than booking online.
 
 **Option B: Charter Fishing**
 

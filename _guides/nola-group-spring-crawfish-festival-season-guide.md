@@ -65,11 +65,8 @@ Note: The main Oak Street Po-Boy Festival is typically in the fall, but check th
 **French Quarter Festival**
 The largest free outdoor music festival in the United States, according to its organizers. Stages throughout the French Quarter, free entry, local music acts across every genre, local food vendors. We cover this in depth in our [French Quarter Festival guide](/guides/french-quarter-fest/). For groups on a budget in spring, FQF is the single highest-value event in the spring calendar.
 
-**Crescent City Blues and BBQ Festival**
-Typically in mid-October but worth checking for spring iterations. The spring festival circuit sometimes moves BBQ-focused events to April or May in odd-numbered years; verify the current calendar.
-
 **Zurich Classic of New Orleans (PGA Tour)**
-For groups with golf interest, the Zurich Classic is the only PGA Tour event in Louisiana, typically held in late April at TPC Louisiana. It's a two-man team format which makes it more interactive to watch than standard stroke play. Group gallery access for a day of golf with the backdrop of a live PGA event is a legitimate group activity.
+For groups with golf interest, the Zurich Classic is the only PGA Tour event in Louisiana, set for April 22–25, 2027 at TPC Louisiana, the same dates as Jazz Fest's first weekend. It's a two-man team format which makes it more interactive to watch than standard stroke play. Group gallery access for a day of golf with the backdrop of a live PGA event is a legitimate group activity.
 
 **The Jazz Fest Second Weekend**
 Worth noting separately from the [full Jazz Fest guide](/guides/jazz-fest-group-guide/): if your group's travel window falls between the two Jazz Fest weekends, the second Sunday of Jazz Fest is typically less crowded than opening weekends and has the same food vendors and major acts on the infield stages. Groups that visit specifically for the second Sunday of Jazz Fest often have a better experience than opening-weekend crowds.

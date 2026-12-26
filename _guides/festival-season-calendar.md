@@ -104,7 +104,7 @@ The weekend before Fat Tuesday (Bacchus on Sunday, Orpheus on Lundi Gras Monday)
 - Group impact: French Quarter accommodation books fast — for the largest selection, book 6+ months out. Full breakdown in the [French Quarter Fest guide](/guides/french-quarter-fest/), and the [deep dive](/guides/nola-group-french-quarter-festival-deep-dive/) if you want stage-by-stage strategy.
 
 **Zurich Classic (late April)**
-- PGA Tour event at TPC Louisiana in Avondale
+- PGA Tour event at TPC Louisiana in Avondale, April 22–25, 2027 — the same dates as Jazz Fest's first weekend
 - Good golf day trip for active groups
 - Group impact: Minimal city-wide disruption; good add-on activity
 

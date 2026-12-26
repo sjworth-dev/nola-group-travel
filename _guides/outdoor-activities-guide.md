@@ -103,9 +103,9 @@ New Orleans and the surrounding area have legitimate golf courses, not just muni
 | Course | Character | Notes |
 |--------|-----------|-------|
 | TPC Louisiana | PGA Tour course, Zurich Classic venue | The premium option; confirm access and group policy |
-| Audubon Park Golf Course | 18-hole public course in Audubon Park, Uptown | Convenient location, walkable from the streetcar |
+| Audubon Park Golf Course | 18-hole, par-62 short course in Audubon Park, Uptown | Quick, scenic, good for mixed skill |
 | City Park Golf Course | Two 18-hole courses within City Park | Value option, good condition, central location |
-| English Turn Golf & Country Club | Semi-private, strong course design | Good balance of quality and accessibility |
+| English Turn Golf & Country Club | Country club, Jack Nicklaus design | Sells group outings; call about access first |
 
 **Group golf logistics:** Once you pass a few foursomes, call the pro shop directly and discuss blocking tee times. Courses tend to be most flexible on weekday mornings; weekend times for a big crew need early booking.
 

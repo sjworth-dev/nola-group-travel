@@ -32,9 +32,9 @@ New Orleans is a legitimate golf city. You're not roughing it. For a full tee-ti
 | Course | Type | Notes |
 |--------|------|-------|
 | TPC Louisiana | Championship, tour-level | Host of the PGA Zurich Classic; best course in the region |
-| Audubon Golf Course | Public, scenic | In Audubon Park, walkable from Uptown; great for a morning round |
-| City Park Golf Course | Public, affordable | Multiple courses; laid-back, easy booking |
-| English Turn Golf & Country Club | Semi-private | Strong course, suburban location |
+| Audubon Golf Course | Public short course (par 62) | In Audubon Park, Uptown; a scenic round that's done before lunch |
+| City Park (Bayou Oaks) | Public, two 18s | South is the championship course; North is cheaper and easier |
+| English Turn Golf & Country Club | Country club | Jack Nicklaus design; sells group outings, but call about access first |
 
 **The move:** Tee off early to beat the heat. TPC Louisiana is the obvious choice if you want the bucket-list round. Audubon works if you want a shorter trip and something walkable.
 
@@ -97,6 +97,8 @@ Not officially a bachelor party, but the same energy. Here's what works.
 **Cooking class** — The New Orleans School of Cooking does group classes. Sounds like a soft activity until you're making gumbo and drinking Abita at 11 AM. Surprisingly great for a big group.
 
 **Kayak Bayou St. John** — Flat water, no experience needed, 2-3 hours. Good morning activity.
+
+**Five O Fore** — A three-level driving range with a bar on Howard Avenue. Up to six per bay, priced by the bay, and nobody has to be good at golf.
 
 **Axe throwing** — A few venues in the area. Works fine for groups, no setup required.
 

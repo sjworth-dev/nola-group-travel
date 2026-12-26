@@ -197,9 +197,9 @@ New Orleans has several courses worth knowing about for group golf trips. The ci
 
 ### Courses Near the City
 
-**Audubon Golf Course** — In Audubon Park, Uptown. Public course, walking distance from the streetcar. One of the more scenic urban courses in the country. Accessible and reasonably priced.
+**Audubon Golf Course** — In Audubon Park, Uptown. Public par-62 short course, with lagoons and old oaks. Quick, scenic, and kind to beginners.
 
-**City Park Golf** — Courses in City Park, Mid-City. Quality varies across them; ask which is in best shape before booking.
+**City Park Golf** — Two full 18s in Mid-City, under the name Bayou Oaks. The South Course is the championship one; the North is shorter, cheaper, and easier.
 
 **TPC Louisiana** — The PGA Tour course in Avondale, west of downtown (budget a drive of 20-30 minutes). Home of the Zurich Classic. The best course in the area if your group wants a real challenge. Book well in advance. For groups making golf a centerpiece of the trip, the [large group golf guide](/guides/large-group-golf-guide/) covers block tee times, logistics, and the full course comparison in detail.
 

@@ -113,9 +113,9 @@ House breakfast, pack-out assignments (one guy owns the fridge, one owns the los
 | Course | Vibe | Distance |
 |--------|------|----------|
 | TPC Louisiana | PGA Tour quality, pricey | 30 min |
-| Audubon Park | Short, scenic, affordable | 15 min |
+| Audubon Park | Par-62 short course, scenic, affordable | 15 min |
 | City Park (Bayou Oaks) | Solid public golf | 15 min |
-| English Turn | Private club — you need a member or an access arrangement | 25 min |
+| English Turn | Country club; sells group outings, but call before you count on it | 25 min |
 
 Book big-group tee times as soon as the dates are set — the [large group golf guide](/guides/large-group-golf-guide/) covers the mechanics.
 

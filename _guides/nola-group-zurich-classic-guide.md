@@ -37,9 +37,9 @@ The Zurich Classic is a regular PGA Tour event with one structural twist: it's p
 
 **The venue.** TPC Louisiana is a Pete Dye design in Avondale, on the west bank, a real drive from the French Quarter. It's a real, water-heavy championship course — worth seeing even if your group has zero interest in golf mechanics.
 
-**The timing.** Late April, in the same stretch as the spring festival run. The 2027 dates aren't in our event calendar, so confirm them on the official tournament site and see how they land against Jazz Fest and French Quarter Fest before locking a trip around it.
+**The timing.** Late April, in the same stretch as the spring festival run. In 2027 it runs April 22–25, the same four days as Jazz Fest's first weekend and well after French Quarter Fest (April 8–11). One trip can hold both the golf and the music. It will also be paying Jazz Fest rates.
 
-> Don't lock in specific ticket prices, hospitality packages, or exact dates from memory — confirm all of it on the official tournament site before buying.
+> Ticket prices and hospitality packages change every year. Confirm both on the official tournament site before buying.
 
 ---
 
