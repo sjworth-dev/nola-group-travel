@@ -1,225 +1,220 @@
 ---
-title: "Golf in New Orleans: The Large Group Guide"
-description: "TPC Louisiana, Audubon, City Park, English Turn — how to book tee times for 16+ players, set up a scramble, and structure a full golf day for a NOLA group trip."
+title: "Golf in New Orleans: Where to Play With a Big Group"
+description: "TPC Louisiana for the serious golfers, City Park for almost everyone else, and Audubon in half a morning. Costs, group minimums, and how to book the whole crew."
 category: "Activities & Day Trips"
 card_title: "Large Group Golf"
-card_description: "TPC Louisiana, Audubon, City Park. How to book 16+ players and build the perfect golf day."
-date: 2026-08-21
+card_description: "TPC Louisiana for the bucket list, City Park for the value, Audubon for the hungover. What each course costs, and how to book when you're several foursomes deep."
+date: 2026-12-25
 ---
 
-New Orleans is a legitimate golf city. Not a "there's a course if you look for it" city. A city with a PGA Tour stop, multiple strong public options, and weather that makes early morning rounds exceptional for most of the year.
+**The short answer:** play TPC Louisiana if golf is the reason for the trip. Play City Park if golf is one good morning of it. Play Audubon if half the crew hasn't swung a club since a wedding in 2019. And if some of them have never swung one at all, skip the course and rent a few bays at Five O Fore, where the bar is on the same floor as the golf.
 
-If golf is on the agenda for your group trip, this is not the place to half-commit. Book it properly. Structure the day around it. The golf alone can carry a full day — activity in the morning, recovery and pool in the afternoon, bar and dinner at night. That's a perfect large-group day.
+New Orleans is a better golf city than its reputation, mostly because nobody comes here for its golf reputation. There's a PGA Tour course half an hour out, two public eighteens in the middle of City Park, and a short course under the oaks in Uptown.
+
+The golf is the easy part. The hard part is getting sixteen people to a first tee at 8 AM in a city that doesn't have a last call. If the round is one piece of a bigger trip, the [bachelor party](/guides/bachelor-party/) and [guys weekend](/guides/guys-weekend-guide/) guides cover the rest of it.
+
+---
 
 ## Quick Checklist
 
-- [ ] Book tee times 3–4 weeks out for TPC Louisiana on weekends — it books fast
-- [ ] Call courses directly for groups of 16+ — online booking rarely handles large group reservations well
-- [ ] For groups larger than 20, you may need to split across two tee times (shotgun or back-to-back)
-- [ ] Confirm cart availability for your full group count
-- [ ] Scramble format is the move for mixed-skill groups — keeps the pace and the fun
-- [ ] Arrange post-round logistics before you leave — Ubers for 16+ people don't just appear
-- [ ] Tee off early (7–8 AM) from May through September — the heat is real by 11 AM
-- [ ] Confirm the course dress code — TPC Louisiana enforces one
+- [ ] Get a real count: who's playing, not who's "down for golf"
+- [ ] Pick the course by your worst golfer, not your best one
+- [ ] Call the pro shop as soon as dates are set; don't try to do this through a booking app
+- [ ] Ask whether you qualify as an outing, and what that includes
+- [ ] Sort rental clubs by name and by hand (somebody is left-handed, and they will not mention it)
+- [ ] Collect the money before the round
+- [ ] Book the ride back as well as the ride out
+- [ ] Give the non-golfers a plan that isn't "wait"
 
 ---
 
-## The Courses
+## The Courses, Compared
 
-### TPC Louisiana
+| Course | What it is | From the French Quarter | Rough green fee | Best for |
+|---|---|---|---|---|
+| **TPC Louisiana** | Pete Dye design, Tour host | About 30 minutes | $129 to $300 for out-of-staters | The trip's main event |
+| **City Park South** (Bayou Oaks) | Full-length championship 18 | About 15 minutes | $50 to $120 | Real golf without the drive |
+| **City Park North** (Bayou Oaks) | Shorter, easier 18 | About 15 minutes | $12 to $36 | Casual players, tight budgets |
+| **Audubon Park** | Par-62 short course | About 15 minutes | $30s to $70s | Mixed skill, half a morning |
+| **English Turn** | Jack Nicklaus design, country club | About 25 minutes | Ask | Quiet, polished, a bit of ceremony |
 
-The premier course in the region. Host of the PGA Tour's Zurich Classic of New Orleans every spring (watching it instead of playing? see the [Zurich Classic spectator guide](/guides/nola-group-zurich-classic-guide/)) — a legitimate, world-class course that hosts real professional golf.
-
-**What you get:** 7,500-yard Pete Dye design. Bermuda fairways, water everywhere, the kind of layout that reminds you what serious golf looks like. It's not punishing for recreational players but it is unmistakably a championship facility.
-
-**For large groups:** TPC Louisiana can accommodate group outings. This is the course to call first and get pricing directly for group rates — corporate and social group bookings are part of their business. For a group trip where the golf round is the main event, this is the move. You'll talk about it for the next five trips.
-
-**Distance from the city:** About 25 miles from the French Quarter, roughly 30–40 minutes depending on traffic. Not a walk-out-the-door situation — factor in transportation logistics.
-
-**Best time to go:** March through May or October through November. Avoid August if you can; even early morning gets brutal.
+Treat those prices as a range to budget from, not a quote. They come from course listings and golf guides, they move with the season and the hour, and the pro shop has the only number that counts.
 
 ---
 
-### Audubon Golf Course
+## TPC Louisiana: The One You'll Talk About
 
-A public course inside Audubon Park in Uptown. Bermuda grass, oak-lined fairways, legitimately beautiful setting.
+This is the course from television. It hosts the Zurich Classic every spring, it's open to the public, and it's in Avondale, on the west bank. Pete Dye designed it, so there's water where you'd rather there wasn't.
 
-**What you get:** 18-hole public course with a walking culture — Audubon is one of the few courses in the region where many locals choose to walk rather than cart. Friendly pace, scenic, unpretentious. Adjacent to the Audubon Zoo and the park's running and cycling paths.
+It isn't cruel to ordinary golfers as long as they choose sensible tees. The back set runs 7,400 yards. The front set is just over 5,100. Nobody on your trip should be anywhere near the back set, including the one who brought it up.
 
-**For large groups:** Strong option for groups that want a more relaxed round. Easier booking than TPC Louisiana, lower price point, and the location means you're already in one of the best neighborhoods in the city when you finish. Magazine Street, Camellia Grill, and [Uptown](/neighborhoods/uptown/) bars are all nearby.
+**For a big group:** this is where size starts working for you. At sixteen or more players, TPC treats you as an outing. The package covers green fees, carts, practice balls, bag handling, personalized cart signs and scorecards, contest holes, and a scoring summary. Call the golf shop and ask for an event proposal.
 
-**Best for:** Groups where skill levels vary widely, groups that want the activity without the full tournament experience, groups combining golf with a morning Uptown neighborhood exploration.
+**Rentals:** sets were listed at $75 in December 2026, with two sleeves of balls included. For a player flying in, compare that with the airline's bag fee twice over.
 
----
+**Dress code:** collared shirts, no denim, no gym shorts. Tell the group in writing.
 
-### City Park Golf Courses
-
-[City Park](/neighborhoods/mid-city/) has multiple courses. The Bayou Oaks facility at City Park is one of the largest public golf facilities in the South — four courses total, ranging from a full 18-hole championship course to shorter par-3 layouts.
-
-**What you get:** Maximum flexibility. If some guys want a serious round and others want something casual, City Park can accommodate both at the same time on different courses. The championship course is a strong track; the par-3 courses are good for groups with beginners or people who just want to swing clubs without committing to four hours.
-
-**For large groups:** City Park's scale makes it genuinely large-group friendly. Multiple courses, high volume capacity, ample tee time availability compared to private and semi-private facilities. Good value.
-
-**Best for:** Budget-conscious groups, mixed-skill groups, groups with some first-timers who'd rather play a par-3 course, any group that wants flexibility without the premium price.
+**The date to dodge:** the Zurich Classic is April 22–25, 2027. That is also the first weekend of [Jazz Fest](/guides/jazz-fest-group-guide/). Ask about public tee times in the days around it before you plan anything. If you'd rather watch than play, the [Zurich Classic guide](/guides/nola-group-zurich-classic-guide/) is the page you want.
 
 ---
 
-### English Turn Golf & Country Club
+## City Park: The Right Answer for Most Groups
 
-Semi-private club in a suburban location south of the city, near Belle Chasse. Jack Nicklaus–designed course. Named for the historic bend in the Mississippi River where, legend has it, British forces were turned back.
+City Park's golf complex is called Bayou Oaks, and it has two full eighteens side by side. (Older write-ups promise four courses. That was a long time and one hurricane ago.)
 
-**What you get:** A proper private-club experience without requiring membership for group outings. Well-maintained facility, excellent conditions, the Nicklaus design has character. Less overtly "resort golf" than TPC, more "serious private club."
+**The South Course** opened in 2017. It's a par 72 that Rees Jones helped design, and it stretches past 7,300 yards if someone insists. It's the best golf you can play without leaving the city.
 
-**For large groups:** Worth a call to inquire about group outings. They accommodate outside events. The location is more of a commitment from the city — factor that into your day's structure.
+**The North Course** is shorter, cheaper, and much more forgiving. Nobody has ever lost a friendship on the North Course.
 
-**Best for:** Groups that prefer a quieter, more private-club atmosphere over a high-traffic public resort.
+**For a big group:** two courses means you can split by ambition. The serious foursomes play South, everyone else plays North, and they all finish in the same place. There's a double-decker driving range by the clubhouse, though it's worth asking what's open that day.
 
----
-
-## Course Comparison
-
-| Course | Type | Distance from City | Best For | Group-Friendly |
-|--------|------|--------------------|----------|----------------|
-| TPC Louisiana | Championship, semi-private | ~30 min | Bucket-list round, serious golfers | Yes — call for group rates |
-| Audubon Golf Course | Public | In Uptown | Mixed skill, walkable, scenic | Yes — moderate volume |
-| City Park (Bayou Oaks) | Public, multiple courses | 15 min (Mid-City) | Flexibility, value, beginners | Very — highest capacity |
-| English Turn | Semi-private | ~35 min south | Private-club atmosphere | Yes — inquire directly |
+Afterward you're already in [Mid-City](/neighborhoods/mid-city/), which means a po'boy is minutes away. The non-golfers can spend the same morning at the art museum or the sculpture garden and be found easily. The [City Park day guide](/guides/nola-group-mid-city-city-park-full-day-guide/) has their half.
 
 ---
 
-## Booking Tee Times for 16+ Players
+## Audubon Park: Golf for People With Dinner Plans
 
-Online booking systems are designed for foursomes. If your group is 16 people, you're booking four tee times — and those four times need to be consecutive or in a shotgun format. Most booking portals don't handle this gracefully.
+Audubon is a par 62, just over 4,200 yards, with lagoons, a great many par 3s, and very old oaks. If you want to hit driver fourteen times, go elsewhere. If you want a pretty round that ends before lunch, this is it.
 
-**The right approach:**
+It's the course for the crew where three people play every week and nine don't. Nobody has time to get truly bad.
 
-1. **Call the pro shop directly.** Tell them your group size, your date, your ideal tee time window. Ask about group tee time or group outing policies. Most courses have a process for this.
+**For a big group:** tournaments here start at 24 players. Below that, you're asking for consecutive tee times. The course opens at 7 AM most days but not until 10 on Mondays, which ruins a Monday sunrise plan and rescues a Sunday night. It also closes now and then for tournaments, so check your date.
 
-2. **Book as a group outing if available.** For groups of 20+, many courses offer a formalized group outing structure — you may get a dedicated tee window, group pricing, on-course beverage service, and a scoring system for the format.
-
-3. **Book consecutive tee times if a full outing isn't available.** Four foursomes with 8–10 minute spacing work fine. Your group ends up fairly spread across the course but you're all finishing together.
-
-4. **Ask about shotgun starts.** On slower days, some courses will put your full group on different holes simultaneously. Everyone starts at the same time, everyone finishes roughly at the same time. Better group experience, better pace.
-
-5. **Be honest about skill level.** If you're bringing 8 players who haven't played in two years, tell the pro shop. They can steer you toward a more forgiving course or tee time when pace isn't a concern.
+The clubhouse serves brunch and lunch overlooking the course. Magazine Street is right there, and [Uptown](/neighborhoods/uptown/) has the rest of your afternoon.
 
 ---
 
-## Scramble Format: The Right Move for Mixed Groups
+## English Turn: Call First
 
-If your group has mixed skill levels — and most do — run a scramble. Everyone hits, the group picks the best shot and plays from there. Even the worst golfer in your group contributes something. Nobody gets left behind. The round stays fun, the pace stays reasonable.
+English Turn is a Jack Nicklaus course inside a gated community on the west bank, with the lagoons and bunkers you'd expect. It's named for the bend in the Mississippi where the French talked the English into turning around in 1699, an early local example of a confident bluff.
 
-**How to run it:**
-
-- Divide your group into foursomes by mixing skill levels — one strong player per team keeps it competitive
-- Everyone tees off; group selects the best drive and all four hit from that spot
-- Repeat until the ball is holed
-- Track total score per team — post it on a running leaderboard through the round
-
-**Side bets:** Works great with a scramble. Team vs. team, low score per nine holes, closest to the pin on par 3s. Keeps everyone invested even when the round isn't going perfectly.
-
-**Alternative formats for mixed groups:**
-
-| Format | How It Works | Best When |
-|--------|-------------|-----------|
-| Scramble | Best ball each shot, all play from there | Wide skill range, relaxed vibe |
-| Best Ball | Each player plays their own ball, best score counts | More competitive, all players decent |
-| Stableford | Points system based on score vs. par | Groups with official handicaps |
-| Skins | Hole-by-hole purse, lowest score wins the hole | Small side bet, intense focus on individual holes |
+Whether you can play is the question. The club has described itself as members-only, some booking sites list it as semi-private, and it sells outing packages with green fees, carts, and range balls. Its own outings page mentions "a group of 12 on a golf getaway," so you're plainly the sort of customer it has in mind. Phone before you promise it to anyone.
 
 ---
 
-## The Golf Day Structure
+## Five O Fore: Golf for People Who Don't Golf
 
-This is how you run it cleanly.
+Five O Fore is a three-level driving-range-with-a-bar on Howard Avenue, a short ride from downtown. It has 78 bays and stays open until midnight or later. This is the answer when "golf" is really code for "an activity with drinks."
 
-### Morning (6:30 – 12:00)
+| Detail | What to know |
+|---|---|
+| Bay size | Up to six people |
+| Pricing | By the bay, not by the person |
+| Reservation fee | $20 per bay, Friday night through Sunday, non-refundable |
+| Walk-ins | No reservation fee |
+| Bigger groups | Private event spaces; ask when you call |
+| Under 18 | Needs an adult along |
 
-**6:30 AM** — Coffee and light breakfast at the house. Do not eat a full meal before a round in summer heat.
+Eighteen people is three bays. Book them together and ask for neighbors. It also works in the rain and after dinner, which no golf course does. The [rainy day guide](/guides/rainy-day-guide/) has more ideas along those lines.
 
-**7:00 AM** — Depart for the course. This is why [transportation logistics](/guides/transportation-guide/) matter the night before — figure out who's driving vans and who's ordering rideshares before anyone's standing in the driveway with clubs.
-
-**7:30 AM** — Arrive, check in, warm up, first tee. Early tee time beats the heat by at least an hour on warm-weather trips.
-
-**11:30 AM** — Finish the round. Grab a beer in the clubhouse. Celebrate/argue about the results.
-
-**12:00 PM** — Depart back to the house or lunch stop.
-
----
-
-### Post-Round: The Return to Civilization
-
-The round is done. Half your group is sore. The other half is already talking about their highlight shot. Everyone needs food and cold beer.
-
-**Option 1: Lunch near the course.** If you're at TPC Louisiana, you're 30 minutes south of the city — ask the pro shop for the move nearby. If you're at Audubon or City Park, you're already in the middle of solid neighborhoods with good options.
-
-**Option 2: Return to the house.** Order food delivered, decompress by the pool, transition to the afternoon naturally. This is often the better call for a large group — getting a big crew into a restaurant post-round without a reservation is its own adventure. The [villa arrival and setup guide](/guides/villa-arrival-setup-guide/) covers stocking the house so this option is actually ready to go.
-
-**Option 3: Post-round bar stop.** A nearby bar with outdoor seating, cold beer, and pub food. Works especially well when you're already in Uptown after Audubon — Magazine Street and the surrounding neighborhood offers multiple options. The [day-drinking guide](/guides/nola-day-drinking-guide/) has the pacing framework for turning a noon finish into an afternoon that doesn't wreck the evening.
+(If somebody's old list says Topgolf, that project was announced for New Orleans and then called off.)
 
 ---
 
-## Post-Round Bar Stops by Course Location
+## Booking When You're Several Foursomes Deep
 
-| Course | Direction | Good Nearby Stop |
-|--------|-----------|-----------------|
-| Audubon | Uptown / Magazine Street | Walk to any bar or restaurant on Magazine St |
-| City Park | Mid-City | Head to the Mid-City bar corridor on Canal or Esplanade |
-| TPC Louisiana | Westbank / suburban | Drive back to the city; plan a destination stop |
-| English Turn | Belle Chasse area | Drive back to the city; plan a destination stop |
+Booking sites think in foursomes. You need a person.
 
-For groups returning to the city from TPC Louisiana or English Turn, the post-round stop is usually wherever your evening plans are anchored. The drive back is part of the decompression.
+1. **Call the pro shop.** Give them your date, your headcount, and an honest skill level. If half the group are beginners, say so. They will find out.
+2. **Ask where the outing line is.** It's sixteen at TPC and 24 for a tournament at Audubon. If you're one short, somebody's brother-in-law just took up golf.
+3. **Ask about a shotgun start.** Everyone tees off at once from different holes and finishes together. Courses usually save it for bigger events, but asking is free.
+4. **Otherwise, take back-to-back tee times.** Put the slowest group last.
+5. **Get the cancellation terms in writing.** Ask what happens if it storms, and what happens if you turn up two short. You will turn up two short.
+
+Here's what consecutive tee times do to the schedule, assuming about ten minutes between groups:
+
+| Golfers | Tee times | First group waits for the last |
+|---|---|---|
+| 8 | 2 | About 10 minutes |
+| 12 | 3 | About 20 minutes |
+| 16 | 4 | About 30 minutes |
+| 24 | 6 | About 50 minutes |
+
+Half an hour is one beer. Fifty minutes is lunch without them. That's when a shotgun start earns the phone call.
 
 ---
 
-## Weather and Season Planning
+## Play a Scramble
 
-| Season | Golf Conditions | Notes |
-|--------|----------------|-------|
-| October – November | Excellent | Perfect temperatures, best light, not crowded |
-| December – February | Variable | Cool to cold mornings; some great rounds, some miserable ones |
-| March – May | Excellent | Festival season — book accommodations and tee times early |
-| June – September | Hot and humid | Early tee times only; afternoon rounds are punishment |
+Everyone tees off, the team picks the best ball, and everyone hits from there. It's faster, it's kinder, and the person who hasn't played in two years will sink one long putt and mention it at every wedding from now on.
 
-The sweet spot for a golf-centered group trip is October through May — check the [best-time-to-visit guide](/guides/nola-group-best-time-to-visit-guide/) if golf is one factor among several in picking dates. If your trip is in summer and you want a round, commit to the 7 AM tee time. No exceptions.
+- **Balance the teams.** One good player each, spread the beginners out
+- **Require at least two drives from every player,** so nobody spends the day as a passenger
+- **Add two contests:** closest to the pin and longest drive
+- **Set the stakes low.** The losing team buys the first round. That's plenty
+
+| Format | Use it when |
+|---|---|
+| Scramble | Skill levels vary, which they do |
+| Best ball | Everyone can get around on their own |
+| Skins | One foursome wants to gamble; let them do it quietly |
+
+---
+
+## The Golf Day, Hour by Hour
+
+| Time | What happens |
+|---|---|
+| 6:45 AM | Coffee and something with bread in it. One designated knocker of doors |
+| 7:15 AM | Vans leave. Not "start loading." Leave |
+| 7:45 AM | Check in, rental clubs, a few practice putts |
+| 8:15 AM | First group off |
+| 12:45 PM | First group finishes; the last is half an hour behind |
+| 1:30 PM | Lunch, close to wherever you're headed next |
+| 3:00 PM | Pool, nap, silence |
+| 7:00 PM | Dinner, where the scorecard gets read aloud |
+
+An Audubon round takes a good hour or two off that. For TPC or English Turn, book vans both ways. Getting a string of cars out to Avondale with golf bags is annoying; getting them to come back for you is worse. The [getting-around guide](/guides/transportation-guide/) has the van math.
+
+**Don't put the round on the morning after the big night.** Play on day two, then go out. The [itinerary planner](/guides/group-itinerary-builder-guide/) explains how to place both without a mutiny.
+
+---
+
+## When to Play
+
+| Months | On the course | The catch |
+|---|---|---|
+| October–November | The best golf weather of the year | October is peak season and priced like it |
+| December–January | Cool, sometimes cold, often lovely | Short days, soggy spells, holiday hours |
+| February–May | Warming up nicely | The busiest stretch: Carnival, then festivals |
+| June–September | A sauna with flags | Tee off at dawn; storms own the afternoon |
+
+January is the bargain: the city's lowest rates and plenty of playable mornings, if you pack a layer. For Audubon during Carnival, check the parade schedule first. In 2027 the big parades run from January 29 through February 9, and Uptown streets close for them. The [best-time-to-visit guide](/guides/nola-group-best-time-to-visit-guide/) covers the months if golf isn't the only vote.
+
+---
+
+## What Everyone Else Does
+
+On most trips, half the group doesn't play. Give them something with a start time.
+
+- A [cooking class](/guides/nola-cooking-class-guide/) or a long brunch
+- [Fishing](/guides/nola-group-fishing-guide/), for the early risers who hate golf
+- A [spa morning](/guides/spa-wellness-guide/)
+- The pool, unsupervised
+
+Regroup mid-afternoon. The [split schedule guide](/guides/nola-group-split-schedule-guide/) covers doing it without anybody feeling left behind.
 
 ---
 
 ## Pro Tips
 
-1. **Book tee times before you book anything else.** TPC Louisiana weekend tee times are the first thing that disappears when groups start planning. Lock the round, then plan everything else around it.
-
-2. **One person handles the golf logistics.** Same rule as the trip overall — committee decisions on 16-player tee time arrangements don't work. Designate one person, give them the authority to make the call, and trust it.
-
-3. **Bring cash for tips and drinks.** The beverage cart is cash-only at many courses. You don't want to be that group.
-
-4. **Don't over-plan the afternoon.** A morning round of golf for 16 people is plenty for one day. Leave the afternoon open for pool, recovery, and organic hangout. You'll be more tired than you think.
-
-5. **The scramble saves the round.** If one guy in your group hasn't played in two years, the scramble format means he's never an anchor and he's always having fun. Don't let one person's skill level drag the vibe.
-
-6. **Plan the tee time for the earliest reasonable window.** This is not negotiable in summer, and in other seasons it gives you a full afternoon. Nobody regrets finishing the round at noon.
-
-7. **Get shoes right.** Dress code at TPC Louisiana and English Turn is real — soft spikes required, no denim, collared shirts. City Park and Audubon are much more relaxed. Confirm before you pack.
+1. **Collect the money first.** People who have paid get out of bed. People who "will get you back" have a headache.
+2. **Bring cash.** For the cart, the bag staff, and the side bets.
+3. **Pack more balls than you think.** Every course on this page has water on it, and the water is undefeated.
+4. **Check spikes before packing.** Audubon bans metal and ceramic ones for tournaments. Soft spikes are safe everywhere.
+5. **Take lightning seriously.** If the horn sounds, go in. Summer storms here arrive quickly and usually leave the same way.
+6. **Name one golf captain.** They hold the confirmation, the headcount, and the authority to leave without Kevin.
 
 ---
 
-## Where to Stay for a Golf Group Trip
+## Where a Golf Crew Should Sleep
 
-The post-round home base is where the golf trip lives between the tee box and the bar. You want a pool, a kitchen for breakfast prep, and enough space that the whole crew isn't on top of each other after a 6:30 AM wake-up.
+Early starts are hard on a big group. You want one place to wake everybody, a kitchen that can make coffee in volume, and somewhere to lie down afterward. Most ordinary rentals run out of beds long before you run out of foursomes, so sort this before the tee times.
 
-A few shapes of the field fit this trip. The Natchez's apartment-style rentals share a saltwater pool and hot tubs — good for a group that wants to cook breakfast before the round and come back to a pool scene after. The Revelry's Central City floors (6-9 guests each, separate billing) put Audubon within easy reach without a full rideshare production. Heirloom's large-format homes across the LGD and Central City are worth checking for deep inventory. Hotel room blocks (The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) suit a group that wants separate bills.
+- **One shared house** makes the 7:15 departure possible, because there's only one set of doors to knock on
+- **Apartments around a shared pool,** such as The Natchez Vacation Rentals, let the non-golfers sleep through it
+- **Group suites,** such as Hotel Perle's in the Warehouse District, suit a crew that wants separate bills and a short hop to the highway
 
-Whichever shape fits, a shared roof beats scattered hotel rooms for a golf trip specifically: there's a kitchen for the early breakfast, a pool for the afternoon, and one central place to gather that doesn't require tipping a bartender. The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) runs the full tradeoff if you're still deciding, and the [group itinerary builder](/guides/group-itinerary-builder-guide/) covers structuring the rest of the day around the round.
-
----
-
-## Plan Your Golf Trip
-
-1. Lock the tee time — TPC Louisiana weekends go first
-2. Book the house — for the largest selection, book 6+ months out
-3. Pick the format (scramble for mixed skill) and assign one person to run logistics
-4. Sort post-round plans before you leave the house that morning
-
-Starting from zero on the whole trip, not just the round? The [group trip planning guide](/guides/plan-a-group-trip/) runs the full sequence in order.
+Mid-City and Uptown sit closest to the in-town courses. Downtown is the easiest start for TPC and English Turn. The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) compares the setups, and the [planning hub](/guides/plan-a-group-trip/) puts all of this in order. For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
