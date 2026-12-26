@@ -1,6 +1,6 @@
 ---
 title: "Structured Wellness Morning for Villa Groups in New Orleans"
-description: "Yoga on the lawn, group meditation, cold plunge vs. pool, smoothie bar setup, the recovery science behind a slow active morning, and how to sell a 7am wellness session to a group that was out until 2am."
+description: "Yoga on the lawn, group meditation, cold plunge vs. pool, smoothie bar setup, what a slow active morning really does for you, and how to sell a 7am wellness session to a group that was out until 2am."
 category: "Planning & Logistics"
 card_title: "Villa Wellness Morning Guide"
 card_description: "How to run a structured wellness morning at the villa — yoga on the lawn, cold plunge, smoothie bar, and the real case for a 7am session when your group was out until 2am."
@@ -32,17 +32,17 @@ Not everyone will participate. That's fine. You're not running a wellness retrea
 
 ---
 
-## The Recovery Science (Abbreviated)
+## Why a Slow Morning Helps
 
-Light physical movement after disrupted sleep and alcohol consumption does measurably better things to the body than additional sleep does past a certain point. Here's what actually happens:
+None of this sobers anyone up. Alcohol leaves on its own schedule, and yoga does not hurry it. Anyone who might still be drunk at 7am should be asleep, and nobody in that state should drive or get in the pool.
 
-**Movement accelerates alcohol clearance.** Gentle exercise increases circulation, which moves metabolic byproducts through the system faster than rest. This is not a fast process — alcohol metabolizes at a largely fixed rate regardless of activity — but the circulatory boost from 30-45 minutes of yoga or gentle movement has a real effect on how people feel by 10am.
+For everyone else, the case is modest and real:
 
-**Morning sunlight resets the circadian clock.** The body's recovery clock is partially governed by light exposure. Spending 20-30 minutes outside in the morning after a late night — even in mild activity — is one of the most effective ways to shift the body's perceived wake cycle and prevent the afternoon crash that catches up with people who stayed horizontal until noon.
+- **Gentle movement** loosens up people who stood on concrete all night
+- **Morning light** helps tell the body what time it is
+- **Water and electrolytes** get finished when somebody is handing them out
 
-**Hydration + movement outperforms rest + dehydration.** A group that wakes up, moves, and consumes water and electrolytes in the morning is physiologically better positioned for an afternoon of activities than a group that slept in and then rushed to get out the door.
-
-None of this requires the group to know any of this. The practical output is that they feel better. That's the pitch.
+If the choice is sleep or yoga, and the person is short on sleep, sleep wins.
 
 ---
 
