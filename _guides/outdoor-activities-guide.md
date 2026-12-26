@@ -107,7 +107,7 @@ New Orleans and the surrounding area have legitimate golf courses, not just muni
 | City Park Golf Course | Two 18-hole courses within City Park | Value option, good condition, central location |
 | English Turn Golf & Country Club | Country club, Jack Nicklaus design | Sells group outings; call about access first |
 
-**Group golf logistics:** Once you pass a few foursomes, call the pro shop directly and discuss blocking tee times. Courses tend to be most flexible on weekday mornings; weekend times for a big crew need early booking.
+**Group golf logistics:** Once you pass a few foursomes, call the pro shop directly and discuss blocking tee times. Courses tend to be most flexible on weekday mornings; weekend times for a big crew need early booking. The [group golf guide](/guides/large-group-golf-guide/) has outing minimums and rough costs by course.
 
 **After golf:** Several courses have clubhouse dining. Alternatively, the 19th hole at your rental — afternoon beers by the pool after a morning round — is a completely valid plan.
 

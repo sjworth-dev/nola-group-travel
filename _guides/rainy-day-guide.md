@@ -98,6 +98,8 @@ Rain day = excellent cooking class day. You're indoors, engaged, learning someth
 
 **Bowling at Mid-City Lanes Rock 'n Bowl** — This is a New Orleans institution. Live music + bowling + food + drinks. Unusual anywhere else, completely normal here. Works for large groups.
 
+**Five O Fore** — A three-level driving range with a bar on Howard Avenue. Bays hold up to six and are priced by the bay. The [golf guide](/guides/large-group-golf-guide/) has the details.
+
 **Poker or casino** — Caesars New Orleans (the former Harrah's) is at the foot of Canal Street. If gambling is your group's thing, this is the rain-day option; the [casino guide](/guides/nola-casino-guide/) has the rest.
 
 **Cooking at the villa** — Underrated option. Do a big grocery run, put on music, cook a massive group meal. Sometimes the best day of the whole trip.

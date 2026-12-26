@@ -163,7 +163,7 @@ Much simpler. Need showers, mirrors, and somewhere to put suits.
 Often done as separate trips, but sometimes combined with the wedding weekend. The [bachelorette party guide](/guides/bachelorette-party/) and [bachelor party guide](/guides/bachelor-party/) cover both in full — best for groups planning separate activities within the same wedding weekend.
 
 **Bachelor options:**
-- Golf at TPC Louisiana or City Park
+- [Golf](/guides/large-group-golf-guide/) at TPC Louisiana or City Park
 - Fishing charter in the morning
 - Frenchmen Street at night
 - Gambling at [Caesars New Orleans](/guides/nola-casino-guide/), the former Harrah's

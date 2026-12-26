@@ -119,6 +119,8 @@ Renting a casino night setup — poker tables, blackjack dealers, roulette — i
 
 **For groups:** Reserve lanes ahead and ask about group arrangements. It absorbs a big crew better than almost any club in town: half the group bowls while the other half dances, and it rotates naturally. Nobody has to like bowling, and nobody has to like zydeco.
 
+**The golf version:** Five O Fore, on Howard Avenue, does the same trick with driving-range bays, up to six people in each. The [golf guide](/guides/large-group-golf-guide/) covers it, along with the real courses.
+
 ---
 
 ## Board Game / Card Game Evening

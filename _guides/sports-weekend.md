@@ -117,7 +117,7 @@ Tulane and Xavier of Louisiana both compete in the New Orleans area. Less likely
 
 ### Golf
 
-Several excellent golf courses serve groups in the New Orleans area. TPC Louisiana (PGA Tour host) is the standout option for serious golfers. Audubon Park Golf Course is more accessible and walkable from Uptown. For a sports weekend with a mixed group, a morning golf round before an afternoon Saints watch is a classic combination.
+Several excellent golf courses serve groups in the New Orleans area. TPC Louisiana (PGA Tour host) is the standout option for serious golfers. Audubon Park Golf Course is more accessible and walkable from Uptown. For a sports weekend with a mixed group, a morning golf round before an afternoon Saints watch is a classic combination. The [group golf guide](/guides/large-group-golf-guide/) compares the courses and covers booking several foursomes at once.
 
 ### Running a Race
 
