@@ -115,7 +115,7 @@ A rainy afternoon at a classic NOLA bar is a legitimate activity, not a fallback
 
 ### Cooking and Activity-Based Indoor Options
 
-- Private cooking class (NOLA School of Cooking and similar) — book ahead for groups, but many have open sessions
+- [Cooking class](/guides/nola-cooking-class-guide/) — the New Orleans School of Cooking runs sit-down demos morning and afternoon; hands-on classes are smaller and need more planning
 - Cocktail making class — some bartenders and venues run afternoon group sessions
 - Pottery, painting, or art sessions — indoor creative classes are available in the Marigny and arts district
 - Bowling — Mid-City Lanes Rock 'n' Bowl is an excellent full-afternoon venue for large groups with music, bowling, and food

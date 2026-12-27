@@ -9,7 +9,7 @@ date: 2026-09-01
 
 The best group activity for a big crew in a private villa is often the one that uses the villa itself. You have a full kitchen, a long table, a group that's already together, and two hours to fill before anyone wants to go out. A cooking competition — structured as an actual competition, with teams, a theme, a judging panel, and a prize — turns that time into one of the most memorable parts of the trip. Still sequencing the rest of the trip? Start with [how to plan a group trip to New Orleans](/guides/plan-a-group-trip/).
 
-This is not "everyone cooks dinner together." This is a competition with stakes, trash talk, a formal judging panel, and a winner. The distinction matters. Structure and stakes create engagement. Loose group cooking creates chaos and one person doing all the work.
+This is not "everyone cooks dinner together." This is a competition with stakes, trash talk, a formal judging panel, and a winner. The distinction matters. Structure and stakes create engagement. (Want a chef and somebody else's kitchen? The [cooking class guide](/guides/nola-cooking-class-guide/) covers schools that run team cook-offs.) Loose group cooking creates chaos and one person doing all the work.
 
 New Orleans is the right context for this. The city's cuisine is specific, culturally deep, and learnable in an afternoon — gumbo, po-boys, pralines, beignets, red beans, jambalaya. These aren't complicated techniques; they're judgment calls about seasoning, texture, and layering. That makes them ideal competition formats.
 

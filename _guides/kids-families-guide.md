@@ -75,7 +75,7 @@ The [Audubon Zoo and Aquarium guide](/guides/nola-group-audubon-zoo-aquarium-gui
 | NOMA and the Sculpture Garden | World-class museum with engaging exhibits; the sculpture garden is free outdoor adventure |
 | Bicycle tour | City Park, Bayou St. John, or a neighborhood ride |
 | Steamboat Natchez cruise | Daytime river cruise with live jazz; see the [Steamboat Natchez guide](/guides/nola-group-steamboat-natchez-guide/) for group logistics |
-| Cooking class | Hands-on and snack-adjacent; ask any school whether they run family-friendly sessions |
+| [Cooking class](/guides/nola-cooking-class-guide/) | Pick a demonstration: the New Orleans School of Cooking takes all ages at demos, but its hands-on class is 18 and over |
 | Ghost tour (family-appropriate options) | NOLA history wrapped in spooky storytelling; check for age-appropriate tours |
 | Aquarium of the Americas | Older kids still get plenty out of it; check current exhibits and hours before you commit |
 

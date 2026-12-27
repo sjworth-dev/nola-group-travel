@@ -94,7 +94,7 @@ New Orleans is a Saints city. When the Saints are on, the bars fill up and the e
 
 Not officially a bachelor party, but the same energy. Here's what works.
 
-**Cooking class** — The New Orleans School of Cooking does group classes. Sounds like a soft activity until you're making gumbo and drinking Abita at 11 AM. Surprisingly great for a big group.
+**Cooking class** — Sounds like a soft activity until someone hands you gumbo and an Abita at 11 AM. The [cooking class guide](/guides/nola-cooking-class-guide/) sorts out which schools can take the whole crew.
 
 **Kayak Bayou St. John** — Flat water, no experience needed, 2-3 hours. Good morning activity.
 

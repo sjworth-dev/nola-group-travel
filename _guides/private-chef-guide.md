@@ -148,7 +148,7 @@ The chef cooks while narrating — explaining ingredients, techniques, the story
 
 ### Cooking Class Format
 
-Actually teaching the group to cook the dishes. More hands-on, longer, and more expensive. Some private chefs specialize in this. Great for bachelorette parties, corporate team building, or any group that explicitly wants an activity.
+Actually teaching the group to cook the dishes. More hands-on, longer, and more expensive. Some private chefs specialize in this. Great for bachelorette parties, corporate team building, or any group that explicitly wants an activity. If your kitchen is too small to teach in, the [cooking class guide](/guides/nola-cooking-class-guide/) compares the schools.
 
 ### Cocktail Pairing
 

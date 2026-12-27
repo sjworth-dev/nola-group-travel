@@ -168,7 +168,7 @@ The whole point is being together. You need one rental, not scattered hotel room
 | Activity | What it is |
 |----------|------------|
 | Food tour | Guided walk through neighborhoods |
-| Cooking class | Learn to make gumbo/beignets |
+| [Cooking class](/guides/nola-cooking-class-guide/) | Watch a demo for about $45, or cook it yourselves for about $150 |
 | Restaurant crawl | Pick a neighborhood, hit 3-4 spots |
 | Cocktail tour | Classic bars, craft cocktails |
 
