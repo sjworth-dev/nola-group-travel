@@ -122,7 +122,7 @@ New Orleans is exceptional value on activities. Most of the best things are free
 | Activity | Budget/Person | Notes |
 |----------|---------------|-------|
 | Swamp tour | $25-45 | Private charter divided by group size ([swamp tour guide](/guides/nola-swamp-tour-guide/)) |
-| Cooking class | $35-60 | Demo vs. hands-on changes the price ([cooking class guide](/guides/nola-cooking-class-guide/)) |
+| Cooking class | $40-45 demo; about $150 hands-on | Hands-on classes stop at about ten people ([cooking class guide](/guides/nola-cooking-class-guide/)) |
 | Ghost/history tour | $20-35 | Private group tour |
 | Jazz cruise (Steamboat Natchez) | $45-85+ | Dinner option costs more; check current fares |
 | Plantation tour (Whitney) | $25-35 | Transport extra; check current admission |

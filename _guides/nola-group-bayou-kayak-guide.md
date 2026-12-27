@@ -93,13 +93,13 @@ This is the natural pairing and one of the better group morning structures in Ne
 | 8:30am | Group meets at the launch point. Safety brief and kayak allocation |
 | 9:00am | On the water. Paddle the bayou — 2 hours covers the main corridor |
 | 11:00am | Return to launch, return kayaks |
-| 11:15am | Walk or short rideshare to City Park café or the Morning Call Coffee Stand |
+| 11:15am | Walk or short rideshare to the Café Du Monde in City Park |
 | 11:30am–1:00pm | Late breakfast/brunch in City Park. Optional: Besthoff Sculpture Garden walk |
 | 1:30pm | Return to villa or continue into afternoon activities |
 
 **Why 9am launch works:** Early morning on the bayou is still and cooler. By 11am in summer, the sun is high and the heat on flat water is significant. Early launch gets you the best conditions and puts you under shade (the park café or trees) during the hotter midday window.
 
-**Morning Call Coffee Stand:** The Morning Call at City Park is one of NOLA's great institutions — open-air, beignets, café au lait, relaxed. For a group of 20 coming off the water, it's the right decompression spot. Arrive when they open and you don't wait long; arrive at peak weekend brunch time and the line extends.
+**Café Du Monde in City Park:** Beignets and café au lait without the French Quarter crowd. (Older guides send you to Morning Call here. It lost this spot in 2019 and now operates on Canal Boulevard.) For a group of 20 coming off the water, it's the right decompression spot. Arrive when they open and you don't wait long; arrive at peak weekend brunch time and the line extends.
 
 ---
 

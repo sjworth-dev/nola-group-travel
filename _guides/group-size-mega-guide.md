@@ -123,7 +123,7 @@ Once a group gets large enough, you have two options at most restaurants: privat
 
 ### Why You Need It
 
-At 30+ people, not everyone wants to do the same thing at the same time. More importantly, you physically can't — the swamp tour boats hold 20. The jazz cruise has capacity limits. The cooking class fits 12. The restaurant private room seats 24.
+At 30+ people, not everyone wants to do the same thing at the same time. More importantly, you physically can't — the swamp tour boats hold 20. The jazz cruise has capacity limits. The hands-on cooking class fits 10. The restaurant private room seats 24.
 
 Stop fighting this. Lean into it.
 
@@ -169,7 +169,7 @@ Once your group is large enough to fill a public tour or class on its own, you'r
 
 - **Second line parade:** Hire a brass band and your own second line rather than joining a public one. You control the route, the timing, and it's a completely different experience when it's *your* second line through the Bywater. The [private second line vs. public](/guides/nola-group-private-second-line-vs-public-guide/) guide breaks down the cost and logistics tradeoff.
 - **Jazz cruise:** The Steamboat Natchez can be chartered for private groups. Or hire a private smaller vessel for a more intimate experience.
-- **Cooking class:** NOLA School of Cooking runs private classes. Once your headcount is large enough, a private class is comparable in cost to individual spots in a public class and dramatically better logistics.
+- **Cooking class:** The New Orleans School of Cooking and the Mardi Gras School of Cooking both run private events. Public hands-on classes stop at about ten people, so at this size a private booking or a sit-down demo is the only way to keep everyone in one room.
 - **Ghost tour:** Private ghost tours of the French Quarter are available for a big group and beat joining the public walking groups.
 - **Brass band:** [Hire a brass band](/guides/nola-group-brass-band-hire-logistics-guide/) to play at your villa, at your dinner, or to lead a second line. This is the most NOLA-specific thing you can do and it scales perfectly for large groups.
 

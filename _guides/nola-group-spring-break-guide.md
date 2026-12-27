@@ -190,7 +190,7 @@ Not everything is worth the money for a spring break group. Here's the honest fi
 | Frenchmen Street | Free or $5-10 cover, world-class music. Non-negotiable. | $0-10 |
 | Bacchanal Wine | Wine garden with live jazz, perfect afternoon. | $0 (buy wine) |
 | Crescent Park walk | Best riverfront view in the city. Free. | Free |
-| Cooking class | New Orleans School of Cooking. Genuinely fun for a group. | $35-55 |
+| [Cooking class](/guides/nola-cooking-class-guide/) | New Orleans School of Cooking demo, lunch included. Genuinely fun for a group. | $40-45 |
 
 ### Skip It
 

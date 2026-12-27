@@ -136,7 +136,7 @@ At the luxury tier, the activity question isn't "what can we afford?" — it's "
 | Garden District walking tour | Context that makes everything else make sense | Take a guide, not an audio tour |
 | Bacchanal Wine | Best afternoon in the city: wine, live jazz, outdoor garden | Walk-in, no reservation, the place fills up by 3pm |
 | Bywater / Marigny exploration | These neighborhoods are what make NOLA different from every other city | Just walk |
-| Cooking class (private session) | NOLA School of Cooking does private group sessions | Book 2-3 weeks out for a private session |
+| [Cooking class](/guides/nola-cooking-class-guide/) (private session) | A chef, a kitchen, and nobody else's bachelorette party | Go private; public hands-on classes stop at about ten people |
 | Audubon Zoo or Aquarium | If the group includes families or anyone who wants a half-day option | Both are excellent; book tickets online |
 
 ### Skip

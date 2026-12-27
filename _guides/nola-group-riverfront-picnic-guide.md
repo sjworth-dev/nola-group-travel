@@ -129,7 +129,7 @@ The picnic positions the group perfectly for an evening that starts in the Frenc
 | Riverfront picnic | $15-25/person | Low | Very high | High |
 | WWII Museum | $30-35/person | None | Moderate | None |
 | Swamp tour | $40-60/person | Moderate (transport) | High | Low |
-| Cooking class | $75-100/person | High (booking) | High | Very low |
+| Cooking class | $40-45/person demo, about $150 hands-on | High (booking) | High | Very low |
 | Paid river cruise | $50-75/person | Low | Moderate | None |
 
 The picnic wins on cost and flexibility, and the group bonding score is genuinely higher than most paid activities. You're not watching something or being led somewhere — you're just together, in the open air, with food and drinks and the Mississippi in front of you. That's the activity.

@@ -73,7 +73,7 @@ Slow. Coffee at the house, pool, no alarms. If the group needs a mission, the Qu
 | Activity | The deal | Damage |
 |---|---|---|
 | Cocktail class, New Orleans School of Cooking | 90 minutes, courtyard, four classic NOLA drinks, caps at 14 — sized for a bachelorette | about $95 a head |
-| Hands-on Creole cooking class | The BYOB cooking school option — bring your own champagne to gumbo class | about $110 a head |
+| Hands-on Creole [cooking class](/guides/nola-cooking-class-guide/) | Three hours, wine and beer usually included; public classes stop at about ten people | about $150 a head |
 | Private pedal barge charter | BYOB cycle boat on the water, 105 minutes, the whole crew pedals | about $900 flat |
 | Bounce class at the house | A local instructor teaches the group to bounce like it's a Big Freedia video | varies, book 2–4 weeks out |
 | Spa afternoon | The proven big-group spa move: a private room all day, bring your own champagne; the [bachelorette spa day guide](/guides/nola-bachelorette-spa-day/) has the wave schedule | treatment prices |

@@ -56,7 +56,7 @@ New Orleans cooking classes are a genuinely excellent group activity — especia
 
 ### New Orleans School of Cooking
 
-The most well-known option. Demonstration-style classes covering Louisiana staples: gumbo, jambalaya, bread pudding, and the essential roux technique. Group classes seat a crowd, and private classes can be arranged. Confirm current group minimums and pricing. Located in the French Quarter (conveniently).
+The most well-known option. Demonstration-style classes covering Louisiana staples: gumbo, jambalaya, bread pudding, and the essential roux technique. Demos are $40–45 a head with the meal included. The hands-on class is $149, adults only, and stops at ten people; anything bigger goes through the private events team. It's in the French Quarter (conveniently).
 
 **For groups:** The demonstration format works well for large groups. You watch, ask questions, then eat. No one has to actually cook unless they want to. Book ahead for a big group. For a more complete breakdown of every cooking class option in the city — hands-on, demonstration, and private villa formats — see the [cooking class guide](/guides/nola-cooking-class-guide/).
 

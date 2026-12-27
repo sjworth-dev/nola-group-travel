@@ -74,7 +74,7 @@ The whole point of a reunion is being together. Hotels scatter everyone. You nee
 - Head to **City Park**: Storyland playground, Botanical Garden, paddle boats (the [City Park full-day guide](/guides/nola-group-mid-city-city-park-full-day-guide/) has the logistics)
 
 **Afternoon:**
-- Lunch at Morning Call (beignets + café au lait)
+- Beignets and café au lait at the Café Du Monde inside City Park
 - Explore the Sculpture Garden
 - Return to the house for pool time / naps
 
