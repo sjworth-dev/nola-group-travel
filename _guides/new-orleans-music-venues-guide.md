@@ -36,7 +36,7 @@ Sets are short (roughly 45 minutes to an hour), and the room is tight: a few ben
 
 **For large groups:** Preservation Hall has hosted private events. Ask them directly what's possible for your date and headcount. Expect it to cost real money, and ask well ahead for peak-season dates (October and February–May).
 
-**Walk-in reality:** General admission has historically come in a few tiers (standing, seated, skip-the-line), but check the current options and prices on the hall's own site. On busy nights the line forms well before showtime. Twenty people strolling up at the last minute won't all get in together.
+**Walk-in reality:** Tickets are sold online in advance, with standing and seated options, and the hall doesn't take cash at the door. Check current prices on its own site, and note that recent calendars end with an 8:45pm set. Twenty people strolling up at the last minute won't all get in together.
 
 | Option | What it buys a group |
 |--------|-------|
@@ -73,7 +73,7 @@ The combination is the magic. Half the group bowls, half dances, and everyone sw
 
 Uptown, on Oak Street. It's a long-running bar that's small and dark, with a pressed-tin ceiling and a back room that comes alive when the band starts.
 
-**The Tuesday brass night:** For years, Rebirth Brass Band's Tuesday residency here has been one of the most reliable great nights in New Orleans. Confirm it's on the calendar for your week. When it's on, the room packs out, the band plays loud, everyone dances and nobody leaves early. If your group wants that energy on its own schedule, the [brass band hire logistics guide](/guides/nola-group-brass-band-hire-logistics-guide/) covers booking a band for a private second line.
+**The Tuesday brass night:** Rebirth Brass Band's Tuesday residency here ran for decades and is still in every old blog post. It wasn't on the bar's calendar when we checked in December 2026, so don't plan a trip around it. Look at who's actually booked: George Porter Jr. of the Meters had consecutive Mondays. If your group wants brass on its own schedule, the [brass band hire logistics guide](/guides/nola-group-brass-band-hire-logistics-guide/) covers booking a band for a private second line.
 
 **For large groups:** It's a small room. Twenty people arriving at 10pm on a big night will be standing on the sidewalk. Twenty people arriving early, ordering drinks and settling into one corner will have a great night.
 
@@ -125,7 +125,7 @@ If music is the reason for the trip, spread it out like this:
 |-------|-------|-----|
 | Night 1 | Frenchmen Street (walk-around) | Orientation; no reservations; sample everything |
 | Night 2 | Preservation Hall (early) → Frenchmen (late) | The history, then the scene it grew into, same night |
-| Night 3 | Tipitina's, or Maple Leaf if it's a Tuesday | One anchor venue, chosen on purpose |
+| Night 3 | Tipitina's, or Maple Leaf if the band is right | One anchor venue, chosen on purpose |
 
 ### 4–5 Night Music Trip
 
@@ -169,7 +169,7 @@ Getting twenty people into a music venue is a different sport from getting two p
 
 1. **Check venue calendars before you pick dates, not after.** A great Tipitina's bill on one weekend is a legitimate reason to pick that weekend. Calendars often fill in only a few weeks out, so keep checking.
 
-2. **If Rebirth's Tuesday at Maple Leaf is on during your trip, go.** Confirm it first, then rearrange the rest of the week around it.
+2. **Don't trust an old residency.** Bands move rooms, and the internet takes years to notice. Check the venue's own calendar for your week, then rearrange the rest of the trip around whatever's good.
 
 3. **Ask about a private Preservation Hall event once your crew can fill the room.** The public show is excellent. Having the hall to yourselves is a different experience entirely.
 

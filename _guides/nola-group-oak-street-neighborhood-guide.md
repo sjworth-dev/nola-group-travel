@@ -21,7 +21,7 @@ The Riverbend area — the informal name for the neighborhood around the bend of
 - [ ] Budget a full afternoon: arrival around 2pm, departure from the Maple Leaf Bar no earlier than 10pm is the standard structure
 - [ ] Call ahead to Maple Street Patisserie if you are bringing more than 10 people — it is a small space and a group arriving unannounced will overwhelm the counter
 - [ ] Bring small cash — the Maple Leaf Bar and many of the smaller bars and coffee shops in the area are cash-preferred or cash-only at certain stations
-- [ ] Confirm the Maple Leaf's performance calendar before the trip; they run music most nights but Tuesday night zydeco is the anchor event the neighborhood knows — check their current schedule
+- [ ] Check the Maple Leaf's calendar before the trip. There's music most nights, but who plays which night changes, so pick your evening around the band
 - [ ] Wear comfortable shoes; the Riverbend tour is a walking afternoon, and the sidewalks on the residential blocks are genuine old New Orleans uneven
 - [ ] Keep the group loose — this is a neighborhood, not a venue, and the experience rewards wandering over structured movement
 
@@ -106,14 +106,14 @@ The street level on Oak Street shifts over the course of a day. In the afternoon
 
 The Maple Leaf Bar on Oak Street is one of those places that functions as a cultural institution without making any particular effort to be one. It has been here since the mid-1970s. The interior is dark, covered in pressed tin ceiling and old beer signs, with a stage at the back that runs music most nights.
 
-The Maple Leaf is best known for its Tuesday night zydeco — a weekly tradition that has run for decades, bringing the Uptown neighborhood together with a music form that traces back to the Creole and African American communities of Acadiana. On Tuesday nights, the crowd is mixed in the way that New Orleans crowds are supposed to be mixed: old-timers who have been coming since the '80s, students from Tulane, neighborhood regulars, and the occasional group of visitors who figured out where to go.
+The Maple Leaf is best known for brass and funk. Rebirth Brass Band played Tuesdays here for decades, and that residency made the room's reputation, but it wasn't on the bar's calendar when we checked in December 2026. George Porter Jr. of the Meters was, on consecutive Mondays. The crowd is mixed in the way New Orleans crowds are supposed to be: longtime regulars, students from Tulane, neighbors, and the occasional group of visitors who figured out where to go.
 
 **For groups:**
 - The bar has a back courtyard that handles larger groups; get there early if you want outdoor space on a busy night
 - The interior is not large; a group of 20 should expect to scatter between the bar area, the courtyard, and the space near the stage — this is fine, this is how it works
 - Cover charges apply on music nights; have cash ready
 - The bar gets genuinely crowded on peak nights; groups that arrive by 9pm have better positioning than groups that arrive at 11pm
-- Tuesday nights (zydeco) and other featured music nights are the right nights to plan around; call ahead or check the current calendar to confirm what is running during your dates
+- Plan around a specific band, not a day of the week; the current calendar is on the bar's site
 
 **What to drink:**
 Local beers on draft, basic cocktails, the classics. This is not a craft cocktail bar. Order what you want and drink it at the pace the music dictates.
@@ -177,7 +177,7 @@ Return transport from the Riverbend to downtown or the Bywater is primarily ride
 
 ## Pro Tips
 
-1. **Build the afternoon around the Tuesday zydeco.** If you have any flexibility on which night to do Oak Street, make it Tuesday. The zydeco tradition at the Maple Leaf is one of those things that has no equivalent anywhere else in New Orleans. You are not seeing a performance of Louisiana music heritage. You are seeing a neighborhood bar that has been running the same music night for decades because that is what this neighborhood does on Tuesday.
+1. **Build the afternoon around the evening's band.** If you have any flexibility on which day to do Oak Street, read the Maple Leaf's calendar first and work backward. A good band in that back room is the reason to ride the streetcar this far. If it's zydeco you're after, look at Rock 'n' Bowl's schedule instead.
 
 2. **The streetcar ride is not just transportation.** The 45-minute ride on the St. Charles line through the Garden District and Uptown is one of the best free experiences in New Orleans. Tell the group to put their phones away for the first 20 minutes and look out the window. The oak canopy over St. Charles Avenue is not something that exists anywhere else.
 

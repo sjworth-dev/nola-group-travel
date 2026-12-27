@@ -15,7 +15,7 @@ This is a walking tour that you organize. It covers about three miles. You can d
 
 ## Quick Checklist
 
-- [ ] Start no later than 10am — Preservation Hall opens at 8am for self-guided history, and afternoon summer heat changes the walk significantly
+- [ ] Start no later than 10am — Preservation Hall only opens for its ticketed sets, which recently began at 2:30pm, and afternoon summer heat changes the walk significantly
 - [ ] Download an offline map before you leave — cell service can be spotty in the Quarter
 - [ ] Bring cash for tips, cover charges, and street musician donations
 - [ ] Everyone in the group reads the Congo Square and Storyville sections before the day — shared context makes the tour work
@@ -126,8 +126,8 @@ Preservation Hall was established in 1961 specifically to preserve and perform t
 It worked. The Hall has been operating for over sixty years. The Preservation Hall Jazz Band tours nationally. The musicians employed by the Hall are trained in the tradition and are genuinely excellent.
 
 **For your group:**
-- Book the evening show for the full experience — there's a different energy when a crowd is there by choice at night versus as part of a tour during the day
-- The line forms early; get there 30 minutes before your showtime
+- Pick the set that fits your walk. Recent calendars run from 2:30pm to a last set at 8:45pm, 45 minutes each
+- Buy tickets online ahead (no cash at the door) and arrive at least 15 minutes before your showtime
 - The room is standing-room and bench seating; for 20+ people, everyone may not be adjacent — that's fine, the music carries
 - Tip the musicians
 
@@ -136,7 +136,7 @@ It worked. The Hall has been operating for over sixty years. The Preservation Ha
 ## Stop 6: Frenchmen Street (The Evening Finish)
 
 **Where:** Frenchmen Street in the Marigny, two blocks from the Quarter  
-**Time to spend:** As long as you want — the music starts around 9-10pm and runs to 2am  
+**Time to spend:** As long as you want — several clubs have sets around 6pm and again around 9 or 10pm, and it runs late  
 **Group logistics:** Multiple venues on one block; groups of 20 can circulate freely; no need for everyone to stay together at this stage
 
 This is where you finish. Frenchmen Street is the living continuation of the tradition you've been walking through all day.
@@ -190,7 +190,7 @@ You don't need to be a music scholar to enjoy what you're hearing. But knowing t
 
 **Shortened version (3 hours):** Congo Square → Tremé walk → Preservation Hall show → Frenchmen Street. Skip Storyville and the Bourbon Street section. This works if your group is doing this as a half-day with other activities before or after.
 
-**Music-only version (evening):** Skip the daytime walking tour entirely. Start with a Preservation Hall show at 8pm, then walk to Frenchmen Street. Not as historically grounded, but if your group has limited time, this captures the musical experience without the full context.
+**Music-only version (evening):** Skip the daytime walking tour entirely. Start with an early-evening Preservation Hall set, then walk to Frenchmen Street. Not as historically grounded, but if your group has limited time, this captures the musical experience without the full context.
 
 **Expanded version (full day):** Add the Backstreet Cultural Museum in the Tremé, a stop at the Old Mint Museum (which has a jazz history collection), and lunch at a Tremé restaurant before the Preservation Hall show. Full-day, properly immersive.
 
@@ -204,9 +204,9 @@ You don't need to be a music scholar to enjoy what you're hearing. But knowing t
 
 3. **The street musicians in the Quarter are often excellent.** Don't walk past a good street musician without stopping. A trio playing at Jackson Square or a solo clarinet player on Royal Street may be better than half the clubs you'll visit. Give money, give attention, give time.
 
-4. **Preservation Hall's Big Band Night on Mondays is worth building around.** If you can time your trip to hit a Monday, the Monday night show is a larger ensemble format that showcases the full tradition. Book tickets early for groups.
+4. **Check who's leading the band at Preservation Hall.** The lineup changes by night and by set, and the Hall's calendar often names the featured player. If anyone in the group cares, let them choose. Book tickets early for groups.
 
-5. **The music starts late.** Frenchmen Street doesn't really get going until 9:30 or 10pm. If your group is pushing to be there at 8pm because "the listing said it starts at 8," manage expectations — it takes time to build. Get there at 9:30 and it'll be right.
+5. **Decide which Frenchmen Street you want.** The 6pm sets are easier to get a group into. After 10pm it's louder, fuller, and more of a scene. Turning up at 8pm, between the two, is how people decide it's overrated.
 
 6. **Rain doesn't stop the music.** Frenchmen Street venues are mostly indoor. A rain event doesn't end the evening — it just condenses everyone into the clubs. On a rainy Friday night, the clubs are tighter and often louder and the street musicians duck under awnings and keep playing.
 

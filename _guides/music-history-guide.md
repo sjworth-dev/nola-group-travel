@@ -128,7 +128,7 @@ A small museum in the Tremé dedicated to the Mardi Gras Indians, second lines, 
 | Genre | NOLA Origin | Where to Hear It |
 |-------|-------------|-----------------|
 | Traditional jazz | Late 1800s, French Quarter / Tremé | Preservation Hall, Frenchmen Street |
-| Brass band / second line | 19th century parade tradition | Live second lines; Rebirth Brass Band has long had a residency-style following at the Maple Leaf (confirm the current schedule) |
+| Brass band / second line | 19th century parade tradition | Live second lines; brass nights at clubs around town (check the week's listings) |
 | New Orleans R&B | 1940s-50s | Frenchmen Street, Jazz Fest |
 | New Orleans funk | 1960s-70s | Tipitina's, Frenchmen Street |
 | Zydeco | Cajun Country influence, active in NOLA | Mid-City Lanes Rock 'n' Bowl |

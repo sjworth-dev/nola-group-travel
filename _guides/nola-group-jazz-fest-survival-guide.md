@@ -172,7 +172,7 @@ Jazz Fest doesn't end when the fairgrounds close. The evening programming in the
 
 - Return to the villa by 7pm, shower, change, horizontal rest for 30-45 minutes
 - Dinner at 8-9pm (easier to find walk-in space than during normal season — Jazz Fest visitors are often too tired to compete for dinner reservations)
-- Evening music options: Frenchmen Street has sets starting at 10pm, Tipitina's frequently books Jazz Fest artists for evening shows, Preservation Hall runs late
+- Evening music options: Frenchmen Street runs early-evening and late sets, Tipitina's frequently books Jazz Fest artists for evening shows, and Preservation Hall sells tickets by the set (check its festival-week calendar)
 
 **The skip-dinner-out option:** Some Jazz Fest groups find that returning to the villa, ordering food delivery, and sitting in the courtyard with a drink is the right call after day three. This is not admitting defeat. It's recognizing that the fairgrounds is the event, and the villa is the recovery infrastructure that makes the full run possible.
 

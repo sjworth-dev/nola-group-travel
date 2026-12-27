@@ -123,9 +123,9 @@ St. Charles Streetcar uptown, off at Washington Avenue. Walk the [Garden Distric
 
 The restaurant caliber goes up tonight. The Warehouse District cluster does the job: Cochon for the essential New Orleans meal (order the pig ear and the daily special, communal format), Pêche for the same ownership's Gulf seafood, Compère Lapin for Nina Compton's Caribbean-Creole flagship. Book early once you're reserving for a full table.
 
-### 9:30 PM — Nightcap or Preservation Hall
+### 9:30 PM — Nightcap
 
-Preservation Hall if you have tickets — traditional jazz in a tiny room, unforgettable. Otherwise, a cocktail bar near the Warehouse District or Quarter; the Roosevelt's Sazerac Bar is a genuine institution. Order the Sazerac.
+If you want Preservation Hall tonight, do it before dinner: it's traditional jazz in a tiny room, 45 minutes a set, and recent calendars end at 8:45pm. Buy tickets ahead. After dinner, a cocktail bar near the Warehouse District or Quarter; the Roosevelt's Sazerac Bar is a genuine institution. Order the Sazerac.
 
 ---
 

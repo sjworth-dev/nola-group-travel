@@ -54,7 +54,7 @@ The hall is small — intentionally. The room holds a limited number of standing
 
 **The group logistics:**
 
-Preservation Hall offers general admission (standing, first-come) and reserved seating (purchased in advance online). For a group of 20, reserved seating is not just advisable — it is the only reliable way to experience the hall as a group rather than as scattered individuals who may or may not end up in the same set.
+Preservation Hall sells standing and seated tickets online in advance, and it does not take cash at the door. For a group of 20, buy everyone the same set in one order. That is the only reliable way to end up in the room together.
 
 **What to know:**
 - Sets are 45 minutes with limited flexibility on timing; the hall clears between sets
@@ -76,7 +76,7 @@ The booking call is the hardest part. The night itself is the simplest possible 
 
 Frenchmen Street in the Marigny — specifically the three blocks between Decatur Street and Royal Street — is the music bar corridor that hosts the majority of NOLA's live music on any given night that is not a major festival.
 
-The street has roughly a dozen bars and small venues, most of which have live music starting somewhere between 9pm and 11pm and continuing past 2am. The music is jazz, funk, brass, soul, R&B, and any hybrid of these. The musicians are largely local. The cover charges (where they exist) are small.
+The street has roughly a dozen bars and small venues. Several run bands from the afternoon, with one set around 6pm and another around 9 or 10pm that carries on late. The music is jazz, funk, brass, soul, R&B, and any hybrid of these. The musicians are largely local. The cover charges (where they exist) are small.
 
 **This is not a jazz club context.** It is a bar context that happens to have excellent live music in it.
 
@@ -104,7 +104,7 @@ The Spotted Cat Music Club, the Maison, d.b.a., Café Istanbul, and the other ve
 
 - What is playing on your specific night? Not "jazz is playing on Frenchmen" — the specific type of music at each venue on that evening. A brass band, a bebop quartet, a funk band, and a traditional jazz group are four very different experiences. Know what you are walking toward.
 - Does the venue you want to prioritize have a cover charge? Some do; some pass a hat. For a group of 20, the difference between a $10 cover per person ($200 total) and a passed hat is meaningful.
-- What time does the set you want to see start? Early on Frenchmen Street (before 9:30pm), the energy is still building. After 10pm, the street is at peak. After midnight, the serious music continues but the crowd shifts.
+- What time does the set you want to see start? The 6pm sets are easier to fit a group into, and the street is calmer. After 10pm, the street is at peak. After midnight, the serious music continues but the crowd shifts.
 
 ---
 
@@ -155,13 +155,13 @@ A group of 20 people should be contributing $40-60 minimum to the hat each time 
 
 3. **The best position in a Frenchmen music bar is not in front of the stage.** The front-of-stage position is intense and loud enough that conversation is impossible. The position halfway back, where you can see the stage clearly and feel the music without being in the speakers, is the position experienced Frenchmen regulars choose.
 
-4. **Preservation Hall's last set is the best set.** The last set of the night at Preservation Hall tends to draw more experienced musicians who have finished earlier gigs elsewhere. If the group is choosing one set, the late one is often the strongest.
+4. **Preservation Hall ends earlier than you think.** Recent calendars finish with an 8:45pm set. Do the Hall first and Frenchmen Street after, never the other way around.
 
 5. **The outdoor stretch of Frenchmen Street between venues is part of the experience.** Frenchmen Street is an outdoor street scene as much as it is a series of indoor bars. Musicians busk between the venues. Food carts appear after 10pm. The energy is on the sidewalk as much as inside any specific room.
 
 6. **A jazz club reservation is the most important booking on the entire trip for music-focused groups.** Not the dinner reservation. Not the tour booking. If your group's primary cultural goal is experiencing NOLA music in an intentional context, the jazz club reservation is where the trip's success or failure is determined. Book it first.
 
-7. **The music starts later than most groups expect.** On Frenchmen Street, sets rarely begin before 9:30-10pm and often do not hit their stride until 10:30-11pm. A group that arrives at 8:30pm because "we want to get there early" will find an empty street and venues with recorded music. Plan your dinner accordingly and do not show up on Frenchmen looking for live music before 9:30pm on any night.
+7. **The music starts earlier than most groups expect.** Clubs like the Spotted Cat and d.b.a. list bands around 6pm, and some have afternoon sets. The street peaks later, after 10pm, but the early set is the one a big group can actually fit into. The [club-by-club jazz guide](/guides/nola-jazz-club-deep-dive/) has the details.
 
 ---
 

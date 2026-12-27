@@ -62,7 +62,7 @@ A few framing notes:
 | Tipitina's | Big venue, shows have real energy regardless of sobriety | Weekend shows draw serious music fans |
 | Snug Harbor | Quiet jazz club; cocktails are optional | Reservation recommended for table |
 | Rock 'n' Bowl | Bowling + live music; inherently activity-oriented | Works especially well for groups with non-drinkers |
-| Maple Leaf Bar | Intimate, local crowd; weekly Rebirth Brass Band residency | Cover charge only, no minimum |
+| Maple Leaf Bar | Intimate, local crowd; brass, funk, and jazz most nights | Cover varies by show; check the calendar |
 
 ---
 

@@ -36,7 +36,7 @@ A trip structured around serious eating is a legitimate NOLA trip. A culinary fo
 
 ### The Music
 
-New Orleans is one of the last American cities with a daily, walking-accessible live music scene that isn't manufactured for tourists. Frenchmen Street has three to four clubs within a two-block stretch playing real jazz, brass band, funk, and blues every night starting around 9 PM.
+New Orleans is one of the last American cities with a daily, walking-accessible live music scene that isn't manufactured for tourists. Frenchmen Street has three to four clubs within a two-block stretch playing real jazz, brass band, funk, and blues every night, with sets from around 6 PM as well as the late ones.
 
 You don't drink at Frenchmen Street—you listen. The music is the thing. The [live music guide](/guides/live-music-guide/) has the club-by-club breakdown if you want to plan the night before you're standing on the sidewalk deciding.
 
