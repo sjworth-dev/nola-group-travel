@@ -131,7 +131,7 @@ Bourbon is worth exactly one night, in exactly this order, in the 8-to-11 window
 
 - **Beignets:** Café Beignet at Musical Legends Park (311 Bourbon) seats a big group in a courtyard with live jazz from 10 AM — a far saner group plan than the Café du Monde line. (Do Café du Monde from the takeout window, and eat them on the river.)
 - **Or brunch without leaving the neighborhood:** Elizabeth's in the Bywater — praline bacon, no pretense, walkable. The Quarter option is the Court of Two Sisters jazz-brunch buffet in the courtyard, which feeds any headcount without a single menu negotiation.
-- **The closer:** a **Preservation Hall** afternoon set — weekend matinees run early afternoon, tickets from $25, 45 minutes, card-only, no photos, no drinks, no air conditioning, entirely worth it. It's a shrine, not a bar, and it's the right final note before airport Ubers.
+- **The closer:** a **Preservation Hall** afternoon set — weekend matinees run early afternoon, tickets from $25, 45 minutes, card-only, no photos, no drinks, no air conditioning, entirely worth it. The [jazz club guide](/guides/nola-jazz-club-deep-dive/) has the other rooms. It's a shrine, not a bar, and it's the right final note before airport Ubers.
 - Nobody books a flight before noon. The people who do eat their beignets alone.
 
 ---

@@ -125,7 +125,7 @@ Important for context: the French Quarter is the most tourist-dense, most police
 
 ### Missing the Music
 
-New Orleans has the best live music scene in the country. If your group goes home without having sat in a real jazz club or watched a brass band, something went wrong. Prioritize it.
+New Orleans has the best live music scene in the country. If your group goes home without having sat in [a real jazz club](/guides/nola-jazz-club-deep-dive/) or watched a brass band, something went wrong. Prioritize it.
 
 ### Drinking Too Much Too Fast
 

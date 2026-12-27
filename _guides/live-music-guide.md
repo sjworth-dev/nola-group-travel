@@ -79,7 +79,7 @@ A fully restored 1927 theater in the CBD/Canal Street area. Touring national act
 
 Back on Frenchmen Street, but worth calling out separately because it's ticketed and operates like a proper jazz club — sit-down, two shows a night, serious musicians. Charmaine Neville has played here. Ellis Marsalis played here for decades.
 
-For a group that wants the formal jazz club experience rather than the walk-around Frenchmen Street atmosphere, Snug Harbor is the choice. Buy tickets in advance. Not sure which format suits your crew? The [jazz clubs vs. music bars guide](/guides/nola-group-jazz-clubs-vs-music-bars-guide/) settles it.
+For a group that wants the formal jazz club experience rather than the walk-around Frenchmen Street atmosphere, Snug Harbor is the choice. The [jazz club guide](/guides/nola-jazz-club-deep-dive/) compares it with the other rooms. Buy tickets in advance. Not sure which format suits your crew? The [jazz clubs vs. music bars guide](/guides/nola-group-jazz-clubs-vs-music-bars-guide/) settles it.
 
 ---
 

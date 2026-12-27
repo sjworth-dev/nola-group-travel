@@ -186,7 +186,7 @@ Post-brunch, spend 2-3 hours in the French Quarter. This is the tourist experien
 - Café Du Monde: beignets, café au lait
 - Bourbon Street: one lap, absorb it, move on
 
-**Note on Preservation Hall:** If your group wants live traditional jazz, Preservation Hall is on St. Peter Street. Multiple shows per evening, small venue, tickets required. Book ahead. One of the best experiences in the city.
+**Note on Preservation Hall:** If your group wants live traditional jazz, Preservation Hall is on St. Peter Street. Multiple 45-minute sets a day, small venue, tickets required. Book ahead; the [jazz club guide](/guides/nola-jazz-club-deep-dive/) covers prices and which rooms fit a group. One of the best experiences in the city.
 
 ### 3:00 PM — Neighborhood or Rest
 

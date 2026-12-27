@@ -127,7 +127,7 @@ A small museum in the Tremé dedicated to the Mardi Gras Indians, second lines, 
 
 | Genre | NOLA Origin | Where to Hear It |
 |-------|-------------|-----------------|
-| Traditional jazz | Late 1800s, French Quarter / Tremé | Preservation Hall, Frenchmen Street |
+| Traditional jazz | Late 1800s, French Quarter / Tremé | Preservation Hall, Frenchmen Street ([club by club](/guides/nola-jazz-club-deep-dive/)) |
 | Brass band / second line | 19th century parade tradition | Live second lines; brass nights at clubs around town (check the week's listings) |
 | New Orleans R&B | 1940s-50s | Frenchmen Street, Jazz Fest |
 | New Orleans funk | 1960s-70s | Tipitina's, Frenchmen Street |

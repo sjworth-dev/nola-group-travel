@@ -181,7 +181,7 @@ Often done as separate trips, but sometimes combined with the wedding weekend. T
 - Group dinner at long table
 - Walking tour of the French Quarter
 - Beignets at Café Du Monde
-- Jazz at Preservation Hall
+- Jazz at Preservation Hall, or [another club that fits the group](/guides/nola-jazz-club-deep-dive/)
 
 The [pre-wedding activities guide](/guides/pre-wedding-activities-guide/) has a full list of group-friendly options for the day before the ceremony, organized by energy level and group size.
 
