@@ -1,258 +1,173 @@
 ---
-title: "NOLA Jazz Club Deep Dive for Large Groups"
-description: "Club-by-club breakdown of every major New Orleans jazz venue for the whole crew: Frenchmen Street, Preservation Hall, Snug Harbor, Tipitina's, standing room strategy, cover charges, and how to structure a full music night."
+title: "Best New Orleans Jazz Clubs for a Group, Room by Room"
+description: "Buy Preservation Hall tickets early, do Frenchmen Street at 6pm, and split up for the Spotted Cat. The best New Orleans jazz clubs, ranked for a big group."
 category: "Nightlife & Music"
-card_title: "Jazz Club Deep Dive"
-card_description: "How to do a real New Orleans jazz night with the whole crew. Every major venue, cover charge logistics, standing room strategy, and late-night timing."
-date: 2026-08-21
+card_title: "Best Jazz Clubs for a Group"
+card_description: "Which New Orleans jazz rooms can take the whole crew, which ones need splitting up, what each costs, and why the 6pm set beats the 10pm one."
+date: 2026-12-26
 ---
 
-New Orleans is the birthplace of jazz. That's not marketing copy — it's history. And the live music scene here is not a museum. The clubs on Frenchmen Street on a Tuesday night are as alive as anything you'll find anywhere in the world. Jazz in New Orleans is present tense.
+**The short answer:** buy a block of tickets to Preservation Hall, because it's the one famous jazz room where everybody is guaranteed to get in together. Then walk to Frenchmen Street and stop trying to keep everybody together. If half the crew wants to sit down and listen properly, send them to Snug Harbor and let the rest wander.
 
-The challenge for large groups is that most of these venues were designed for intimate crowds. The Spotted Cat holds maybe 60 people. Snug Harbor's stage room seats fewer than 100. These rooms don't have group reservations. There's no VIP section to call ahead and secure. You show up, you pay the cover, you find space.
+The catch with New Orleans jazz clubs is that the good ones are small. Nobody designed the Spotted Cat with your group chat in mind. You can fight that all night, or you can pick rooms by what they're good at and split up on purpose.
 
-This guide explains how to actually do a jazz night with the whole crew — where to go, when to arrive, how to keep the group together, and how to build an evening that delivers what NOLA's music scene is actually about. If the group wants a different kind of night out first, the [live music guide](/guides/live-music-guide/) covers the wider scene beyond jazz specifically.
+The other thing worth knowing: the music starts hours earlier than most people think. Frenchmen Street has bands on in the afternoon and a full round of sets at 6pm. That early window is the best thing that can happen to a big group, and most big groups sleep through it.
 
 ---
 
 ## Quick Checklist
 
-- [ ] Pick your approach: Frenchmen Street crawl vs. one anchor venue
-- [ ] Research what's playing the week you're there (venue websites and Frenchmen Street Facebook page)
-- [ ] Designate one person to lead the group — jazz nights with no leader become chaos
-- [ ] Plan to arrive at Frenchmen Street no later than 9:30pm — 10pm crowds are thick
-- [ ] Bring cash for cover charges (many small venues prefer it)
-- [ ] Talk through "splitting up is fine" before you go — not everyone moves at the same pace
-- [ ] Book rideshares or charter transport home — Uber surge is real at midnight on Frenchmen Street
-- [ ] Build in the French Quarter sweep late if the group wants: Bourbon, then Frenchmen, then back
-- [ ] Don't schedule anything before 10am the next day
+- [ ] Pick one ticketed room for the night, not two
+- [ ] Buy Preservation Hall or Snug Harbor tickets in one order, under one name
+- [ ] Check ages: the Spotted Cat is 21 and over, Preservation Hall takes everyone
+- [ ] Tell people to carry their actual ID, not a photo of it
+- [ ] Look up the night's lineup on WWOZ's Livewire calendar, which lists nearly every room in town
+- [ ] Bring small bills for the band
+- [ ] Set a meeting spot and a time on Frenchmen before anyone walks through a door
+- [ ] Decide how you're getting home before the second round
 
 ---
 
-## The Venues: What You Need to Know
+## New Orleans Jazz Clubs Compared
 
-### Preservation Hall
+| Room | Where | How you get in | Whole crew together? | Verdict |
+|---|---|---|---|---|
+| Preservation Hall | French Quarter | Advance ticket, 45-minute set | Yes, with one block of tickets | The one to book |
+| Snug Harbor | Frenchmen Street | Advance ticket, seated | Yes, if you buy early | For people who came to listen |
+| The Spotted Cat | Frenchmen Street | Walk in, one-drink minimum, 21+ | No | Go in pods |
+| d.b.a. | Frenchmen Street | Walk in; cover depends on the band | Sometimes, at the early set | Best early anchor |
+| Fritzel's | Bourbon Street | Walk in, buy drinks | No | The reason to stop on Bourbon |
+| Jazz Playhouse | Bourbon Street, in the Royal Sonesta | Usually no cover, buy drinks | Ask the hotel | Comfortable, polished |
+| Mahogany Jazz Hall | French Quarter, Chartres Street | One-drink minimum | Ask first | Useful early-evening option |
+| Maple Leaf Bar | Uptown, Oak Street | Cover varies by show | Early, yes | Worth the ride for the right band |
 
-**The move for: First-timers, the moment of NOLA reverence, groups who want to check "saw real jazz in New Orleans" off the list.**
-
-Preservation Hall is the iconic venue — the one you've seen in photographs. A small, slightly run-down room in the French Quarter, with a legendary house band that has been playing there for decades. The music is traditional New Orleans jazz, and it is genuinely excellent.
-
-For large groups, Preservation Hall requires a different approach than every other venue on this list:
-
-**Buy tickets in advance.** The Hall offers reserved seating (best for groups), standing tickets, and a Saint option that guarantees entry. At full headcount, book the reserved or Saint tier — do this weeks in advance for popular dates.
-
-**It's not a late-night venue.** Shows typically run in the evening, with sets starting and ending at predictable times. This makes it actually easier to coordinate for large groups.
-
-**No drinks served inside.** This is not a bar. Go somewhere else for drinks, then go to the Hall. This is also fine — the music is the point.
-
-**Capacity warning:** The room is genuinely small. For a group of 20+, the reserved ticket option is the only way to guarantee you're all in the same show.
-
-This is the right move for most large groups — book it, go early, experience it as intended, then move on to Frenchmen Street for the rest of the night.
+Policies move with the band and the season, so check the room's own page the week you go.
 
 ---
 
-### Frenchmen Street — The Full Breakdown
+## Preservation Hall: Book This One
 
-Frenchmen Street is three blocks in the Marigny, just across Esplanade from the French Quarter. It's where the city's working musicians play. Multiple clubs, outdoor art market some nights, and enough foot traffic that you can actually hear the music from the street before you commit to walking in.
+It's a worn old room on St. Peter Street with a band a few feet from your face. There is no bar. There is no kitchen. There is nothing to do but listen, which is why it works on people who claim they don't like jazz.
 
-The music is real, the vibe is local, and for large groups it's the most flexible option in the city.
+**What you need to know before you buy:**
 
-**How Frenchmen Street works:** Every venue has a cover charge (typically cash, typically modest). The music is continuous — you pay the cover, stay as long as you want, then move to the next spot and pay again. Your group will naturally drift in and out of venues as the mood shifts.
+- **Buy online, ahead.** The Hall asks for advance purchase and doesn't take cash at the door. All sales are final.
+- **One ticket is one 45-minute set.** Then they clear the room and do it again.
+- **It starts early and ends early.** Recent calendars run from 2:30pm to a last set at 8:45pm. If your plan has the Hall at 11pm, your plan has a locked door in it.
+- **All ages are welcome.** That makes it the easy pick for a [family reunion](/guides/family-reunion/) or any trip with a teenager.
+- **No photos, video, or recording.** Warn the person who films everything.
+- **Drinks:** outside ones aren't allowed, with one exception. The Hall permits takeaway drinks from Le Spectacle next door.
+- **Doors open about 20 minutes before the set.** Get there 15 minutes ahead. Latecomers wait for a song to end.
 
-For large groups, the key is accepting that you won't all move in lockstep. Establish a central meeting point (the Spotted Cat entrance or the art market strip works) and check in as a group periodically.
+**What it costs:** Time Out's January 2026 listing put tickets at $28.50 standing, $43.50 seated, and $53.50 for the front row. At those prices, twenty people standing is $570 and twenty seated is $870. Check the calendar for your date before you collect money.
 
-#### The Spotted Cat Music Club
+**Standing or seated?** Standing is fine for most people for 45 minutes. Buy seats for anyone who'd rather not, and don't make them ask.
 
-The Spotted Cat is the crown jewel of Frenchmen Street for most visitors. It's small — comfortably holds a few dozen people — which means it gets packed fast.
-
-**What the music is like:** Mostly swing, jazz, traditional NOLA styles. The bands rotate but the quality is consistently high.
-
-**Group strategy:** For a group of 20, not everyone will be inside at the same time, and that's fine. Send an advance party. The spillover crowd on the sidewalk in front of the Spotted Cat is its own scene — music carries through the open door and the crowd on the street is festive.
-
-**Arrive early.** If you want to be inside, 9pm is the right arrival time. After 10pm, it's shoulder-to-shoulder.
-
-#### d.b.a.
-
-d.b.a. is slightly larger than the Spotted Cat, with an excellent beer selection and a varied booking calendar — jazz some nights, funk others, brass band others. It has an outdoor patio area, which is critical for large groups because it gives you overflow space without losing the music.
-
-**Group strength:** The patio is a natural gathering spot for 20+ people who don't all fit at the bar. People can drift in and out. Great for groups that aren't perfectly synchronized.
-
-**What to look for:** Check who's playing before you go. d.b.a. books some of the best acts on Frenchmen Street, and the night can vary significantly based on the act.
-
-#### Snug Harbor
-
-Snug Harbor is across the street from the main Frenchmen cluster, and it operates differently from the others: assigned seating in a proper stage room, with ticketed shows.
-
-**The music:** More straight-ahead jazz, often featuring the city's heavier jazz talent. Ellis Marsalis performed here for decades. The caliber is higher and more formal than the other Frenchmen Street venues.
-
-**For large groups:** Buy tickets in advance. The stage room is not a drop-in venue for 20 people. The bar at the front of Snug Harbor (separate from the stage room) is a walk-in situation.
-
-**Best for:** The subset of your group that wants to sit down and listen seriously. This is not the venue for the people who want to dance and socialize. Split the group.
-
-#### The Three Muses
-
-The Three Muses is a bar and restaurant on Frenchmen with live music — more intimate, with a menu worth ordering from. If your group hasn't eaten, this is the hybrid option: real food, cocktails, and live music in one stop.
-
-**Group logistics:** Small venue. Hard to seat 20 people together. Works well as a stop for part of the group while others are at d.b.a. or Spotted Cat.
-
-**Why it works:** Not everyone in the group will be in full jazz-club mode at all times. Having a spot where people can eat and drink while still hearing music is valuable on a long Frenchmen Street night.
-
-#### Blue Nile
-
-Blue Nile is a two-level venue with a downstairs bar and upstairs stage. The upstairs capacity is larger than most Frenchmen Street venues, which makes it a better option for keeping a large group together.
-
-**Music range:** More varied than some spots — brass bands, funk, jazz, and occasionally hip-hop nights. Check the calendar.
-
-**For large groups:** Upstairs has standing room that can accommodate a larger crowd than the Spotted Cat. If you need to keep 20+ people in one room, Blue Nile gives you the best shot on Frenchmen Street.
+If your headcount has outgrown a block of tickets, the Hall also does private events. Ask them directly about price and capacity.
 
 ---
 
-### Tipitina's
+## Frenchmen Street: Go at 6pm
 
-Tipitina's is Uptown, not Frenchmen Street — it requires a rideshare to reach, but it's worth the logistics for the right night.
+Three blocks in the [Marigny](/neighborhoods/marigny/), about a 15-minute walk from Preservation Hall, with more good music per step than anywhere else in the city.
 
-**What it is:** A legendary New Orleans music venue that has hosted Professor Longhair, Dr. John, the Meters, Galactic, and virtually every important Louisiana act for decades. It's a proper music venue — larger than anything on Frenchmen Street, with a floor, a bar along the side, and a stage.
+The standard advice is to show up at 10pm. That's when it's loudest, and it's also when a big group has the least chance of fitting anywhere. Look at how the sets actually fall. In late December 2026, the Spotted Cat listed bands at 2pm, 6pm, and around 10pm. On the nights we checked, d.b.a. had a 6pm act and another at 9 or later.
 
-**For large groups:** Tipitina's works best when a specific act is playing that the group wants to see. It's less of a "wander in and explore" venue and more of a "buy tickets in advance and plan the evening around it" venue.
+So you have two real options:
 
-**Group strength:** The larger floor means the whole crew can actually be in the same room without it being a problem. This is the venue for groups that want to dance together.
+- **The 6pm set:** more room, easier drinks, dinner afterward. Best if you want the crew in one place.
+- **The 10pm set:** bigger crowd, better street. Best if you've accepted that you'll be in four different bars.
 
-**When to go:** Late Friday and Saturday nights feature the longest, most energetic sets. A show that starts at 10:30pm at Tipitina's can go until 2am or later.
+### The Spotted Cat
 
----
+Small, hot, and very good. Swing and traditional jazz, a one-drink minimum, and a hard 21-and-over door that wants a physical ID. Don't bring twenty people in at once. Go in fours and fives, stay a set, swap.
 
-### Maple Leaf Bar
+### d.b.a.
 
-The Maple Leaf is an Uptown neighborhood bar with live music that locals actually go to. Long tin ceiling, pressed-tin walls, red lights, and a back room for dancing when the music gets going.
+A proper music bar with a serious beer list and a wider range: trad jazz one night, brass or R&B the next. Tuba Skinny playing the 6pm slot is the sort of thing you rearrange dinner for. This is the room to aim for early if you want most of the group under one roof.
 
-**What the music is like:** Brass bands, jazz, funk, New Orleans R&B. The Sunday night brass band shows are a local institution.
+### Snug Harbor
 
-**For large groups:** This is not the first venue to book — it's the secondary discovery. Groups staying in Uptown neighborhoods will end up here naturally. Groups based in Bywater or downtown should treat it as a dedicated excursion.
+The sit-down one. Usually two sets a night, often 7pm and 9pm, in a separate music room where people are quiet on purpose. Ellis Marsalis played here for decades.
 
-**Why go:** Because it's where locals go. The energy at a Maple Leaf show with a good brass band is unbeatable, and the room is larger than it looks.
+- Buy ahead. Listings for big names warn, accurately, that they'll sell out.
+- Past listings ran about $35 to $40 a ticket, with bigger names likely to cost more.
+- Tickets are non-refundable, and one recent show was 13 and up. Check yours if you've got kids along.
+- Dinner is in the dining room, not the music room. Eat first and allow 90 minutes.
 
----
+Don't send the loud half of the group here. They'll be miserable, and so will everyone near them.
 
-### Rock 'n' Bowl
+### The rest of the street
 
-Rock 'n' Bowl is the quirky NOLA original: a working bowling alley with a stage and a full dance floor. Zydeco nights, classic New Orleans R&B nights, and a rotating booking calendar.
-
-**For large groups:** Rock 'n' Bowl is explicitly group-friendly. You can bowl. You can dance. You can eat. The venue has capacity that Frenchmen Street clubs don't. It's a reliable "everyone will have a good time" option that doesn't require everyone to be a serious music listener.
-
-**The tradeoff:** It's not the most authentic jazz experience. But it's genuinely fun, and for groups that include people who aren't sure they want to stand in a small jazz club for three hours, it's the right call.
-
-**Logistics:** Located Mid-City, requires a rideshare.
+**Three Muses** is the food-and-a-band option for a small pod. **Bamboula's** has music from around lunchtime. **Blue Nile** leans funk and brass, with a second room upstairs. **The Maison** is the bigger, dancier one. None of these is a jazz club in the hushed sense, which on a group trip may be the point. The [jazz clubs vs. music bars guide](/guides/nola-group-jazz-clubs-vs-music-bars-guide/) sorts out which kind of night you want.
 
 ---
 
-## Structuring a Full Music Night
+## Bourbon Street and the Quarter: Three Exceptions
 
-This is the move for a big group that wants a real jazz night in New Orleans.
+Most music on Bourbon Street is a cover band losing a fight with the cover band next door. These are different.
 
-### Option A: Preservation Hall + Frenchmen Street
+- **Fritzel's** (733 Bourbon): traditional jazz from the afternoon on, in a narrow room with tight bench seating. First come, first served. Take a few people, not all of them.
+- **Jazz Playhouse** (inside the Royal Sonesta, 300 Bourbon): a hotel lounge with cocktails and evening shows. Sources disagree on whether it takes reservations, so call the hotel.
+- **Mahogany Jazz Hall** (125 Chartres): traditional bands most evenings, with some shows starting around 6pm. Handy before a Quarter dinner.
 
-The classic two-stop structure.
-
-| Time | Activity |
-|------|---------|
-| 7:00–7:30pm | Pre-game at villa — cocktails, getting ready |
-| 8:00pm | Rideshares to French Quarter |
-| 8:30–10:00pm | Preservation Hall (book tickets in advance) |
-| 10:00–10:15pm | Walk from French Quarter to Frenchmen Street (15 minutes) or quick rideshare |
-| 10:15pm–late | Frenchmen Street: Spotted Cat → d.b.a. → Blue Nile, drift as the group moves |
-| 1:00am+ | Late-night wherever it takes you |
-
-**Why it works:** Preservation Hall locks in the "authentic jazz experience" check and has predictable timing. Frenchmen Street is the open-ended late night where the group can do what it wants.
+One name trap: **Maison Bourbon** is a jazz club on Bourbon Street and **The Maison** is on Frenchmen. Half your group will go to the wrong one unless you send a pin. For everything else on that street, there's the [Bourbon Street guide](/guides/nola-bourbon-street-guide/).
 
 ---
 
-### Option B: Frenchmen Street All Night
+## Uptown: Worth It for the Right Band
 
-For groups that don't need to start at Preservation Hall.
+**Maple Leaf Bar** on Oak Street has had music most nights for fifty years. George Porter Jr., bassist of the Meters, was on the calendar for consecutive Mondays around New Year's 2027, with an early set and a late one. That's funk rather than jazz, and nobody will complain.
 
-| Time | Activity |
-|------|---------|
-| 9:30pm | Arrive at Frenchmen Street (this is the right arrival time) |
-| 9:30–11:00pm | Spotted Cat and d.b.a. — early window, slightly less crowded |
-| 11:00pm–12:30am | Blue Nile or Three Muses, wherever the energy is |
-| 12:30am+ | Wherever the group is feeling — back to d.b.a., French Quarter, or home |
+**Tipitina's** isn't a jazz club either. It's a ticketed concert hall with a big floor, which makes it the easiest room in town for a full group. Go when there's a band you want, not on spec. The [music venues guide](/guides/new-orleans-music-venues-guide/) covers both, plus Rock 'n' Bowl.
 
 ---
 
-### Option C: Tipitina's Night
+## Three Jazz Nights That Work
 
-For when a specific act is worth the Uptown trip.
+| Time | The classic | The early night | The split |
+|---|---|---|---|
+| 5:30pm | Drinks at the house | Walk to Frenchmen | Dinner together |
+| 6:00–7:00pm | Preservation Hall set | 6pm set at d.b.a. or the Spotted Cat | Still dinner |
+| 7:30pm | Dinner in the Quarter | Late dinner nearby | Listeners head to Snug Harbor |
+| 9:30pm | Walk to Frenchmen, break into pods | Home, or one more set | Everyone else on Frenchmen |
+| 11:30pm | Meet up, first rides home | Asleep, smug | Meet outside Snug Harbor |
 
-| Time | Activity |
-|------|---------|
-| 8:00pm | Dinner Uptown near Tipitina's |
-| 9:30–10:00pm | Arrive at Tipitina's (check doors time for the specific show) |
-| 10:00pm–1:00am+ | The show |
-| After | Charter the group home or rideshare — don't walk at 1am in Uptown |
-
----
-
-## Group Logistics: The Honest Reality
-
-**Cover charges add up for large groups.** If 20 people hit three venues at a modest cover each, that's real money. Assign someone to collect cover charge before each stop — passing the hat at the door is chaos. One person pays, the rest settle up later via Splitwise.
-
-**Splitting up is fine.** 20 people who all agree to leave at the same time do not exist. Give the group a "last rideshare home" time and let people peel off as they want. The people who close the place down should call their own ride. Set the expectation before you leave the villa.
-
-**Cash matters.** Some Frenchmen Street venues prefer or require cash for the cover. ATMs nearby exist but the lines get long on weekend nights. Get cash before you go.
-
-**Transportation planning:** Uber surge pricing at 1am on Frenchmen Street is significant. Options:
-- Charter transport (best for 15+) — arrange round trip
-- Designate drivers or split the group into staggered departures
-- Plan a late walk to the French Quarter (15 minutes) before heading home
+**Pick the classic** for a first trip. **Pick the early night** if there's a wedding, a tee time, or a kid the next morning. **Pick the split** when the group contains both a jazz obsessive and somebody who calls every song "the saxophone one."
 
 ---
 
-## Venue Comparison
+## What a Jazz Night Costs
 
-| Venue | Location | Group size capacity | Reservations | Music type | Best for |
-|-------|----------|--------------------|-----------|-----------|-----------| 
-| Preservation Hall | French Quarter | 20+ (with advance tickets) | Yes — required for large groups | Traditional jazz | First-timers, the must-do experience |
-| Spotted Cat | Frenchmen Street | 10-15 comfortably inside | No — walk-in | Swing, traditional jazz | The quintessential Frenchmen stop |
-| d.b.a. | Frenchmen Street | 20+ with patio | No — walk-in | Jazz, funk, brass band | Groups that need patio overflow space |
-| Snug Harbor (stage room) | Frenchmen Street | ~80 seated | Yes — tickets required | Straight-ahead jazz | Serious listeners, pre-planned evening |
-| Blue Nile (upstairs) | Frenchmen Street | 50+ | No — walk-in | Brass band, jazz, mixed | Keeping a large group together |
-| Three Muses | Frenchmen Street | 20-25 | No — walk-in | Jazz | Food + music combo, group splinter |
-| Maple Leaf Bar | Uptown | 50+ | No — walk-in | Brass band, jazz, funk | Authentic local experience |
-| Tipitina's | Uptown | 200+ | Ticketed shows | All styles | Dancing, bigger acts, group comfort |
-| Rock 'n' Bowl | Mid-City | 150+ | Walk-in/ticketed | Zydeco, R&B, mixed | Group that includes non-music-obsessives |
+| Item | Per person | For twenty |
+|---|---|---|
+| Preservation Hall, standing | about $28.50 | about $570 |
+| Preservation Hall, seated | about $43.50 | about $870 |
+| Snug Harbor ticket | roughly $35–40, more for big names | roughly $700–800 |
+| Frenchmen Street | a drink per room, a possible cover, and the tip bucket | depends on your group's thirst |
+
+**On the tip bucket:** where there's no cover, the bucket is a real part of the band's pay. A few dollars each, every set. Twenty people putting in one crumpled five is how a group gets remembered. The [tipping guide for live music](/guides/nola-group-live-music-tipping-protocol-guide/) has the details.
 
 ---
 
 ## Pro Tips
 
-1. **Check the schedule before you go.** Frenchmen Street lineups change nightly. The Spotted Cat Facebook page and each venue's website post weekly schedules. A great lineup at Blue Nile changes the whole plan.
-
-2. **Arrive before 10pm.** The best spots on Frenchmen Street fill up fast on Thursday, Friday, and Saturday nights. Arriving at 9:30pm is not early — it's correct.
-
-3. **Don't make Bourbon Street the finale.** The natural instinct is to end the night on Bourbon Street because it's close. This is almost always a downgrade. Frenchmen Street at midnight beats Bourbon Street at midnight in every measurable way. Go to [Bourbon Street](/guides/nola-bourbon-street-guide/) first if you must, then Frenchmen — that guide covers the hour it's actually worth. If the group wants a dance floor instead of a listening room on a given night, the [nightclub guide](/guides/nola-group-nightclub-guide/) covers that option too.
-
-4. **One leader per group.** A 20-person jazz night with no one making calls is a disaster. Designate the person who keeps the group moving, decides where to go next, and holds the cover charge fund.
-
-5. **The street itself is part of the experience.** On good nights, there's a brass band playing outside between the clubs. The Frenchmen Street outdoor art market runs some evenings. The experience isn't only inside the clubs — it's the whole street.
-
-6. **Build in recovery time.** A real jazz night in New Orleans ends at 1-2am at minimum. Don't schedule anything meaningful before 10am the next day. A late morning pool day or a slow villa brunch are the correct follow-ups.
-
-7. **For 20+ people, charter the transport.** Ridesharing 20 people across the city at midnight in groups of 4 is stressful and expensive. A chartered van or shuttle — arranged ahead of time — keeps the group together and costs less than you'd expect when split 20 ways.
+1. **Choose the band, then the room.** The same bar can be trad jazz at 6pm and a dance party at 10. Look at WWOZ's calendar that afternoon.
+2. **Buy tickets before you collect the money.** Waiting for the last three people to pay you back is how a set sells out.
+3. **Send a scout.** One person walks into the Spotted Cat and texts the count of free spots. It beats twenty people blocking a doorway.
+4. **Don't talk through the set.** On the sidewalk, yell all you want. In a listening room, the whole row can hear your bachelor party theories.
+5. **Finish on Frenchmen, not Bourbon.** If you must see Bourbon, do it on the way.
+6. **Set a first ride home, not a last one.** Tired people leave happily when there's a car with their name on it. The [getting-around guide](/guides/transportation-guide/) covers when a van beats six rideshares.
+7. **Leave tomorrow morning alone.** Nobody has ever thanked an organizer for the 9am walking tour after a jazz night.
 
 ---
 
-## Large-Group Accommodation for a Jazz Night Base
+## Where a Big Group Should Stay for Jazz
 
-The logistics of a jazz night get much easier when you're staying somewhere with space to pre-game properly and a kitchen for the late-night aftermath.
+Being able to walk home is worth more than any amenity. The Marigny puts Frenchmen Street outside your door, and the Bywater is a short ride away. Finding one address there for everyone is the hard part.
 
-**Editorial examples of what fits:** Bywater properties like The Mazant or The Lookout Inn sit within a short walk or rideshare of Frenchmen Street, so the trip home after the last set is easy. Heirloom's deeper bench of large-format homes across the LGD and Central City is worth a look if your dates are tight, and The Natchez Vacation Rentals offer a shared pool scene for the pre-game. None of these is a booking recommendation — the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) covers how a private pool and kitchen weigh against a hotel room block for a group this size.
+By fit: Hotel Peter & Paul in the Marigny suits a crew that wants separate rooms and separate bills. The Lookout Inn in the Bywater works for a smaller group and tops out around 12. Bigger than that, you're choosing between a larger house farther out and rooms closer in, and the [neighborhood comparison](/guides/nola-group-neighborhood-comparison-guide/) lays out that trade. Wherever you land, keep the after-show noise indoors. The neighbors have heard a trumpet before, but not yours.
 
 For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
-
----
-
-## Plan Your Jazz Night
-
-Real jazz in a real city. The logistics are manageable — you just need to know the venues.
