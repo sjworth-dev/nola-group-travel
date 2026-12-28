@@ -154,7 +154,7 @@ Sometimes the right answer is: everyone stays at the villa, the pool heater is o
 
 **Golf.** New Orleans has multiple accessible courses — the [group golf guide](/guides/large-group-golf-guide/) covers all of them. TPC Louisiana is the marquee option. Audubon Golf Course is centrally located. City Park has a course with a great location near the park's amenities. Book tee times early — you're not the only wedding in town.
 
-**Fishing or swamp tour.** Charter fishing trips on Lake Pontchartrain or in the coastal marshes are easy to book for a small crew; for a no-boat version, the [lakefront afternoon](/guides/nola-group-lake-pontchartrain-guide/) has the seawall and Bucktown seafood. [Airboat swamp tours](/guides/nola-swamp-tour-guide/) accommodate larger groups. This is quintessentially Louisiana and works especially well for groups that don't all play golf.
+**Fishing or swamp tour.** [Charter fishing trips](/guides/nola-group-fishing-guide/) on Lake Pontchartrain or in the coastal marshes are easy to book for a small crew; for a no-boat version, the [lakefront afternoon](/guides/nola-group-lake-pontchartrain-guide/) has the seawall and Bucktown seafood. [Airboat swamp tours](/guides/nola-swamp-tour-guide/) accommodate larger groups. This is quintessentially Louisiana and works especially well for groups that don't all play golf.
 
 **Bourbon Street morning.** Not everyone's preference but worth naming: a handful of groomsmen on Bourbon Street at 10 a.m. is a legitimate New Orleans wedding weekend tradition — the [day drinking guide](/guides/nola-day-drinking-guide/) has the honest version of what that morning actually looks like. Know your group.
 

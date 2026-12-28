@@ -79,7 +79,7 @@ Two things this city does that most bachelorette destinations don't.
 
 **Day 1:** Staggered arrivals. Early birds find a bar near the rental and wait. Loose dinner or a bar crawl once the crew is assembled.
 
-**Day 2:** The real day. [Golf](/guides/large-group-golf-guide/) or fishing in the morning. If the Saints are home, the [Saints gameday guide](/guides/saints-gameday-mega-guide/) covers getting everyone into the Superdome; if they're away, the [Saints bar guide](/guides/nola-group-new-orleans-saints-bar-guide/) finds a room that holds the whole crew. Back to the house, one real dinner, then go out hard.
+**Day 2:** The real day. [Golf](/guides/large-group-golf-guide/) or [fishing](/guides/nola-group-fishing-guide/) in the morning. If the Saints are home, the [Saints gameday guide](/guides/saints-gameday-mega-guide/) covers getting everyone into the Superdome; if they're away, the [Saints bar guide](/guides/nola-group-new-orleans-saints-bar-guide/) finds a room that holds the whole crew. Back to the house, one real dinner, then go out hard.
 
 **Day 3:** Bloody marys, the early flights leave, the rest sit by the pool and reconstruct last night.
 

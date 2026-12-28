@@ -33,7 +33,7 @@ Golf or fishing in the morning. Watching sports in the afternoon. Going out at n
 
 **Key ingredients:** Book the activity first, find a place to watch games, hit Frenchmen Street.
 
-The [guys weekend guide](/guides/guys-weekend-guide/) covers the full activity-to-bar arc, including golf options, fishing charters, sports bar strategy, and how to structure two nights without burning out.
+The [guys weekend guide](/guides/guys-weekend-guide/) covers the full activity-to-bar arc, including golf options, [fishing charters](/guides/nola-group-fishing-guide/), sports bar strategy, and how to structure two nights without burning out.
 
 ### The Annual Crew Trip
 

@@ -136,7 +136,7 @@ If someone in the group would rather run 26.2 miles than watch other people play
 
 ### Saturday: Day Before the Game
 
-- Golf, swamp tour, or city activity for the active portion of the group
+- Golf, a [fishing charter](/guides/nola-group-fishing-guide/), a swamp tour, or a city activity for the active portion of the group
 - Saints pre-game somewhere — either at the house or a bar
 - Dinner downtown or back at the house
 - Moderate night — you have a game tomorrow

@@ -164,7 +164,7 @@ Often done as separate trips, but sometimes combined with the wedding weekend. T
 
 **Bachelor options:**
 - [Golf](/guides/large-group-golf-guide/) at TPC Louisiana or City Park
-- Fishing charter in the morning
+- [Fishing charter](/guides/nola-group-fishing-guide/) in the morning, a day or more before the ceremony
 - Frenchmen Street at night
 - Gambling at [Caesars New Orleans](/guides/nola-casino-guide/), the former Harrah's
 

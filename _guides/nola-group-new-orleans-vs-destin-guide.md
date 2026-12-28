@@ -64,7 +64,7 @@ New Orleans has a developed purpose-built large-group villa market, concentrated
 
 | Factor | New Orleans | Destin |
 |--------|-------------|--------|
-| Daytime activity | Walking tours, cemeteries, neighborhood exploring | Beach, pool, boat charters |
+| Daytime activity | Walking tours, cemeteries, neighborhood exploring, [marsh fishing](/guides/nola-group-fishing-guide/) | Beach, pool, boat charters |
 | Nighttime scene | Live music, [go-cups allowed](/guides/nola-group-open-container-law-guide/), many bars with little or no cover | Waterfront restaurants, casual beach bars |
 | Food and drink | Deep, centuries-old Creole/Cajun tradition | Fresh Gulf seafood, beach-town casual |
 | Large-group lodging | Purpose-built villas near the entertainment core | Beachfront condos and resort rentals |
