@@ -99,7 +99,7 @@ Every four golfers is another tee time, so twelve players means three in a row. 
 
 **Option B: Charter Fishing**
 
-Half-day charters run from the marina and are excellent for groups. Typical format: 4am or 6am departure, back by noon or early afternoon. Inshore fishing for redfish and speckled trout, or offshore if the group wants a longer trip.
+Half-day marsh charters leave early and get you back around lunch with redfish and speckled trout. Boats take four to six, so a big crew books several. Offshore is a full day out of Venice, not a warm-up for dinner. The [fishing guide](/guides/nola-group-fishing-guide/) has prices and the boat math.
 
 Best for groups who are actually into fishing or want a legitimately different experience. Will destroy anyone who's not good on boats.
 

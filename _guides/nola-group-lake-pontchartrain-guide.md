@@ -91,7 +91,7 @@ If no one in the group has fishing equipment, the pier is not the right activity
 
 **Louisiana fishing regulations:**
 
-Louisiana requires a fishing license for freshwater fishing in most contexts. Saltwater/brackish fishing regulations (which apply to the lake) are different and more complex. If the group is serious about fishing, check the Louisiana Department of Wildlife and Fisheries regulations for current requirements.
+Anyone 18 or older needs a Louisiana fishing license, visitors included, and saltwater species carry their own requirements. The cheap three-day charter passenger license only works on a guide's boat, not on a pier. Check with the Louisiana Department of Wildlife and Fisheries for the right license and current limits before anyone casts.
 
 ---
 

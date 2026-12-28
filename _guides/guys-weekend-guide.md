@@ -50,8 +50,8 @@ The Gulf Coast fishing around New Orleans is legitimate world-class stuff. Red d
 
 **Types of trips:**
 - **Inshore marsh fishing** — Charter a boat for a half day or full day in the coastal marshes. Redfish and specks on light tackle. Boats only hold so many, so a big crew means booking several.
-- **Offshore** — Half-day or full-day trips into the Gulf. Deeper water, different species. More serious commitment.
-- **Lake Pontchartrain** — Bass fishing, different experience. More accessible, no open-water crossing.
+- **Offshore** — A full day out of Venice, about two hours south, for tuna. Rougher water, higher price, more serious commitment.
+- **Lake Pontchartrain** — Speckled trout, redfish, and drum around the bridges and shorelines. The shortest drive of the three.
 
 **How to book:** Use a licensed charter guide. Don't try to figure it out yourself. The marshes are a maze and you won't know where the fish are. A good guide puts you on fish; a bad one doesn't. Look for guides with recent reviews and confirm their license before you pay a deposit.
 

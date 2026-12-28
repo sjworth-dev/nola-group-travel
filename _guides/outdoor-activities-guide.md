@@ -125,7 +125,7 @@ Shallow-water marsh fishing in the Louisiana wetlands. Redfish are the primary t
 
 ### Bayou St. John and Urban Fishing
 
-Simpler, cheaper, no charter required. Bayou St. John and other urban waterways have fish. A casual afternoon with rods rented locally is a low-key option for groups that want a water day without a fishing charter commitment.
+Simpler, cheaper, no charter required. Bayou St. John and other urban waterways have fish. A casual afternoon is a low-key option if someone in the group already has rods. Anyone 18 or older still needs a state fishing license.
 
 ---
 
