@@ -1,207 +1,199 @@
 ---
-title: "New Orleans Group Fishing Guide"
-description: "Inshore marsh, offshore Gulf, and Lake Pontchartrain fishing for large groups: how to book charter boats, split groups across multiple vessels, what species to target by season, and the full fishing-day structure for a NOLA guys trip."
+title: "New Orleans Fishing Charters for Groups: Costs and Boats"
+description: "New Orleans fishing charters carry four to six people a boat, so a big group books a small fleet. Real prices, licenses, seasons, and which trip to pick."
 category: "Activities & Day Trips"
 card_title: "Group Fishing Guide"
-card_description: "Inshore, offshore, Pontchartrain. How to book charters for the whole crew, split across boats, and build a full fishing day around it."
-date: 2026-08-22
+card_description: "Marsh, lake, or offshore: what a boat costs, how many you need, who needs a license, and how to keep a fleet of friends together."
+date: 2026-12-27
 ---
 
-New Orleans is surrounded by water. The Mississippi River. Lake Pontchartrain. The Atchafalaya Basin. The coastal marshes of Barataria. The Gulf of Mexico, less than an hour south. Most visitors have no idea they're standing in the middle of one of the most productive fishing regions in North America.
+**The short answer:** book a half-day in the marsh for redfish and speckled trout. You'll put four or five people on each boat, pay somewhere around $140 to $215 a head before tip, and be back in time for lunch. Go offshore only with people who asked for it by name.
 
-For large groups — especially guys trips and sports-focused weekends — fishing is the activity that fills the morning before the drinking starts. It produces genuine shared experience. It does not require everyone to be an expert. And the fishing around New Orleans is legitimately world-class, not tourist-grade. If your group wants time on the water without the pre-dawn wake-up, a [swamp tour](/guides/nola-swamp-tour-guide/) covers similar territory at a slower pace.
+There is no big boat. That's the part organizers find out late. Fishing here happens in shallow marsh, on small boats, with one captain each. Twenty people means four or five boats and four or five captains, all of whom need to be free on the same Saturday.
 
-The challenge for groups is logistics. Charter boats have capacity limits. A group of 20 needs multiple vessels, which means coordination. This guide explains how to actually book and execute a full fishing day for a large group.
+This is good news in disguise. Several boats means teams, teams mean a contest, and a contest means nobody has to pretend to enjoy the quiet.
 
 ---
 
 ## Quick Checklist
 
-- [ ] Decide on fishing type: inshore marsh, offshore Gulf, or Lake Pontchartrain — each requires a different charter
-- [ ] Call charter operators directly for groups of 12+; most online booking systems don't handle multi-boat logistics
-- [ ] Book at least 3-4 weeks out for weekend dates — popular captains fill fast, especially spring and fall
-- [ ] Confirm vessel capacity and whether you need one boat or multiple
-- [ ] Ask about departure times — most inshore charters leave well before sunrise
-- [ ] Coordinate [transportation](/guides/transportation-guide/) to the marina (charter a van or minibus — multiple Ubers to a pre-dawn departure is chaos)
-- [ ] Pack: sunscreen, polarized sunglasses, hat, water, snacks, layers for early morning
-- [ ] Confirm fishing licenses — most charter captains cover this in the trip price, but confirm in writing
-- [ ] Plan the rest of the day around a late-morning or noon return and a group meal
+- [ ] Find out who actually wants to fish, and leave the rest out of it
+- [ ] Pick marsh, lake, or offshore
+- [ ] Divide by four to get your boat count
+- [ ] Call one operator and ask how many boats they can run on your date
+- [ ] Ask what's included: bait, tackle, fuel, fish cleaning, licenses
+- [ ] Get everyone 18 and over a charter passenger license
+- [ ] Get the weather and cancellation policy in writing
+- [ ] Arrange the ride to the dock, both directions
+- [ ] Decide who's cooking the fish
 
 ---
 
-## Three Fisheries Near New Orleans
+## Marsh, Lake, or Offshore?
 
-| Fishery | Distance from City | Trip Length | Group Logistics | Best For |
-|---------|-------------------|-------------|-----------------|----------|
-| Inshore marsh (Barataria / Delacroix) | 45-75 min drive | Half-day (4-6 hours) | Multiple flat-bottom boats | Redfish, speckled trout; action-heavy; best for mixed skill levels |
-| Lake Pontchartrain | 10-20 min drive | Half-day (4-5 hours) | Multiple bay boats | Speckled trout, sheepshead, flounder; closest to the city |
-| Offshore Gulf | 1.5-2+ hrs offshore travel | Full day (8-10 hours) | Charter boats 6-8 per vessel | Yellowfin tuna, mahi-mahi, amberjack; serious fishing |
+| Trip | Getting there | Time on the trip | What you're after | Pick it if |
+|---|---|---|---|---|
+| Marsh | Lafitte, Delacroix, Hopedale, or the eastern edge of the city; mostly under 75 minutes by road | 4–8 hours | Redfish, speckled trout, flounder | You have a mixed crew and dinner plans |
+| Lake Pontchartrain | The closest water to town | 4–6 hours | Speckled trout, redfish, sheepshead, black drum | You want the shortest drive |
+| Offshore from Venice | About two hours by road, then a long run by boat | A full day, sometimes more | Yellowfin tuna, and snapper in season | Six people have been talking about tuna for a year |
 
----
+**The verdict:** marsh for almost everyone. It has the best mix of fish, scenery, and calm water, and beginners do fine because the captain handles the hard parts.
 
-## Inshore Marsh Fishing
-
-This is the signature NOLA fishing experience. The coastal marshes south and east of the city — particularly the Barataria Basin and the Delacroix/Reggio area — are among the most productive inshore fisheries in the Gulf Coast.
-
-**What you're fishing for:** Redfish (red drum) and speckled trout are the primary targets. Redfish are hard fighters that respond well to sight-casting in shallow water. Speckled trout are abundant and willing — excellent eating. Flounder and sheepshead fill out the catch depending on season and location.
-
-**The experience:** Flat-bottom bay boats in shallow, grass-lined bayous. The guide poles into position, you cast toward visible reds or work the grass lines for trout. The water is often less than two feet deep. You can see the fish before you cast. This is technical, satisfying fishing — not bottom-fishing from a party boat.
-
-**For large groups:** Most inshore guides run boats that hold 2-4 anglers comfortably (some take up to 6). A group of 16 needs 4-6 vessels. This is normal — charter operations in the Delacroix and Barataria areas often work as fleets. Book through a guide service that can put multiple captains on the water simultaneously, so your group launches together and fishes the same general area.
-
-**Half-day structure:** Departure is typically pre-dawn (4:30-5:30am). Return by 10:30-11:30am. This makes inshore fishing a morning activity that leaves the full afternoon and evening free.
+The lake is a sensible backup, and a guide who knows the bridges can make it a good one. It just isn't the trip people describe to coworkers.
 
 ---
 
-## Offshore Gulf Fishing
+## What a New Orleans Fishing Charter Costs
 
-When your group wants the real thing — deep water, big fish, a full day at sea — offshore is the option. The Gulf of Mexico is accessible from Venice (the fishing capital of Louisiana) about 1.5-2 hours south, or from Grand Isle.
+These are prices operators had posted in December 2026. They're here so you can recognize a normal quote, not as a ranking. Confirm before you collect money.
 
-**What you're fishing for:** Yellowfin tuna, mahi-mahi (dolphin), wahoo, amberjack, and red snapper are the main offshore targets depending on season. The Gulf of Mexico oil rig ecosystem creates structure that holds enormous concentrations of baitfish and predators. Offshore fishing around the rigs is world-class.
+| Operator | Trip | Posted price | Full boat, per person |
+|---|---|---|---|
+| Jean Lafitte Charters, Lafitte | Marsh, single-day trip | $600 for four, $700 for five | $140–150 |
+| Get'n Hooked Inshore Adventures, New Orleans East | Inshore, 4 hours | $550 for two, plus $135 each, up to six | About $182 |
+| Deep South Charters, Venice | Inshore | $750 for up to three, $850 for four | About $213 |
+| Deep South Charters, Venice | Offshore | $2,400 for a boat of six | $400 |
 
-**The experience:** A full-day trip typically runs 8-10 hours including offshore travel time. You're in open Gulf water, often 30-100+ miles offshore. Motion sickness is a real consideration — anyone prone to it should take medication the night before.
+**Two things move the final number:**
 
-**For large groups:** Offshore charter boats typically take 6-8 passengers. A group of 20 needs 3 vessels. The offshore charter fleet at Venice and Grand Isle includes vessels capable of taking 10-12 passengers on larger boats. Ask specifically about larger-capacity offshore charters if you want to consolidate boats.
+- **Fuel.** Some inshore quotes include it. Offshore quotes often don't, and an offshore boat can burn well over a hundred gallons in a day. Ask, "Is that with fuel?" before you say yes to anything.
+- **Empty seats.** You're mostly paying for the boat. Four people on a four-person boat is a fair price. Two people on it is a luxury.
 
-**Full-day commitment:** Offshore fishing is a full-day activity that anchors the entire day. Budget for a group that leaves early, returns by late afternoon, and has a big celebratory dinner rather than an evening activity. The fish are going to be substantial. Bring a cooler.
+### The Math for a Big Crew
 
----
+This uses the Lafitte rates above, before tips and licenses.
 
-## Lake Pontchartrain
+| Anglers | Boats | Total | Each |
+|---|---|---|---|
+| 8 | 2 boats of four | $1,200 | $150 |
+| 12 | 3 boats of four | $1,800 | $150 |
+| 16 | 4 boats of four | $2,400 | $150 |
+| 20 | 4 boats of five | $2,800 | $140 |
 
-Lake Pontchartrain is a large, shallow estuary that borders the north side of New Orleans. It is not a scenic postcard lake — it's brown, wind-chopped, and utilitarian. But it holds good fish and it is 10-20 minutes from downtown.
+Then add a $20 license for each adult and a tip for each captain. Fifteen to twenty percent of the trip price is a fair starting point, more if they worked for it.
 
-**What you're fishing for:** Speckled trout, sheepshead, flounder, and redfish. The north shore, the causeway pilings, and the shoreline structures all produce fish. Lake Pontchartrain fishing is the closest and most convenient option for a group that wants to fish without an early-morning departure.
-
-**For large groups:** Bay boats run 2-4 anglers. A group of 16 needs multiple boats. The logistics mirror inshore fishing — contact a guide service that can coordinate multiple captains.
-
-**Why choose Pontchartrain:** Proximity. A 5:30am departure from the marina can mean a 10:00am return if you want. Or a 6am departure that gets you back by noon. For groups that don't want the full logistics of a drive to the marsh, Pontchartrain is the accessible option.
-
-**The trade-off:** The fishing is good but not the signature NOLA experience. If you're doing one fishing trip and you want the memory, the inshore marsh is the move.
-
----
-
-## Booking Charters for Large Groups
-
-### The Multi-Boat Reality
-
-Most guide operations run one boat per captain. For large groups, this means booking multiple captains — either from the same guide service or by coordinating independent captains who agree to run together.
-
-**The right way to book for groups of 15+:**
-
-1. Call (don't just email) charter services directly. Explain your group size and ask if they can put multiple boats on the water on the same date.
-2. Ask about fleet operations — some guide services operate 5-10 captains and can handle a group of 20-24 comfortably.
-3. Confirm launch times. If all your boats don't leave at the same time, the group experience fractures.
-4. Get everything in writing: number of boats, captain names, departure times, included licenses, tackle/bait policies.
-
-### Deposit and Payment
-
-Charter fishing for large groups involves real deposits. Expect to put down a significant portion of the total cost to hold multiple boats on a weekend date. Understand cancellation policies before signing anything — weather cancellations are typically rescheduled or refunded; client cancellations often are not.
-
-### Tackle and Equipment
-
-Most charter boats provide rods, reels, tackle, and bait. You do not need to bring your own gear. Confirm this when booking. Offshore trips may have different arrangements for lure vs. bait fishing.
+Five on a boat is cheaper. Four is better, because everyone gets room to cast and nobody wears a hook.
 
 ---
 
-## Species by Season
+## How to Book a Fleet
 
-| Season | Inshore Targets | Offshore Targets | Lake Targets |
-|--------|----------------|------------------|--------------|
-| Winter (Dec–Feb) | Redfish, sheepshead | Red snapper, some tuna | Sheepshead, redfish |
-| Spring (Mar–May) | Redfish, speckled trout | Yellowfin tuna, cobia, mahi-mahi | Speckled trout, redfish |
-| Summer (Jun–Aug) | Speckled trout, flounder | Yellowfin, mahi-mahi, wahoo | Flounder, speckled trout |
-| Fall (Sep–Nov) | Redfish (peak season), speckled trout | Yellowfin tuna, amberjack | Speckled trout, redfish |
+Online booking sells you one boat. For several, pick up the phone.
 
-**Bottom line:** Fall is the best overall window for inshore fishing, particularly September through November when redfish are in the grass and speckled trout are stacked — and per the [best time to visit](/guides/nola-group-best-time-to-visit-guide/) guide, October is also the city's best all-around month, so a fishing morning pairs well with the rest of a fall trip. Spring is the best window for offshore yellowfin tuna. Summer works but heat and mosquitoes at pre-dawn departures are significant.
+1. **Start with one operator.** Ask how many boats they can put out on your date. Many captains work alone but know others who'll fill in.
+2. **Ask for the same dock and the same launch time.** If the boats leave from two different towns, you've planned two trips.
+3. **Get the captains' names and the boat count in writing.** "We'll figure it out" is not a fourth boat.
+4. **Match the boats to the people.** Put the serious anglers together. Put the talkers together. Do not mix them out of kindness.
+5. **Read the cancellation terms.** They vary a lot. One of the operators above gives a full refund with ten days' notice, and another with seven. Bad-weather cancellations are usually refunded, but the captain makes that call, not your hungover cousin.
 
----
-
-## The Full Fishing Day Structure
-
-### Inshore Half-Day Trip
-
-| Time | Activity |
-|------|----------|
-| 4:30–5:00 AM | Group departs villa in chartered van |
-| 5:30 AM | Arrive marina, meet captains, load up |
-| 6:00 AM | Launch; boats on water by first light |
-| 6:00–11:00 AM | Fish |
-| 11:00–11:30 AM | Return to marina, clean fish |
-| 12:00–12:30 PM | Back at house |
-| 1:00 PM | Late breakfast or lunch (villa cook-out or restaurant) |
-| 2:00–5:00 PM | Pool, recovery, naps |
-| 6:00 PM | Happy hour; evening begins |
-
-This structure is the reason inshore fishing is the preferred guys-trip format. Done by noon, afternoon free, evening intact.
-
-### Offshore Full-Day Trip
-
-| Time | Activity |
-|------|----------|
-| 4:00 AM | Depart city toward Venice or Grand Isle |
-| 5:30 AM | Arrive marina; meet captain, fuel, load |
-| 6:00–6:30 AM | Depart offshore |
-| 8:00 AM–2:00 PM | Fish |
-| 2:00–3:30 PM | Return transit |
-| 3:30 PM | Marina; clean and pack fish |
-| 5:30–6:00 PM | Back in the city |
-| 7:30 PM | Group dinner — this is the celebratory meal |
-
-Offshore is the full-day commitment. Budget nothing else for that day.
+Fishing also makes a natural opt-in. Send the ones who care, and let the others sleep. The [split-schedule guide](/guides/nola-group-split-schedule-guide/) covers how to run two plans at once without hurt feelings.
 
 ---
 
-## What to Pack for a Fishing Day
+## Do You Need a Fishing License?
 
-### Essential
+Yes, if you're 18 or older. Louisiana sells a three-day charter passenger license for saltwater trips at $20, and it costs the same for residents and visitors. It covers you on a licensed guide's boat, not on a pier by yourself.
 
-| Item | Why |
-|------|-----|
-| Polarized sunglasses | Critical for both seeing fish and reducing glare fatigue on the water |
-| Sunscreen (SPF 50+, reef-safe) | You are on the water for hours; sunburn is a real problem |
-| Hat with brim | Mandatory — shade on the water is limited |
-| Water (at least 2 liters per person) | Dehydration in Louisiana heat is fast and serious |
-| Light layers | Pre-dawn departures are cool year-round; it warms fast |
-| Closed-toe shoes | Boat decks are slippery; flip-flops are a bad idea |
+Don't assume it's in the price. Some captains handle it and some expect you to arrive with it. Buy through the Louisiana Department of Wildlife and Fisheries before the trip, and have everyone text you a screenshot. Nobody wants to learn a state website at 5am.
 
-### Nice to Have
+### What You Can Keep
 
-- Buff or gaiter for sun protection on neck/face
-- Snacks — guides often provide some, but bring your own backup
-- Motion sickness medication (essential for offshore trips)
-- Waterproof phone case
+| Fish | Daily limit per person | Size |
+|---|---|---|
+| Redfish | 4 | 18 to 27 inches; anything over 27 goes back |
+| Speckled trout | 15 | 13 to 20 inches, with up to two longer than 20 |
+| Southern flounder | 10 | No size limit; none may be kept October 15 through November 30 |
 
-### Skip
+Those are the 2026 state rules, and they do change. Captain and crew can't keep redfish or trout on a charter, so the cooler is yours alone. Your captain will know the current numbers. Trust them over any website, including this one.
 
-- Your good shoes
-- Anything you'd be upset to lose to salt water or fish guts
+---
+
+## When to Go
+
+| Season | Marsh and lake | Offshore | The catch |
+|---|---|---|---|
+| Winter (Dec–Feb) | Redfish, sheepshead | The big yellowfin, on the days you can get out | Cold fronts cancel trips |
+| Spring (Mar–May) | Redfish, and trout picking up | Yellowfin | Wind, plus festival crowds back in town |
+| Summer (Jun–Aug) | Speckled trout | Yellowfin; red snapper while the season is open | Heat and afternoon storms |
+| Fall (Sep–Nov) | Redfish at their best | Yellowfin | Storm season runs through November |
+
+**If you can choose, choose fall.** October has great fishing and the city's best weather, and it's priced accordingly. The [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) covers that trade.
+
+**Don't plan a trip around red snapper** without checking. The season is short, it's set each year, and in 2026 the state closed its recreational season on August 9.
+
+---
+
+## A Marsh Morning, Hour by Hour
+
+Your captain sets the real times. This is the shape of it.
+
+| Time | What happens |
+|---|---|
+| 5:00am | Van leaves the house. Attendance is taken |
+| 6:15am | Dock, licenses, introductions, last real bathroom |
+| 6:30am | Boats out |
+| 10:30am | Lines in. Someone claims the big one got away |
+| 11:00am | Captains clean the fish, everyone takes the photo |
+| 12:30pm | Back at the house |
+| 1:00pm | Lunch, then a nap that no one apologizes for |
+| 7:00pm | Fish fry, or dinner out |
+
+**Not morning people?** Some operators run an afternoon half-day. You give up the sunrise and gain a crew that can speak.
+
+**Getting there:** book a van. Rideshares are easy to find in the city and hard to find at a marsh dock at 11am, when everyone smells like bait. The [transportation guide](/guides/transportation-guide/) covers vans and drivers.
+
+**The night before:** put fishing on day two, after a calm first night. A 5am van following a 3am bar tab is a story, but not a good one.
+
+---
+
+## Is Offshore Worth It?
+
+For the right six people, completely. Venice sits near the mouth of the Mississippi, and the deep water beyond it holds yellowfin tuna all year. It's one of the great fishing towns in the country.
+
+For a whole group, usually not. Here's what you're signing up for:
+
+- **It eats the day.** Two hours down, a full day out, two hours back. Plan no dinner that requires a shirt with buttons.
+- **It's rough.** Someone will get seasick, and the boat won't turn around for them. Take the medication ahead of time, per the label.
+- **It costs more.** Call it $400 a person before you ask about fuel.
+- **Weather wins.** Keep a backup plan that doesn't depend on wind.
+
+If you're serious, sleep in Venice the night before. Deep South lists lodge stays with meals from $130 a person. That beats leaving Bourbon Street at 3am, although people have tried.
+
+---
+
+## What to Bring
+
+| Bring | Why |
+|---|---|
+| Polarized sunglasses | You'll see the fish, and you'll keep both eyes |
+| Hat, sunscreen, long sleeves | There's no shade in a marsh |
+| A real jacket, October through April | A moving boat at dawn is colder than the forecast |
+| Water and breakfast | Some captains stock drinks; few stock breakfast |
+| Shoes with grip | Wet decks don't care about your sandals |
+| Cash | Tips |
+| A cooler in the van | For the fish. Leave it there; the boat has its own |
+
+Rods, reels, and tackle are normally included. Ask about beer before you load any, because it's the captain's boat and the captain's rule.
 
 ---
 
 ## Pro Tips
 
-1. **Book the fleet.** For groups of 15+, the multi-boat fleet experience — multiple boats fishing together — is the move. It maintains the group social dynamic even when you're split across vessels. Radio contact between captains keeps everyone connected.
-
-2. **Fall is the season.** If your trip timing is flexible, September through November is peak inshore season. Redfish are active, temperatures are manageable, and the fishing is as good as it gets in Louisiana.
-
-3. **Take motion sickness seriously before offshore trips.** Half your group has probably never been offshore. Dramamine or Bonine taken the night before prevents a miserable day. Don't wait until you're already nauseous.
-
-4. **Pre-dawn departures require real logistics.** A 5am departure means a 4am wake-up. That means no 3am nights the night before a fishing day. If your group wants to go out late AND fish, put the fishing day on the first morning before the group has had a chance to establish bad habits.
-
-5. **The boat ride is part of the experience.** On an inshore trip, the ride to the fishing spot through the bayous and marsh at sunrise is genuinely beautiful. On an offshore trip, the structure of the Gulf — the rigs, the birds, the open water — is something most people haven't seen. It's not just about the fish.
-
-6. **Cook what you catch.** Most charter boats will clean your fish. Take them home, cook them that night or the next morning. A fish fry or grilled redfish at the villa with fish you caught that morning is the ideal end to a fishing day.
-
-7. **Don't oversell it to the group.** Some people in your group will love fishing and some will merely tolerate it. The activity works best when expectations are honest: it's an early morning, you may not catch a lot, and the experience is more about being on the water together than about guaranteed action.
+1. **Run a tournament.** Biggest redfish, most species, and worst cast. Keep the entry fee small and the trophy ugly.
+2. **Tell the captain the truth.** "Two of us fish, six of us don't" gets you a better day than "we're pretty experienced."
+3. **Ask for bull reds if you want a fight.** The giants over 27 inches have to go back, so take the photo and let them go.
+4. **Ask to have the fish bagged by boat.** It settles arguments and makes dinner easier.
+5. **Eat it that night.** Fresh redfish needs a hot grill and very little help. If no one trusts themselves, a [private chef](/guides/private-chef-guide/) can take it from the cooler.
+6. **Give the non-anglers a boat too.** A [swamp tour](/guides/nola-swamp-tour-guide/) has the same scenery, a later start, and no bait.
+7. **Pick a second activity in case of wind.** Golf holds up better than you'd think, and the [group golf guide](/guides/large-group-golf-guide/) has the courses.
 
 ---
 
-## Where to Stay for a Fishing Trip
+## Where a Large Group Should Stay
 
-After a 5am departure, you need a home base worth coming back to. That means a kitchen for a fish fry, a pool for the afternoon, and space for the whole group to gather.
+Two things matter: a kitchen that can handle a pile of fillets, and a door the van can pull up to at 5am. After that, look for somewhere to rinse off that isn't the good bathroom.
 
-**Editorial examples of what fits:** The Mazant, an 1880s guesthouse in the [Bywater](/neighborhoods/bywater/) that sleeps 18, has a heated pool and spa for recovering after a long day on the water, and the neighborhood's own bar and restaurant scene is close for the evening. Heirloom's larger inventory of large-format homes is worth checking for a group that books late, and a hotel room block works when the crew wants separate keys and bills. Confirm kitchen setup and amenities directly with any property before you plan the fish fry around it — don't book on an assumption.
+One house makes the early start much easier, since you can knock on doors. If your crew is spread over hotel rooms, name one person per floor to do the waking. Ask any property whether it allows outdoor frying before you promise a fish fry.
 
 For the largest selection, book 6+ months out.
 
