@@ -324,7 +324,7 @@ If your trip overlaps with a festival, here's how to adjust:
 
 ### Jazz Fest (Late April – Early May)
 
-Jazz Fest runs two consecutive weekends at the Fair Grounds Race Course — April 22–25 and April 29–May 2 in 2027 (check the official site for the lineup and daily schedule). A ten-day trip can straddle both weekends, with the weekdays in between doing the city. See the [Jazz Fest group guide](/guides/jazz-fest-group-guide/) for ticket strategy and logistics specific to a big crew.
+Jazz Fest runs two consecutive weekends at the Fair Grounds Race Course — April 22–25 and April 29–May 2 in 2027 (check the official site for the lineup and daily schedule). A ten-day trip can straddle both weekends, with the weekdays in between doing the city. See the [Jazz Fest group guide](/guides/jazz-fest-group-guide/) for ticket strategy and logistics specific to a big crew, and the [survival guide](/guides/nola-group-jazz-fest-survival-guide/) for a day plan inside the gates.
 
 **Adjust:** Keep Day 2 (neighborhood orientation) and Day 1 (arrival) as written. Then do the festival on weekend days. Weekdays around Jazz Fest are actually less crowded—good time to do museums and neighborhoods.
 

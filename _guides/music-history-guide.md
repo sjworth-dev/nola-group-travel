@@ -118,7 +118,7 @@ A small museum in the Tremé dedicated to the Mardi Gras Indians, second lines, 
 |------------|-------------|
 | Maison on Frenchmen | Multiple floors, late nights, capacity for large groups |
 | Tipitina's (Uptown) | Long-running Uptown venue, touring and local acts, danceable |
-| [Jazz Fest](/guides/jazz-fest-group-guide/) (April/May) | Multiple stages, music all day, enormous lineup (check the official site for dates) |
+| [Jazz Fest](/guides/jazz-fest-group-guide/) (April/May) | April 22–25 and April 29–May 2, 2027. More than a dozen stages and tents, [sorted by style here](/guides/nola-group-jazz-fest-survival-guide/) |
 | Frenchmen Street full night | Start at 10pm, stay until 2am |
 
 ---

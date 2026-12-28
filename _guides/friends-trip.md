@@ -178,7 +178,7 @@ The whole point is being together. You need one rental, not scattered hotel room
 |----------|------------|
 | Frenchmen Street | 3 blocks of live music clubs |
 | Preservation Hall | Traditional jazz, intimate venue |
-| Jazz Fest | If your timing works (April/May) |
+| [Jazz Fest](/guides/nola-group-jazz-fest-survival-guide/) | If your timing works (April/May) |
 | Second line parade | If one's happening during your trip |
 
 ---

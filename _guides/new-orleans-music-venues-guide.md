@@ -139,7 +139,7 @@ Plenty of the city's music never makes it indoors.
 
 - **Sunday second lines:** Social Aid and Pleasure Club parades roll on Sunday afternoons in the cooler months, roughly fall into late spring, and thin out in summer. They're free. The [second line guide](/guides/second-line-guide/) covers etiquette and how to find one.
 
-- **Jazz Fest:** Late April, at the Fair Grounds, with more live music in one place than anywhere else in town. Check the official site for the current year's dates before you plan anything else. If your trip overlaps, read the [Jazz Fest group guide](/guides/jazz-fest-group-guide/) first.
+- **Jazz Fest:** Late April, at the Fair Grounds, with more live music in one place than anywhere else in town. Check the official site for the current year's dates before you plan anything else. If your trip overlaps, read the [Jazz Fest group guide](/guides/jazz-fest-group-guide/) first, then the [survival guide](/guides/nola-group-jazz-fest-survival-guide/) for which stage does what.
 
 - **Bacchanal Wine:** A Bywater wine garden with live music most nights and a big backyard. It's less a venue than an afternoon that turns into an evening.
 
