@@ -110,16 +110,16 @@ The weekend before Fat Tuesday (Bacchus on Sunday, Orpheus on Lundi Gras Monday)
 
 **Jazz Fest (late April — first weekend)**
 - The biggest one after Mardi Gras
-- Two weekends: expected April 22–25 and April 29–May 2, 2027 (dates are announced but the lineup isn't yet — check nojazzfest.com before you lock plans)
-- 14 stages, thousands of artists, hundreds of food vendors
+- Two weekends: April 22–25 and April 29–May 2, 2027 (the lineup is out; the hour-by-hour schedule usually follows about a month before)
+- About 14 stages and tents, thousands of musicians, and food from cooks around the state
 - World-class lineup, unmatched food spread
 - Group impact: **The city is at or near capacity both weekends.** For the largest selection, book 6+ months out. The [Jazz Fest group guide](/guides/jazz-fest-group-guide/) covers tickets, shuttles, and where to base a big crew. Going in? The [Jazz Fest survival guide](/guides/nola-group-jazz-fest-survival-guide/) handles the field-day logistics, and the [day-two pivot](/guides/nola-group-jazz-fest-day-two-pivot-guide/) is for when plan A falls apart.
 
 | Jazz Fest Factor | What to Know |
 |-----------------|-------------|
 | Tickets | Buy online before arrival; same-day gates can sell out |
-| Transport | Shuttle from CBD is easiest for large groups; parking near Fairgrounds is limited |
-| Accommodation | Bywater and Marigny put you closest to the Fairgrounds |
+| Transport | Official shuttle from downtown, the Quarter, or City Park; neighborhood parking is residents only |
+| Accommodation | Mid-City and Bayou St. John are closest to the Fair Grounds; downtown and the Quarter have the shuttle stops |
 | Food | Build extra food budget — this is 40% of the experience |
 | Fatigue | Two days at Jazz Fest is standard; three is for the committed |
 

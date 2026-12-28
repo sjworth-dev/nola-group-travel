@@ -61,7 +61,7 @@ The fix takes one minute:
 
 Festival footprints differ in ways that matter for exits:
 
-- **Jazz Fest** is one big fairgrounds with limited street access around it. The early exit is the real solution.
+- **Jazz Fest** is one big fairgrounds with limited street access around it, and rideshares have to stay outside a set perimeter. The [official shuttle](/guides/nola-group-jazz-fest-survival-guide/) picks up inside the gates. Otherwise, the early exit is the real solution.
 - **French Quarter Fest** is spread across the Quarter, so crowds disperse across several stages. That helps with the exit, but it makes the rendezvous point matter more.
 - **Voodoo Fest** is a park setting, and costumes add a layer of slow-moving chaos. Budget extra time for the walk out.
 - **Superdome concerts** let out downtown. Hotel guests walking back to their rooms thin the queue a bit, but the volume is still enormous. The early exit is especially worth it here.

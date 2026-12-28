@@ -80,9 +80,9 @@ A group of 20 should collectively agree on this before arriving at the festival 
 The Fair Grounds is one of the least shaded major festival venues in the country. Grass fields, very few trees, intense direct sun. Shade at Jazz Fest is a resource you compete for.
 
 **Where shade exists:**
-- Under the grandstand structure (limited space)
+- Inside the Grandstand, which has air conditioning and cold drinking water
 - Near the food vendor perimeter trees
-- Some covered structures near the Economy Hall Tent and the Blues Tent
+- Under the music tents, including Economy Hall, Blues, Gospel, and WWOZ Jazz
 
 **The move:** Get to the Fair Grounds early enough to establish a base camp near the shade that exists. Blanket down at the edge of a food vendor area with tree cover. Treat this base camp as the rotation point — people come back to it, rest, eat, rehydrate, then go back to the stages.
 
@@ -105,6 +105,8 @@ FQF stages are distributed throughout the French Quarter on streets with buildin
 The right answer for almost every group on a hot festival day is to not try to stay at the festival for 10 consecutive hours.
 
 ### The Two-Phase Festival Day
+
+**Check your ticket first.** This works at free festivals like French Quarter Fest. At Jazz Fest, general admission doesn't include re-entry, so leaving ends your day unless you hold a GA+ or VIP pass. Take the break in the Grandstand or a tent instead; the [Jazz Fest survival guide](/guides/nola-group-jazz-fest-survival-guide/) has a day plan for it.
 
 **Morning phase (10am – 2pm or 3pm):** Peak live music, cooler temperatures (still hot, but 92°F beats 97°F), lower crowd density. The best part of most NOLA festivals happens before 3pm.
 
@@ -171,8 +173,8 @@ The most important thing: don't minimize symptoms and don't wait.
 |--------|-----------|---------------------|-------------|
 | Shade availability | Low | Medium | Variable |
 | Crowd density | Very high | High | High |
-| Air-conditioned escape | None on site | None on site | None on route |
-| Festival duration (typical day) | 10am–7pm | 11am–9pm | 1–3 hours |
+| Air-conditioned escape | The Grandstand | None on site | None on route |
+| Festival duration (typical day) | 11am–7pm | 11am–9pm | 1–3 hours |
 | Alcohol availability | High | High | Limited |
 | Medical tent visible? | Yes | Yes | No |
 | Peak heat window | 11am–3pm | 12pm–4pm | Varies |
@@ -193,7 +195,7 @@ The most important thing: don't minimize symptoms and don't wait.
 
 6. **Have a non-negotiable rule for the hydration monitor's escalation.** If someone checks out and declines water repeatedly or looks notably worse than they did, the hydration monitor's job is to physically move that person into shade and make them drink something, not to defer to their "I'm fine." Designate that authority clearly before the day starts.
 
-7. **Build the rotation back to the villa into the plan, not as an option but as a scheduled event.** "We're all coming back at 3pm" is more likely to happen than "we'll come back if someone needs to." Schedule the break. People who don't need it can stay out.
+7. **Build the rotation back to the villa into the plan, not as an option but as a scheduled event.** "We're all coming back at 3pm" is more likely to happen than "we'll come back if someone needs to." Schedule the break. People who don't need it can stay out. (At Jazz Fest, schedule it inside the gates unless everyone has re-entry.)
 
 ---
 

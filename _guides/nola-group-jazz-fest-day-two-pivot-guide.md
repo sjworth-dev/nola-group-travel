@@ -79,6 +79,8 @@ The half-day option should be named before you leave for day two, not negotiated
 
 At morning coffee or during the Uber to the gates: "If anyone wants to head out after the afternoon sets — around 3 or 4pm — that's the plan. Rideshares back to the villa are easy at that point. Whoever wants to stay for the late sets, we'll figure out the evening from there."
 
+One warning: general admission doesn't include re-entry, so leaving at three means leaving for good. The [survival guide](/guides/nola-group-jazz-fest-survival-guide/) covers which passes let you back in.
+
 Done. Now the person who needs to leave at 3pm isn't causing a group conversation or apologizing. They're using the plan.
 
 ### Half-Day vs. Full-Day: Who Should Do What

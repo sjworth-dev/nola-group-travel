@@ -19,11 +19,11 @@ For most large groups — especially groups with a mix of ages, anyone who value
 
 For groups committing to the villa-as-base-camp approach:
 
-- [ ] Book your villa 6-12 months out — Jazz Fest weekends are the tightest booking window of the year
+- [ ] Book early: for the largest selection, book 6+ months out
 - [ ] Confirm the villa has enough beds for your actual headcount, not floor sleeping
 - [ ] Verify parking situation if any group members are driving in
-- [ ] Set a house policy on fest return times — midday returns work best when the house is coordinated
-- [ ] Download the Jazz Fest app and identify the shuttle pickup nearest your villa
+- [ ] Check who has re-entry: general admission doesn't include it, GA+ and VIP do
+- [ ] Find the official shuttle stop nearest your villa
 - [ ] Designate a kitchen person or plan a grocery run before the first fest day
 - [ ] Stock the house with sunscreen, electrolyte drinks, and a cooler — you will need all three
 - [ ] Book evening shows before you arrive — they sell out, and the best ones go first
@@ -36,17 +36,17 @@ For groups committing to the villa-as-base-camp approach:
 
 Let's be direct about this: Jazz Fest camping is tent camping in a field in late April or early May in New Orleans. That means heat, humidity, and limited shade.
 
-The official camping area is not adjacent to the fairgrounds in the way the brochure makes it sound. There is a campground affiliated with the festival, but you are still getting yourself to and from the grounds each day. The camping-equals-instant-access fantasy usually dissolves on arrival.
+The bigger surprise is that you won't be camping at the festival. We found no festival-run campground in the official 2027 information, and the Fair Grounds has no parking or unloading for RVs. "Camping at Jazz Fest" means a private campground or RV park somewhere else in the area, plus a ride to the gates every day.
 
 ### The Reality on the Ground
 
 You are sleeping in a tent. In Louisiana spring, nighttime temperatures can be comfortable, but daytime heat inside a tent is brutal — 90-plus degrees is normal, and a nylon tent in direct sun becomes uninhabitable by mid-morning. There is no air conditioning. There is no real shade. If your group is coming from a city with a temperate spring, this is a harder adjustment than people expect.
 
-Bathroom facilities are shared port-a-potties and group shower blocks. The ratio of facilities to campers during peak Jazz Fest weekends is not comfortable. Lines in the morning are real. Privacy is minimal. If someone in your group has mobility limitations, digestive sensitivities, or just strongly prefers a door that locks, camping will make their trip significantly worse.
+Bathrooms and showers are whatever the campground has, shared with everyone else who had the same idea that weekend. Ask before you book. If someone in your group has mobility limitations, or just strongly prefers a door that locks, camping will make their trip worse.
 
-Security is generally fine. The bigger issue is logistics. With 15 or 20 people, you are managing who has which gear, where everyone's tent is, where the cooler is, whether someone remembered the tent stakes, and how to communicate when the group inevitably splits up across a 30-person campsite.
+With fifteen or twenty people, you're also managing who has which gear, whose tent is where, and who forgot the stakes.
 
-The campsites are typically a short drive from the fairgrounds rather than walking distance, so you are still managing transport — just from a camp instead of a house. Some shuttle service may be available depending on year and campground configuration, but you are not rolling out of your tent and walking through the gate.
+You'll still need transport. Check the distance to an [official shuttle stop](/guides/nola-group-jazz-fest-survival-guide/) before you pick a site, because street parking around the Fair Grounds is for residents only.
 
 ### What Kind of Person Camping Is Right For
 
@@ -96,7 +96,7 @@ This is where the camping argument usually lives: "But we're right there." Let's
 
 The Fair Grounds are roughly 3-4 miles from Bywater. By rideshare, that is 12-18 minutes in the morning when traffic is light. By bike, it is a 20-25 minute flat ride through quiet streets — entirely manageable, and some groups make it a daily ritual.
 
-Jazz Fest runs official shuttle service from multiple pickup points across the city. There are typically pickup locations near Bywater and the surrounding area. On the official shuttle, the commute is predictable and there is no surge pricing on the return.
+The official Jazz Fest Express leaves from four stops downtown and in the French Quarter, plus a lot in City Park. None of them is in the Bywater, so you'd need a short ride or a walk to the French Quarter stop first. In exchange, it's the only shuttle that goes inside the gates, and there's no surge pricing on the way home.
 
 The return trip is where the camping proximity argument becomes more complicated. After the festival closes, everyone is leaving at once. Rideshare from near the fairgrounds surges dramatically — sometimes to three or four times normal rates — because demand is enormous and drivers avoid the area during the exodus. The shuttle solves this, but if you are camping near the fairgrounds and relying on rideshare for any reason, you face the same problem as everyone else.
 
@@ -104,13 +104,11 @@ From Bywater or Marigny, the post-fest rideshare surge is somewhat softened beca
 
 ### The Camping Commute Reality
 
-If the campground is within walking distance of the Fair Grounds entrance, the morning commute is genuinely better than a Bywater villa. That is a real advantage if walking in is your priority.
-
-But if the campground requires any kind of shuttle or vehicle, that advantage shrinks considerably. You are still managing transport, just from a tent instead of a house with air conditioning.
+Whichever campground you choose, expect a drive. Rideshares have to stay outside a set perimeter around the Fair Grounds, and neighborhood parking is residents only. You're managing the same trip as everyone else, just from a tent instead of a house with air conditioning.
 
 ### Net Assessment
 
-For morning arrival, camping is marginally faster if the site is walkable. For everything else — flexibility, evening access to the city, midday returns, post-fest logistics — the villa is better or equal.
+Camping doesn't buy you a shorter commute. For evening access to the city and the ride home, the house is better.
 
 ---
 
@@ -124,15 +122,13 @@ The villa enables a real morning. Coffee at the house, breakfast together, a slo
 
 Arriving at the fairgrounds at 11 AM when the crowds are still manageable, having already eaten, already organized, is a better Jazz Fest day than arriving at 11 AM dehydrated and disoriented from a camping night.
 
-### The Midday Return
+### The Midday Return (Read Your Ticket First)
 
-This is the move that separates experienced Jazz Fest goers from first-timers: leave the fairgrounds in the early-to-mid afternoon, return to the villa for a few hours, then go back for the headliners in the evening. It's the same logic behind the [Jazz Fest day-two pivot](/guides/nola-group-jazz-fest-day-two-pivot-guide/) — knowing when to bail on a day and reset rather than push through it.
+The pool break at two and the return for the headliner is a great plan with one flaw: general admission doesn't include re-entry. Leave, and you're finished for the day. For 2027, re-entry comes with the GA+ and VIP passes.
 
-The 1-4 PM window at Jazz Fest is the hardest part of the day. It is the hottest, the most crowded, and the most draining. Experienced locals often leave during this window and return. A villa makes this possible. Camping does not.
+So choose one. Buy GA+ for the people who will need a break, or take the break inside, in a shaded tent or the air-conditioned Grandstand. The [survival guide](/guides/nola-group-jazz-fest-survival-guide/) has the pass prices and a day plan built around staying put.
 
-Come back to the villa at 2 PM. Get in the pool. Take a nap. Take a real shower. Eat something from the kitchen. Regroup. Return to the Fair Grounds at 5 PM ready for the best part of the day.
-
-Groups that do this consistently say it is the difference between surviving Jazz Fest and thriving at it.
+The house still earns its keep. Anyone who's done at three can go home, swim, and be good company by dinner.
 
 ### Evening City Access
 
@@ -152,9 +148,9 @@ Camping at Jazz Fest is the right call in specific situations. This is worth bei
 
 **Younger groups with different goals.** A group of 22-year-olds who are at Jazz Fest primarily for the camping experience, who genuinely enjoy roughing it, who are not interested in the city beyond the festival, and who will sleep fine in tents in April — camping works for that group. This is not a judgment. It is a different trip with a different goal.
 
-**Short stays.** If your group is only attending one day of Jazz Fest and the primary goal is maximum time at the fairgrounds with minimum city exploration, camping eliminates the transport variable. For a single-day sprint trip, the calculus is different.
+**Short stays.** If your group is only going for one day and doesn't plan to see the city, one night in a tent is easy to put up with. You'll still need a ride to the gates.
 
-**The camping culture itself.** There is a social scene in the Jazz Fest campground. People who do it every year have their spots, their neighbors, their traditions. If you are joining that community rather than landing in it cold, it is a real experience. First-timers do not usually get that version of it.
+**The camping culture itself.** Some people simply like camping, and like the friends they camp with. If that's your group, you already know, and no comparison table is going to talk you out of it.
 
 ---
 
@@ -163,13 +159,13 @@ Camping at Jazz Fest is the right call in specific situations. This is worth bei
 | Factor | Camping | Bywater/Marigny Villa |
 |--------|---------|----------------------|
 | Sleep quality | Poor to moderate (heat, noise, shared facilities) | Good (real beds, AC, private bathrooms) |
-| Morning commute to fest | Short if walkable; variable otherwise | 15-20 min rideshare or 25-min bike |
+| Morning commute to fest | Depends on the campground; expect a drive | 15-20 min rideshare or 25-min bike |
 | Post-fest commute | Still subject to fest-area surge | Slightly removed from worst surge area |
 | Shower situation | Shared camp showers; lines likely | Private bathrooms, no waiting |
 | Kitchen access | Camp stove at best | Full kitchen, grocery runs possible |
 | Pool access | None | Available at select properties |
 | Evening city access | Difficult; far from Frenchmen, clubs | Easy; 10 min to Frenchmen Street |
-| Midday reset option | No realistic option | Yes — the best Jazz Fest move |
+| Midday reset option | Poor; hot tent, and re-entry needs a GA+ or VIP pass | Good, if you hold a GA+ or VIP pass |
 | Cost | Lower upfront per person | Higher; splits well across large groups |
 | Group cohesion | Dispersed across campsite | Centralized; natural gathering point |
 | Suitable for mixed ages | Poorly — hard on anyone not used to heat camping | Yes |
@@ -187,7 +183,7 @@ Some groups land on a hybrid because the group itself is split on preferences. T
 
 The downside of the split approach is that it fragments the group experience. One of the main advantages of the villa is that everyone is in the same place, consolidating around a central house. When half the group is at a campground, the villa loses some of its function as a home base.
 
-If your group is genuinely split, lean toward the villa and let the camping advocates know they can always spend an afternoon at the campground to experience it without sleeping there. Often that is enough.
+If your group is genuinely split, lean toward the villa and save the tents for a trip built around them.
 
 ---
 
@@ -195,7 +191,7 @@ If your group is genuinely split, lean toward the villa and let the camping advo
 
 1. **Book the villa first, then buy tickets.** Jazz Fest tickets are generally available longer than good villa inventory. Lock the accommodation before you lose the dates.
 
-2. **Do the midday return at least once.** If your group is skeptical, just try it on day two. Leave at 1 PM, return to the villa for two hours, go back for the headliner set. You will do it every day after that.
+2. **Match the pass to the person.** Whoever will want a nap at two needs GA+ or VIP. Everyone else can buy general admission and stay until they're done.
 
 3. **Designate a house manager.** Someone who stays loosely coordinated on when people are coming back, keeps the kitchen stocked, and is the point of contact for the group. This does not mean one person is stuck at the villa — it means the role exists.
 

@@ -16,7 +16,7 @@ For large groups, Jazz Fest requires coordination but rewards it. Here's how to 
 ## Quick Planning Checklist
 
 - [ ] Book accommodation early — Jazz Fest weekend hotels and rentals sell out; for the largest selection, book 6+ months out
-- [ ] Buy tickets in advance — available online, general admission, no assigned seating
+- [ ] Buy tickets in advance — 2027 four-day passes were listed from $399 in December, and general admission [doesn't include re-entry](/guides/nola-group-jazz-fest-survival-guide/)
 - [ ] Decide which weekend (or both) works for your group
 - [ ] Plan for heat — late April and early May in New Orleans means 80-90°F, full sun
 - [ ] Identify evening shows your group wants to attend (separate tickets, also sell out)
@@ -34,13 +34,13 @@ Jazz Fest runs across two consecutive weekends, Thursday through Sunday. The lin
 
 ### The Fair Grounds
 
-The festival is held at the New Orleans Fair Grounds Race Course in Mid-City. The venue is enormous — a working racetrack with infield converted into a festival grounds. Multiple stages spread across the property, from the main Acura Stage (headliners, tens of thousands of people) to smaller tents featuring traditional jazz, gospel, blues, Cajun/Zydeco, and emerging local acts.
+The festival is held at the New Orleans Fair Grounds Race Course in Mid-City. The venue is enormous — a working racetrack with infield converted into a festival grounds. Multiple stages spread across the property, from the main Festival Stage (headliners, tens of thousands of people) to smaller tents featuring traditional jazz, gospel, blues, Cajun/Zydeco, and emerging local acts.
 
 The intimacy of the smaller stages is often where Jazz Fest is best. A brass band tearing through an Economy Hall set at 2 PM in an enclosed tent is as good as anything on the main stage.
 
 ### The Food
 
-This is not festival food in the generic sense. Jazz Fest food is a legitimate reason to attend. The vendors are local restaurants and food makers, many of them regulars who have been at the fest for decades. Budget time and money for eating.
+This is not festival food in the generic sense. Jazz Fest food is a legitimate reason to attend. The vendors are local restaurants and food makers, many of them regulars who have been at the fest for decades. Budget time and money for eating. The [survival guide](/guides/nola-group-jazz-fest-survival-guide/) lists who makes what and which food area to find it in.
 
 | Must-Try Item | What It Is |
 |--------------|------------|
@@ -63,7 +63,7 @@ The Fair Grounds are in Mid-City, about 3-4 miles from the French Quarter and do
 
 **Rideshare:** Works well early in the day, surges heavily after the festival ends when everyone tries to leave at once. Budget 2-3x normal pricing for post-fest departure, especially on headliner nights. The [rideshare master guide](/guides/nola-group-ride-share-master-guide/) covers how to split a group across cars without anyone waiting 40 minutes for a surge-priced ride.
 
-**Official shuttles:** Jazz Fest operates official shuttle service from several downtown pickup points. For large groups, this is often the most practical option — fixed schedule, no surge pricing, and you skip the post-fest rideshare queue. Check the official festival website for current shuttle routes and pricing each year. And plan the trip's last morning before you arrive: Monday after the final weekend, half the festival heads to MSY at once, so the [check-in and checkout playbook](/guides/group-check-in-check-out-guide/) is worth a read before anyone books a late flight.
+**Official shuttles:** Jazz Fest runs an official shuttle from downtown, the French Quarter, and City Park, and it's the only one that goes inside the gates. The 2027 pass is $98 a weekend for one round trip a day. For large groups, this is often the most practical option — fixed schedule, no surge pricing, and you skip the post-fest rideshare queue. And plan the trip's last morning before you arrive: Monday after the final weekend, half the festival heads to MSY at once, so the [check-in and checkout playbook](/guides/group-check-in-check-out-guide/) is worth a read before anyone books a late flight.
 
 **Streetcar + walk:** Take the St. Charles or Canal Streetcar to Canal Street, then transfer or walk/bike. The city is flat. A 20-minute walk from a Streetcar stop is manageable in the morning; harder in the heat of the afternoon.
 
@@ -79,7 +79,7 @@ The Fair Grounds are in Mid-City, about 3-4 miles from the French Quarter and do
 | Rideshare | Small groups, early arrival | Budget for return surge |
 | Bike | Active groups, morning arrival | Flat ride, easy parking |
 | Streetcar + walk | Groups on a budget | Plan the route in advance |
-| Charter/party bus | Large groups (15-30) | Most expensive, but door-to-door |
+| Charter/party bus | Rarely worth it here | Most expensive, and charter buses can't unload on site |
 
 ---
 
@@ -87,7 +87,7 @@ The Fair Grounds are in Mid-City, about 3-4 miles from the French Quarter and do
 
 ### Arrive Before Noon
 
-Gates open in the morning. The smart move is to arrive early — before the main-stage headliners draw the heaviest crowds. You'll get better access to the food vendors, easier movement between stages, and spots at smaller tents before they fill.
+Gates open at 11 AM. The smart move is to be there for it — before the main-stage headliners draw the heaviest crowds. You'll get better access to the food vendors, easier movement between stages, and spots at smaller tents before they fill.
 
 The large crowds on the main stage don't arrive until mid-afternoon. Plan your day around the smaller stages in the morning, work toward the main stage in the afternoon.
 
@@ -172,11 +172,11 @@ Neither is better. They're different experiences. If you'd rather skip the ticke
 
 1. **Wear your most comfortable shoes.** Not your cutest shoes. Your most comfortable shoes. You'll walk 5+ miles on grass and gravel.
 
-2. **Buy the cochon de lait po-boy first.** The line gets long. Get there before 11 AM.
+2. **Buy the cochon de lait po-boy first.** The line gets long. Gates open at 11 AM, so make it your first stop.
 
 3. **Don't try to see every headliner.** You'll spend your whole day fighting for spots at the main stage. The smaller stage experiences are often more memorable.
 
-4. **Bring a card, not cash.** Jazz Fest has gone cashless — booths take cards and phone wallets, and cash gets swapped at exchange booths on the grounds. Confirm on the official site before you go.
+4. **Bring a card, not cash.** Jazz Fest has gone cashless — booths take cards and phone wallets. Confirm on the official site before you go.
 
 5. **Set your group meeting point before you enter.** Something visible and unambiguous — a specific stage entrance, a food tent, a landmark. Don't rely on phones.
 

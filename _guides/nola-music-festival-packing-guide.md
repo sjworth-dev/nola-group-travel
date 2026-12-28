@@ -157,7 +157,7 @@ The [French Quarter Fest guide](/guides/french-quarter-fest/) has the stage stra
 
 **Decide: campers or roamers.** A group that wants chairs at one stage packs differently from a group that wants to see six stages. Split into two crews if you have both.
 
-**Plan a midday reset.** A sit-down lunch with air conditioning, or an hour back at the house, keeps the evening alive.
+**Plan a midday reset.** A sit-down lunch with air conditioning, or an hour back at the house, keeps the evening alive. At Jazz Fest, general admission [doesn't include re-entry](/guides/nola-group-jazz-fest-survival-guide/), so take that break inside the gates.
 
 ### What FQF groups forget
 
