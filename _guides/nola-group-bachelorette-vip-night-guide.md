@@ -110,7 +110,7 @@ Here's how the math and the experience actually compare.
 
 ### $2,000 at a Club
 
-- VIP table minimum spend: $1,000-1,500
+- VIP table minimum spend: $1,000-1,500, before tax, tip, and fees
 - Cover charges for 16 people (if not covered by table deal): $200-400
 - Transportation to and from: $150-250
 - Incidentals and additional bar tabs: $300+
@@ -167,7 +167,7 @@ Skip it if:
 
 ---
 
-## The Escort and Promoter Industry: Navigating It Well
+## Working With Promoters
 
 Nightclub promoters are a real part of the NOLA nightlife economy. They can be genuinely helpful — they have relationships with venues, they can get large groups placed, and they know the landscape. They can also overpromise.
 

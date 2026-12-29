@@ -106,7 +106,7 @@ The street level on Oak Street shifts over the course of a day. In the afternoon
 
 The Maple Leaf Bar on Oak Street is one of those places that functions as a cultural institution without making any particular effort to be one. It has been here since the mid-1970s. The interior is dark, covered in pressed tin ceiling and old beer signs, with a stage at the back that runs music most nights.
 
-The Maple Leaf is best known for brass and funk. Rebirth Brass Band played Tuesdays here for decades, and that residency made the room's reputation, but it wasn't on the bar's calendar when we checked in December 2026. George Porter Jr. of the Meters was, on consecutive Mondays. The crowd is mixed in the way New Orleans crowds are supposed to be: longtime regulars, students from Tulane, neighbors, and the occasional group of visitors who figured out where to go.
+The Maple Leaf is best known for brass and funk. Rebirth Brass Band played Tuesdays here for decades, and that residency made the room's reputation, but the weekly show has since moved to [The Rabbit Hole in Central City](/guides/nola-group-nightclub-guide/). George Porter Jr. of the Meters was on the Maple Leaf's calendar for consecutive Mondays when we checked in December 2026. The crowd is mixed in the way New Orleans crowds are supposed to be: longtime regulars, students from Tulane, neighbors, and the occasional group of visitors who figured out where to go.
 
 **For groups:**
 - The bar has a back courtyard that handles larger groups; get there early if you want outdoor space on a busy night

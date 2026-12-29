@@ -18,7 +18,7 @@ This guide covers the mechanics: how buyouts work, what you're actually paying f
 ## Quick Checklist
 
 - [ ] Decide whether you need a full buyout or a reserved section — many groups don't actually need exclusive use
-- [ ] Contact venues 4-8 weeks out for weekday events; 8-12 weeks for weekends and major festival periods
+- [ ] Contact venues as soon as your dates are set; weekends and festivals have the least give
 - [ ] Ask specifically about the buyout structure: flat rental fee, minimum spend, or both
 - [ ] Confirm what's included — staffing, bartenders, bar menu, music — not just the space
 - [ ] Clarify whether you can bring outside food or catering, or if you must use house catering
@@ -148,13 +148,7 @@ Ranges vary enough that specific numbers would mislead more than help — venue 
 
 ## When to Book
 
-| Event Type | Contact Window |
-|-----------|----------------|
-| Weeknight, off-season | 4-6 weeks out |
-| Weekend, shoulder season | 8-10 weeks out |
-| Weekend, peak fall or spring | 10-12 weeks out |
-| Any event during Jazz Fest, Mardi Gras, or Fourth of July weekend | 12-16 weeks out |
-| New Year's Eve or holiday weekend | 16+ weeks; assume best venues are gone |
+Ask as soon as the dates are locked. A weeknight gives you more choice and more room to negotiate than a Saturday, and a festival weekend or New Year's Eve gives you the least of both.
 
 The venues with the nicest courtyards and the most organized event programs are the first to fill. Going early is not cautious — it's the only way to get your first choice.
 

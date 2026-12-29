@@ -73,7 +73,7 @@ The combination is the magic. Half the group bowls, half dances, and everyone sw
 
 Uptown, on Oak Street. It's a long-running bar that's small and dark, with a pressed-tin ceiling and a back room that comes alive when the band starts.
 
-**The Tuesday brass night:** Rebirth Brass Band's Tuesday residency here ran for decades and is still in every old blog post. It wasn't on the bar's calendar when we checked in December 2026, so don't plan a trip around it. Look at who's actually booked: George Porter Jr. of the Meters had consecutive Mondays. If your group wants brass on its own schedule, the [brass band hire logistics guide](/guides/nola-group-brass-band-hire-logistics-guide/) covers booking a band for a private second line.
+**The Tuesday brass night:** Rebirth Brass Band's Tuesday residency here ran for decades and is still in every old blog post. The weekly show has since moved to The Rabbit Hole in Central City, which the [nightclub guide](/guides/nola-group-nightclub-guide/) covers. At the Maple Leaf, look at who's actually booked: George Porter Jr. of the Meters had consecutive Mondays. If your group wants brass on its own schedule, the [brass band hire logistics guide](/guides/nola-group-brass-band-hire-logistics-guide/) covers booking a band for a private second line.
 
 **For large groups:** It's a small room. Twenty people arriving at 10pm on a big night will be standing on the sidewalk. Twenty people arriving early, ordering drinks and settling into one corner will have a great night.
 
