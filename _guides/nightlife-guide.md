@@ -82,7 +82,7 @@ Nearly every venue on Frenchmen Street has live music nightly — the [live musi
 | Blue Nile | Brass bands, high energy, dancing | Medium-large | Best late-night energy on the street |
 | Snug Harbor Jazz Bistro | Ticketed, sit-down, proper jazz club | Limited seating — reserve in advance | Worth booking for a more formal night |
 
-**Strategy for large groups:** Don't keep the whole crew in one bar all night. Use Frenchmen Street as an anchor zone. Split up, set a meeting time and location, spread across venues. The street itself holds the group together — you can see from one end to the other. If your group is debating a jazz club versus a louder music bar, the [jazz clubs vs. music bars guide](/guides/nola-group-jazz-clubs-vs-music-bars-guide/) covers the real difference.
+**Strategy for large groups:** Don't keep the whole crew in one bar all night. Use Frenchmen Street as an anchor zone. Split up, set a meeting time and location, spread across venues. The street itself holds the group together — you can see from one end to the other. If your group is debating a jazz club versus a louder music bar, the [jazz clubs vs. music bars guide](/guides/nola-group-jazz-clubs-vs-music-bars-guide/) covers the real difference. For DJs and dance floors rather than bands, see the [nightclub guide](/guides/nola-group-nightclub-guide/).
 
 ---
 

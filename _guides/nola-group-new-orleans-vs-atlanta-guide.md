@@ -32,7 +32,7 @@ Atlanta's nightlife runs on a scene built around see-and-be-seen lounges, roofto
 
 New Orleans doesn't have that architecture. Drinks go on the street, bars don't close on a fixed schedule, and there's no cover charge or dress code standing between your group and a brass band bar or a legendary dive. The [live music guide](/guides/live-music-guide/) and the [day drinking vs. nightlife guide](/guides/nola-group-day-drinking-vs-nightlife-guide/) cover what an actual group night looks like here.
 
-**The real distinction:** Atlanta nightlife is a curated experience you book into. New Orleans nightlife is a default state of the city that costs nothing to walk into. If your group likes the idea of a table and a guest list, Atlanta wins that specific comparison. If your group wants to hear live music they can't hear anywhere else without planning ahead for it, New Orleans wins.
+**The real distinction:** Atlanta nightlife is a curated experience you book into. New Orleans nightlife is a default state of the city that costs nothing to walk into. If your group likes the idea of a table and a guest list, Atlanta wins that specific comparison; the [New Orleans nightclub guide](/guides/nola-group-nightclub-guide/) shows how short the local list is. If your group wants to hear live music they can't hear anywhere else without planning ahead for it, New Orleans wins.
 
 ---
 

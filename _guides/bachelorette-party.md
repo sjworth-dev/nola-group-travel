@@ -102,7 +102,7 @@ Anchor points, not a schedule. Three commitments a day; New Orleans handles the 
 - **12:30pm** — The chosen afternoon: spa/blowouts, pool cabana, Magazine Street shopping, or a swamp tour (funnier with a hangover than you'd think)
 - **4:00pm** — Back to the house. Nap window. Enforce it gently. (The [day-drinking playbook](/guides/nola-day-drinking-guide/) builds the whole afternoon around this reset.)
 - **7:30pm** — *The* dinner (below). Photos before, not after.
-- **10:00pm** — Frenchmen Street for live music (The Spotted Cat if you can pack in, d.b.a. or Maison for room to dance) — or Bourbon Street if the group wants the circus. Both are correct answers for different groups.
+- **10:00pm** — Frenchmen Street for live music (The Spotted Cat if you can pack in, d.b.a. or Maison for room to dance) — or Bourbon Street if the group wants the circus. Both are correct answers for different groups. If the bride wants a DJ and a dance floor instead, the [nightclub guide](/guides/nola-group-nightclub-guide/) sorts out which rooms are worth it.
 - **1:00am+** — The group naturally splits into night owls and pumpkin coaches. Plan for it: everyone knows the address, nobody walks home alone, rideshares in twos and threes.
 
 ### Day 3: Recovery + Round Two

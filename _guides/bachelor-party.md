@@ -57,7 +57,7 @@ Once the party goes double-digit, the regular rental market disappears — most 
 
 **Why a whole house wins for bachelor parties:**
 - A pool and a grill make day two plan itself
-- Poker night costs nothing and beats a $400 club table
+- Poker night costs nothing and beats [a club table and its fees](/guides/nola-group-nightclub-guide/)
 - Full kitchen for the recovery breakfast that saves day three
 - Nobody coordinates between hotels at 2am
 
