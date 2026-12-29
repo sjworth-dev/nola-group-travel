@@ -152,7 +152,7 @@ The whole point is being together. You need one rental, not scattered hotel room
 | Golf | TPC Louisiana, Audubon Park, City Park ([which one fits](/guides/large-group-golf-guide/)) |
 | Biking | Flat city, rent bikes, explore neighborhoods |
 | Kayaking | Bayou St. John, easy paddle |
-| Swamp tour | Airboats, alligators |
+| [Swamp tour](/guides/nola-swamp-tour-guide/) | Airboats, alligators |
 
 ### For the Chill Crew
 

@@ -224,7 +224,7 @@ This is a solid default shape, but the [3-day itinerary guide](/guides/itinerary
 **Morning:**
 - Slow morning — this is NOLA, don't rush
 - Bloody marys, breakfast at the house
-- Steamboat Natchez or a swamp tour if the group wants a day activity
+- Steamboat Natchez or a [swamp tour](/guides/nola-swamp-tour-guide/) if the group wants a day activity
 
 **Afternoon:**
 - Explore Tremé — Congo Square, Backstreet Cultural Museum

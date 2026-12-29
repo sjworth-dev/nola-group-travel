@@ -105,7 +105,7 @@ Best for groups who are actually into fishing or want a legitimately different e
 
 **Option C: Airboat Swamp Tour**
 
-1.5-2 hours, departures from around 30-40 minutes outside the city. Alligators. Marsh. Loud. Fun. Works for groups of all sizes since tours depart on schedule and you can book multiple boats.
+1.5-2 hours on the water, from docks roughly 15-40 minutes outside the city. Alligators. Marsh. Loud. Fun. Boats hold anywhere from 6 to 30, so a big crew may need more than one; the [swamp tour guide](/guides/nola-swamp-tour-guide/) does the math.
 
 Best for groups that don't want early morning, want something unique, and want a good story.
 

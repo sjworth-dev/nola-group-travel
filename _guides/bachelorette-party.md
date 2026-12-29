@@ -137,7 +137,7 @@ One dinner should be *the* dinner. For a big group that means a private room or 
 
 **Pampering:** [Spa day](/guides/nola-bachelorette-spa-day/) (Belladonna on Magazine Street is the long-running name) · group mani-pedis (book ahead — salons need to staff for a crowd) · group blowouts the morning of the big dinner
 
-**Only-in-New-Orleans:** [cooking class](/guides/nola-cooking-class-guide/) (gumbo or beignets) · swamp tour (alligators, airboats, group screaming) · burlesque show (The Allways Lounge) · a [second line parasol workshop](/guides/nola-group-second-line-umbrella-making-guide/) if the group wants a craft with a payoff · a private brass band [second line](/guides/second-line-guide/) for the walk to dinner (the [public vs. private breakdown](/guides/nola-group-private-second-line-vs-public-guide/) helps you pick, and the [group gifting guide](/guides/group-gifting-guide/) covers funding it as the group's gift to the bride)
+**Only-in-New-Orleans:** [cooking class](/guides/nola-cooking-class-guide/) (gumbo or beignets) · [swamp tour](/guides/nola-swamp-tour-guide/) (alligators, airboats, group screaming) · burlesque show (The Allways Lounge) · a [second line parasol workshop](/guides/nola-group-second-line-umbrella-making-guide/) if the group wants a craft with a payoff · a private brass band [second line](/guides/second-line-guide/) for the walk to dinner (the [public vs. private breakdown](/guides/nola-group-private-second-line-vs-public-guide/) helps you pick, and the [group gifting guide](/guides/group-gifting-guide/) covers funding it as the group's gift to the bride)
 
 ## Nightlife Guide
 

@@ -118,7 +118,7 @@ Before you chase the city's big attractions, spend an hour in your home neighbor
 ### 2:00 PM — Afternoon Activity (Pick One)
 
 **Option A: Swamp Tour**
-Best done in the afternoon before sunset. Book ahead — see the [swamp tour options](/guides/day-trips/) for the comparison. 20-30 minute drive from the city. Alligators, cypress trees, airboats. 2-3 hours total. Strong recommendation for any group visiting for the first time.
+Book ahead, and check the last departure, since the final boat can leave as early as 2pm or so in winter. The [swamp tour guide](/guides/nola-swamp-tour-guide/) compares boats, prices, and docks. Alligators, cypress trees, airboats. Allow about four hours with the drive. Strong recommendation for any group visiting for the first time.
 
 **Option B: The French Quarter Walkabout**
 No plan, no tour guide. Walk from Canal Street down Royal Street (galleries, architecture, jazz on the street), through Jackson Square (St. Louis Cathedral, the Moonwalk), then Café Du Monde for beignets. 2-3 hours, free.

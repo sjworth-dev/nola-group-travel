@@ -140,7 +140,7 @@ Bourbon is worth exactly one night, in exactly this order, in the 8-to-11 window
 
 - **A second Bourbon night.** The single most common regret in every trip recap. Friday belongs to Frenchmen.
 - **The private second line parade.** Beautiful, and the all-in cost — band, city permit, police escort — stacks up to a four-figure line item for thirty minutes of parade. If the budget has one big flex in it, the balcony dinner and the glam squad deliver more weekend per dollar. (If someone's heart is set, it's a real bookable thing — just plan it months out, not weeks.)
-- **The swamp tour, unless it's a priority.** It's honestly great — but with hotel pickup it's four and a half hours door to door. That's the whole Friday afternoon and then some.
+- **The swamp tour, unless it's a priority.** It's honestly great — but with hotel pickup it's four and a half hours door to door. That's the whole Friday afternoon and then some. If it is the priority, the [swamp tour guide](/guides/nola-swamp-tour-guide/) picks the boat.
 - **Carousel Bar with the whole crew.** The bar seats 25 and rotates; your group of fourteen will stand behind it watching strangers ride. Send a splinter cell on Friday afternoon instead.
 - **Beads from a shop.** You're not at Mardi Gras, and the boas at the French Market cost less.
 
