@@ -31,7 +31,7 @@ Swamp tours are one of the best things you can do in the New Orleans area with a
 
 ### What You Get
 
-Swamp tours operate from landing sites outside the city, typically a drive of 30-60 minutes, on the bayous and wetlands of south Louisiana. A standard tour runs 1.5-2 hours on a flat-bottom boat or airboat, alligators (year-round, more active in warm months), turtles, herons, egrets, cypress trees, Spanish moss.
+Swamp tours operate from landing sites outside the city, typically a drive of 15-45 minutes, on the bayous and wetlands of south Louisiana. A standard tour runs 1.5-2 hours on a flat-bottom boat or airboat, alligators (year-round, more active in warm months), turtles, herons, egrets, cypress trees, Spanish moss.
 
 The airboat version is louder and faster — better for groups who want the adrenaline experience. The flat-bottom pontoon boat is quieter and better for photography and wildlife observation.
 
@@ -43,7 +43,7 @@ The airboat version is louder and faster — better for groups who want the adre
 | Advance booking | Book ahead; private charters need more notice |
 | Private charter | Usually available; ask for "private group charter" — you get the whole boat |
 | Duration | 1.5-2 hours on the water + travel time |
-| Transportation | Most operators don't provide city pickup; rent a van or coordinate rideshares |
+| Transportation | Many operators sell city pickup, often around $30 a person; otherwise charter a van, because a rideshare back is hard to find |
 | Best season | Year-round; summer = most alligator activity; winter = better birding |
 
 **Pro tip:** With a big crew, ask about chartering the whole boat. The price gap versus individual tickets is often small, and you control departure time. If you want to compare the airboat experience specifically, the [airboat deep dive guide](/guides/nola-group-airboat-deep-dive-guide/) covers operators, pricing structures, and what questions to ask before booking.

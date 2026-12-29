@@ -25,7 +25,8 @@ Here's what you need to know to pick the right experience, set the right expecta
 - [ ] Confirm the location of the launch site relative to your villa; swamp tour operators cluster in specific areas outside the city
 - [ ] Plan the Cajun lunch stop — know your options before you leave the city
 - [ ] Confirm what to bring: sun protection, water, closed-toe footwear, bug spray
-- [ ] Establish a rideshare or charter transportation plan for getting the group to and from the launch site
+- [ ] Book the operator's pickup or a charter van; rideshares are unreliable at the docks, and one Lafitte operator's listing says Uber and Lyft don't serve the area
+- [ ] Check who can't ride: airboat operators turn away pregnant guests, and some exclude young children and anyone with back or neck problems
 - [ ] Brief the group on what to actually expect — manage the alligator expectations
 
 ---
@@ -44,7 +45,7 @@ An airboat is a flat-bottomed vessel propelled by an aircraft-type propeller mou
 
 **The alligator dynamic:** Airboats, operated by guides who know the territory, can find alligators reliably in areas where they've been habituated to the boat. The alligators that appear in airboat tour photos — close to the boat, seemingly cooperative — are often animals that have been conditioned to approach by feeding practices (see the feeding wildlife section below).
 
-**Group size:** Airboats are typically smaller than pontoon boats — capacity often ranges from 6-20 passengers depending on the boat. At full headcount, multiple boats or a single large airboat is required.
+**Group size:** Airboats are typically smaller than pontoon boats — capacity runs from 6 to about 30 passengers depending on the boat. At full headcount, multiple boats or a single large airboat is required.
 
 **The physical experience:** No railing on the sides in most airboat configurations. The sensation of speed across open water is more pronounced. Motion sickness is not generally an issue (flat water), but the noise and vibration affect some people.
 
@@ -56,7 +57,7 @@ A pontoon boat is a large, flat-decked vessel supported by cylindrical floats, t
 
 **Ecological access:** Pontoon boats are limited to navigable open water — they can't push through dense vegetation or across very shallow marsh. What they can access is the bayou and open swamp, which is where most of the bird life and large wildlife congregates anyway.
 
-**Group size:** Pontoon boats typically carry 20-40+ passengers, making them the practical choice for large groups in a single vessel. One boat, whole group, guide in front with a microphone — this is the most logistically clean option once the trip goes double-digit.
+**Group size:** Pontoon boats typically carry about 20 to 70 passengers, making them the practical choice for large groups in a single vessel. One boat, whole group, guide in front with a microphone — this is the most logistically clean option once the trip goes double-digit.
 
 **The experience quality:** A great guide on a pontoon boat delivers a more educational, more sustained experience than a fast airboat transit. A mediocre guide on a pontoon boat is a forgettable boat ride.
 
@@ -131,7 +132,7 @@ A commercial tour operates on a set schedule — typically multiple departures p
 
 **For large groups:** Commercial tours can accommodate large groups if you book in advance and the operator has enough boat capacity. The tradeoff is that your group is sharing the experience with strangers, the guide's delivery is tuned to the average first-time visitor rather than your specific group, and the schedule is fixed.
 
-**Cost:** Lower per-person cost. Typically $25-50/person for adults on a commercial tour.
+**Cost:** Lower per-person cost. In December 2026, covered boats were posted at roughly $35 to $59 a person at the dock, large airboats at $59 to $85, and small airboats at $88 to $119. Hotel pickup runs about $30 more where it's priced separately.
 
 ### Private Charter
 
@@ -145,11 +146,13 @@ A private charter means the boat — or all the boats needed for your group — 
 
 ## The Launch Site Geography
 
-Swamp tour operators cluster in two main areas accessible from New Orleans:
+Swamp tour operators cluster in three main areas accessible from New Orleans:
 
-### Barataria Preserve (Marrero/Crown Point area)
+### Westwego, Marrero, and Lafitte (the Barataria side)
 
-Part of the Jean Lafitte National Historical Park and Preserve. The closest significant wetland access to New Orleans — roughly 30-45 minutes from the city by car. The preserve has both guided and self-guided access. Operators working from this area launch into the Barataria Basin, which includes bayou, cypress swamp, and marsh.
+The closest swamp to the city, roughly 15 to 40 minutes by car depending on the dock. Most of the airboats are here. Operators launch into Bayou Segnette or the Barataria Basin, which includes bayou, cypress swamp, and marsh.
+
+Don't plan on adding a walk at the National Park Service's Barataria Preserve. Its visitor center and most trails closed in February 2026 for hurricane repairs expected to take about two years.
 
 **For large groups:** Multiple operators work from this area. The distance is manageable for a morning half-day structure.
 
@@ -158,6 +161,10 @@ Part of the Jean Lafitte National Historical Park and Preserve. The closest sign
 Further north, past Laplace. More open water, different ecosystem character. Some operators in this area are known for particularly knowledgeable guides with deep cultural context about Cajun settlement in the Manchac corridor.
 
 **For large groups:** Requires more driving time from the city. Factor this into your half-day structure.
+
+### Honey Island Swamp (Slidell)
+
+About 45 minutes northeast, on the Pearl River. This is covered-boat and small-boat country, with the tall cypress most people picture. The [swamp tour guide](/guides/nola-swamp-tour-guide/) compares all of these areas and what their boats cost.
 
 ### Transportation logistics for groups
 

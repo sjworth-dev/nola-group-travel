@@ -123,7 +123,7 @@ Once a group gets large enough, you have two options at most restaurants: privat
 
 ### Why You Need It
 
-At 30+ people, not everyone wants to do the same thing at the same time. More importantly, you physically can't — the swamp tour boats hold 20. The jazz cruise has capacity limits. The hands-on cooking class fits 10. The restaurant private room seats 24.
+At 30+ people, not everyone wants to do the same thing at the same time. More importantly, you physically can't — many swamp tour boats hold about 20. The jazz cruise has capacity limits. The hands-on cooking class fits 10. The restaurant private room seats 24.
 
 Stop fighting this. Lean into it.
 

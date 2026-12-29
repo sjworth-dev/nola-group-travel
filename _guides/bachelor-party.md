@@ -122,7 +122,7 @@ Book big-group tee times as soon as the dates are set — the [large group golf 
 ### On the Water
 
 - **Fishing charter:** half-day redfish and speckled trout runs. Boats take 4–6, so a big crew books a small fleet — the [fishing guide](/guides/nola-group-fishing-guide/) covers the split and the marina logistics.
-- **Swamp/airboat tour:** alligators guaranteed (the [swamp tour guide](/guides/nola-swamp-tour-guide/) compares the boats), funnier with a mild hangover than you'd expect.
+- **Swamp/airboat tour:** alligators likely from March through October (the [swamp tour guide](/guides/nola-swamp-tour-guide/) compares the boats), funnier with a mild hangover than you'd expect.
 - **Kayaking Bayou St. John:** the quiet option nobody suggests and everybody enjoys.
 
 ### Other Ideas

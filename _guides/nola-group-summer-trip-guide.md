@@ -92,7 +92,7 @@ Some outdoor things in summer are worth doing. Others are not.
 
 **Worth doing in summer:**
 
-**Swamp tour (morning).** A 9am swamp tour is completely reasonable. You're in a shaded boat, on the water, moving through air that's actually cooler near the swamp. Finish by noon and you're back before the heat peaks. Alligators don't care what season it is.
+**Swamp tour (morning).** A 9am swamp tour is completely reasonable. You're in a shaded boat, on the water, moving through air that's actually cooler near the swamp. Finish by noon and you're back before the heat peaks. Alligators are at their most active in the heat, which makes one of you.
 
 **Frenchmen Street (night).** The best nights on Frenchmen Street are summer nights. The crowds are local, the music runs late, the temperature at 10pm is eighty degrees and perfectly manageable. This is not a weather problem.
 

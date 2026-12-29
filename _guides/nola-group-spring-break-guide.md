@@ -186,7 +186,7 @@ Not everything is worth the money for a spring break group. Here's the honest fi
 
 | Activity | Why | Cost/Person |
 |----------|-----|-------------|
-| Swamp tour | Airboats, alligators, memorable. Book as a group for better rates. | $25-45 |
+| Swamp tour | Airboats, alligators, memorable. Book as a group for better rates. | $35-60 covered boat, $59-119 airboat |
 | Frenchmen Street | Free or $5-10 cover, world-class music. Non-negotiable. | $0-10 |
 | Bacchanal Wine | Wine garden with live jazz, perfect afternoon. | $0 (buy wine) |
 | Crescent Park walk | Best riverfront view in the city. Free. | Free |

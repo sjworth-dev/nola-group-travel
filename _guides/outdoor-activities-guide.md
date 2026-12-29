@@ -30,7 +30,7 @@ For large groups, outdoor activities solve a real logistical problem: they absor
 
 (Full detail in the [swamp tour guide](/guides/nola-swamp-tour-guide/); for paddling, see the [bayou kayak guide](/guides/nola-group-bayou-kayak-guide/); fishing has its [own guide](/guides/nola-group-fishing-guide/).)
 
-The quintessential South Louisiana outdoor experience. The Atchafalaya Basin, the Honey Island Swamp, and other bayous within an hour of the city are genuine wilderness — alligators, egrets, Spanish moss, cypress forests.
+The quintessential South Louisiana outdoor experience. The Honey Island Swamp and the bayous around Lafitte, all within an hour of the city, are genuine wilderness — alligators, egrets, Spanish moss, cypress forests.
 
 Airboat tours move fast and cover a lot of ground. Traditional flat-bottom boat tours are slower and quieter — better for bird watching and photography. Both deliver on the "this is not something you could do anywhere else" criterion.
 
