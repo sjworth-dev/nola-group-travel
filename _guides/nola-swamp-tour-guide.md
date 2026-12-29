@@ -1,260 +1,215 @@
 ---
-title: "NOLA Swamp Tour Guide for Large Groups"
-description: "Everything large groups need to know about New Orleans swamp tours: private vs. group departures, airboat vs. covered pontoon, alligator encounter reality, what to wear, and how to build a full day trip around the tour."
+title: "New Orleans Swamp Tours for Groups: Which Boat to Book"
+description: "Book the covered boat, not the airboat, unless your crew is small and loud. Real swamp tour prices, seat counts, pickup options, and when the gators show."
 category: "Activities & Day Trips"
 card_title: "Swamp Tour Guide"
-card_description: "Private vs. group, airboat vs. pontoon, what to actually expect. The complete swamp tour playbook."
-date: 2026-08-22
+card_description: "Airboat or covered boat, what each costs, how many of you fit, and which swamp is worth the drive."
+date: 2026-12-29
 ---
 
-New Orleans sits at the edge of one of the largest wetland systems in North America. The Atchafalaya Basin, the Honey Island Swamp, the coastal marshes of Barataria — these aren't decorative backdrops. They're living ecosystems with alligators, egrets, roseate spoonbills, nutria, turtles, and cypress forests draped in Spanish moss. You are an hour from genuine Louisiana wilderness.
+**The short answer:** put a big group on a covered boat with hotel pickup. Everyone rides together, everyone can hear the captain, and it costs about $70 a head from Honey Island with the bus included. Book airboats if your crew is small, loud, and healthy, and would be bored by a heron.
 
-For large groups, a swamp tour is one of the best half-day activities you can book. It requires almost no logistics coordination, produces shared memories that people actually talk about, and delivers an experience that has no equivalent in most of the country.
+Go between March and October if alligators are the point. Go in winter if you want bare cypress, lots of birds, and a boat with room on it.
 
-The problem is that most groups pick a tour without understanding what they're actually choosing. There are meaningful differences between tour types, operators, and formats. This guide walks you through all of it.
+A swamp tour is an easy half-day win. It takes about two hours on the water, asks nothing of anyone's knees, and gives the group something to talk about that isn't last night. The mistakes happen earlier, when someone books twenty seats on boats that hold ten.
+
+---
 
 ## Quick Checklist
 
-- [ ] Book tours at least 2 weeks out for large groups — private tours especially book fast in spring and fall
-- [ ] Call operators directly for groups of 15+ rather than booking online
-- [ ] Confirm whether your group needs one boat or multiple
-- [ ] Decide airboat vs. covered pontoon based on your group's priorities (see below)
-- [ ] Ask about transportation — some operators offer pickup from the French Quarter
-- [ ] Pack: sunscreen, polarized sunglasses, hat, water, long sleeves for bug protection in summer
-- [ ] Plan the full day — swamp tour as anchor, morning departure, afternoon return, evening plan
+- [ ] Choose covered boat or airboat before you compare operators
+- [ ] Ask how many people fit on one boat, then do the division
+- [ ] Ask for the group rate and the private-boat rate in the same call
+- [ ] Check who can't ride an airboat: pregnant guests, small kids, bad backs and necks
+- [ ] Settle the ride there and back, especially the back
+- [ ] Ask about the drinks policy before anyone packs a cooler
+- [ ] Ask whether the captain feeds the alligators
+- [ ] Bring sunglasses, sunscreen, water, and closed-toe shoes
 
 ---
 
-## Airboat vs. Covered Pontoon: This Is the Real Decision
+## Airboat or Covered Boat?
 
-Most people don't realize there are two completely different types of swamp tours. Choosing the right one for your group matters.
+| | Covered boat | Airboat |
+|---|---|---|
+| Speed | Slow | Fast, then stopped |
+| Noise | You can talk | Headsets on, conversation over |
+| Seats per boat | About 22 to 72 | About 6 to 30 |
+| Time on the water | 1.5 to 2 hours | 1.5 to 1.75 hours |
+| Shade and rain cover | Usually, but ask | None |
+| Typical price, no pickup | $35–59 | $59–119 |
+| Who's left out | Almost no one | Pregnant guests, young kids, anyone with back or neck trouble |
 
-### Airboat Tours
+**Pick the covered boat if** you have grandparents, toddlers, a wide range of ages, or a wide range of hangovers. It's also the only format where a whole big group reliably shares one boat, which is most of the fun.
 
-An airboat is a flat-bottomed vessel propelled by an aircraft-style propeller mounted on the back. They move fast — fast enough to be exhilarating. They skim over shallow marsh water, navigate through vegetation, and can get into places a traditional boat can't reach.
+**Pick the airboat if** the ride matters more than the nature lesson. It's a flat hull with a giant fan on the back, and it does exactly what that sounds like. The [airboat deep dive](/guides/nola-group-airboat-deep-dive-guide/) has the longer version.
 
-**The experience:** Loud, fast, windy, and visually dramatic. Everyone is leaning into turns and watching the scenery blur. The guide speaks through a headset and you hear through speakers. Wildlife encounters still happen — alligators surface, birds scatter — but the speed and noise reduce close-range interaction with wildlife. If your group wants the full case for airboats over the quieter alternatives, the [airboat deep dive](/guides/nola-group-airboat-deep-dive-guide/) goes further into operators and what a ride actually feels like.
+**Split the group if** you're torn. A few operators run both boats from the same dock, so the thrill-seekers and the grandparents can share a van.
 
-**Best for:** Groups that want the adventure and spectacle over quiet observation. Groups with restless members, younger participants, or anyone who responds to speed and noise. Groups doing a swamp tour as the "active/exciting" box of the trip rather than as nature education.
-
-**Trade-offs:** Loud. You can't really have a conversation during the ride. Wildlife encounters are real but less intimate than the slower alternatives.
-
----
-
-### Covered Pontoon / Flat-Bottom Boat Tours
-
-A larger, slower boat — often covered, often guided by someone who grew up fishing these waters. The tour moves at the pace of a conversation, not a roller coaster.
-
-**The experience:** The guide stops near a gator. You watch it. You ask questions. The guide answers. A heron lands twelve feet away. You're close to the water, close to the wildlife, hearing the actual sounds of the swamp — frogs, birds, the splash of something moving through the reeds. The guide knows the individual alligators by sight and can tell you things about them.
-
-**Best for:** Groups interested in the actual ecosystem — the ecology, the history, the culture of the Louisiana wetlands. Groups with older participants or anyone who gets more from a slower experience. Groups doing a swamp tour as a learning experience or nature encounter rather than a thrill ride.
-
-**Trade-offs:** Slower, quieter, and less immediately visceral. If half your group is expecting an airboat and gets a pontoon, manage expectations ahead of time.
+There's a third choice, which is paddling. It's quieter and closer to the water, but it takes several guides once your group grows. The [kayak guide](/guides/nola-group-bayou-kayak-guide/) covers the in-town version on Bayou St. John.
 
 ---
 
-### Kayak Tours
+## What a New Orleans Swamp Tour Costs
 
-A third option for groups with more adventurous participants. Guided kayak tours into the bayou put you in the water rather than on top of it. Slower than both boat options, more physically engaging, and the closest encounter with the ecosystem you can get. The [full kayak breakdown](/guides/nola-group-bayou-kayak-guide/) covers routes, gear, and multi-guide logistics in more depth than this section can.
+These prices were posted in December 2026. They're listed by location, not ranked, and they move with the date and the season.
 
-**For large groups:** Most kayak swamp tours cap at 10-12 participants per guide. A group of 20 would need two guides and two departure boats. Coordinating this is doable but requires more advance planning.
+| Operator | Boat | Seats | Per person at the dock | With city pickup |
+|---|---|---|---|---|
+| Ultimate Swamp Adventures, Westwego | Covered boat | 44 | $35–59 | Offered; ask |
+| Ultimate Swamp Adventures, Westwego | Large airboat | 16 | $65–85, plus $3 fuel | Offered; ask |
+| Ultimate Swamp Adventures, Westwego | Small airboat | 10 | $88–115, plus $3 fuel | Offered; ask |
+| Airboat Adventures, Lafitte | Covered boat | 72 | $35 | Add $30 |
+| Airboat Adventures, Lafitte | Large airboat | 30 | $59 | Add $30 |
+| Airboat Adventures, Lafitte | Small airboat | 6 to 10 | $89–119 | Add $30 |
+| Honey Island Swamp Tours, Slidell | Covered or open boat | Ask | From $39.99 | From $69.99 |
+| Cajun Encounters, Slidell | Covered boat | 22 | From $39.99 | Offered; ask |
+| Cajun Encounters, Slidell | Small open-channel boat | 10 to 12 | From $99.99 | Offered; ask |
 
-**Best for:** Groups with a serious outdoor component to the trip — groups doing a swamp tour as one of multiple active outdoor days, groups where everyone is physically comfortable on the water.
+The Lafitte prices come from a third-party Louisiana travel listing, so confirm those by phone. Cajun Pride, in LaPlace, also runs covered boats, a 16-to-18-seat boat for private groups, and a city shuttle. Get a current quote from them directly.
 
----
+### The Math for Twenty People
 
-## Tour Format Comparison
+| Plan | Boats | Total | Each |
+|---|---|---|---|
+| Covered boat, Honey Island, drive yourselves | 1, if it seats you all | About $800 | $40 |
+| Covered boat, Honey Island, with pickup | 1, if it seats you all | About $1,400 | $70 |
+| Large airboat, Lafitte, with pickup | 1 | About $1,780 | $89 |
+| Small airboats, Westwego, drive yourselves | 2 | $1,820–2,360 | $91–118 |
 
-| Format | Speed | Wildlife Proximity | Noise Level | Best Group Type |
-|--------|-------|--------------------|-------------|-----------------|
-| Airboat | Fast | Moderate | Loud | Adventure-seekers, wide age ranges |
-| Covered pontoon | Slow | Close | Quiet | Nature interest, conversation-friendly |
-| Kayak | Very slow | Closest | Quiet | Active groups, nature enthusiasts |
-| Private charter | Any | Any | Any | All types — you control the experience |
+That's before the captain's tip. The [tipping guide](/guides/group-tipping-etiquette/) will settle that argument in the van.
 
----
-
-## Private vs. Group Departure
-
-This is a logistics and experience decision, and for large groups, it's worth thinking through.
-
-### Shared Group Departures
-
-Most swamp tour operators run scheduled group departures — you book seats on a boat that other tourists will also be on. This works fine for smaller groups but has trade-offs.
-
-**Issues for large groups of 15+:** Your group is split across multiple boats with other tourists. The guide's attention and content isn't calibrated to your group. You lose the shared-experience aspect that makes a group activity valuable.
-
-**When it works:** Groups of 8-12 where one boat is enough. Budget-focused trips where the per-person cost difference matters. Last-minute bookings where private tours are already full.
+**The trap is the seat count.** A large airboat at one dock holds thirty. At another it holds sixteen, so a group of twenty is suddenly two boats. "Large" is not a number. Ask for the number.
 
 ---
 
-### Private Group Tours
+## Should You Book a Private Boat?
 
-You book the entire boat. It's your group, your guide, your schedule — within the tour's time parameters.
+If you can nearly fill one, yes. Your captain talks to your group, your people sit together, and no honeymooning couple has to learn about the bachelor's college years.
 
-**Why it's worth it for groups of 15+:** The guide calibrates the experience to your group. You stop where you want. You ask the questions you want. You stay longer at the interesting spots and move faster through the others. There's no stranger awkwardness when half your group wants to take photos while the other half is already bored.
+If you're half a boat, buy regular seats and ask for the same departure. You'll save money and share the captain with a few strangers, who may turn out to be the best part.
 
-**Cost reality:** Private tours cost more per boat but not necessarily per person once your group is large enough to fill the boat. Once the whole crew is on board, the premium over shared departures narrows considerably.
+Group rates start at different sizes. Honey Island Swamp Tours quotes them from 16 people, and Cajun Pride from 25. Cajun Encounters builds custom outings at 20 and up. The website usually won't show any of this, so call.
 
-**How to book:** Call operators directly. Ask specifically about private group departures for your count. Get a quote. Compare 2-3 operators.
+**Ask these five things:**
 
----
+1. How many of us fit on one boat?
+2. If we need two, do they leave at the same time?
+3. Is the boat covered, and is that guaranteed?
+4. What does a private boat cost, in total, with fees?
+5. What happens if it storms?
 
-## Alligator Encounters: What to Actually Expect
-
-Every group wants to know about alligators. Here's the honest version.
-
-**Yes, you will see alligators.** From roughly April through October, gator sightings are highly reliable on any swamp tour. In cooler months — November through February — they're less active and sometimes barely visible, though a good guide knows where to look.
-
-**How close?** On a covered pontoon tour with an experienced guide, alligator encounters at 5-15 feet are normal. The guides often have regular gators they visit — animals that have learned human presence means no threat. On an airboat, gators are visible but typically at greater distance.
-
-**Are they dangerous?** Wild alligators in their natural habitat during a guided tour are not dangerous in any practical sense. You're in a boat, not swimming. Don't dangle your hands over the side for photographs. Follow guide instructions. You'll be fine.
-
-**What else will you see?** Great blue herons, egrets, snowy egrets, roseate spoonbills (pink birds that look improbable), turtles, nutria (large semi-aquatic rodents the size of a beaver), wood ducks, anhingas, osprey, and occasionally a bald eagle. The swamp is full of life — alligators get all the press but the bird life is extraordinary.
+Rain alone may not cancel anything. Covered boats often go out in it. Lightning is a different matter, and the operator makes that call.
 
 ---
 
-## Distances and Departure Points
+## Which Swamp Should You Pick?
 
-Most swamp tours depart from within an hour of New Orleans. There are three main zones:
+| Area | Drive from the Quarter | What it's like | Best for |
+|---|---|---|---|
+| Westwego (Bayou Segnette) | 15–25 minutes | Closest water to town, airboats and covered boats | Tight schedules |
+| Lafitte and Marrero (Barataria) | 25–40 minutes | Bayou, cypress, and open marsh | Airboats, very large groups |
+| LaPlace (Manchac Swamp) | 30–40 minutes | Private swamp, covered boats | Pairing with a River Road plantation |
+| Slidell (Honey Island) | About 45 minutes | River swamp with tall cypress; the one in your head | Scenery, photographers |
 
-### Barataria Preserve (Jean Lafitte National Park)
+**The verdict:** Honey Island if you have the morning. Westwego if you have dinner reservations.
 
-About 45 minutes south of the city. National Park Service land — free to enter. Canoe and kayak rentals available. No motorized tours within the preserve itself, but guided tours operate in adjacent areas.
+LaPlace sits on the way to River Road, so it's the sensible stop if half of you want a plantation tour and half want reptiles. The [River Road guide](/guides/nola-group-nola-day-trip-river-road-guide/) covers the other half of that day.
 
-Good option for groups that want to combine a kayak experience with a national park visit.
+### Most of the Barataria Preserve Is Closed
 
-### Honey Island Swamp (Pearl River Area)
+Plenty of guides still send groups to the free boardwalks at the Barataria Preserve, part of Jean Lafitte National Historical Park. Don't drive out there without checking first.
 
-About 45-55 minutes northeast of the city via I-10. One of the least-developed and most ecologically intact swamp areas near New Orleans. Several operators base out of the Slidell/Pearl River area.
+The visitor center and most trails closed on February 2, 2026, to repair damage from Hurricane Ida. The park expects the work to take two years. The Twin Canals trail and its canoe launch were still open at last check, with no restrooms. Rangers have moved to the Wetland Trace boardwalk in the town of Jean Lafitte, about six miles away.
 
-Well-regarded for both airboat and pontoon-style tours. The water clarity and vegetation here are notable — many locals consider it the most "authentic" swamp experience near the city.
-
-### Bayou Segnette / Westwego Area
-
-About 20-25 minutes west of the city, across the river in Westwego. Closest to the city, which makes it the most common departure point for tours with French Quarter pickup. Slightly more developed but still genuinely wild.
-
-Multiple operators base here. Good first-swamp-tour option for groups on tighter schedules.
-
-| Departure Zone | Drive Time | Best Tour Style | Notes |
-|---------------|------------|-----------------|-------|
-| Bayou Segnette / Westwego | 20-25 min | Airboat, pontoon | Most convenient, some operators offer FQ pickup |
-| Honey Island Swamp | 45-55 min | Pontoon, private | More remote, better wildlife density in some seasons |
-| Barataria Preserve | 40-45 min | Kayak, self-guided | National Park land, no motorized tours in core area |
+Commercial boat tours nearby are separate businesses, so this doesn't cancel your tour. It does cancel the free walk you were going to tack on.
 
 ---
 
-## Transportation for Large Groups
+## Will You See Alligators?
 
-Getting the whole crew from the city to a swamp tour departure is a logistics problem you need to solve before the day of. The [transportation guide](/guides/transportation-guide/) covers vehicle options and pricing in full; here's what applies specifically to a swamp tour departure.
+Probably, if it's warm. No honest captain will promise.
 
-**Option 1: French Quarter or hotel pickup.** Several operators offer round-trip transportation included in the tour price. This is the easiest option for large groups — one van picks everyone up, delivers everyone back. Confirm capacity when booking.
+| Season | Alligators | What else you get |
+|---|---|---|
+| March–May | Out and moving again | Nesting birds, green cypress, busy festival weekends in town |
+| June–August | Most active | Heat, afternoon storms, softer hotel rates |
+| September–October | Still active | Easier weather by October, at October prices |
+| November–February | Slow; some sunny warm days, some no-shows | Birds, long views through bare trees, smaller crowds |
 
-**Option 2: Charter a passenger van or minibus.** Book transport independently. More flexible for timing and allows you to add stops.
+In winter, pick the warmest, sunniest afternoon of your trip. Alligators don't disappear when it's cold. They just stop caring about your schedule.
 
-**Option 3: Self-driving in multiple vehicles.** Works but requires coordination — designating drivers, confirming everyone arrives at the right departure point, and managing timing if different cars get stuck in traffic.
+You'll also see turtles and herons, and maybe egrets, raccoons, wild hogs, or nutria. Nutria are large orange-toothed rodents. Someone in your group will want one.
 
-For groups of 15+, the pickup option or a chartered van is usually the right call. Showing up in five separate Ubers to a swamp tour departure point is messy.
+### Ask About Feeding
 
----
+Some captains toss snacks to bring the gators close. It makes a great photo and a bad alligator. State wildlife officials tell people not to feed them, because fed alligators lose their fear of humans.
 
-## What to Wear and Pack
-
-### Clothing
-
-| Season | What to Wear |
-|--------|--------------|
-| October – April | Light layers, long sleeves helpful for mosquitoes in spring |
-| May – September | Lightweight long sleeves or sunscreen-heavy approach, hat mandatory |
-| All seasons | Closed-toe shoes (not sandals — boat decks get wet) |
-
-**On an airboat:** Dress for wind and sun. Sunglasses and a hat you don't mind losing are important. A headband to keep hair contained if that applies.
-
-**On a pontoon:** Lighter preparation, but sunscreen and a hat still necessary. You're on the water for 2 hours with no shade beyond the boat cover.
-
-### Pack
-
-- Sunscreen (apply before you leave, bring for reapplication)
-- Polarized sunglasses — the glare off water is significant and they help you see wildlife
-- Hat with a brim
-- Water bottle — dehydration sneaks up in Louisiana heat
-- Camera if you're serious about photography (phone cameras are fine for most groups)
-- Small backpack or bag — the boats have limited storage
-
-### Leave at the House
-
-- Good shoes that can't get wet
-- Anything valuable you'd regret losing on a boat (airboats in particular involve wind)
+If that matters to your crew, ask before you book. And if a guide is feeding, keep your hands inside the boat. Keep them inside anyway.
 
 ---
 
-## Building a Full Day Around the Swamp Tour
+## Getting There Without Losing Anyone
 
-The swamp tour is a half-day activity — roughly 2-3 hours including the tour itself, plus drive time each way. Here's how to structure it into a complete day.
+**Best option: take the operator's bus.** Pickup usually adds about $30 a person, and it solves the whole problem. Ask how many seats are on the bus and where it stops. Many pick up at set spots near the Quarter, not at your rental's front door.
 
-### Morning Departure Tour Day
+**Next best: charter your own van.** Once you're around twenty people, $30 each is $600, so get a van quote and compare. A van also waits for you and stops for lunch. The [transportation guide](/guides/transportation-guide/) has the vehicle sizes.
 
-| Time | Activity |
-|------|----------|
-| 8:00 AM | Depart house; coffee in the car or quick stop |
-| 8:30–9:00 AM | Arrive at departure point |
-| 9:00 AM | Tour departs |
-| 11:00–11:30 AM | Tour returns |
-| 12:00 PM | Arrive back in the city |
-| 12:30 PM | Late breakfast or lunch — this is the right time for a group meal |
-| 2:00 PM | Free afternoon: pool, neighborhood exploration, nap |
-| 6:00 PM | Happy hour, transition to evening |
-
-This structure gives you the swamp tour done before noon, a group meal in the early afternoon, and a full evening free.
-
-### Afternoon Departure Tour Day
-
-| Time | Activity |
-|------|----------|
-| 9:00–11:00 AM | Morning activity — brunch, neighborhood walk, pool |
-| 11:30 AM | Lunch at the house or nearby |
-| 1:00 PM | Depart for tour |
-| 2:00–4:00 PM | Tour |
-| 5:00 PM | Return to city |
-| 6:30 PM | Happy hour; evening begins |
-
-The afternoon departure works well when your group needs a slow morning or when you have morning activities that don't want to be cut short.
+**Worst option: rideshare.** The Lafitte listing says flatly that Uber and Lyft don't serve the area. Elsewhere you may get a ride out, then stand in a gravel lot at noon learning that nobody's coming to get you.
 
 ---
 
-## Adding Cajun Country
+## What to Wear and Bring
 
-If your group wants to go deeper than a 2-hour swamp tour, consider a full-day trip to Cajun Country — the Lafayette / Breaux Bridge area about 2 hours west of New Orleans.
+- **Closed-toe shoes.** Decks get wet.
+- **Sunglasses.** Polarized ones cut the glare, and that's how you spot the gator before your brother-in-law does.
+- **A layer in the cool months.** It can feel ten degrees colder on a moving airboat.
+- **Hat and sunscreen.** On an airboat, a hat you can say goodbye to.
+- **Water.** Check first on anything stronger. Cajun Pride, for one, doesn't allow outside alcohol, or ice chests on its boats.
+- **An empty bladder.** The boats don't have bathrooms.
 
-This is not a quick addition to a swamp tour day. It's its own day trip. But if you have 4-5 days and want one day that goes further into Louisiana culture, Cajun Country offers a different ecosystem, different food culture, and a chance to see the French Louisiana tradition that's distinct from New Orleans proper.
+Mosquitoes are worst at dawn and dusk and less trouble during most tour hours. Bring repellent anyway for summer.
 
-See the [Day Trips Guide](/guides/day-trips/) for the full Cajun Country day structure.
+---
+
+## A Swamp Morning, Start to Finish
+
+This version uses Honey Island and a mid-morning boat. Your operator sets the real times.
+
+| Time | What happens |
+|---|---|
+| 8:00am | Coffee, headcount, second headcount |
+| 8:30am | Bus or van leaves |
+| 9:30am | Check in, bathrooms, gift shop alligator heads |
+| 9:45am | On the water |
+| 11:45am | Back at the dock |
+| 12:45pm | In the city, hungry |
+| 1:15pm | Lunch, somewhere that can seat all of you |
+| 3:00pm | Pool or nap |
+
+**Got a slow crew?** Take an early afternoon boat instead. Brunch first, swamp second, and dinner no earlier than 7:30.
+
+**Want more than a morning?** Cajun Country is a full day of its own, about two hours west. The [day trips guide](/guides/day-trips/) lays it out.
 
 ---
 
 ## Pro Tips
 
-1. **Book the private tour.** For groups of 15+, the private boat experience is worth the price difference. You get one guide, one experience, one schedule — not your group split across two boats with other tourists.
-
-2. **Airboat if you want excitement. Pontoon if you want connection.** Both are legitimate choices. Match the format to what your group actually wants from the experience.
-
-3. **Spring (March–May) and fall (October–November) are the best windows.** Alligator activity is high, temperatures are reasonable, and mosquitoes are manageable. Summer works but requires real heat and bug preparation.
-
-4. **French Quarter pickup is worth it.** Some operators offer it; many groups don't realize this is an option. For large groups, it eliminates the biggest logistics headache.
-
-5. **Talk to the guide.** The best swamp tour guides are people who grew up fishing and hunting this water. If you ask real questions, you'll get real answers. The ecological knowledge in those conversations doesn't appear in any tourist brochure.
-
-6. **Polarized sunglasses are not optional.** The glare off the water makes spotting wildlife genuinely difficult without them. Half your group will miss the gator because they can't see past the surface reflection.
-
-7. **Leave buffer time before your evening plans.** Swamp tours are consistently on schedule, but the drive back can vary. Build 90 minutes of buffer between your tour return and any hard evening commitments.
+1. **Don't put it on day one.** Flights run late and boats don't wait. The [itinerary builder](/guides/group-itinerary-builder-guide/) has better slots.
+2. **Don't put it after the big night either.** An airboat engine is not a hangover cure.
+3. **Sit near the captain.** The best stories never make it to the back row.
+4. **Ask one real question early.** Captains talk differently to a group that's listening.
+5. **Arrive half an hour ahead.** Check-in for twenty takes longer than check-in for two.
+6. **Make it optional.** A few people always want the pool. Let them have it, and buy fewer seats.
+7. **Tell the operator about wheelchairs when you book.** Some boats can take them and some shuttles can't. The [accessible group guide](/guides/accessible-group-guide/) has more to ask.
 
 ---
 
-## Where to Stay for a Swamp-Focused Trip
+## Where a Large Group Should Stay
 
-A swamp tour is a half-day activity. The other half of that day is at your home base — and after a morning sunburned and muddy from a boat deck, that base needs a pool and a kitchen, not a lobby.
+You'll come back warm, a little damp, and in need of lunch. What helps is plenty of showers, somewhere to sit outside, and a spot where a bus can legally stop.
 
-**Editorial examples of what fits:** The Mazant, a historic guesthouse in the [Bywater](/neighborhoods/bywater/) that sleeps 18, suits a group lunch straight off the boat, with Frenchmen Street an easy trip for the evening. The Revelry in Central City offers apartment-style floors with a saltwater pool, a short hop from the streetcar. Heirloom's larger inventory of large-format homes is worth checking on shorter notice, and a hotel room block works for a group that wants separate keys and bills. Confirm amenities directly with any property — don't book around one that isn't guaranteed.
+One house keeps the morning headcount simple. A hotel block near the Quarter often puts you closer to the tour pickup points. Either works, so choose for the rest of the trip and let the swamp fit around it.
 
 For the largest selection, book 6+ months out.
 
