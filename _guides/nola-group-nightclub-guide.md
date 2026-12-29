@@ -1,248 +1,215 @@
 ---
-title: "New Orleans Nightclub Guide for Large Groups"
-description: "VIP tables, bottle service, guest lists, and private room bookings at New Orleans nightclubs for the whole crew. What's worth the money, what to skip, and how the economics actually work."
+title: "New Orleans Nightclubs for Groups: Where to Dance"
+description: "New Orleans is a bad bottle-service city and a great dancing city. Which clubs suit a big group, what VIP tables really cost, and when to skip the table."
 category: "Nightlife & Music"
 card_title: "NOLA Nightclub Guide"
-card_description: "VIP tables, bottle service, guest lists, and private rooms for the whole crew. The real economics and what's actually worth doing."
-date: 2026-08-22
+card_description: "Where to dance, what a VIP table really costs once the fees land, and why most big groups should skip it."
+date: 2026-12-28
 ---
 
-New Orleans nightclubs work differently than what most groups are used to. The city's 24-hour alcohol laws, walk-around cup culture, and the density of live music venues mean that traditional nightclub logic — pay cover, find a table, order expensive bottles — competes with a dozen better options. Most nights, the clubs lose.
+**The short answer:** go dancing, skip the table. New Orleans has a handful of real nightclubs, and a few of them are fun. But this isn't Vegas or Miami, and paying to pretend otherwise is how a crew ends up guarding a bucket of ice while the good party happens down the street.
 
-That said, the nightclub format has a real place in a NOLA group trip. VIP tables give large groups a guaranteed meeting point. Private rooms solve the "where are we all going to be" problem. And if someone in your group specifically wants the elevated nightclub experience, New Orleans has a handful of venues that do it genuinely well.
+The best dance floors here tend to be ticketed DJ nights, the gay clubs on Bourbon Street, and music halls with the chairs pushed back. Most cost less than your share of a bottle.
 
-The key is understanding where nightclubs fit in the city's ecosystem — and which moves are actually worth the money.
+There are still good reasons to book a table. This page covers where to go, what you'll actually pay, and how to tell which group you have. For the wider picture, see the [nightlife guide](/guides/nightlife-guide/).
 
 ---
 
 ## Quick Checklist
 
-- [ ] Decide whether you want a VIP table, a private room, or a guest list reservation — these are different products at different price points
-- [ ] Contact venues 3-6 weeks out for regular weekends; 8-12 weeks for Jazz Fest, Mardi Gras, and Fourth of July weekend
-- [ ] Ask about the minimum spend structure before committing — most VIP tables are minimums, not flat fees
-- [ ] Confirm whether the minimum spend applies to alcohol only or food and non-alcoholic items too
-- [ ] Get the capacity for your group confirmed in writing — VIP tables often accommodate fewer people than you think
-- [ ] Ask about the guest list process: does your group get in free or at a reduced cover, and until what time?
-- [ ] Confirm table location — "VIP" can mean next to the stage or next to the bathroom; ask for specifics
-- [ ] Designate one person as the venue contact and the on-night point of contact for the promoter or host
-- [ ] Plan what happens after the club — Frenchmen Street, a bar crawl, or back to the villa should be decided before you go in, not at 2am in a parking lot
+- [ ] Find out how many people truly want a club, as opposed to not objecting to one
+- [ ] Check what's on that night before you pick a venue; here the event matters more than the room
+- [ ] Check the age limit on the ticket page, because it can change from show to show
+- [ ] Tell everyone the dress code before they pack
+- [ ] If you want a table, get the minimum, fees, and seat count in writing
+- [ ] Work out the cost per drinker, not per person
+- [ ] Make sure everyone has a physical ID
+- [ ] Decide how you're getting home before you go in
 
 ---
 
-## The NOLA Nightclub Landscape
+## Which Club Fits Your Group?
 
-New Orleans doesn't have a clubbing scene like Miami, Vegas, or New York (the [New Orleans vs. Las Vegas guide](/guides/nola-group-new-orleans-vs-las-vegas-guide/) lays out that trade-off honestly). The city doesn't have purpose-built mega-clubs with world-famous DJ residencies and tiered velvet rope systems. What it has instead is a layered nightlife ecosystem where bars, jazz clubs, music venues, and clubs all blur together.
+| Venue | Where | What it is | Good for |
+|---|---|---|---|
+| The Metropolitan | Warehouse District | Three rooms, big lights, touring DJs, 14 VIP sections | The crew that wants a proper nightclub |
+| Republic NOLA | Warehouse District | Concert hall with club nights and bottle service | Following a DJ or band you already like |
+| The Rabbit Hole | Central City | Dance parties and live shows on a serious sound system | People who care what's playing |
+| Oz | 800 Bourbon St. | Gay dance club with drag shows and weekend DJs | Dancing late without buying a table |
+| Bourbon Pub & Parade | 801 Bourbon St. | Gay bar downstairs, dance floor upstairs | Trading back and forth with Oz |
+| Vintage Rock Club | CBD | Friday and Saturday nights of classic rock and throwbacks | Mixed ages, birthdays, reunions |
+| Treehouse | Central City | Indoor and patio sections, DJs, bottle service | A lounge night, mostly outdoors |
 
-The practical implication: most of what other cities call "nightclubs" in New Orleans are really late-night bars with a DJ, elevated prices, and a velvet rope for optics. The actual club infrastructure is smaller, more concentrated, and more dependent on events than on the venue itself.
+**The verdicts:**
 
-Where clubs do exist and function as clubs:
+- **You want the full nightclub production:** The Metropolitan. It's the closest thing in town to the picture in your head.
+- **You want to dance and don't care about status:** Oz and the Parade, which face each other across St. Ann.
+- **Half the group is over forty, or feels it:** Vintage Rock Club. Everyone knows the words.
+- **Someone in the group has opinions about house music:** The Rabbit Hole. Let them pick the night.
 
-**The French Quarter** has the highest density — primarily along Bourbon Street and in a few spots on nearby blocks. These range from strip clubs (which are a different category) to genuine dance clubs and venues that do package deals for groups.
-
-**The CBD and Warehouse District** have a handful of clubs aimed at convention crowds, post-event groups, and visitors who want the traditional nightclub format. Better production, larger floors, more bottle service infrastructure.
-
-**The Marigny, particularly near Frenchmen Street**, has late-night venues that function as clubs after midnight — but the culture there is more bar-and-band than table-service nightclub.
-
-Know which category your group actually wants before you start making calls.
-
----
-
-## VIP Tables: What You Actually Get
-
-In New Orleans, a "VIP table" almost always means a reserved section with a dedicated server and a minimum spend commitment. You are not buying a table — you are pre-committing to spend a certain dollar amount at the venue, and in exchange you get a designated area that isn't first-come, first-served.
-
-### What's Typically Included
-
-- Reserved seating area for the duration of the event
-- Dedicated server or host for your section
-- First bottle or setup (mixers, ice, cups) — sometimes, not always
-- Priority entry, bypassing the main line
-
-### What's Not Included Unless You Ask
-
-- Specific bottle brands (often only the house selection comes as default)
-- Guaranteed number of seats — ask for the maximum headcount the section handles
-- Re-entry if your group leaves and wants to come back
-- Extension of the time the table is held if you arrive late
-
-### The Minimum Spend Reality
-
-Most VIP tables in New Orleans work on a minimum spend model. You commit to, say, $500 or $1,500 in bottle service purchases, and in exchange you get the table and the dedicated service. If your group hits the minimum, great. If you don't, you pay the difference.
-
-The economics only work in your favor if your group actually plans to drink enough to hit the minimum. Do the math before you commit:
-
-| Group Size | Per-Person Spend to Hit Minimum | Typical NOLA Minimum | Worth It? |
-|-----------|--------------------------------|---------------------|-----------|
-| 10 people | $50/person | $500 | Yes, if your group will spend $50/person on drinks anyway |
-| 15 people | $67/person | $1,000 | Depends on the group |
-| 20 people | $75/person | $1,500 | Challenging unless the group drinks heavily |
-| 25-30 people | $60/person | $1,500-2,000 | Can work with the right crowd |
-
-These are illustrative ranges only. Actual minimums vary by venue, night, and season. Always ask for the specific minimum before committing to a table.
+Older lists still send people to Masquerade at the casino. Review sites now mark it permanently closed, so don't build a night around it without calling first.
 
 ---
 
-## Bottle Service: The Real Economics
+## The Better Move: Buy a Ticket, Not a Table
 
-Bottle service at a NOLA nightclub has the same economics as bottle service anywhere: you are paying a significant markup on alcohol in exchange for guaranteed seating and service.
+New Orleans clubs run on events. The same room can be packed on Saturday and silent on Thursday, so look at the calendar first and the address second.
 
-A bottle of spirit that retails for a certain price will be priced several times higher at a nightclub. This is not a hidden fee or a scam — it's the price of the table, the service, and the experience. The question is whether that price makes sense for your group.
+Late December 2026 gave a fair picture of what a dance floor costs here:
 
-**When bottle service makes sense for your group:**
-- Your whole crew wants a shared, cohesive nightclub experience
-- Your group would otherwise be spending heavily at individual bars anyway
-- You need a guaranteed meeting point where everyone knows where to find the group
-- The occasion (bachelorette, milestone birthday, VIP-feel celebration) justifies elevated spend
-- The group includes people who genuinely want the table service experience
+| Kind of night | Listed price |
+|---|---|
+| DJ night at Santos, in the Quarter | Free to $10 |
+| Weekend party at The Rabbit Hole | About $12 in advance, up to $25 |
+| Disco night at Tipitina's, uptown | About $28 |
+| Drag show at Oz before the DJs start | $5 |
+| Rebirth Brass Band at The Rabbit Hole, Tuesdays | About $31 |
 
-**When bottle service does not make sense:**
-- Your group of 20 has 8 people who barely drink
-- You're splitting cost unevenly and that split will become a conversation the next morning
-- You can get a bar buyout for comparable or lower total spend with more control
-- Your group will naturally fracture and half of them won't be at the table most of the night
+Buy a ticket for everyone who's sure, and let the maybes sort themselves out at the door.
 
-The most common mistake: a group of 20 commits to a $1,500 minimum, but only 10 of them are actually table-sitters. The other 10 are on the dance floor, at the bar, outside. You end up with $150/person for the core group instead of $75 for the full group.
+**The Tuesday pick:** that last one is a brass band, not a DJ, and it's the best dancing on this page. Rebirth's old Tuesday residency at the Maple Leaf ended years ago. The weekly show is now at The Rabbit Hole, where doors are listed for 9pm. The venue's page says 18 and up, while some listings say 21, so check the ticket for your date. Check that there is a show, too, because bands tour.
 
 ---
 
-## Guest Lists: How They Work
+## What a VIP Table Really Costs
 
-Guest lists are a different product than VIP tables. A guest list reservation typically means:
+A table is a promise to spend money. You agree to a minimum, you get a section and a server, and you owe the difference if you fall short. Tax, tip, and fees usually go on top.
 
-- Entry without a cover charge, or at a reduced cover
-- Sometimes priority entry (skipping the general line)
-- No reserved seating — you're in general admission once you're inside
+These were the posted terms in December 2026:
 
-Most NOLA nightclubs and promoters can add a group to a guest list for weekend events. The catch: guest list spots often expire at a certain time (typically before midnight), and the "no cover" benefit may only apply to a portion of your group depending on how the venue manages it.
+| Venue | Posted terms | Who fits |
+|---|---|---|
+| Treehouse | $300 minimum per section, plus tax and 20% gratuity; half the bottle minimum up front, nonrefundable | Five to eight wristbands at most tables |
+| Vintage Rock Club | Price moves with the date and comes back as bar credit; 20% service charge on top | Ten per section, plus up to five extra guests at $10 each |
+| The Metropolitan | Ask for a quote; one 2026 guide lists about $500 for six people or $750 for ten, more on busy nights | Varies by section |
+| Republic NOLA | Quote by event | Ask |
 
-**How to get on a guest list:**
+### The math for twenty people
 
-1. Call the venue directly and ask for the events or promotions contact
-2. Look for the promoter or host who runs the specific night you're targeting — venues post these on their social media
-3. Contact a concierge at your hotel or villa — they often have relationships with promoters
-4. Ask your villa or hotel host — many have relationships with local promoters who can help with this
+Take that $750 section for ten. Twenty of you need two, so the minimum is $1,500. The same guide puts tax, tip, and fees at 20 to 38 percent, which brings the bill to between $1,800 and $2,070.
 
-**What to tell them:** Your group size, the date, and the occasion. Larger groups often get better treatment — a group of 20 bachelorettes is good business for any promoter.
+That's roughly $90 to $104 each, if all twenty chip in equally. They won't. Someone's driving, someone's pregnant, and four people never sat down. Split it among twelve real drinkers and it's $150 to $173.
 
-**What to confirm:** Exactly how many people are on the list, whether all of them get in free or just some, and what the cutoff time is for guest list entry. Ask this in writing.
-
----
-
-## Private Room Bookings
-
-Some venues in New Orleans offer private rooms or semi-private sections that function more like an event space rental inside a club. This is distinct from a VIP table — you get enclosed or dedicated space, often with a separate entrance or at minimum a physical separation from the main floor.
-
-Private rooms are the right option when:
-- Your group is 20+ and you want everyone in the same space
-- You're hosting an event within the event — a birthday presentation, a toast, an organized experience
-- You don't want to manage people wandering in and out of your section all night
-
-What to expect from a private room booking:
-- A flat rental fee plus a minimum spend, or a high minimum spend alone
-- A dedicated host or server for the room
-- Sometimes: your own sound system or DJ access; sometimes not
-- Typical capacity: 20-50 people, depending on the venue and room
-
-Private rooms in NOLA clubs are less standardized than in Vegas or Miami. Ask specifically about physical barriers (door, curtain, or just a rope?), sound control (can you control the music in your room?), and access logistics (does your group enter through the main door or separately?).
+**The rule:** divide by the people who'll drink from the bottle. If that number makes you wince, buy tickets.
 
 ---
 
-## What to Skip
+## When a Table Is Worth It
 
-**Bourbon Street clubs with a hard upcharge:** Several venues on Bourbon Street market VIP packages specifically to bachelor and bachelorette groups and charge accordingly. The experience doesn't match the price. You're paying for the street, not the venue. Skip the pre-packaged VIP packages here and do Bourbon Street as a walk-through experience instead.
+**Book one if:**
+- Somebody can't stand all night, and a seat is the point
+- It's a birthday or a bachelorette, and the guest of honor said the word "club" out loud
+- Your drinkers would clear the minimum without trying
+- You need one fixed spot that everyone can find
 
-**Promoter packages sold online without direct venue confirmation:** There are third-party "VIP host" services that sell nightclub packages for NOLA. Some are legitimate. Some take a cut and deliver a worse experience than calling the venue directly. Always confirm your booking directly with the venue itself before you pay anyone.
+**Skip it if:**
+- You're booking it because it seems like what groups do
+- Half the crew barely drinks
+- Your people wander, and you know they do
+- You'd rather have the whole place, in which case price a [bar buyout](/guides/nola-group-bar-buyout-guide/)
 
-**Dead nights:** Monday through Wednesday at NOLA nightclubs is often not worth the VIP premium. The club may be technically open but the energy doesn't match a Thursday-Saturday experience. If your trip falls on a weeknight, the live music on Frenchmen Street or a bar buyout will beat a half-empty club.
-
-**Oversized groups trying to share one table:** A table designed for 8-10 people does not work for 20. If you have 20+ people who all want the table experience, either book multiple tables or book a private room. Don't try to crowd 20 people into a section meant for half that — service breaks down, people drift, and the minimum spend becomes hard to manage.
-
----
-
-## What Actually Works Instead
-
-This is the honest take: for most crews at full headcount in New Orleans, the traditional nightclub format is not the best nightlife play. Here's what typically delivers more.
-
-**A Frenchmen Street late night** — Free to enter, multiple venues to rotate through, genuine live music, energy that peaks naturally between midnight and 2am. No minimum spend. Your group flows between spaces. Better music than most clubs. This is how locals do it.
-
-**A bar buyout** — For the same or sometimes less total spend than a nightclub minimum, you can get exclusive use of a bar or courtyard. Your group has privacy, no strangers wandering through, no competing noise, and a space that reflects New Orleans rather than a generic club aesthetic. See the [full guide on bar buyouts](/guides/nola-group-bar-buyout-guide/) for the mechanics.
-
-**A brass band-fueled second line** — Hire a band for two hours. Take over a courtyard or a bar's outdoor space. A second line for 20 people is a private nightclub with live music, total control over the experience, and zero minimum spend drama.
-
-**The villa as the party** — A private [pool party](/guides/villa-pool-party-guide/) at your own rental, with a Bluetooth speaker and a bottle order from the liquor store, often delivers more fun for large groups than a nightclub at a fraction of the cost.
-
-None of this means skip clubs entirely. It means use them intentionally, for the right occasion, for the right crowd.
+Planning for a bride? The [bachelorette VIP night guide](/guides/nola-group-bachelorette-vip-night-guide/) compares the table, the buyout, and staying in.
 
 ---
 
-## How to Book: Step by Step
+## What to Ask Before You Pay
 
-1. **Identify the right venue for your group size and occasion.** For groups under 20 who want a table, most venues can accommodate. For groups of 20-30, you need a venue with either multiple tables or a private room option.
+1. What's the minimum, and what's the total with tax, tip, and fees?
+2. How many people get wristbands, and how many can actually sit?
+3. What does an extra guest cost?
+4. Where is the section? Ask for a floor plan or a photo.
+5. How late can we arrive before you give it away? Treehouse, for one, posts a 15-minute grace period.
+6. Is the deposit refundable, and does it count toward the minimum?
+7. Does the table include entry, or do we need tickets too?
+8. Can we leave and come back?
 
-2. **Contact the venue directly.** Call or email the events or reservations contact, not general customer service. Ask specifically about group table reservations, not just walk-in rates.
+Get the answers in an email. If a promoter found you first, call the venue and confirm the booking exists before you send money.
 
-3. **Ask the right questions:** What's the minimum spend for my group size? What does the table section hold? What's included? Is there a separate room available? What's the cancellation policy?
-
-4. **Confirm the promoter.** Many nights at NOLA clubs are managed by independent promoters who work with the venue. If a promoter is running the night, your point of contact for VIP and guest list is them, not the venue.
-
-5. **Get it in writing.** An email confirmation with the table minimum, group size, arrival time, and section location protects both sides.
-
-6. **Designate a single group contact.** The venue communicates with one person. That person coordinates the group. This is not optional for groups of 15+.
-
----
-
-## When to Book
-
-| Night Type | Lead Time |
-|-----------|-----------|
-| Regular weekend (Fri/Sat), off-season | 2-4 weeks |
-| Regular weekend, peak fall or spring | 4-6 weeks |
-| Any Jazz Fest, Mardi Gras, or Fourth of July weekend | 8-12 weeks |
-| New Year's Eve or Sugar Bowl | 12+ weeks; prime tables are often sold out earlier |
-| Holiday weekends (MLK, Memorial Day, Labor Day) | 6-8 weeks |
-
-The venues with real private room infrastructure and organized VIP programs fill first. If you want one of those, going early isn't caution — it's the difference between getting your top choice and settling for whatever's left.
+**On guest lists:** a guest list gets you in the door, sometimes free, usually before a cutoff time. It doesn't get you a seat. Ask whether it covers every person or just some of them.
 
 ---
 
-## The Group Logistics Layer
+## Ages, Dress Codes, and Doors
 
-Getting 20 people to the same club, into the same section, at the same time, is a logistics problem that most groups underestimate.
+| Venue | Age | Dress and door notes |
+|---|---|---|
+| The Metropolitan | House rule is 21+, though some shows sell 18+ tickets | Says its dress code is strictly enforced |
+| Republic NOLA | 18+, with some 21+ shows | Relaxed; re-entry allowed; no coat check or bag storage |
+| Vintage Rock Club | 21+ | Smart casual; costumes and throwback outfits encouraged |
+| Oz | 21+ | Opens at noon Thursday to Sunday, 6pm the rest of the week |
+| Bourbon Pub & Parade | 21+ | Listed until 5am on Friday and Saturday |
 
-**The arrival window:** Nightclubs don't hold VIP sections indefinitely. Most venues have a 30-45 minute window before your reserved table is released. If your group straggles in over two hours, you'll arrive to a table that the venue has given away. Set a group meeting time before you get to the venue — not at the venue — and don't walk in until the majority of your group is together.
+One twenty-year-old cousin can rule out most of this list. Find out now, not on the sidewalk.
 
-**The guest list cutoff:** If half your group is on a guest list for free entry and half is paying cover, tell the paying people. Nothing creates friction faster than someone discovering they paid $30 cover while their friend got in free because they weren't in the right group message.
+Pack one pair of closed shoes each. Flip-flops and gym clothes are what get people turned away, and "strictly enforced" is not a phrase to test with twenty people behind you.
 
-**The phone-in-hand rule:** In a loud club with strobe lights, losing your group is easy. Before you walk in, confirm everyone has the group chat active, confirm the meeting point if you get separated, and confirm the time you're leaving. These conversations happen outside the club, not once you're inside and can't hear each other.
+---
 
-**The early exit plan:** Clubs are not for everyone. In every large group, there are people who will want to leave earlier than others. Set a "free agent" rule before you go in: anyone can leave after a certain time without guilt, and they text the group when they're out. This removes the social pressure and lets the night-owls stay without managing the early-departers.
+## Dancing on Bourbon Street Without Regret
+
+The dance floor worth your time is at the St. Ann end, where Oz and the Bourbon Pub sit on opposite corners. On Saturdays, Oz puts guest DJs on from 10pm, after the early drag show.
+
+These are gay bars first. A big bachelorette group is welcome if it acts like a guest:
+
+- Tip the performers, in cash
+- Stay off the stage unless you're invited up
+- Don't touch the dancers
+- Keep your party's props out of everyone's eyeline
+
+The [LGBTQ+ group guide](/guides/lgbtq-group-guide/) covers the rest of that strip.
+
+Farther up the street, it's cover bands, big drinks, and people on the sidewalk selling you a "VIP package." Walk through and enjoy the scenery. Don't buy anything from a man with a clipboard. The [Bourbon Street guide](/guides/nola-bourbon-street-guide/) has the full route.
+
+---
+
+## A Club Night That Holds Together
+
+| Time | Plan |
+|---|---|
+| 7:30pm | A real dinner, sitting down |
+| 9:30pm | One drink somewhere close to the club |
+| 10:30pm | Everyone meets outside; IDs out, tickets loaded |
+| 10:45pm | Go in together and pick a meeting spot |
+| 12:30am | First ride home, no questions asked |
+| 2am | Second ride home, or on to [the after-midnight list](/guides/nola-group-after-midnight-guide/) |
+
+**Two rides, both planned.** Somebody will be done by midnight. If leaving is on the schedule, nobody has to make a speech about it.
+
+**Nobody leaves alone.** Pairs at minimum, and text the group on arrival. Keep your drink in your hand and get a new one if you lose track of it. If someone suddenly seems far drunker than they should be, stay with them and get help; if they can't be woken or aren't breathing right, call 911.
+
+---
+
+## If Your Group Isn't Really a Club Group
+
+Plenty aren't, and it's cheaper to learn that now.
+
+| Instead of a table | Why it wins |
+|---|---|
+| Frenchmen Street | Live bands door to door, small covers or none, and you can leave a room you don't like |
+| A brass band or DJ at a private space | Your playlist, your people, and nobody guarding a rope |
+| Karaoke | The shy ones surprise you |
+| A pool night at the house | The minimum spend is a grocery run |
+
+Start with the [live music guide](/guides/live-music-guide/) for Frenchmen, or the [Saturday night playbook](/guides/nola-group-saturday-night-peak-guide/) if you're trying to please everyone in one evening.
 
 ---
 
 ## Pro Tips
 
-1. **Thursday is often the best value.** Thursday nights at the better NOLA clubs have real energy, lower minimums than weekends, and less competition for prime tables. If your group has any flexibility, Thursday beats Saturday on price-to-experience ratio.
-
-2. **Ask where the table actually is.** "VIP" can mean the best section in the house or a corner near the service station. Before you commit, ask the host to describe the table's location relative to the dance floor, the stage, and the bar. If they can't tell you, ask for photos.
-
-3. **The dedicated host is worth more than the bottles.** The best thing about a VIP table is that you have a person whose job is your group. Use them. Ask them what's happening later. Ask them to expedite orders. Ask them if there's a better section available. They have more power than it looks like.
-
-4. **Over-book the minimum by 20%.** If the minimum is $1,000, plan to spend $1,200. Budget creep happens: people add shots, the group stays later than planned, a few people each buy extra rounds. Going in assuming you'll just hit the minimum usually means scrambling at the end of the night to reach a number.
-
-5. **Know the walk-out option.** If you arrive and the table isn't what was promised — wrong location, undersized section, missing features you were told were included — you can and should say something immediately. A good venue will fix it. If they can't, you have the option to leave before you've spent a dollar. Know your leverage exists.
-
-6. **Combine the club with the street.** Some of the best large group nights use a VIP table for the first part of the evening — anchor the group, handle the entry chaos, give people a home base — and then migrate to Frenchmen Street or a bar scene for Act 2. The table provides the structure; the street provides the freedom.
-
-7. **Tipping the host well early is a genuine investment.** A generous tip in the first 30 minutes shifts how quickly your group gets service for the rest of the night. This is not speculation — it's how service works in every table-service environment.
+1. **Pick the night by the calendar.** A great DJ in a plain room beats a great room with nobody in it.
+2. **Go in at half past ten.** Early enough to walk in together, late enough that there's a party to walk into.
+3. **Put one person on the venue.** One phone, one card, one email thread.
+4. **Collect money before the night.** Nobody has ever cheerfully paid their share of a bottle the next morning.
+5. **Check the tab for the tip.** If 20 percent is already on it, anything more is a choice.
+6. **Price rideshares both ways.** The Rabbit Hole and Treehouse are in Central City, so plan on a car rather than a walk from the Quarter.
+7. **Don't make it night one.** People are tired, late, and still finding their shoes.
 
 ---
 
-## The After-Club Accommodation Play
+## Where a Big Group Should Sleep
 
-The most overlooked factor in nightclub group trips isn't the club — it's where you go after. Nightclubs end. The group is awake. Everyone's somewhere between energized and tired. Having a private base means the after-party is automatic: you walk in, the pool is there, the kitchen is stocked, and whoever's still going can keep going on your terms.
+Being able to walk home beats any table. The [Warehouse District and CBD](/neighborhoods/warehouse-district/) put you closest to The Metropolitan and Republic. The [French Quarter](/neighborhoods/french-quarter/) puts you near Oz and the Parade, with noise to match.
 
-**Editorial examples of what fits:** The Mazant, a historic guesthouse in the [Bywater](/neighborhoods/bywater/) that sleeps 18, sits close to Frenchmen Street, which makes the after-club transition easy: leave the venue, walk to Frenchmen, absorb one final set, then back to the house. The Revelry, in Central City, offers apartment-style floors with separate billing and a saltwater pool. Heirloom's larger inventory of large-format homes is worth checking on shorter notice, and a hotel room block works for a group that wants separate keys and bills after a night out. Confirm amenities directly with any property — don't book around one that isn't guaranteed.
-
-For the largest selection, book 6+ months out.
+The split is simple. A house gives the night owls somewhere to carry on and the early sleepers somewhere to complain about it. Hotel rooms give everyone a door that shuts. If your crew has both types, ask how far the bedrooms are from the party before you book. For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
