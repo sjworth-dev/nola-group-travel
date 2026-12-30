@@ -1,445 +1,203 @@
 ---
-title: "5 NOLA Bachelorette Party Themes for the Whole Crew"
-description: "Five complete bachelorette party theme concepts for New Orleans groups: the Southern Belle, the Jazz Age, the Pool Queen, the Witch/Voodoo, and the Classic NOLA — each with costume direction, venue list, activity schedule, and decoration logistics."
+title: "New Orleans Bachelorette Party Themes: 6 That Work"
+description: "Skip the Southern Belle. Six New Orleans bachelorette party themes the city actually supports, with what to wear, where to go, and what the extras cost."
 category: "Bachelorette & Bachelor"
 card_title: "Bachelorette Party Themes"
-card_description: "Five complete NOLA bachelorette themes — costume direction, venues, schedule, and decor for whatever your headcount looks like."
-date: 2026-08-23
+card_description: "Six themes New Orleans does better than anywhere else, one to leave at home, and how to pull any of them off without a second suitcase."
+date: 2026-12-30
 ---
 
-New Orleans is the best city in the country for a bachelorette party. The food is excellent, the bars never close, the streets are designed for walking groups, and the city itself provides visual and cultural material that makes any theme feel earned rather than forced.
+**The short answer:** put everyone in white, give them handkerchiefs, and hire a brass band. The second line is the best bachelorette theme in New Orleans because it's the only one the city already knows how to do.
 
-The problem most groups run into: they arrive with a vague idea ("we want to be festive") rather than a full theme. A full theme changes the experience. It gives everyone direction, makes logistics easier, generates better photos, and creates a shared identity for the weekend that elevates every moment.
+If a band isn't in the budget, go Jazz Age for a dressy crew, garden party for a daytime one, or pick a color and call it done. Nobody has ever come home from New Orleans wishing the sashes had matched better.
 
-These five themes are fully developed — costume direction, venue list, activity schedule, and decoration logistics. Pick the one that matches your bride, your group, and your budget. Haven't booked the house or the big dinner yet? Start with the [full bachelorette party plan](/guides/bachelorette-party/) — themes are the fun layer on top of logistics, not a substitute for them. If none of the five quite fits and you'd rather build a day-by-day plan from scratch, the [Bywater bachelorette itinerary](/guides/bachelorette-itinerary-bywater/) and the [general bachelorette weekend guide](/guides/bachelorette-weekend/) both cover that ground. And if the groom's crew picked New Orleans for the same weekend, read the [bachelor + bachelorette same-city guide](/guides/bachelorette-vs-bach-party-guide/) before anyone books a house.
-
----
-
-## Quick Planning Checklist
-
-- [ ] Pick the theme at least 4 weeks out so everyone has time to assemble costumes
-- [ ] Designate one person as the logistics lead — the theme collapses without a coordinator
-- [ ] Book your villa or accommodation before finalizing the theme — the pool situation affects the Pool Queen theme significantly
-- [ ] Make at least two dinner reservations (one per night) — once the group goes double-digit, walk-ins aren't an option
-- [ ] Assign decoration responsibility to 2-3 people — don't let "we'll figure it out when we get there" happen
-- [ ] Build the schedule around the bride's priorities, not the group's. This is her weekend.
-- [ ] Pack sashes and matching accessories to ship to the rental ahead of arrival
+One rule covers all of it: **theme one night, not the whole weekend.** A theme is a great Saturday and a tiresome Sunday. This page is only the costume layer. The house, the dinner, and the budget live in the [full bachelorette party plan](/guides/bachelorette-party/), and they come first.
 
 ---
 
-## Theme 1: The Southern Belle
+## Quick Checklist
 
-**The concept:** Antebellum aesthetic filtered through irony, camp, and a full bar. Wide-brim hats, pastel sundresses, white gloves, and enough mint julep vocabulary to get through the weekend. The [Garden District](/neighborhoods/garden-district/) provides the architectural backdrop.
-
-### Who It's For
-
-A bride who loves elegance and doesn't take herself too seriously. Groups that like to dress up but want to laugh at themselves while doing it.
-
-### Costume Direction
-
-| Item | What to Get | Notes |
-|------|-------------|-------|
-| Dress | Pastel midi or maxi sundress | Lavender, mint green, pale yellow — coordinate loosely, don't match exactly |
-| Hat | Wide-brim sun hat | The bigger, the better. Amazon, TJ Maxx, local boutiques |
-| Gloves | Short white cotton gloves | Optional but excellent for photos |
-| Bride | White version of the same silhouette + sash | "Southern Belle of the Ball" sash, bridal hat with veil pinned to it |
-| Accessories | Pearl strand, small handbag | Faux pearls work perfectly |
-
-**Where to shop:** Bring pieces from home. If anyone needs to fill gaps, Funky Monkey Shoes on Magazine Street, local thrift stores on Magazine, and French Quarter boutiques all have options. NOLA thrift culture is excellent.
+- [ ] Let the bride pick, or at least veto
+- [ ] Choose one themed night and tell everyone which one
+- [ ] Send one photo and one sentence of instructions, not a mood board
+- [ ] Set a spending cap per outfit and say it out loud
+- [ ] Order anything custom about a month out
+- [ ] Ask the house about tape, candles, confetti, and deliveries before you buy decor
+- [ ] Book the one thing the theme depends on: the band, the show, or the reader
+- [ ] Make everyone walk a block in the shoes before they pack them
 
 ---
 
-### Activity Schedule
+## The Six Themes, Compared
 
-**Day 1 (Arrival)**
+| Theme | Effort | Best months | The booking it needs | Pick it if |
+|---|---|---|---|---|
+| White second line | Low | October–April | Brass band | You want the one everybody remembers |
+| Jazz Age | Medium | Any | Timed jazz show tickets | The group likes getting dressed |
+| Garden party | Low | February–May, October | A long lunch | Daytime matters more than 2am |
+| Witchy weekend | Medium | October | Tarot reader or ghost tour | The bride owns more than one black dress |
+| Pool day | Low | May–September | A pool that allows it | It's hot, and nobody wants a plan |
+| One color | Almost none | Any | Nothing | Half the group hates themes |
 
-| Time | Activity |
-|------|----------|
-| Afternoon | Arrive, settle into villa |
-| 5:00 PM | Get dressed — first time everyone is in theme together |
-| 6:00 PM | Pre-game at the villa with sweet tea cocktails (sweet tea vodka, lemon, mint) |
-| 7:30 PM | Walk to or Uber to dinner — somewhere with an outdoor courtyard or porch |
-| 9:30 PM | Garden District or Magazine Street walkabout |
-| 10:30 PM | [Frenchmen Street](/guides/live-music-guide/) for live music — you'll look extraordinary there |
-
-**Day 2 (The Big Day)**
-
-| Time | Activity |
-|------|----------|
-| 10:00 AM | Garden District walking tour — start at Commander's Palace, walk the mansions |
-| 12:00 PM | Brunch at a restaurant with a porch or garden seating |
-| 2:00 PM | Return to villa; pool afternoon |
-| 5:00 PM | Get dressed (fresh versions of the theme) |
-| 6:30 PM | Cocktail hour at a historic bar — Napoleon House is the move for this theme |
-| 8:00 PM | Dinner reservation (made weeks in advance) |
-| 10:00 PM | Bourbon Street for the spectacle; transition to Frenchmen before midnight |
+October and February through May are peak season, so the prettiest weather comes with full prices. The [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) has the month-by-month.
 
 ---
 
-### Venue List for Southern Belle Theme
+## 1. The White Second Line
 
-| Venue | Why It Works |
-|-------|-------------|
-| Napoleon House | 19th-century building, Pimm's Cup cocktails, courtyard |
-| Columns Hotel bar (Uptown) | Victorian hotel porch, incredible for photos, strong cocktails |
-| Bacchanal Wine (Bywater) | Wine garden, string lights, live jazz |
-| Commander's Palace area | Walking the cemetery and mansion streets in costume |
-| Preservation Hall | The formal-dress aesthetic pairs perfectly with trad jazz |
+**The verdict:** the winner. It photographs well, it involves every person in the group, and it can be over in under an hour.
 
----
+A [second line](/guides/second-line-guide/) is a parade led by a brass band, with everyone else dancing behind it. Couples hire them for weddings. Yours is the preview.
 
-### Decoration Logistics
+**What to wear:** the group in white, the bride in color. Yes, backwards. Twelve women in white around one in red is a better photo than the usual arrangement, and nobody has to ask which one is getting married. If the bride wants her white, flip it.
 
-**For the villa:**
-- Flower arrangements in pastel colors (grocery stores carry cut flowers; pick up day-of)
-- Paper fan decorations (Amazon Prime to the rental address before you arrive)
-- A chalkboard sign welcoming the bride by name
-- Pastel balloon arch or balloon cluster at the villa entrance
-- Monogrammed cocktail napkins with the bride's initials
+**What to carry:** white handkerchiefs for everyone and a decorated parasol for the bride. You can make the parasols yourselves at a [parasol workshop](/guides/nola-group-second-line-umbrella-making-guide/), which takes care of an afternoon.
 
-**Shipping tip:** Ship decoration supplies to the rental address 2-3 days before arrival. Confirm shipping address with your host when booking.
+**What to sort out:**
+
+1. **The band.** Expect several hundred dollars for a small one, and $1,500 or more for a full band and a longer route. Get a real quote.
+2. **The permit.** A parade in the street needs a city permit and a police escort. Ask whether the band handles it. The [band hire guide](/guides/nola-group-brass-band-hire-logistics-guide/) covers the timeline.
+3. **The cheaper version.** Have the band play in the courtyard before dinner, if the house allows it. No parade, no permit, same handkerchiefs.
+
+Don't wear bridal costumes to a neighborhood club's Sunday parade. Go, dress up, dance, spend money with the vendors. But that's their event, and your bride isn't the headliner.
 
 ---
 
-## Theme 2: The Jazz Age
+## 2. The Jazz Age
 
-**The concept:** 1920s New Orleans at its most glamorous — feather headbands, fringe dresses, long strands of pearls, and a clear connection to the moment jazz became the most important music in America. The French Quarter and its history provide perfect context.
+**The verdict:** the best dress-up theme. The music is real and the drinks are correct, even if the buildings are lying about their age.
 
-### Who It's For
+**What to wear:** a fringe or beaded dress, a headband, and long fake pearls. Black and gold is the easy palette. Low block heels only, because the French Quarter's sidewalks have been trying to break ankles for three centuries.
 
-A bride with a love of Old Hollywood glamour, vintage fashion, or jazz and blues culture. Groups that enjoy feeling dressed up in a historically-grounded way.
+**The night:**
 
-### Costume Direction
+| Time | Plan |
+|---|---|
+| 5:00pm | Get dressed together. French 75s and Sazeracs at the house |
+| 6:30pm | Early dinner in the Quarter |
+| 8:45pm | The last set at Preservation Hall on recent calendars; check your date |
+| After | [Frenchmen Street](/guides/live-music-guide/), where fringe earns its keep |
 
-| Item | What to Get | Notes |
-|------|-------------|-------|
-| Dress | Fringe mini or midi dress | Black, gold, or deep jewel tones — coordinate across the group |
-| Headband | Feather or beaded headband (the "flapper" style) | Multiple vendors on Amazon, Etsy, or NOLA boutiques |
-| Pearls | Long rope pearl strand, worn doubled | Faux pearls are fine and inexpensive |
-| Shoes | Mary Janes, T-strap heels, or block-heeled sandals | Comfort matters — you'll be dancing |
-| Bride | White fringe dress + "The Bride" feather headband in white/gold | Add a white boa for maximum impact |
+**What to know before you book:**
 
-**Tip:** Fringe dresses look better in motion than in photos. This theme is built for dancing — Frenchmen Street and Preservation Hall are your settings.
+- **Preservation Hall** shows run 45 minutes. All ages are welcome, tickets are sold online in advance, and they can't be refunded. Photos and video aren't allowed during the show, so take the group picture on the sidewalk first.
+- **The Carousel Bar** at the Hotel Monteleone doesn't take reservations. It has about 25 seats at the bar, which revolves once every 15 minutes. Go when it opens at 11am, or go in threes. A big group arriving at 8pm will revolve around the bar instead.
 
----
-
-### Activity Schedule
-
-**Day 1**
-
-| Time | Activity |
-|------|----------|
-| Afternoon | Arrive, villa setup |
-| 5:30 PM | Get dressed together — put on jazz-era music while getting ready |
-| 7:00 PM | Cocktails at the villa (Sazerac or French 75 as the theme drinks) |
-| 8:30 PM | Preservation Hall (check the show schedule in advance) |
-| 10:00 PM | Frenchmen Street — three blocks of live jazz, exactly right for this theme |
-| 11:30 PM | Dancing wherever the night leads |
-
-**Day 2**
-
-| Time | Activity |
-|------|----------|
-| 10:30 AM | Late start — beignets and coffee |
-| 12:00 PM | French Quarter history walk — Congo Square, Armstrong Park, historic bars |
-| 2:00 PM | Pool afternoon at the villa |
-| 5:00 PM | Get into theme |
-| 7:00 PM | Cocktail hour at the Carousel Bar (Hotel Monteleone) — rotating bar, 1940s décor |
-| 8:30 PM | Dinner |
-| 10:30 PM | Live music night |
+Strictly speaking, the Carousel dates from 1949 and Preservation Hall from 1961. Nobody in fringe has ever been asked to show their work.
 
 ---
 
-### Venue List for Jazz Age Theme
+## 3. The Garden Party
 
-| Venue | Why It Works |
-|-------|-------------|
-| Preservation Hall | The most direct connection to the 1920s jazz tradition; intimate, powerful |
-| Carousel Bar, Hotel Monteleone | Rotating bar installed in 1949, Old Hollywood atmosphere |
-| Frenchmen Street clubs | d.b.a., Maison, Spotted Cat — all right for this theme |
-| Lafitte's Blacksmith Shop | One of the oldest buildings in the Quarter, candlelit, deeply atmospheric |
-| Napoleon House | Classical music, historic space, excellent cocktails |
+**The verdict:** the right call for a mixed crowd, especially if a mother or a future sister-in-law is coming.
 
----
+**What to wear:** florals, linen, a big hat. Everyone already owns some version of this, which is most of the appeal.
 
-### Decoration Logistics
+**The day:** walk the [Garden District](/neighborhoods/garden-district/) in the morning, have a long lunch, then take the St. Charles streetcar to drinks on the porch at The Columns. Parts of that porch can be booked privately, so call ahead with a big group.
 
-**For the villa:**
-- Black and gold balloons
-- Art deco-style printable signs ("Hot Jazz," "Let the Good Times Roll," the bride's name in a roaring-twenties font)
-- Feather centerpiece in a vase — gold and black feathers, tall
-- Gold and silver confetti table scatter
-- "Photo booth" corner: feather boas, long pearls, a few prop cigarette holders, and a printed backdrop (order from Amazon or a local print shop)
+### Leave the Southern Belle at Home
+
+You'll see "Southern Belle" on most theme lists. An earlier version of this one had it too. Skip it. Hoop skirts and plantation jokes are a costume about slavery with that part left out, in a city where a lot of the people serving your dinner have family history on the other side of it.
+
+You lose nothing. The hats, the pastels, and the porch all work fine as a garden party.
 
 ---
 
-## Theme 3: The Pool Queen
+## 4. The Witchy Weekend
 
-**The concept:** This theme is not about going out. It's about making the villa pool the entire event for day one — see the [villa pool party guide](/guides/villa-pool-party-guide/) for the full setup — with a full outdoor party — music, inflatables, themed drinks, costumes that go from pool to evening — before transitioning to a big night out.
+**The verdict:** unbeatable in October, good fun the rest of the year, and miserable in velvet in August.
 
-### Who It's For
+**What to wear:** black lace, dark jewel tones, too many rings. The bride can go white lace or full black. Ask her. She already knows.
 
-A bride who listed "pool day" as her priority. Groups where not everyone is a hardcore bar-crawler but everyone loves a good daytime hang. Hot-weather trips.
+**What to do:**
 
-### Costume Direction
+- **Tarot at the house.** Local readers on booking sites commonly list around $125–150 an hour, and some charge a lot more. One says she can fit up to ten people into an hour, so a big group needs two hours or two readers.
+- **Tarot on the cheap.** Readers set up around Jackson Square. Bring cash, and ask the price before you sit down.
+- **A ghost tour.** Silly, and better for it. The [ghost tour guide](/guides/nola-group-ghost-tour-booking-guide/) covers private bookings.
+- **A cemetery tour.** St. Louis Cemetery No. 1 admits visitors only with a licensed guide. It's a real burial ground, so save the coven photos for somewhere else. See the [cemetery tour guide](/guides/nola-group-cemetery-tour-guide/).
 
-This theme has two phases: pool phase and evening phase.
-
-| Phase | What to Wear |
-|-------|-------------|
-| Pool phase | Coordinating swimsuits — not matching, but same color family (hot pink, white, gold) |
-| Bride (pool) | White swimsuit + flower crown, "Bride" beach hat or sun hat |
-| Evening phase | Same color family, sundress or romper over the swimsuit |
-| Bride (evening) | White sundress or jumpsuit, bride sash |
-| Accessories | Matching pool floats in bride's colors (donut, flamingo, or custom) |
-
-**Key item:** Coordinating pool floats in the bride's color scheme are the best pool-party photo prop you can buy. Order them before the trip and inflate at the villa.
+**Keep it witchy, not Voodoo.** Voodoo is a living religion, and people in this city practice it. Skip the dolls, the fake altars, and the skull face paint. If you're curious, learn something: the [Voodoo history guide](/guides/nola-group-voodoo-history-culture-guide/) is a good start, and the small Historic Voodoo Museum in the French Quarter makes an odd, worthwhile stop.
 
 ---
 
-### Activity Schedule
+## 5. The Pool Day
 
-**Day 1: The Pool Day**
+**The verdict:** the correct theme from May through September, when the weather has already made the decision.
 
-| Time | Activity |
-|------|----------|
-| 10:00 AM | Late morning start; coffee and pastries at the villa |
-| 11:30 AM | Pool opens — floats in, music on, drinks flowing |
-| 12:30 PM | Frozen cocktail station setup (frozen rosé, frozen margaritas, frozen daiquiris) |
-| 1:00 PM | Pool games: floatie races, dive games, pool trivia |
-| 3:00 PM | Food delivery or grill (see the [Pool Day Guide](/guides/nola-pool-day-guide/)) |
-| 5:00 PM | Wind down, get showered and dressed |
-| 7:00 PM | Pre-game in theme — photos at the villa |
-| 8:30 PM | Dinner |
-| 10:30 PM | Night out — the pool day creates enough of a shared experience that the night out is icing |
+**What to wear:** swimsuits in one color family. The bride gets the ridiculous hat.
 
-**Day 2: The Night Out**
+**What to do:** very little, near water, until about five. Then shower and go to dinner. Buy a few good floats rather than a dozen, or nobody will be able to swim.
 
-| Time | Activity |
-|------|----------|
-| Late morning | Slow recovery, brunch at the villa or nearby |
-| 2:00 PM | Casual neighborhood walk, gentle recovery |
-| 5:00 PM | Get dressed for evening |
-| 6:30 PM | Happy hour |
-| 8:00 PM | Dinner reservation |
-| 10:00 PM | Frenchmen Street / French Quarter |
+**Ask first.** A rental with a pool may still ban parties, visitors, or outdoor speakers. The [pool party guide](/guides/villa-pool-party-guide/) has the questions to send, the city's music cutoffs, and drink math.
+
+No pool? The Country Club in the Bywater sells day passes, and runs a drag brunch on Saturdays and Sundays at 10am and 1pm. The brunch is 21 and over, takes a $25-per-person deposit that comes off your bill, and books up months ahead. The restaurant asks groups over twenty to call. Get that reservation and you've got a theme.
 
 ---
 
-### Venue List for Pool Queen Theme
+## 6. One Color
 
-| Venue | Why It Works |
-|-------|-------------|
-| Your villa | Day 1 is entirely here |
-| Bacchanal Wine | Outdoor wine garden with live music — perfect transition from pool day to evening |
-| Pat O'Brien's | Large courtyard, Hurricanes, the famous fountain |
-| Any outdoor bar or courtyard | This group wants to be outside |
+**The verdict:** the theme for people who don't do themes. It's also the one most likely to happen.
 
----
+Pick a color. Tell everyone to wear it on Saturday. That's it.
 
-### Decoration Logistics
+- **It costs nothing.** Everybody owns something black, and most people own something pink.
+- **It works in a nice restaurant.** Feather headbands sometimes don't.
+- **Pick a color the bride isn't wearing.** She'll stand out without a sash.
+- **Go purple, green, and gold only in Carnival season.** From January 6 to Mardi Gras you're joining in. In July you're a souvenir shop.
 
-**For the villa (pool setup):**
-- Waterproof Bluetooth speaker (or multiple) — this is the most important item
-- Coordinating pool floats in bride's colors (order 3-4 weeks out; check inflation equipment)
-- Balloons at the pool gate or entrance
-- Waterproof cups and drink dispensers
-- "Pool Queen" banner or "Bride's Last Float" banner
-- Sunscreen station (a basket with 5-6 bottles of SPF 30+) — practical and appreciated
-
-**Drink setup:** Frozen cocktail machines can be rented in New Orleans. Worth looking into if the whole crew wants a full pool bar. Ask your host or search local party supply rental companies.
+If you are here for Carnival, the bar is higher. See the [Mardi Gras costume guide](/guides/nola-group-mardi-gras-costume-guide/).
 
 ---
 
-## Theme 4: The Witch / Voodoo
+## Where to Buy a Costume in New Orleans
 
-**The concept:** New Orleans has a genuine voodoo history, a real occult culture, and an aesthetic tradition that makes this theme deeply appropriate rather than appropriative — as long as it's done with awareness. Black lace, velvet, crystal jewelry, tarot card imagery, and the general aesthetic of a New Orleans fortune teller. Best suited to October trips for the Halloween energy, but works year-round.
+This city takes dressing up seriously, so forgetting something is fixable. All four of these were in a local shopping roundup in January 2026. Check hours before you send anyone across town.
 
-### Who It's For
+| Shop | Where | Go for |
+|---|---|---|
+| Uptown Costume & Dancewear | 4326 Magazine St. | Wigs, hats, full costumes |
+| Funky Monkey | 3127 Magazine St. | Vintage, costume jewelry |
+| Miss Claudia's | 4204 Magazine St. | Vintage outfits by decade, clip-on earrings |
+| Fifi's Custom Wigs | 934 Royal St. | A wig you'll have to explain at airport security |
 
-A bride who loves spooky aesthetics, Halloween culture, or gothic/dark romance. Groups that enjoy the more mysterious side of New Orleans rather than just the party side.
-
-**A note on cultural sensitivity:** Voodoo is a real religious practice with West African roots, practiced by real people in New Orleans today. The theme here draws on the aesthetic and mystique of New Orleans occult culture without claiming to represent or mock the actual religion. The difference matters. Keep it in the aesthetic lane (crystals, tarot, black lace) rather than the religious lane (performing rituals, appropriating specific voodoo symbols).
-
----
-
-### Costume Direction
-
-| Item | What to Get | Notes |
-|------|-------------|-------|
-| Dress | Black or deep jewel-toned dress — lace overlay ideal | Mix of black and deep purple, burgundy, or forest green across the group |
-| Hat | Wide-brim black hat or black fascinator | Optional but excellent |
-| Jewelry | Crystal pendants, layered chains, large statement rings | Amethyst, obsidian, moonstone — costume jewelry works perfectly |
-| Accessories | Small candle or crystal prop for photos | |
-| Bride | White lace dress OR full black with white "Bride of the Coven" sash | Either direction works; decide with the bride |
+Three of them are on Magazine Street, which makes [an afternoon there](/guides/nola-group-magazine-street-full-day-guide/) a decent group activity. Give everybody the same small budget and one hour.
 
 ---
 
-### Activity Schedule
+## Decorations, and What They Cost
 
-**Day 1**
+One corner, done well. You need a backdrop for the group photo and something on the bride's bed. Nobody will remember the napkins.
 
-| Time | Activity |
-|------|----------|
-| Afternoon | Arrive, villa setup |
-| 5:00 PM | Group tarot card reading (hire a reader — local tarot readers do group sessions) |
-| 6:30 PM | Get dressed together |
-| 7:30 PM | Haunted/occult walking tour of the French Quarter |
-| 9:30 PM | Dinner at a moody, atmospheric restaurant |
-| 11:00 PM | Frenchmen Street or Bourbon — whichever the group wants after a full evening |
+- **Do it yourself:** balloons, a banner, and flowers from the grocery store on the way in.
+- **Pay someone:** one bachelorette company lists an indoor New Orleans package from $600, with a balloon garland, a backdrop, a neon sign, cups, and setup and takedown. Split among twelve, that's $50 each for something you'll look at for twenty minutes. Fine if you have it. The band is a better use of the money.
+- **Skip the confetti.** It gets into the pool, the floorboards, and possibly your deposit.
+- **Use battery candles.** Old wooden houses and open flames have met before.
 
-**Day 2**
-
-| Time | Activity |
-|------|----------|
-| 10:00 AM | Visit the Voodoo Spiritual Temple or the New Orleans Historic Voodoo Museum (small, interesting, odd — right for this theme) |
-| 12:00 PM | Brunch |
-| 2:00 PM | St. Louis Cemetery No. 1 or No. 3 tour (guided tours only — respect the rules) |
-| 4:00 PM | Villa time, decompression |
-| 6:00 PM | Get into theme |
-| 8:00 PM | Dinner |
-| 10:00 PM | Night out |
-
----
-
-### Venue List for Witch / Voodoo Theme
-
-| Venue | Why It Works |
-|-------|-------------|
-| Lafitte's Blacksmith Shop (FQ) | Candlelit, genuinely ancient building, deeply atmospheric |
-| Twelve Mile Limit (Mid-City) | Excellent cocktails, low-key, moody atmosphere |
-| Frenchmen Street after midnight | The energy late at night has its own mysterious quality |
-| New Orleans Historic Voodoo Museum | Small, chaotic, fascinating — exactly right for this group |
-| St. Louis Cemetery tours | Aboveground tombs, historical depth |
-
----
-
-### Decoration Logistics
-
-**For the villa:**
-- Black taper candles in various heights (safety note: use electric flameless candles indoors if your host has any concerns)
-- Crystal clusters as centerpieces (order from Amazon or pick up at the French Quarter magic shops)
-- Tarot card print-outs or framed tarot imagery
-- "The Coven" banner or custom printed "Bride's Last Séance" sign
-- Black and purple balloon cluster
-- A curated playlist: Lana Del Rey, Florence + the Machine, Nick Cave, Tom Waits — something that matches the aesthetic
-
-**Tarot reader booking:** Local tarot readers who do group sessions are common in New Orleans. Search for group readings in the French Quarter or ask your villa host for a recommendation. A 1-2 hour group reading for 10-15 people, with each person getting a short individual draw, costs roughly $200-400 depending on the reader and duration. Worth it as an activity anchor.
-
----
-
-## Theme 5: The Classic NOLA
-
-**The concept:** No gimmick. No costume complication. Just the best version of a New Orleans bachelorette weekend, with matching accessories that identify the group without requiring anyone to wear something uncomfortable. The emphasis is on executing the NOLA experience at its highest level — the best dinner, the best music, the best moments.
-
-### Who It's For
-
-A bride who doesn't want a "theme" theme — she wants a great New Orleans weekend, and the cohesion comes from a coordinated color palette and the shared experience of doing it right. If the group wants a slower, lower-key version of this same weekend, the [spa day guide](/guides/nola-bachelorette-spa-day/) covers that alternative.
-
-### Costume Direction
-
-This theme is built around accessories, not costumes.
-
-| Item | What to Get | Notes |
-|------|-------------|-------|
-| Group item | Matching sashes or matching tote bags | "Bride Tribe" sashes in gold on black work universally |
-| Color palette | White for the bride; cream, champagne, or black for the group | No matching required — just loose coordination |
-| Bride | White dress of her choice (she picks it) + sash | The bride should be easily identifiable at a distance |
-| Optional addition | Matching sunglasses | Inexpensive, great for photos, doesn't constrain anyone's outfit choice |
-| Shoes | Everyone wears what they actually want to walk in | Important logistical note for a city that involves a lot of walking |
-
----
-
-### Activity Schedule
-
-**Day 1**
-
-| Time | Activity |
-|------|----------|
-| Afternoon | Arrive, settle in |
-| 4:00 PM | Coordinated unboxing — each guest receives a small gift bag at the villa (see below) |
-| 6:00 PM | Pre-game and photos at the villa |
-| 7:30 PM | Dinner at the best restaurant your group can reasonably book |
-| 10:00 PM | Frenchmen Street — the anchor of any great NOLA bachelorette night |
-| Late night | Let the night run |
-
-**Day 2**
-
-| Time | Activity |
-|------|----------|
-| 10:30 AM | Brunch — the centerpiece of day two; make a reservation |
-| 1:00 PM | Garden District walking tour or Magazine Street afternoon |
-| 3:30 PM | Back to villa; pool time |
-| 5:00 PM | Group activity (hire a cocktail instructor to come to the villa, or do a guided cooking experience) |
-| 7:30 PM | Dinner — book somewhere special |
-| 9:30 PM | Night out — French Quarter, end on Bourbon Street, then Frenchmen |
-
----
-
-### Venue List for Classic NOLA Theme
-
-| Venue | Why It Works |
-|-------|-------------|
-| Compère Lapin | Caribbean-influenced menu, stylish space, excellent for a bachelorette dinner |
-| Dooky Chase's | New Orleans institution — historic significance plus extraordinary food |
-| Spotted Cat (Frenchmen) | The most iconic live music spot for a bachelorette first night |
-| Bacchanal Wine | Day drinking and live jazz in a wine garden |
-| Café Du Monde | Non-negotiable beignets at some point during the trip |
-
----
-
-### Decoration Logistics / Gift Bags
-
-The Classic NOLA theme makes gift bags particularly important — since the "costume" is minimal, a well-assembled gift bag creates the group identity.
-
-**Contents for a $25–35 per person gift bag:**
-- Custom sash or koozie with the bride's name + "NOLA [year]"
-- Small bottle of hot sauce (Tabasco, Crystal, or a local brand)
-- A packet of beignet mix (Café Du Monde)
-- A small bag of Zapp's chips (Louisiana institution)
-- A small personal note from the bride or MOH
-- One jokey item (a "bouquet" of beads, a tiny bottle of bourbon, a Mardi Gras doubloon)
-
-**Ordering:** Buy custom sashes and koozies on Etsy (3-4 weeks lead time). Source the food items locally when you arrive or order from a New Orleans online shop before the trip. Assemble the bags in the villa on arrival day.
-
----
-
-## Comparing the Five Themes
-
-| Theme | Costume Effort | Best Season | Best Bride Type |
-|-------|---------------|-------------|-----------------|
-| Southern Belle | Medium — specific aesthetic | Spring, fall | Elegant, loves the Garden District |
-| Jazz Age | Medium-high — specific look required | Any | Fashion-forward, loves music history |
-| Pool Queen | Low — swim-coordinated | May–September | Pool-first, outdoors-priority |
-| Witch / Voodoo | Medium-high | October (ideal), year-round | Spooky, atmospheric, adventurous |
-| Classic NOLA | Low — accessories only | Any | No-fuss, experience-focused |
+Ask the house before you ship boxes ahead. Some hosts will take them in. Others will leave them on a porch in the rain.
 
 ---
 
 ## Pro Tips
 
-1. **The bride picks the theme. Not the MOH, not the group.** Present options, get genuine buy-in. A bride in a theme she loves will commit; a bride in a theme she tolerates will be waiting for it to end.
-
-2. **Order costumes and accessories 4 weeks out.** The thing everyone always underestimates. Four weeks gives you time for Amazon delivery, Etsy custom orders, and exchanges if something doesn't fit. If the group wants a dedicated late-night plan on top of whichever theme you pick, the [VIP night guide](/guides/nola-group-bachelorette-vip-night-guide/) covers table service and skip-the-line logistics.
-
-3. **Make the villa the anchor, not the bars.** The best bachelorette moments happen at the villa — getting ready together, the group photo at the door, the late-night return. A great villa makes the whole weekend better. See the accommodation recommendations below.
-
-4. **Two dinner reservations minimum.** One nice dinner per night. Make them 3-4 weeks out once the group hits double digits. The bachelorette group is the one that arrives at a restaurant without a reservation and spends the next 45 minutes standing outside while someone makes calls.
-
-5. **The maid of honor runs the schedule.** Not a committee. She has the full day-of plan, she moves the group from activity to activity, she makes calls when the group needs direction. The MOH's job is to make the bride's day perfect; that requires authority.
-
-6. **NOLA heat is real.** If your trip is May through September, afternoon heat is a real factor. Build in villa/pool time from 2–5 PM on hot days. Going out at 6 PM instead of 3 PM is not defeat — it's the right call.
-
-7. **Don't over-schedule.** Every theme above has enough structure for a weekend but not so much that the group is constantly checking a schedule. Leave time for unplanned moments — the unexpected live music, the conversation over the second drink, the pool afternoon that turns into three hours.
+1. **The bride decides.** A theme she's putting up with will be over by nine.
+2. **Dress for the smallest room.** Frenchmen Street clubs are tight. Feather boas and giant hats are fine on the street and a nuisance in front of a trombone.
+3. **Have a no-costume option.** Tell the reluctant friend to wear black and hold the parasol. She'll have a better time, and so will you.
+4. **Eat somewhere that's in on it.** Tell the restaurant what you'll be wearing when you book. It's a kinder surprise in advance.
+5. **Take the group photo before the first drink.** Headbands don't improve with time.
+6. **Bring small bills.** Bands, drag performers, and [burlesque dancers](/guides/nola-group-burlesque-show-guide/) all deserve better than "do you take Venmo?"
+7. **Plan the day after.** Sunday's theme is sunglasses. The [spa day guide](/guides/nola-bachelorette-spa-day/) has a gentler version.
 
 ---
 
-## Where to Stay
+## Where a Big Group Should Stay for This
 
-The accommodation is the foundation of the whole weekend. Every theme above assumes you have a villa where the group can get dressed together, take photos together, decompress together, and establish the home-base energy that makes a themed bachelorette weekend work.
+For a theme, the thing to look for is somewhere everyone can get ready together. Count the mirrors and the bathrooms before you count the beds.
 
-For a big group, this rules out hotels almost by default — there's nowhere to get ready together, nowhere for the photo-at-the-door moment, nowhere for the pool day the Pool Queen theme depends on. The private-rental field covers this differently depending on what your group needs: Bywater villas built around total privacy and a private pool per house, Lower Garden District villas a block from the streetcar with a shared pool and hot tub, and a deeper bench of large-format homes across the Lower Garden District and Central City for groups booking closer to the date. If the group wants separate bills and its own keys instead of one shared house, a room block at a boutique hotel or a floor of apartment-style suites both work — trade the shared-house energy for that flexibility. Pick by what the theme actually needs (pool access for Pool Queen, a striking interior for Jazz Age photos, walkable proximity to Frenchmen for the late-night themes) rather than by name. The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) walks through that tradeoff in more depth.
+- **A shared house** makes getting dressed part of the night. Ask how many people it's permitted to hold, and whether a band or a decorator can come in.
+- **Apartments around a pool,** like The Natchez Vacation Rentals, suit the pool theme and give everyone their own door.
+- **Hotel suites,** like the group suites at Hotel Perle, mean separate bills and a short trip to the Quarter. Choose the biggest suite as the dressing room.
+- **A small inn or hotel** can beat a house for a smaller crew. The Lookout Inn tops out around 12, and The Mayfair Hotel takes groups to about 16.
 
-For the largest selection, book 6+ months out.
+The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) covers the wider trade. For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
