@@ -34,7 +34,7 @@ The [bachelorette trip](/guides/bachelorette-party/) has a costume element most 
 
 **What's different about bachelorette packing:**
 
-- **Themed outfits.** If the group is wearing matching colors, sashes, or costumes, someone needs to own and transport the group's costume items. This is usually the MOH or a designated organizer. Don't assume everyone will individually buy matching anything and have it arrive in the same shade.
+- **Themed outfits.** If the group is wearing matching colors, sashes, or costumes, someone needs to own and transport the group's costume items. This is usually the MOH or a designated organizer. Don't assume everyone will individually buy matching anything and have it arrive in the same shade. Still choosing? The [bachelorette themes guide](/guides/nola-bachelorette-party-themes/) ranks six by effort.
 - **The bride's look, every night.** The bride often has a different outfit every evening — sometimes provided by the group, sometimes her own. Coordinate this explicitly.
 - **Party supplies.** Decorations, matching accessories, photo booth props, custom items — these are bulkier than expected and don't survive a checked bag well. Consider shipping them to the villa in advance rather than packing them.
 - **Outdoor daylight activity clothes.** Pool day clothes, brunch clothes, daytime street clothes. Bachelorette trips often underpack for daytime and overpack for nighttime.

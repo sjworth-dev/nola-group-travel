@@ -81,7 +81,7 @@ Joining a public second line as a visitor is welcome. Being a visitor who treats
 
 A private second line is a group hiring a brass band — typically a five-to-ten-piece band — to lead a second line procession for the group's exclusive experience. Your group is the parade. The band leads; you follow, dancing through streets or a specific route.
 
-Private second lines are used for [bachelorette parties](/guides/bachelorette-party/), [bachelor parties](/guides/bachelor-party/), wedding receptions, birthday celebrations, corporate events, and any group occasion where "hire a brass band and parade through the streets" sounds like the right move.
+Private second lines are used for [bachelorette parties](/guides/bachelorette-party/), [bachelor parties](/guides/bachelor-party/), wedding receptions, birthday celebrations, corporate events, and any group occasion where "hire a brass band and parade through the streets" sounds like the right move. For a bachelorette, dress the group in white and it doubles as the [theme](/guides/nola-bachelorette-party-themes/).
 
 It often is.
 

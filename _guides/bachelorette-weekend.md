@@ -78,7 +78,7 @@ Slow. Coffee at the house, pool, no alarms. If the group needs a mission, the Qu
 | Bounce class at the house | A local instructor teaches the group to bounce like it's a Big Freedia video | varies, book 2–4 weeks out |
 | Spa afternoon | The proven big-group spa move: a private room all day, bring your own champagne; the [bachelorette spa day guide](/guides/nola-bachelorette-spa-day/) has the wave schedule | treatment prices |
 
-One. Not two. The afternoon needs slack in it, because getting a big group dressed takes ninety minutes minimum and Friday night is the best music night of the trip.
+One. Not two. The afternoon needs slack in it, because getting a big group dressed takes ninety minutes minimum (longer with a [theme](/guides/nola-bachelorette-party-themes/)) and Friday night is the best music night of the trip.
 
 **Golden hour:** walk to Crescent Park, the riverfront park on the Bywater levee, for the skyline-over-the-river photo with go-cups. Free, gorgeous, and nobody's fighting for a rooftop reservation.
 

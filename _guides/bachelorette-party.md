@@ -172,6 +172,8 @@ Worked example for a crew of twelve at mid-range: roughly $525–800 each, so th
 
 ## The Messages to Send (Copy, Paste, Adjust)
 
+The week-of text has a blank for the theme. If yours is still blank, the [bachelorette themes guide](/guides/nola-bachelorette-party-themes/) has six, including one for people who hate themes.
+
 **The date poll (6+ months out):** *"NOLA bach for [bride]! 🎉 Three possible weekends: [A], [B], [C]. Vote by Friday — majority wins, no revotes, calendar sympathy will be noted but overruled."*
 
 **The money message:** *"Budget check: this trip runs about $[X]/person for the weekend covering the house, the big dinner, and activities — flights separate, and we're splitting the bride's share. Deposit of $[Y] to [name]'s Venmo by [date] locks your spot. House gets booked as soon as deposits land."*

@@ -186,7 +186,7 @@ The broader Magazine Street stretch is the best shopping in the city for a bache
 
 Worth knowing:
 
-- **Funky Monkey** — vintage clothing and costumes
+- **Funky Monkey** — vintage clothing and costumes, handy if the group is doing a [theme night](/guides/nola-bachelorette-party-themes/)
 - **Trashy Diva** — New Orleans-based brand, kitschy vintage style
 - **Magazine Street boutiques** — a string of local shops and local designers
 - **The flea market at the French Market** — cheap costume jewelry, vintage finds, local crafts (closer to the French Quarter)
