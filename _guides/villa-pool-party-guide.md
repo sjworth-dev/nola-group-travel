@@ -1,282 +1,212 @@
 ---
-title: "Running a Private Pool Party at Your NOLA Villa"
-description: "Music setup, inflatable gear, food and drinks, safety logistics, and the night-after pool party structure for the whole crew at a New Orleans villa."
+title: "New Orleans Pool Party for a Group: Rules, Costs, Plan"
+description: "Start at noon, stop at five, and ask the house about parties before you hire a DJ. New Orleans pool party noise rules, real costs, and drink math for twenty."
 category: "Activities & Day Trips"
 card_title: "Villa Pool Party Guide"
-card_description: "How to run a proper private pool party for the whole crew. Music, gear, food, safety, and the post-party night-out structure."
-date: 2026-08-22
+card_description: "What the house will allow, when the music legally has to stop, what a DJ and bartender cost, and where to go if your pool can't take it."
+date: 2026-12-29
 ---
 
-A pool party for the whole crew is different from a [pool day](/guides/nola-pool-day-guide/). A pool day is relaxed. A pool party has music, inflatables, a drink program, and people are actually partying around a pool, not just napping in chairs.
+**The short answer:** throw it on Saturday, noon to five, with your own crew and one good speaker. Get the house's permission in writing first. Hire a bartender before you hire a DJ.
 
-The difference between a great pool party and a chaotic one comes down to five things: music, drinks, food, safety, and stopping on time. Get those right and it's the trip highlight. Miss one and you know which one you missed.
+A [pool day](/guides/nola-pool-day-guide/) is people lying near water. A pool party has a start time, a bar, a soundtrack, and somebody's cousin in a captain's hat. It's more fun and it breaks more easily, usually in one of two places: the neighbors, or the last hour.
+
+If you want the lazy version, with naps and an hour-by-hour schedule, use the pool day guide. This one is for when you want it loud.
 
 ---
 
 ## Quick Checklist
 
-- [ ] Confirm the pool can support your full guest count (check property rules)
-- [ ] Assign: DJ/music, bartender role, food coordinator, and safety-aware person
-- [ ] Set the invites and start time (don't let it drift past the actual start)
-- [ ] Buy ice in bulk — you will need more than you think
-- [ ] Set up the bar/drink station before anyone arrives
-- [ ] Inflate all pool inflatables before the party starts, not during
-- [ ] Designate the drink-while-swimming rules
-- [ ] Have the post-party evening plan locked before the party starts
+- [ ] Ask the property, in writing, if you can have a party, a DJ, and visitors
+- [ ] Confirm whether the pool is private or shared with other guests
+- [ ] Know when outdoor music has to stop on your day of the week
+- [ ] Set a start time and an end time, and tell people both
+- [ ] Buy cans and plastic; keep glass indoors
+- [ ] Put one sober adult in charge of watching the water, in shifts
+- [ ] Order real food to land about an hour in
+- [ ] Pick a dry place for phones, and an indoor plan for thunder
+- [ ] Book dinner for 8pm, not 6:30
 
 ---
 
-## Music Setup
+## Ask the House First
 
-The music is the difference between a pool gathering and an actual party.
+"Has a pool" and "allows a pool party" are different sentences. Plenty of rentals welcome twenty overnight guests and ban events entirely. Ask before you pay, and get the answers in a message you can find later.
 
-### Speakers and Volume
+1. **Do you allow parties?** Use that word. "A little get-together" gets you a yes that won't hold up.
+2. **Can people who aren't sleeping here come over?** Many houses say no, or set a number.
+3. **Can we bring in a DJ or a bartender?** Some want the vendor's insurance paperwork.
+4. **Is the pool ours alone?** If it's shared, your party is happening at somebody else's vacation.
+5. **What time does outdoor sound end?** The house's answer can be stricter than the city's. The stricter one wins.
+6. **Is there a noise monitor?** The city requires a noise monitoring system at commercial short-term rentals, so assume one is listening for volume.
 
-**One primary, one backup.** A Bluetooth speaker that dies at hour two of a four-hour pool party is a party-killer. Charge the primary speaker the night before. Have a second speaker available. This is not over-preparing — it's the minimum.
-
-**Placement matters:** Put the speaker at a height and position where it projects into the pool area without requiring maximum volume. Music that's too loud to talk over turns a party into people standing near the speaker. Music that's too quiet gets swallowed by water noise and conversation.
-
-**Waterproof or splash-proof:** Pool environments kill electronics. If the speaker is going to be within 6 feet of the pool, it needs to be rated for it. Check this before the party, not while it's getting splashed.
-
-### DJ Setup vs. Playlist
-
-**The DJ role:** Designate someone to run music. Not a shared Spotify queue. Not a free-for-all aux setup. One person who knows the group's taste, knows how to read the crowd, and has the judgment to move from background groove to elevated party music as energy builds.
-
-This person is not attending the party — they're running the music. Give them a floating drink situation so they're not stuck at the speaker the whole time, but they have the phone.
-
-**Playlist strategy:**
-
-| Time | Vibe | Examples |
-|------|------|---------|
-| First 30 min (arrivals, setup) | Warm-up, laid-back | Funk, soul, easy hip-hop |
-| Middle 2 hours (peak party) | High energy, crowd-pleasing | R&B hits, danceable rap, pop-crossover |
-| Final 30 min (wind-down to transition) | Slightly slower, familiar | Throwbacks, classics, singalong tracks |
-
-The mistake is starting at peak energy immediately. Let the energy build. The first half-hour should feel inviting, not intense.
-
-### Genre Notes
-
-Pool parties in New Orleans should incorporate New Orleans music. Brass band music at a pool party is unexpectedly excellent — try it for a set mid-party. Funk (Meters, Galactic-adjacent) is always right. Second-line rhythms under higher-energy music makes the playlist feel local.
+And don't post an open invitation. Airbnb bans open-invite parties, and nobody has ever improved a pool by adding strangers to it.
 
 ---
 
-## Inflatable Gear
+## When Does the Music Have to Stop?
 
-Inflatables are the visual centerpiece of a pool party. They also create logistical chaos if you don't manage them.
+Not at 10pm every night, which is what most people assume. New Orleans has two rules that overlap.
 
-### What to Bring (for a Full Villa Group)
+**The citywide one** covers speakers at any home. During quiet hours, amplified sound can't be plainly audible at the house next door.
 
-| Item | Count | Why |
-|------|-------|-----|
-| Full-size pool floats (flamingo, donut, etc.) | 4-6 | Group can share, visual impact |
-| Pool noodles | 8-10 | Everyone can have one, easy to manage |
-| Floating drink holders | 4-6 | Drinks in the pool without spillage |
-| Floating cooler | 1 | Cold drinks without exiting pool |
-| Inflatable rings/tubes | 4-6 | Classic pool party equipment |
+**The short-term rental one** adds that between 10pm and 8am, guests can't be louder than conversation, or play music that's plainly audible from the property line.
 
-### The Pre-Inflate Rule
+| Night | Music off outside by | Earliest it can come back |
+|---|---|---|
+| Sunday–Thursday | 9pm | 10am |
+| Friday and Saturday | 10pm at a short-term rental (10:30pm citywide) | 10am |
 
-Every inflatable gets inflated before the party starts. No exceptions. Someone inflating a pool float with a cheap hand pump while 15 people wait is not a fun scene. Either use an electric pump (essential for 8+ inflatables) or inflate everything the night before and store it inside.
+Daytime isn't a free-for-all either. The city code sets decibel limits at the property line all day, and in residential areas they aren't generous. If you can hear your playlist clearly from the sidewalk, turn it down.
 
-**Electric pump:** A cheap electric pump runs $15-25 and inflates a full-size float in 3-5 minutes. If you're doing a proper pool party, this is required equipment.
-
-### Management
-
-Inflatables drift and cluster. After two hours, every float is in one corner, no one can swim, and the pool looks like a yard sale. Designate someone to occasionally redistribute floats, or just accept that the pool organizing itself is part of the entropy.
+This is the best argument for an afternoon party. By the time the rules tighten, you're at dinner. Rules change, so check yours with the house. The [noise and neighbors guide](/guides/nola-group-noise-neighbors-villa-guide/) covers what to do if someone knocks.
 
 ---
 
-## Drinks and Bar Setup
+## What a Pool Party Costs
 
-A pool party's drink program requires more structure than a regular gathering because everyone is outside, the sun is accelerating everything, and drinks need to be consistently accessible without requiring trips inside.
+The pool comes with the house. Everything else is optional, and some of it is worth paying for.
 
-### The Bar Station
+| Extra | Listed prices, December 2026 | Worth it? |
+|---|---|---|
+| Bartender | About $40–100 an hour, often plus a travel or setup fee | Yes. The best money at the party |
+| Food trays | Varies by restaurant | Yes. See below |
+| DJ | About $300–800 for a party; one booking site's average quote is $525 | Only with the house's blessing |
+| Brass band | Get a quote | Glorious for half an hour, loud for all of it |
+| Floats and an electric pump | Modest | Yes to the pump |
 
-Set this up before anyone arrives:
+**Why the bartender beats the DJ:** a playlist can run itself. A bar can't. Without someone behind it, one responsible friend spends the party cutting limes, and they'll remember. Ask whether you supply the alcohol, because many mobile bartenders work that way.
 
-**Location:** Outside, close to the pool but not splash-zone distance from the edge. Under shade if possible.
-
-**What's on the bar:**
-
-| Category | Setup |
-|----------|-------|
-| Ice | Large tub or multiple coolers. Dedicated ice for drinks, separate from cooling bottles. |
-| Batch cocktails | 2-3 pitchers of premade cocktails. Don't make one at a time for a full crowd. |
-| Beers and seltzers | Ice-cold, in the cooler, accessible |
-| Non-alcoholic | Sparkling water, lemonade, juice — must be present and visible, not hidden |
-| Cups | Stacked at the bar, easily grabbed |
-| Garnish | Citrus, mint, anything low-maintenance that makes the batch drinks look intentional |
-
-### The Bartender Role
-
-This is the second most important role at the pool party (after music). Someone is at the bar, making drinks, refilling pitchers, keeping the cooler stocked.
-
-This is a rotating role for a 4-hour party. Two or three people each take a 60-90 minute shift so no one person is behind the bar the whole time.
-
-### Batch Cocktails for a Crowd
-
-Recipes that work at pool-party scale:
-
-**Watermelon Tequila Punch (serves ~20):**
-- Blend 1 large watermelon
-- 1 bottle tequila
-- Lime juice (8-10 limes)
-- Agave syrup to taste
-- Top individual servings with sparkling water
-
-**Aperol Spritz Pitcher (serves 8-10, make in batches):**
-- 2 parts Aperol
-- 3 parts Prosecco
-- 1 part soda water
-- Orange slices as garnish
-
-**Simple Vodka Lemonade (serves 20):**
-- 1.5 L vodka
-- 2 L lemonade
-- 1 L sparkling water
-- Lemon slices
-
-Premade pitchers in the fridge, brought out in rotation, prevent the one-drink-at-a-time bottleneck.
-
-### Water Situation
-
-This matters more at a pool party than in most settings. People are in the sun, some are in the water continuously, and the alcohol effects compound with dehydration faster than they think.
-
-**The water rule:** One case of water on the bar, visible, easy to grab. Replenish when it gets to half. Don't wait for people to ask — they won't ask if they're having a good time.
+**If you want a band,** the [brass band guide](/guides/nola-group-brass-band-hire-logistics-guide/) covers hiring one. Thirty minutes is plenty, in the middle of the afternoon.
 
 ---
 
-## Food
+## How Much to Buy for Twenty People
 
-Pool parties have different food logistics than sit-down dinners. The food needs to be:
-- Grabbable without a plate (ideal) or eaten with minimal utensils
-- Ready before people are hungry, not after
-- Not requiring complex logistics in a hot outdoor environment
+Plan on one drink per drinker per hour. Some will have more and some will fall asleep on a flamingo.
 
-### Pool Party Food That Works
+| Item | For a four-hour party | Notes |
+|---|---|---|
+| Canned drinks | 48 | Beer and seltzer, two cases |
+| Batch punch | Two 750ml bottles' worth, about 34 drinks | Mixed weak |
+| Water | Two cases | On the bar, where people can see it |
+| Drinks without alcohol | One big batch, plus cans | Not hidden behind the beer |
+| Ice | 60 lbs | Keep half inside until 2pm |
+| Plastic cups | 60 | Bring a marker for names |
 
-| Food | Format | Why it works |
-|------|--------|-------------|
-| Guacamole and chips | Large bowl, self-serve | Always disappears, no utensils needed |
-| Fruit trays | Pre-cut, large platters | Refreshing in heat, looks good, crowd-pleasing |
-| Sliders/mini sandwiches | Tray or platter | Requires minimal plate management |
-| Skewers (meat or veg) | Pre-made, grill before the party | Handheld, no mess |
-| Frozen treats (ice cream bars, frozen fruit bars) | Cooler of individual servings | Pool party appropriate, low-logistics |
-| Boudin balls or fried appetizers | Tray from a restaurant or made ahead | NOLA-specific, crowd-pleaser, no utensils |
+**The only batch math you need:** a 750ml bottle holds about 17 shots. So one bottle makes about 17 drinks, however much juice you add. If your punch bowl fills 10 cups and has a whole bottle in it, that isn't punch. That's a plan to miss dinner.
 
-**What doesn't work:** Complicated dishes that require plates, forks, and a quiet place to sit. If someone is in the pool and wants food, they need to be able to get out, grab something, and get back in. Design for that.
+Three that hold up in the heat:
 
-**Timing:** Pool party food goes out 30-45 minutes after the party starts. Not at the start (nobody's hungry yet) and not at hour two (everyone's already hungry and annoyed it's not there).
+- **Vodka lemonade:** one bottle of vodka, two liters of lemonade, one liter of sparkling water.
+- **Watermelon tequila punch:** one bottle of tequila, one large watermelon blended and strained, juice of eight limes.
+- **Aperol spritz:** three parts prosecco, two parts Aperol, one part soda. Build it in the pitcher right before you pour, and pour the prosecco indoors, because the bottle is glass.
 
-### The Mid-Party Real Meal
-
-For a pool party that runs 3-5 hours, one real food moment matters. Either a cookout (grill goes on 90 minutes before you want to eat) or a delivery order placed an hour before the target meal time.
-
-This isn't a sit-down dinner — it's enough food that people eat and continue partying. Set up serving stations rather than a formal table.
+The [villa bar guide](/guides/nola-group-villa-bar-setup-guide/) has the full setup.
 
 ---
 
-## Safety
+## The Timeline
 
-This section exists because a pool party for a big group generates real safety considerations that a casual pool afternoon doesn't.
+| Time | What happens |
+|---|---|
+| 10am | Floats inflated, bar set up, breakfast finished |
+| 11:30am | Sunscreen, out loud, everyone |
+| Noon | Music on, low. Bar opens |
+| 1pm | Food lands |
+| 2pm | Second round of ice, sunscreen, and water |
+| 2pm–4pm | The part in the photos |
+| 4pm | Bar switches to water and cans |
+| 5pm | Music off, everyone out, head count |
+| 5pm–7:30pm | Showers and naps |
+| 8pm | Dinner, close by |
 
-### Ground Rules to State Out Loud
+**Start at noon because of the sky.** Summer storms usually roll in during the afternoon, so you want your best hours banked. If you hear thunder, clear the water and go inside. The all-clear is 30 minutes after the last rumble.
 
-At the start of the party or in the pre-party communication, say these things clearly:
-- No glass near the pool. Solo cups only.
-- No jumping off the diving board while others are in the path
-- If you can't swim, wear a pool noodle and don't go past the depth you're comfortable in
-- The buddy system: if someone's been drinking heavily, they're not solo in the pool
-
-You don't need to give a lifeguard speech. You need to say these things so that when someone does something dumb, there's a reference point.
-
-### The Designated Sober or Sober-Adjacent Role
-
-At a pool party with the whole crew and alcohol in the mix, having one person who's not drinking (or drinking minimally) is a genuine safety asset. This person can see the full picture better than anyone who's been in the sun for three hours.
-
-Rotate this role if you want. Make it easy to volunteer for. It's not a punishment — it's a role with actual importance.
-
-### Pool Capacity
-
-Know the pool dimensions and don't exceed a safe density. Most villa pools are not 50-person pools. For a full villa group sharing a standard pool, at any given moment maybe 8-12 are in the water. That's fine. Everyone trying to get in a 12×24 foot pool at once is not comfortable or safe.
-
-### End-of-Party Water Check
-
-Before everyone leaves the pool area, someone walks the pool perimeter and confirms no one's still in the water. This is not paranoia — it's a 30-second check at the end of the party that eliminates a category of worst-case scenario.
+**Stop at five because of dinner.** The sixth hour of a pool party is never the good one. It's the one where someone drops a phone in.
 
 ---
 
-## The Night-After Pool Party Structure
+## Music
 
-The pool party is the afternoon. There's still a whole evening.
+Give one person the phone and the final say. A shared queue lasts about four songs before someone plays their own band.
 
-### The Recovery Window
+Start slow and build. Soul and funk while people arrive, the big singalongs from two to four, then something mellow so nobody's surprised when it ends. Put the Meters in the first hour and Rebirth Brass Band in the third. You're in New Orleans, and your summer playlist from home will still be there on Tuesday.
 
-At the end of the pool party (target: 5-5:30pm), execute the same shutdown as a pool day:
-- Everyone out of the pool
-- Showers
-- Recovery food if needed
-- Nap window 5:30-7pm
-
-### Reconvening
-
-7:30pm reconvene for the evening. The group that had a pool party is usually well-primed for a good evening out. The energy is there, the bonding has already happened, and people are showered and ready.
-
-**The evening options after a pool party:**
-
-| Evening type | Why it works post-pool party |
-|-------------|------------------------------|
-| Dinner reservation at a nice spot | Pool party energy translates to dinner energy |
-| [Frenchmen Street](/guides/live-music-guide/) music crawl | Lower-energy option, no reservation needed, easy walk |
-| Stay at the villa | Cookout, music, everyone's already home — completely valid |
-| [Bourbon Street](/guides/nola-bourbon-street-guide/) lap | Last resort or enthusiastic choice depending on the group |
-
-The pool party group tends to go out at 8-9pm and stay out well. Build accordingly.
+**Point the speaker at the house, not the fence.** Turn the bass down before you touch the volume, since bass is what goes through the neighbor's wall. Two small speakers at low volume beat one big one trying to reach the deep end. The [sound system guide](/guides/nola-group-villa-sound-system-guide/) has placement by room.
 
 ---
 
-## Day-After Setup
+## Food That Works Next to a Pool
 
-The morning after a pool party, someone needs to handle:
-- Deflate or store inflatables (they take space and look chaotic left out)
-- Empty and store coolers
-- Wipe down the bar area
-- Pool cleanup: cups, wrappers, anything that got into the water
+If it needs a fork, it's the wrong food. You want things a wet person can eat standing up.
 
-Assign this before the party ends. "We'll deal with it tomorrow" produces a disaster at checkout.
+- **Best tray order:** fried chicken, or po-boys cut small. Order from one place, days ahead, for 1pm delivery.
+- **Best local flex:** boudin balls. Someone will ask what's in them. Tell them after.
+- **Best thing on the table:** cold watermelon, sliced, gone in ten minutes.
+- **Skip:** anything with mayonnaise and a long afternoon ahead of it.
+
+Food left out in heat above 90°F has one hour before it should be tossed. Below that, two. Put out half, keep half in the fridge, and swap.
+
+Crawfish season changes the answer. In spring, make the party a [crawfish boil](/guides/nola-crawfish-boil-guide/) and let the pool be the side dish.
+
+---
+
+## Safety, Without the Lecture
+
+Alcohol and swimming are a bad pair, and the CDC's advice is not to mix them at all. Your group will probably mix them. So lower the odds.
+
+- **One sober adult watches the water.** No phone, no drink. Swap every half hour so nobody resents it.
+- **No diving.** Most rental pools are too shallow for it, including the end that looks deep.
+- **No breath-holding contests.** People can pass out underwater without a sound.
+- **Drunk people sit on the edge.** Feet in, body out.
+- **No glass outside.** A broken glass can close the pool for the weekend, and the cleanup bill goes to whoever signed.
+- **Kids get their own watcher.** Or their own hour, before the bar opens.
+- **Know your street address.** If you have to call 911, "the big house in the Bywater" won't do.
+
+Someone confused, faint, or too hot to make sense needs 911, not a chair in the shade.
+
+---
+
+## What If Your House Can't Host One?
+
+Then go to somebody else's pool. New Orleans has a decent list of pools that sell day passes, and most have a bar attached. These prices were published by the city's tourism site in June 2026.
+
+| Pool | Day pass | Age | Good to know |
+|---|---|---|---|
+| The Country Club, Bywater | $20 | 21+ | Walk-in only |
+| Lost Coyote, Tremé | $20 | 21+ | Passes sold on arrival only |
+| Dew Drop Inn, Central City | $20 | 21+ for day guests | Call ahead to check capacity |
+| Bourbon Orleans, French Quarter | $20 Mon–Thu, $30 Fri–Sun | Ask | Open 11am–6pm |
+| Virgin Hotels, Warehouse District | $25 Mon–Thu, $35 Fri–Sun | 21+ | Open 10am–7pm |
+| The Royal Sonesta, French Quarter | $25 | All ages most days | Adults only on Sundays with live music |
+
+**The catch is the walk-in part.** Twenty people arriving together on a July Saturday may not all get in. Call that morning, go early, or pick a weekday. The [hotel day pass guide](/guides/nola-group-hotel-pool-day-guide/) has the questions to ask.
+
+It's honestly a fine trade. You lose the playlist and gain a bartender, a bathroom you don't have to clean, and no neighbors.
 
 ---
 
 ## Pro Tips
 
-1. **Inflate everything the night before.** You will not want to inflate 8 pool floats at 10am with a hand pump. Electric pump or inflate the previous evening.
-
-2. **One pitcher of batch cocktails, kept cold inside, rotated out as needed.** Don't let batch cocktails sit in the sun for two hours and warm up.
-
-3. **The bar station is set up before anyone arrives.** Arriving guests should be able to get a drink immediately, not wait for setup.
-
-4. **Glass anywhere near a pool is one broken bottle from ending the party.** Solo cups are not a downgrade — they're standard operating procedure.
-
-5. **Set the end time before the party starts.** Verbally, publicly: "Pool party runs 12-5." Parties without stated end times drift and people miss the nap window.
-
-6. **Have the evening plan confirmed.** The pool party group asks "what are we doing tonight?" during the pool party. Have the answer ready: "Dinner at X at 8, leaving villa at 7:45."
-
-7. **Music off, clean-up starts.** When the music stops, the signal is clear and the cleanup begins naturally. Music still running while half the group is trying to wind down creates confusion.
+1. **Pick the middle day.** Arrivals ruin the first day and checkout ruins the last.
+2. **Say the end time at the start.** "Noon to five, dinner at eight." People pace themselves better when they can see the finish.
+3. **Inflate everything the night before.** Use an electric pump. Lung power is for the trumpet players.
+4. **Buy fewer floats than you think.** Six big ones fill a typical rental pool, and then nobody can swim.
+5. **Tell the neighbors.** A quick hello and an end time buys more goodwill than turning it down later.
+6. **Clean up at five, not at midnight.** Ten minutes with everyone helping beats an hour with two people.
+7. **Theme it lightly.** One color or one hat. If it needs a separate suitcase, see the [bachelorette themes guide](/guides/nola-bachelorette-party-themes/) and choose your battles.
 
 ---
 
-## The Villa Makes the Pool Party
+## Where a Large Group Should Stay for This
 
-Not every rental can run a proper pool party. You need a real pool, real outdoor space, and a kitchen that can support batch cocktail prep and a cookout.
+What matters is who else is using the water.
 
-**Editorial examples of what fits:** The Mazant, in the [Bywater](/neighborhoods/bywater/), is one historic house with a heated pool and spa, sleeping 18. The Revelry, in Central City, shares a saltwater pool across apartment-style floors. Hotel Perle's rooftop pool is worth a look if the group would rather split into suites with separate bills — confirm any kitchen or bar setup with the property directly before planning around it. None of these is a booking recommendation — pick based on whether your group wants one private pool or a shared one, and the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) covers that tradeoff in more depth.
+- **A house with its own pool** gives you the most control. The Mazant, an 1880s Bywater guesthouse that sleeps 18, has a heated pool and spa. Many of Heirloom's homes are large enough for the whole crew, but check the pool for each one.
+- **Apartments around a shared pool,** like The Natchez Vacation Rentals, give everyone their own door. Unless you've booked every unit, it's a pool day, not a party.
+- **A hotel with a rooftop pool,** like Hotel Perle, is for swimming. The playlist isn't yours.
 
-For the largest selection, book 6+ months out.
+None of these is a promise that parties are allowed. Ask each one. The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) covers the wider trade. For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
-
----
-
-## Ready to Party
-
-A pool party is the easiest trip highlight to get right, and one of the easiest to blow. Sort the music, the drink program, and the safety basics, set an end time, and let the villa do the rest of the work.
