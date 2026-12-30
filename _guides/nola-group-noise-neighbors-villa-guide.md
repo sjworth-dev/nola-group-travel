@@ -54,9 +54,11 @@ This doesn't mean silence. It means that if you're outside at 11pm, you should b
 
 New Orleans has noise ordinances that apply to residential areas. The general framework:
 
-**Outdoor amplified music** (speakers with a playlist, a live musician, anything amplified) is typically regulated with a hard cutoff in residential zones. The specific hours vary and have been updated over time — check the current ordinance or your property's house rules for the specific cutoff. The general guidance is that amplified outdoor music after 10pm in a residential zone creates legal exposure.
+**Amplified music** (a speaker, a TV, anything with a plug or a battery) has citywide quiet hours at homes: 9pm to 10am Sunday through Thursday nights, and 10:30pm to 10am on Friday and Saturday nights. During those hours it can't be plainly audible at the house next door. The code also sets decibel limits at the property line all day long.
 
-**Noise ordinances for non-amplified sound** (voices, laughter, ambient party noise) are more subjective but the standard is "plainly audible" from a certain distance. For practical purposes: if your neighbors can clearly hear your pool party conversations from their bedroom, you've crossed the line that ordinances are designed to address.
+**Short-term rentals get a second rule on top.** Between 10pm and 8am, guests can't be louder than conversation, and music can't be plainly audible from the property line. That one covers voices too, so a shouting match in the pool counts even with the speaker off.
+
+**Put together:** outdoor music ends at 9pm Sunday through Thursday and at 10pm on Friday and Saturday. House rules can be stricter, and the stricter rule wins.
 
 **Enforcement mechanism:** A neighbor complaint triggers a request for NOPD to respond. NOPD has discretion in how they respond — a first complaint typically results in a warning. The property can also receive a violation. Repeated complaints have consequences for the property's permit status.
 
@@ -72,13 +74,15 @@ The most common mistake group villas make isn't having a loud party — it's not
 
 | Time | Phase | Noise Level |
 |------|-------|-------------|
-| Afternoon–9pm | Outdoor enjoyment | Pool, music, conversation — full use of outdoor space |
+| Afternoon–9pm | Outdoor enjoyment (Friday and Saturday) | Pool, music, conversation — full use of outdoor space |
 | 9–10pm | Transition window | Volume coming down, music lower, outdoor party winding |
 | 10pm | Music off outside | Outdoor music ends; conversation at reasonable volume |
 | 10–midnight | Indoor continuation | Move the party inside; full energy, just not outside |
 | Midnight | Full indoor only | No outdoor activity above quiet conversation |
 
-This isn't a strict timetable — it's a framework. On some nights the group is genuinely done at 9pm. On others the indoor party runs until 2am. The key variable is that outdoor space transitions to indoor space at 10pm, with music ending earlier.
+Sunday through Thursday, move the music cutoff up to 9pm and start winding down at 8:30.
+
+This isn't a strict timetable — it's a framework. On some nights the group is genuinely done at 9pm. On others the indoor party runs until 2am. The key variable is that outdoor space transitions to indoor space at 10pm at the latest, with music ending earlier on weeknights.
 
 ### Why the Transition Matters
 
@@ -109,7 +113,7 @@ The noise conversation needs to happen before the first night, not after a compl
 **When to have it:** At the first gathering at the villa — when people are getting settled, before drinks are fully flowing.
 
 **What to say:**
-"Quick thing before we get into the night — we're in a residential neighborhood. Outdoor music and full outdoor party mode is great until about 10pm. After 10, we bring the music inside and keep the outdoor space to conversation. The neighbors have kids and jobs. We'll be here until [checkout date] and want to be able to use the outdoor space the whole time, so let's not get any complaints."
+"Quick thing before we get into the night — we're in a residential neighborhood. Outdoor music and full outdoor party mode is great until 10pm on Friday and Saturday, 9 on other nights. After that, we bring the music inside and keep the outdoor space to conversation. The neighbors have kids and jobs. We'll be here until [checkout date] and want to be able to use the outdoor space the whole time, so let's not get any complaints."
 
 That's it. No drama. No lengthy speech. Stated as fact, not as a request.
 
@@ -192,7 +196,7 @@ What doesn't work is the approach where the outdoor party continues without modi
 
 2. **Have the conversation before the first night, every time.** Even if the group has done group trips before. Different neighbors, different property, different context. Brief the group every trip.
 
-3. **The "bring it inside at 10pm" rule is easier to enforce when it's a norm, not a rule.** Norms don't require enforcement — they're self-sustaining. Rules require enforcement, which creates friction. Frame the transition as "how we do it" rather than "what we're required to do."
+3. **The "bring it inside" rule is easier to enforce when it's a norm, not a rule.** Norms don't require enforcement — they're self-sustaining. Rules require enforcement, which creates friction. Frame the transition as "how we do it" rather than "what we're required to do."
 
 4. **Subwoofers and Bluetooth speakers with enhanced bass settings should go to the lowest bass setting when outdoors.** This single change reduces the audible impact on neighbors more than any other volume adjustment.
 

@@ -19,7 +19,7 @@ This guide covers what actually exists, what it actually costs, and makes the ca
 
 - [ ] If you're set on a hotel pool day pass, call the hotel's event or recreation department directly — the front desk often does not control day pass access and cannot process a group reservation
 - [ ] Ask explicitly: what is the maximum group size allowed, is there a minimum spend, and is the pool capacity affected by registered hotel guests
-- [ ] Budget $25-50 per person in day pass fees alone, before food and drinks
+- [ ] Budget $20-55 per person in day pass fees alone, before food and drinks
 - [ ] Factor in transportation: most hotels with quality pools are in the CBD or French Quarter, which may require rideshare for your whole group
 - [ ] If you're planning to make a full day of it (6+ hours at the pool), run the cost math against what a villa costs per person — see the comparison table below
 - [ ] Understand that hotel pools are shared with registered guests who always have priority — your day pass group can be displaced if the pool hits capacity
@@ -29,19 +29,19 @@ This guide covers what actually exists, what it actually costs, and makes the ca
 
 ## What the Hotel Pool Day Pass Market Actually Looks Like in NOLA
 
-New Orleans does not have a deeply developed hotel pool day pass market. This is partly because the city's tourism economy doesn't depend on it — most visitors aren't here to sit by the pool, they're here to eat and drink and hear music. A few exceptions exist, mostly at upscale downtown hotels, but the options are limited and the logistics for large groups are real.
+There are plenty of day passes in New Orleans. The city's tourism site listed about twenty pools selling them in June 2026, mostly from $20 to $55 a person, with The Roosevelt at the top at $65. Weekends usually cost more, and many are 21 and up. What's scarce is a pool that will hold space for your whole crew at once. The [pool party guide](/guides/villa-pool-party-guide/) compares six of them.
 
 **General characteristics of hotels that offer day passes:**
 
-- They tend to be larger properties in the CBD or downtown, with rooftop or elevated pools that photograph well
-- Day passes are priced per person, typically with a minimum spend on food and drinks that may or may not be credited against your bill
+- They range from big downtown hotels with rooftop pools to small neighborhood hotels and pool bars
+- Day passes are priced per person; ask whether there's a food and drink minimum for a group
 - They are designed for individual day guests or couples, not for groups of 15-25
 - Most have a stated capacity maximum that can be hit on busy days by registered hotel guests before your group arrives
-- Reservations are required — showing up with 20 people is not a workable strategy
+- Policies split: some want an online reservation, and others are walk-in only and won't hold spots for you. Either way, call before showing up with 20 people
 
 **What you won't find:**
 
-- A hotel pool that openly welcomes groups of 20+ as walk-in day guests
+- A guarantee that a walk-in pool will have room for all 20 of you
 - A pool day pass system designed to accommodate the dynamics of a 20-person group (splitting into sub-groups, running a tab together, managing check-in for staggered arrivals)
 - A hotel pool experience that replicates what a private villa pool offers in terms of autonomy, privacy, and flexibility
 
@@ -68,12 +68,12 @@ This is the math that usually ends the conversation.
 
 | Category | Hotel pool day pass (20 people) | Villa with private pool |
 |----------|-------------------------------|------------------------|
-| Per-person fee | $25-50 × 20 = $500-1,000 | Included in villa rate |
+| Per-person fee | $20-55 × 20 = $400-1,100 | Included in villa rate |
 | Food and drinks | Hotel pricing ($15-20/drink, $20+ entrées) | Bring your own, grocery store prices |
 | Transport | Rideshare for 20 ($80-150 each way) | Zero — you're already there |
 | Time at the pool | Limited by hotel policy and capacity | As long as you want |
 | Privacy | Shared with hotel guests | Completely private |
-| Noise/music | Hotel rules apply | Your call |
+| Noise/music | Hotel rules apply | House rules and city quiet hours apply |
 | Food options | Menu-limited | Whatever you source |
 | **Total daily cost** | **$700-1,500+ for 4-6 hours** | **Covered in villa nightly rate** |
 

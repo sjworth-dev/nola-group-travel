@@ -36,7 +36,7 @@ This is the most important decision for your bachelorette trip. Let's be direct 
 | Restaurant quality | Outstanding, neighborhood gems | Hit or miss, tourist markup |
 | Crowd age range | Mixed, skews local | All ages, heavy on tourists |
 | Walking ease | Yes — neighborhood bar-hopping works | Yes, but crowds make it slower |
-| Pool access | Private villa pools (varies by property) | Rooftop hotel pools (usually $60/day) |
+| Pool access | Private villa pools (varies by property) | Hotel pool day passes (often $20–50) |
 | Morning vibe | Quiet streets, coffee shops, bikes | Loud from morning, vomit cleanup crews |
 | Group coordination | Easy — everyone's at the same villa | Harder — hotels split people up |
 

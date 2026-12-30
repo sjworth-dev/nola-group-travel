@@ -192,7 +192,7 @@ Here's how to structure a day that actually uses the neighborhood rather than ju
 
 6. **Bacchanal is not optional.** For wine-drinking groups or groups that want a relaxed outdoor evening before Frenchmen Street, Bacchanal Wine is the perfect pre-game. Go early enough to actually get space in the courtyard.
 
-7. **The Marigny is a residential neighborhood with early-morning noise ordinances.** This is not the French Quarter. The residents sleep here. Treat the streets accordingly after midnight, especially on the residential blocks away from Frenchmen.
+7. **The Marigny is a residential neighborhood, and the city's quiet hours apply.** This is not the French Quarter. The residents sleep here. Treat the streets accordingly after midnight, especially on the residential blocks away from Frenchmen.
 
 ---
 

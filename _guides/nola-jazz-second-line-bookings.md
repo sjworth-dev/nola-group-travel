@@ -252,7 +252,7 @@ The afternoon format works better for groups that want the rest of the evening f
 
 3. **Don't try to manage the logistics yourself on the day of.** Designate one person as the logistics point of contact for the band. Everyone else just shows up, dances, and doesn't worry about anything. If you try to run the event and participate in it simultaneously, you'll be distracted for the whole second line.
 
-4. **Account for the sound when booking villa performances.** A 6-piece brass band in a residential Bywater block is loud. It's welcome. But check with your villa host about any noise ordinance considerations or neighbor context. This is almost never a problem — the culture of the neighborhoods where these villas sit accommodates live music — but confirm.
+4. **Account for the sound when booking villa performances.** A 6-piece brass band in a residential Bywater block is loud. It's welcome. But get your host's permission first, and book it for the afternoon or early evening. City rules for short-term rentals don't allow music that's plainly audible from the property line between 10pm and 8am, and a sousaphone is plainly audible from most places.
 
 5. **Video documentation matters.** Assign someone in the group to do nothing but film for the first five minutes. The start of a second line — the band kicks in, the group starts dancing, the parade moves — is the moment. If nobody's filming, you won't have it. Hire a photographer if the event warrants it.
 

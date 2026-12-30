@@ -20,7 +20,7 @@ Name the rotation before day one, and the hot tub becomes one of the best things
 - [ ] Check hot tub capacity at booking — most hold 6-8 comfortably; 10 is packed
 - [ ] Ask if the hot tub is heated year-round or seasonal (NOLA winters can be cool; summer hot tubs run warm enough to be uncomfortable in peak heat)
 - [ ] Establish a rotation norm before day one — loose is fine, explicit is necessary
-- [ ] Know the outdoor noise ordinance: 10pm in Bywater and the Lower Garden District
+- [ ] Know when outdoor music has to stop: 9pm Sunday through Thursday, 10pm Friday and Saturday
 - [ ] Designate the 9:45pm transition — music moves inside, hot tub crowd shifts or quiets
 - [ ] Check the water chemistry on arrival; if it looks cloudy or smells strongly, notify the property manager before anyone gets in
 - [ ] Rinse off before entering — especially after sunscreen-heavy pool days
@@ -107,7 +107,7 @@ NOLA mornings at a villa have a natural recovery window between 8am and 10am —
 
 ## The 10pm Outdoor Noise Rule
 
-In Bywater and the Lower Garden District — where most large group villas are located — outdoor amplified music has to be off or at very low volume by 10pm. This is the city noise ordinance for residential neighborhoods. It is enforced, and the violation path starts with neighbor complaints.
+In Bywater and the Lower Garden District — where most large group villas are located — 10pm is the outer limit. City rules for short-term rentals bar anything louder than conversation from 10pm to 8am. Speakers stop earlier on weeknights: the citywide quiet hours for amplified sound start at 9pm Sunday through Thursday. The [noise and neighbors guide](/guides/nola-group-noise-neighbors-villa-guide/) has both rules.
 
 The hot tub itself doesn't create noise problems. The hot tub crowd does.
 
@@ -117,7 +117,7 @@ This is not an argument to stop using the hot tub after 10pm. It's an argument t
 
 **The 10pm protocol:**
 
-- Music moves inside at 9:45pm — the hot tub crowd either comes in or stays outside quietly
+- Music moves inside at 9:45pm on Friday and Saturday, 8:45pm other nights — the hot tub crowd either comes in or stays outside quietly
 - Conversations in the hot tub after 10pm stay at conversation volume, not party volume
 - The jets are fine; it's the voices that carry
 

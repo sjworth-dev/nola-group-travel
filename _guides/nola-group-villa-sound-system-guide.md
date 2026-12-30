@@ -23,7 +23,7 @@ A whole crew at a villa has indoor and outdoor zones, a wide spread of taste, an
 - [ ] Build or curate a group playlist before the trip (Spotify collaborative playlist, Apple Music shared, etc.) — resolve the taste problem in advance, not mid-pool-day
 - [ ] Test speaker range and battery life before you need it; charge all Bluetooth speakers the night before each day
 - [ ] Know where the outdoor outlet is for a wired extension cable backup — heat kills Bluetooth batteries faster than expected in New Orleans summers
-- [ ] Set volume expectations in advance: outdoor daytime volume vs. outdoor evening (pre-10pm) vs. indoor evening
+- [ ] Set volume expectations in advance: outdoor daytime volume vs. outdoor evening (before the 9pm or 10pm cutoff) vs. indoor evening
 - [ ] Plan the indoor transition time — when the music moves from outdoor to indoor, and who manages it
 - [ ] One speaker per zone is better than one speaker turned up louder trying to cover the whole property
 
@@ -141,11 +141,11 @@ One person is the music lead per day — they set the baseline playlist and the 
 
 This is the specific transition moment that most groups handle badly.
 
-New Orleans has noise rules for outdoor amplified sound, and residential neighborhoods like Bywater and the Lower Garden District — where many big-group rentals sit — have neighbors who will call. Check the city's current rules and the house rules for your rental before you arrive, and treat a roughly 10pm outdoor cutoff as the safe assumption. Moving the music inside is not optional.
+New Orleans has noise rules for outdoor amplified sound, and residential neighborhoods like Bywater and the Lower Garden District — where many big-group rentals sit — have neighbors who will call. The working cutoff for outdoor music at a short-term rental is 9pm Sunday through Thursday and 10pm on Friday and Saturday. House rules can be stricter, so read yours before you arrive. Moving the music inside is not optional.
 
 Most groups discover this at 9:55pm, then scramble to move speakers and reconfigure everything. Treat the transition as a scheduled event, not an emergency. More on the neighbor side in the [noise and neighbors guide](/guides/nola-group-noise-neighbors-villa-guide/).
 
-**The transition protocol (built around a 10pm cutoff):**
+**The transition protocol (for a Friday or Saturday; start an hour earlier on other nights):**
 
 - At 9:30pm, the music lead starts transitioning. Lower outdoor volume slightly as a signal.
 - At 9:45pm: Move or disconnect the outdoor speakers. The music continues on indoor speakers, which are already set up and ready.

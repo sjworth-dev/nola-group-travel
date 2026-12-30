@@ -133,7 +133,7 @@ One dinner should be *the* dinner. For a big group that means a private room or 
 
 **Classic NOLA:** French Quarter walking tour · [cemetery tour](/guides/nola-group-cemetery-tour-guide/) · Steamboat Natchez cruise · [haunted history tour](/guides/nola-group-ghost-tour-booking-guide/)
 
-**Pool:** The Country Club (reserve a cabana) · your own rental — if the house has a pool, the day plans itself
+**Pool:** The Country Club ($20 day pass, 21+, walk-in only for the pool) · your own rental — if the house has a pool, the day plans itself
 
 **Pampering:** [Spa day](/guides/nola-bachelorette-spa-day/) (Belladonna on Magazine Street is the long-running name) · group mani-pedis (book ahead — salons need to staff for a crowd) · group blowouts the morning of the big dinner
 
