@@ -89,7 +89,7 @@ Anchor points, not a schedule. Three commitments a day; New Orleans fills the re
 ### Day 2: The Main Event
 
 - **8:00am** — The activity: golf (tee times below), a fishing charter fleet, or the airboat swamp tour ([the deep-dive](/guides/nola-group-airboat-deep-dive-guide/) says bring sunglasses and a sense of humor)
-- **1:00pm** — Back to the house. Pool, grill, pre-game.
+- **1:00pm** — Back to the house. Pool, grill, pre-game. Check the house rules before anyone hires a DJ; the [pool party guide](/guides/villa-pool-party-guide/) has the questions to ask.
 - **3:00pm** — Nap window. Enforce it. The nap is the difference between a legendary Saturday night and a 10pm casualty. (The [day-drinking playbook](/guides/nola-day-drinking-guide/) builds the whole day around this reset.)
 - **7:30pm** — *The* dinner (below). One good group photo before, not after.
 - **10:00pm** — The Bourbon Street lap (once, ironically, get it out of the system) then Frenchmen for the real music

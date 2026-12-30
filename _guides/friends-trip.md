@@ -158,7 +158,7 @@ The whole point is being together. You need one rental, not scattered hotel room
 
 | Activity | What it is |
 |----------|------------|
-| Pool day | Your rental, no reservations needed |
+| Pool day | Your rental, no reservations needed (louder version: the [pool party guide](/guides/villa-pool-party-guide/)) |
 | Bacchanal Wine | Wine garden with live jazz |
 | Spa day | Belladonna, NOLA Bliss |
 | Magazine Street | Shopping, eating, wandering |

@@ -32,7 +32,7 @@ New Orleans is perfect for this. It's celebratory by nature—a city that knows 
 **Focus:** Big nights out, pool parties, doing all the things you "won't be able to do at 40" (you will).
 
 **Key activities:**
-- Pool day at the house or The Country Club
+- [Pool party](/guides/villa-pool-party-guide/) at the house, or day passes at The Country Club
 - Big dinner (Commander's Palace if you want fancy)
 - Frenchmen Street until late
 - Beignets at Café Du Monde before it closes (midnight on weekends, 11 PM otherwise)

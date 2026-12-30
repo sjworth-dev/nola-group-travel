@@ -76,7 +76,7 @@ At full headcount, you need a restaurant with either a private space or a dedica
 |---|---|
 | Atchafalaya | Known for its bloody marys and patio; ask about group seating |
 | Brennan's | Classic New Orleans brunch with tableside bananas Foster; ask about private dining |
-| The Country Club | Pool, brunch and bar in one; ask about group bookings; less formal than Brennan's |
+| The Country Club | Pool, brunch and bar in one; the pool is walk-in only, so book the brunch and read the [pool party guide](/guides/villa-pool-party-guide/) for the rest; less formal than Brennan's |
 | Commander's Palace | The special-occasion pick; call about group minimums and dress code |
 | Willa Jean | Bakery-forward, Central Business District; casual; call about group seating |
 
