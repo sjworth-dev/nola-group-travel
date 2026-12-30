@@ -189,7 +189,7 @@ Worth knowing:
 - **Funky Monkey** — vintage clothing and costumes
 - **Trashy Diva** — New Orleans-based brand, kitschy vintage style
 - **Magazine Street boutiques** — a string of local shops and local designers
-- **Flea Market on the French Market** — cheap costume jewelry, vintage finds, local crafts (closer to the French Quarter)
+- **The flea market at the French Market** — cheap costume jewelry, vintage finds, local crafts (closer to the French Quarter)
 
 For a Bywater bachelorette group, an Uber to the Uptown end of Magazine Street and a slow shop/walk back south is a great afternoon structure — roughly 2-3 miles of good shopping with cafés and lunch spots along the way.
 

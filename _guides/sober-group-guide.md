@@ -97,7 +97,7 @@ The Spotted Cat, d.b.a., and Snug Harbor are all venues where the serious music 
 | Venue | Style | Notes |
 |-------|-------|-------|
 | Frenchmen Street (3-4 clubs) | Jazz, brass band, funk, blues | Free or low cover, walk outside freely |
-| Preservation Hall | Traditional jazz | 45-min sets, no standing, all-ages |
+| Preservation Hall | Traditional jazz | 45-min sets, seated or standing tickets, all-ages |
 | Tipitina's | Funk, R&B, local legends | Shows start late, check calendar |
 | Snug Harbor | Jazz | More listening room than dance bar |
 | Rock 'n' Bowl | Zydeco, bowling | Genuinely fun for all types |
