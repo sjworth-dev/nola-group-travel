@@ -19,7 +19,7 @@ Here's what to know. For the full picture of dates, parade routes, and logistics
 
 ## Quick Checklist
 
-- [ ] Research which parades are rolling on the days you're in town — Mardi Gras season starts the Friday before and runs through Fat Tuesday, with different krewes rolling on each day
+- [ ] Research which parades are rolling on the days you're in town — the big parades start about a week and a half before Fat Tuesday, with different krewes rolling on each day
 - [ ] Identify the parade route for the krewes you want to see and decide whether to watch on St. Charles, Canal Street, or a side street
 - [ ] Claim neutral ground (the median) before the parade starts — the best positioning is gone 45 minutes before first float
 - [ ] Designate kids (if you have any) as the group's secret weapon — see why below
@@ -76,7 +76,7 @@ Not all Mardi Gras parades throw the same quality of goods. The general rule: th
 
 The general ranking: Uptown route parades on St. Charles have the best combination of throw quality, crowd atmosphere, and visual experience. Canal Street parades are more accessible and have more space. The most prestigious krewes roll in the final days — Saturday before Fat Tuesday through Mardi Gras day itself.
 
-**The insider move:** Zulu on Mardi Gras morning is the parade that New Orleanians themselves prioritize. Zulu's hand-painted coconuts are among the most coveted throws in all of Mardi Gras. You won't catch one unless you're in a great spot, in costume, calling for it. But if you do, it's the bead catch of the trip.
+**The insider move:** Zulu on Mardi Gras morning is the parade that New Orleanians themselves prioritize. Zulu's hand-painted coconuts are among the most coveted throws in all of Mardi Gras. You don't catch one, though. The club's rule is that coconuts are handed down, not thrown, so get close to the float, make eye contact, and ask. Stand on Jackson Avenue or on St. Charles below Jackson, because Zulu never passes the blocks farther uptown.
 
 ---
 

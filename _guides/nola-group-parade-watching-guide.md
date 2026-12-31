@@ -66,7 +66,7 @@ The parade ladder, a stepladder with a seat bolted to the top, is a local tradit
 
 A group of adults doesn't need one. If you're bringing children, borrowing or buying one is worth considering; the [kids and families guide](/guides/kids-families-guide/) covers the rest of a parade day with small people.
 
-Know that the city regulates all of this: ladders have to sit back from the curb, and roping off public ground, parking a tent on it, or staking a claim days ahead is restricted. The specifics get revised, so check the city's current-year parade rules before you plan an encampment. The local etiquette is simpler than the ordinance: take the space you need, not the block.
+Know that the city regulates all of this. Nothing goes down more than four hours before a parade. Ladders can't be taller than six feet and have to stand at least six feet back from the curb. Tents, ropes, open flames, and upholstered furniture are out. The council toughened the penalties for 2027, so check the current rules before you plan an encampment. The local etiquette is simpler than the ordinance: take the space you need, not the block.
 
 ---
 
@@ -84,7 +84,7 @@ The famous ones (Muses, Endymion, Bacchus, Orpheus, Zulu, Rex) are full producti
 | Early walking parades | Mid-to-late January | Chewbacchus, Krewe du Vieux; Marigny and Quarter |
 | First big parade weekend | January 29–31 | First full weekend on the St. Charles route |
 | Main week | February 3–8 | Muses through the superkrewes and Lundi Gras |
-| Mardi Gras Day | Tuesday, February 9 | Zulu, then Rex |
+| Mardi Gras Day | Tuesday, February 9 | Zulu, then Rex; both pass only on St. Charles from Jackson down |
 
 Individual parade times and routes are set by the krewes and the city each year. Confirm them on official sources the week of.
 

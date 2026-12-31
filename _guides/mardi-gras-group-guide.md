@@ -68,9 +68,9 @@ St. Charles Avenue is the premier viewing spot. Two miles of oak-canopied boulev
 
 | Location | Pros | Cons |
 |----------|------|------|
-| Napoleon Ave (parade start) | Floats haven't run out of throws yet | Far Uptown, harder to get to |
-| Louisiana Ave / Magazine intersection | Central, multiple routes nearby | Gets very packed on superkrewe nights |
-| Jackson Ave | Good density, accessible | Still crowded on peak nights |
+| Napoleon Ave (near the start) | Floats haven't run out of throws yet | Far Uptown, harder to get to; Zulu doesn't come this way |
+| Louisiana Ave | Central, plenty of neutral ground | Gets very packed on superkrewe nights; no Zulu here either |
+| Jackson Ave and below | Zulu joins St. Charles here, so you get both Fat Tuesday parades | Crowded on peak nights |
 | Harmony Circle (formerly Lee Circle) | Near end of route, city view | Parade winds down here |
 | Canal Street | Downtown, classic, energy is high | Most crowded spot on the route |
 
@@ -104,9 +104,9 @@ Uber and Lyft operate during Mardi Gras but with major caveats:
 
 ### The Streetcar
 
-The St. Charles Streetcar runs through the heart of the parade action. It's slow, it stops during parade closures, but it works — and it doesn't surge price. For $1.25, a group can get along the parade route without fighting for rideshare. The [getting-around guide](/guides/transportation-guide/) has the lines, passes, and walking times.
+Don't build a parade plan around it. The St. Charles line runs down the same avenue as the parades, so service gets cut back or replaced by buses. In 2026 the city suspended the St. Charles and Canal lines from the Thursday before Mardi Gras, ran buses instead, and restored normal service on Ash Wednesday.
 
-That said: streetcars get very crowded during peak periods. For a group of 20, it's not always practical.
+Check RTA's Mardi Gras page the week of your trip. Outside the parade stretch, the [getting-around guide](/guides/transportation-guide/) has the lines, passes, and walking times.
 
 ### Walking Is the Strategy
 
@@ -116,7 +116,7 @@ The groups who navigate Mardi Gras best are the ones who walk everywhere. Book a
 
 Once the group hits double digits, chartering a party bus or van is worth considering — especially for airport transfers and for moving the group to and from events on non-parade-closure streets. Several local charter companies operate specifically for Mardi Gras. Book these months in advance; they sell out. The [rideshare and ground transport guide](/guides/nola-group-ride-share-master-guide/) covers the charter-vs-rideshare math and MSY airport pickup strategy for staggered arrivals in more detail.
 
-Getting the group out after a parade ends is its own logistics problem — thousands of people hit the sidewalks at once. The [festival exit strategy guide](/guides/nola-group-festival-exit-strategy-guide/) covers pickup zones and timing for exactly this kind of crowd surge, built for Jazz Fest and Voodoo Fest but just as applicable the moment Bacchus or Endymion wraps.
+Getting the group out after a parade ends is its own logistics problem — thousands of people hit the sidewalks at once. The [festival exit strategy guide](/guides/nola-group-festival-exit-strategy-guide/) covers pickup zones and timing for exactly this kind of crowd surge, built for Jazz Fest but just as applicable the moment Bacchus or Endymion wraps.
 
 ---
 
@@ -170,7 +170,7 @@ Krewe of Proteus rolls in the evening, followed by the Krewe of Orpheus — one 
 
 ### Fat Tuesday (Feb 9, 2027)
 
-The main event. Starts early — Zulu rolls in the morning (historically significant; do some reading before you go), Rex follows on St. Charles Avenue. The truck floats run all day, featuring neighborhood krewes with more chaotic energy. The French Quarter is its own thing all day. The [Fat Tuesday guide](/guides/nola-group-mardi-gras-day-guide/) goes deeper on just this one day if the rest of the season isn't the priority.
+The main event. Starts early — Zulu rolls in the morning (historically significant; do some reading before you go) and only joins St. Charles at Jackson Avenue. Rex follows, coming down from Napoleon. The truck floats run all day, featuring neighborhood krewes with more chaotic energy. The French Quarter is its own thing all day. The [Fat Tuesday guide](/guides/nola-group-mardi-gras-day-guide/) goes deeper on just this one day if the rest of the season isn't the priority.
 
 By mid-afternoon, most of the organized parades are done. The city shifts into open party mode. Everyone is in costume. At midnight, the police begin clearing Bourbon Street.
 
