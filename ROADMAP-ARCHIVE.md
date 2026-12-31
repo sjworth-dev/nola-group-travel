@@ -4,6 +4,7 @@ Append-only history. The live ROADMAP.md keeps only the current backlog; every c
 
 ## Done
 
+- 2026-12-30 — `_guides/nola-group-mardi-gras-day-guide.md` (refresh)
 - 2026-12-30 — `_guides/nola-bachelorette-party-themes.md` (refresh)
 - 2026-12-29 — `_guides/villa-pool-party-guide.md` (refresh)
 - 2026-12-29 — `_guides/nola-swamp-tour-guide.md` (refresh)
@@ -2821,3 +2822,10 @@ Append-only history. The live ROADMAP.md keeps only the current backlog; every c
 2026-12-30 14:03 UTC — seo: interlink `bachelorette-party.md`, `bachelorette-weekend.md`, `bachelorette-itinerary-bywater.md`, `nola-group-packing-by-group-type.md`, `nola-group-new-orleans-vs-nashville-guide.md`, `nola-group-private-second-line-vs-public-guide.md` → themes guide. Body only.
 2026-12-30 14:03 UTC — fix: property balance sweep — no-op; remaining Castleday/Syd hits are one neutral mention each on bywater, bywater-deep-dive, lower-garden-district, plus the where-to-stay field page.
 2026-12-30 14:03 UTC — backlog: no active items added. For a human: (1) The $600 decor package and $125–150/hour tarot rates are marketplace listings and may move. (2) Costume shops come from a January 2026 Where Y'at roundup; none was confirmed open directly. (3) The Country Club and Historic Voodoo Museum sites blocked the check, so brunch details rest on neworleans.com (Feb 2026), search results, and the site's own bachelorette-weekend guide. Jekyll isn't installed in the run environment, so pages were link-checked but not built. Next oldest: `nola-group-mardi-gras-day-guide.md` (2026-08-23, tied with three others).
+
+2026-12-31 02:03 UTC — note: `## Up Next` empty, so no new page (human-gated; ROADMAP.md governs over the runner prompt's new-page/backlog instruction). Refresh queue fully checked, oldest-dated fallback used.
+2026-12-31 02:03 UTC — expand: refresh `nola-group-mardi-gras-day-guide.md` (oldest, 2026-08-23, tied) — rebuilt around an Uptown-or-downtown choice. Corrected a major error: the old page sent groups to St. Charles between Jackson and Napoleon for Zulu, which doesn't pass there. Also corrected the Rex route, the Zulu/Rex "meeting of the courts" claim (it's Rex and Comus, at night), and the coconut advice. Added the four-hour setup rule, 2027 penalties, transit suspensions, St. Anne, Bourbon Street Awards. New title/description.
+2026-12-31 02:03 UTC — fix: `mardi-gras-group-guide.md` (streetcar service, viewing-spot table, Zulu route), `nola-group-bead-throwing-etiquette-guide.md` (coconuts are handed down; season start), `nola-group-parade-watching-guide.md` (setup rules, where both parades pass).
+2026-12-31 02:03 UTC — seo: interlink `lgbtq-group-guide.md`, `nola-group-mardi-gras-indian-culture-guide.md`, `nola-group-krewe-du-vieux-guide.md`, `group-check-in-check-out-guide.md`, `nola-group-open-container-law-guide.md`, `nola-group-best-time-to-visit-guide.md` → Mardi Gras Day guide. Body only.
+2026-12-31 02:03 UTC — fix: property balance sweep — no-op; remaining Castleday/Syd hits are one neutral mention each on bywater, bywater-deep-dive, lower-garden-district, plus the where-to-stay field page.
+2026-12-31 02:03 UTC — backlog: no active items added. For a human: (1) 2027 Zulu and Rex times and routes come from mardigrasneworleans.com; recheck against the city's schedule in January. (2) Reports disagree on the new maximum fine ($1,000 per Axios, $2,000 per Fox 8 and Gambit), so no figure was published. (3) St. Anne, Bourbon Street Awards, and Skull and Bone Gang times are from 2026 or earlier listings. (4) `events.md` still leads with 2026 Carnival dates. Jekyll isn't installed in the run environment, so pages were link-checked but not built. Next oldest: `nola-group-new-orleans-vs-atlanta-guide.md` (2026-08-23, tied with two others).
