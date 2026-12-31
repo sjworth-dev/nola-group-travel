@@ -1,181 +1,189 @@
 ---
-title: "Mardi Gras Day Guide for Large Groups in New Orleans"
-description: "Fat Tuesday at full headcount: the Zulu and Rex parade routes and timing, navigating the streets with the whole crew, the St. Charles neutral ground strategy, managing the late-afternoon stretch, and what actually happens at midnight when the city goes quiet."
+title: "Mardi Gras Day 2027 in New Orleans: The Fat Tuesday Plan"
+description: "Watch Zulu and Rex from St. Charles below Jackson Avenue, or skip both and costume downtown. An hour-by-hour Fat Tuesday plan for February 9, 2027."
 category: "Festivals & Events"
 card_title: "Mardi Gras Day (Fat Tuesday)"
-card_description: "Zulu and Rex parade timing, the St. Charles neutral ground strategy for the whole crew, the post-parade afternoon drift, and what happens at midnight when the city goes quiet."
-date: 2026-08-23
+card_description: "Two good ways to spend Fat Tuesday, the one stretch of St. Charles that gets both parades, and what really happens at midnight."
+date: 2026-12-30
 ---
 
-Mardi Gras Day is the best day and the hardest day. It is the culmination of a two-week season that has been building since January 6th — weeks of parades, parties, and costume escalation — and it arrives on a Tuesday when the entire city has been operating on whatever sleep is left after the weekend.
+**The short answer:** Mardi Gras Day is Tuesday, February 9, 2027, and you have to choose between two good versions of it. Go Uptown for the big parades, Zulu and then Rex. Or stay downtown for the costumes, where the people in the street are the parade.
 
-At full headcount, Fat Tuesday requires more advance planning than any other day of the season. The parades overlap. The crowds are at their peak. Movement is slow. People get separated. And none of the normal logistics — rideshares, restaurant reservations, any of it — behave the way they do on a normal day.
+For a first Mardi Gras, go Uptown, and stand on St. Charles Avenue **between Jackson Avenue and Canal Street**. That's the stretch where both parades pass. Set up farther uptown and you'll get Rex, a nice oak tree, and no Zulu at all.
 
-But done right, Mardi Gras Day is unlike anything else a group can experience in this city or anywhere else. The Zulu parade is one of the most significant parades in the city's history. The Rex parade is the city's formal carnival king. The streets of the Garden District and Uptown on Fat Tuesday morning have a collective energy that takes about 20 minutes to describe accurately and is better experienced than described.
+If you've already seen a week of floats, go downtown. And if you try to do all of it with twenty people, you'll mostly see the backs of other people.
 
-This guide is the logistics brief for the day itself. If you're still working out the rest of the [Mardi Gras season](/guides/mardi-gras-group-guide/) — which weekend to arrive, which parades matter before Fat Tuesday — start there and come back here for the day-of plan.
+This page covers the one day. The [Mardi Gras group guide](/guides/mardi-gras-group-guide/) covers the trip around it.
 
 ---
 
 ## Quick Checklist
 
-- [ ] Costumes finalized by Monday evening — last-minute costume sourcing on Fat Tuesday is not a strategy
-- [ ] Pick a viewing spot and stake it out early — the St. Charles neutral ground fills by 8am for Zulu
-- [ ] Have a rally point for if the group gets separated — a specific address or landmark, not "near the parades"
-- [ ] Designate one or two group members to carry extra water and snacks — the group will not leave a parade spot to find food and no one should be surprised by this
-- [ ] Walk-around cups start at the villa, not the parade route — have a batch cocktail ready for 7-8am when the group is costuming up
-- [ ] No rideshares during peak parade hours (roughly 8am–3pm) on St. Charles — the parade routes are closed to vehicles; plan to walk or accept the walk
-- [ ] Have a clear plan for the 3pm–6pm window — the parades end, the streets remain crowded, and the group needs a destination or the energy dissipates
-- [ ] Know when and where Ash Wednesday begins — midnight is when the city transitions; the formal end is not an event, it just stops
+- [ ] Vote on Uptown or downtown before the trip, not on the sidewalk
+- [ ] Check the official parade schedule the week of, and again that morning
+- [ ] Work out which side of St. Charles your beds are on, and watch from that side
+- [ ] Buy groceries by Sunday
+- [ ] Lay out costumes Monday night, with a warm layer under them
+- [ ] Pack plastic cups; opened glass and opened cans aren't allowed near the route
+- [ ] Pick one meeting corner and two check-in times
+- [ ] Solve bathrooms before you solve cocktails
+- [ ] Plan to walk everywhere, all day
 
 ---
 
-## The Two Parades: What You're Actually Watching
+## Uptown or Downtown?
 
-### Zulu
+| | Uptown: Zulu and Rex | Downtown: costumes |
+|---|---|---|
+| What it is | Floats, marching bands, throws | Walking groups, homemade costumes, brass bands |
+| Where | St. Charles Avenue | Bywater, Marigny, French Quarter |
+| Starts | Zulu 8am, Rex 10:30am | Around 9 or 10am, loosely |
+| Costume | Welcome | Expected |
+| Kids | Yes | Your call; the Quarter gets adult |
+| Keeping everyone together | Easier: you stay put | Hard: everything moves |
+| Pick it if | It's your first one | You've done parades and own a glue gun |
 
-The Krewe of Zulu is one of the most historically significant krewes in New Orleans Mardi Gras history. Founded in 1909 by Black working-class men in New Orleans as a direct parody of the white-dominated carnival establishment, Zulu has evolved into one of the largest and most celebrated parades in the city.
-
-The Zulu coconut is the most sought-after throw in all of Mardi Gras. Unlike plastic beads, which are manufactured by the ton, Zulu coconuts are hand-decorated by krewe members and individually thrown or handed to specific spectators. They are not thrown randomly into a crowd. They are selected. Getting a Zulu coconut is considered one of the highest honors of the Mardi Gras season.
-
-**Route:** Zulu begins in the Tremé neighborhood and rolls along Jackson Avenue, turns onto St. Charles Avenue, and ends in the CBD near Canal Street. The parade starts at approximately 8am and typically reaches St. Charles between 9 and 10am depending on year and conditions.
-
-**What makes it worth the early start:** The Zulu parade has floats, a marching band, and the specific energy of a krewe whose history gives the parade its weight. The music is different from other parades. The crowd that lines Zulu is different — more local, more aware of what it is watching, more invested in the coconut throws.
-
-### Rex
-
-Rex is the official carnival king of New Orleans. The Rex parade is the most formal, the most traditional, and in the structural sense of Mardi Gras history, the most significant. Rex rolls on the same general route as Zulu — St. Charles, turning toward the CBD — but starts later, typically around 10am.
-
-**Route:** Rex begins on Tchoupitoulas Street in the Warehouse District area, moves to St. Charles, rolls Uptown and back, and finishes in the CBD.
-
-**What Rex looks like:** Rex is a traditional carnival parade. Large floats, heavily costumed riders, the Rex court (the king, queen, and court of the official carnival season). The throws are beads, doubloons, Rex-branded items. The Zulu coconut is the most prized; the Rex doubloon is the most traditional carnival collectible.
-
-**The overlap:** For several years, Zulu and Rex have been timed so that they meet at a specific point — historically near the intersection at St. Charles and Canal — in what is called the meeting of the courts, where the Rex king toasts the Zulu king. This is a historically meaningful moment and worth positioning for if your group is interested in the formal carnival tradition rather than just the spectacle.
+**Doing both** is possible with a small, fast crew. Watch Zulu near the downtown end of St. Charles, skip Rex, and walk to the Quarter. At full headcount, split up and meet for dinner. Nobody will be offended, and both halves will claim they won.
 
 ---
 
-## The St. Charles Neutral Ground Strategy
+## The Uptown Plan: Zulu and Rex
 
-The "neutral ground" is what New Orleanians call the median strip running down the center of St. Charles Avenue. On Mardi Gras Day, the neutral ground along St. Charles between Jackson Avenue and Napoleon Avenue is the premium viewing location.
+Times and routes below are the ones listed for 2027 as of late December. Confirm them close to the day.
 
-Here is why it works when the group is at full headcount:
+| Parade | Listed start | Route |
+|---|---|---|
+| Zulu | 8:00am, Jackson and S. Claiborne | Jackson to St. Charles, downtown to Canal, then Basin and Orleans to Broad |
+| Rex | 10:30am, Napoleon and S. Claiborne | Napoleon to St. Charles, downtown to Canal, then toward the river |
+| Elks and Crescent City truck parades | Right behind Rex, as in 2026 | The St. Charles route |
 
-**Space:** The neutral ground is wide enough to set up a cluster of 20 people without blocking anyone's view. On the sidewalks flanking the avenue, a group of 20 becomes a crowd management problem. On the neutral ground, 20 people is a normal-sized cluster.
+Those are the times the first float moves, not when it reaches you. They also slip. Zulu started about an hour late in 2026, and bad weather shortened the routes in 2025.
 
-**Sight lines:** Floats come from both directions (Zulu and Rex parade in the same direction, but after Rex the route continues), so you can see the parade coming from a distance and position accordingly.
+### Where to Stand
 
-**Access:** The neutral ground is public space. You claim your spot by arriving before the crowd does.
+- **For both parades:** St. Charles from Jackson down to Canal. A few blocks below Jackson is the sweet spot, since the corner itself jams up.
+- **For Zulu only:** Jackson Avenue, near the start. Riders still have full loads.
+- **For Rex with shade and small children:** St. Charles between Napoleon and Jackson, the traditional family stretch.
+- **For a guaranteed seat:** ticketed grandstands on the downtown end. They're worth pricing if someone in your group can't stand for five hours.
 
-**When to claim it:** For Zulu, arrive by 8am if you want a solid neutral ground position between Jackson and Napoleon. By 9am, the premium spots are claimed. By 10am, the whole avenue is dense.
+The neutral ground, which is the grassy median, has the most room for a big group. The [parade watching guide](/guides/nola-group-parade-watching-guide/) covers sides, bathrooms, and what to pack.
 
-**What to bring:** Folding camp chairs, a cooler, water, whatever food the group is carrying. On the neutral ground, you are committed to your spot for at least two to three hours. There are no bars on the neutral ground. Pack plastic cups too, since [opened cans and glass aren't allowed near the route](/guides/nola-group-open-container-law-guide/). Plan accordingly — the [parade watching guide](/guides/nola-group-parade-watching-guide/) has the full packing list and the bathroom plan.
+### The Setup Rules
 
-**The costume situation:** Groups in matching costumes become visible landmarks in a crowd. This is not vanity — it is logistics. A group of 20 in matching purple and gold suits is findable in a crowd of 50,000 in a way that 20 people in street clothes is not. The costume serves a coordination function on Mardi Gras Day.
+The city lets you set up **no earlier than four hours before a parade**. For Zulu that means 4am, which is a real time and people will use it.
 
----
+Ladders have to be six feet or shorter and stand at least six feet back from the curb. Tents, ropes, grills, and upholstered furniture are banned. So are pets and unattended coolers. The council toughened the penalties for 2027, and some violations are now misdemeanors. A tarp isn't worth a court date.
 
-## Moving 20 People Through the Streets
+### About the Coconut
 
-This is the central challenge of Mardi Gras Day for large groups.
+Zulu's hand-decorated coconut is the best thing you can bring home from Carnival. The club's rule is that coconuts are **handed down, not thrown**, so stop waiting for one to fly at you. Get close to the float when it stops, make eye contact, and ask nicely.
 
-The streets in the parade zones are dense. Pedestrian movement is slow. Normal navigation assumptions — that a group of 20 can walk four blocks in five minutes — do not hold. Plan every transit for three to four times the duration it would take on a normal day.
+Zulu is also more than its coconut. The club grew out of Black working men's groups and benevolent societies in the early 1900s, and its members first paraded as Zulu in 1909. Read a little before you go.
 
-**The single-file technique:** When moving through a crowd, the group should be in a loose column, not a cluster. A cluster of 20 people moving through a dense crowd is a wedge — it pushes against the crowd's direction and creates friction. A column of 20 moves through small gaps. Designate a front and back — two people the group watches and follows.
+### About Rex
 
-**The rally point system:** Before leaving the villa, establish one physical rally point and a time. "If we lose each other, we meet at the corner of St. Charles and Jackson at noon." Do not try to navigate 20 people back together via text in a crowd with poor cell service (Fat Tuesday cell service in the parade zone is notoriously unreliable as towers get overloaded). The rally point is the fallback when phones fail.
-
-**Cell service reality:** From approximately 9am to 3pm on Fat Tuesday in the parade zones, cell service is degraded. Text messages delay. Calls drop. Group chats update slowly. The group needs a physical coordination system — the rally point, the matching costumes, the agreed-upon schedule — because digital coordination cannot be relied on.
-
-**Avoid trying to leave and return.** If your group claims a spot on the neutral ground, do not plan to leave and return to the same spot. It will not be there when you get back. The parade zone is not a venue with a will-call window. It is a public street that fills from one end and does not empty until the parades are over.
-
----
-
-## The Timeline
-
-This is the approximate structure of Fat Tuesday for a group based in a Bywater or Lower Garden District villa.
-
-**6:30–7am:** Wake-up. The group that wants the Zulu position needs to be moving by 7:30am at the latest. This means costumes are done — or at minimum assembled — before 7am. Have coffee and the first batch cocktail of the day ready.
-
-**7:30–8am:** Walk or rideshare to the St. Charles neutral ground between Jackson and Napoleon. Rideshare is still possible this early; by 8:30am the parade route closures and crowd density make vehicle movement impractical.
-
-**8–9am:** Claim the neutral ground position. Settle in. The Zulu parade is rolling in the Tremé; it will reach St. Charles between 9 and 10am. This window is for camp setup, drinks, and watching the neighborhood fill around you.
-
-**9am–noon:** Zulu rolls. Rex follows. This is the peak of the day. The floats, the music, the throws, the crowd. For two to three hours, the neutral ground is all there is.
-
-**Noon–2pm:** Post-Rex drift. The formal parades have passed. The street is still dense. The city is still going. This is the window where groups make the most varied choices: some keep parading on foot through the streets of the Garden District and Uptown, where neighborhood parties are still going from the morning. Some find a bar that is open. Some transition back toward the villa. The group typically does not stay together in this window, and it should not be expected to.
-
-**2–5pm:** The middle of the afternoon is the gentler part of the day. The worst of the crowd has thinned. The parades are done. The city is in a suspended state — still in costume, still celebratory, but the urgency of the morning is gone. This is when the garden district neighborhood parties reach their second wave, and when the Bywater and Marigny begin coming alive with their own celebrations.
-
-**5–8pm:** The transition to evening. Groups that have been on the streets since 8am are finding their physical limits. The villa is the right call for 5-6pm: come back, change, sit down, eat something real. The city continues without anyone's help.
-
-**8pm–midnight:** The French Quarter on Mardi Gras night is its own experience. The costuming gets more extreme. Bourbon Street is at maximum density. The neighborhood streets around the Quarter — Esplanade, Rampart, Dauphine — have their own energy. The group that has paced the day well has something left for this window. The group that did not has already turned in.
-
-**Midnight:** The police clear Bourbon Street and the formal carnival season ends. It happens literally at midnight. The city goes quiet in a way that is specific to this night — a collective exhale after weeks of the season. If your group is on or near Bourbon at midnight, this is worth experiencing. It does not require staying until midnight; you are there or you are not. But if you make it to midnight, the transition from the maximum noise of Fat Tuesday to the sudden quiet of Ash Wednesday is one of the most NOLA-specific moments the calendar produces.
+Rex has paraded since 1872 and calls himself the King of Carnival. It's the old-school one: painted floats, masked riders, and a giant white bull called the Boeuf Gras. Rex introduced the parade doubloon in 1960, so that's the souvenir to chase. It also fits in a carry-on, unlike the bull.
 
 ---
 
-## The Post-Parade Afternoon
+## The Downtown Plan: Be the Parade
 
-The 3pm to 6pm window is where group trips lose coherence on Mardi Gras Day, and it is manageable with advance planning.
+There's no curb to claim here. You dress up, walk out the door, and join in.
 
-After the parades pass, the immediate question is: what next? The crowds are still dense. The stores are closed. The restaurant reservations that exist are for groups of four, not groups of 20. The bars are open, but moving 20 people into a bar that is already at capacity is not comfortable.
+1. **The Society of St. Anne** is the heart of it. This loose, gorgeous costume parade gathers in the Bywater, usually around 9 or 10am, and drifts through the Marigny into the Quarter. It has no floats and no hurry. Join behind it, leave the band some room, and don't stop in the middle of it to take a picture.
+2. **The Bourbon Street Awards** are the big costume contest, with drag that took months to build. In 2026 it began at noon at St. Ann and Dauphine. The location has moved before, so check. The [LGBTQ+ group guide](/guides/lgbtq-group-guide/) covers that corner of the Quarter.
+3. **Frenchmen Street** fills through the afternoon with costumes and brass bands. It's a better place to end up than Bourbon.
 
-**The options:**
+**Costumes aren't optional here.** You don't need a good one. You need one. The [costume guide](/guides/nola-group-mardi-gras-costume-guide/) has ideas that survive a full day.
 
-**Villa return + cook.** This is the best call for groups that started early. Come back to the villa by 3pm, change out of costumes, make food, sit in the courtyard. The afternoon rest means everyone has energy for the evening.
+### If You Can Get Up Before Dawn
 
-**Neighborhood walking.** The Garden District and Uptown neighborhoods on Mardi Gras afternoon have a specific quality — the formal parade is over but the neighborhood is still celebrating, with house parties spilling onto stoops, music from open windows, people in elaborate costumes walking through residential streets. The group that does not need a destination can walk this for two hours and find something at every block.
+The **North Side Skull and Bone Gang** wakes up Tremé on Mardi Gras morning, dressed as skeletons and knocking on doors to remind people that life is short. In 2026 they were listed for 5am. Take two or three people who really want to be there.
 
-**Frenchmen Street.** By 3-4pm, Frenchmen Street in the Marigny is beginning to build toward its Fat Tuesday peak. The bars are open, bands are setting up, and the density is manageable compared to the French Quarter. For groups that want to keep going in the afternoon, Frenchmen is the move.
+Black Masking Indians also come out in their neighborhoods that day in hand-sewn suits. There's no schedule and no viewing area. The [Mardi Gras Indian culture guide](/guides/nola-group-mardi-gras-indian-culture-guide/) explains how to watch without being in the way.
 
-**The Bywater.** Similar to Frenchmen in character — neighborhood scale, local energy, not tourist-managed.
+Both are neighborhood traditions, not attractions. A group of twenty showing up together changes the thing you came to see.
 
-**What does not work:** Trying to get 20 people into a French Quarter bar at 4pm on Fat Tuesday for a sit-down situation. The logistics do not cooperate. The quarter is at maximum density and bars are full. Save the French Quarter push for the evening when some of the crowd has cycled out.
+---
+
+## Hour by Hour
+
+| Time | Uptown crew | Downtown crew |
+|---|---|---|
+| 6:00am | Coffee, eggs, costumes | Asleep |
+| 7:00am | Walk to the route and set up | Coffee, glue gun |
+| 8:00am | Zulu starts rolling; wait for it | Real breakfast, group photo |
+| 9:30am | Zulu passing, give or take an hour | Walk out to find St. Anne |
+| Noon | Rex, somewhere in here | Quarter for the costume contest |
+| 1:00pm | Truck parades. Stay for ten minutes or leave | Slow walk back toward Frenchmen |
+| 3:00pm | Home, shoes off, food | Home, shoes off, food |
+| 6:00pm | Dinner at the house | Dinner at the house |
+| 8:00pm | Second wind, or bed | Second wind, or bed |
+| Midnight | Carnival ends | Carnival ends |
+
+**The 3pm break is the most important line in the table.** Groups that skip it fall apart by dark, usually on a curb, usually over something small.
+
+**Cook dinner.** Many kitchens close for the holiday, and the open ones aren't seating twenty of you without a booking. Put a pot of red beans or gumbo together on Monday and be smug about it on Tuesday.
+
+---
+
+## Getting Around on Mardi Gras Day
+
+Walk. Everything else is a backup.
+
+- **Streetcars:** don't count on St. Charles service near the parades. In 2026 the city suspended the St. Charles and Canal lines downtown for the final stretch, ran buses instead, and brought back normal service on Ash Wednesday.
+- **Buses:** they detour starting about two hours before a parade. Check RTA's Mardi Gras page.
+- **Rideshare:** cars can't cross the route while it's closed, and the French Quarter has its own vehicle limits. Walk well clear of both before you call one.
+- **Crossing St. Charles:** you can usually get across in the gaps between parades. During one, plan on staying put.
+
+**Don't fly out on Tuesday.** You'll spend the best day of the year in traffic. Leave Wednesday, and see the [check-in and checkout guide](/guides/group-check-in-check-out-guide/) for how to get everyone and their beads out the door.
+
+---
+
+## Keeping Everyone Together
+
+You won't, so plan for that instead.
+
+- **One corner, two times.** "Third and St. Charles, neutral ground side, at 10 and at 1." Write it on paper. Texts can crawl when the crowd peaks.
+- **Break into fours.** Each four stays together all day. Counting to four is a skill most people keep all day.
+- **Wear something visible.** The same hat works. The same T-shirt doesn't.
+- **Nobody goes to the bathroom alone,** and nobody promises to be right back.
+- **Pace the drinks.** Eight in the morning to midnight is sixteen hours. The [drink pace guide](/guides/nola-group-drink-pace-management-guide/) will save somebody's afternoon.
 
 ---
 
 ## What Happens at Midnight
 
-Ash Wednesday begins at midnight. The transition is enforced and immediate.
+Police sweep Bourbon Street. It's an actual ceremony: officers, the mayor, and city officials walk the street and declare Carnival over, with cleaning crews right behind them. In 2026 that meant about 300 sanitation workers.
 
-The NOPD begins clearing Bourbon Street at midnight on the dot. Officers on horseback and on foot move from Canal Street inward, asking people to clear the street. This is not a request — it is an order. Within 20-30 minutes, Bourbon Street is empty of most of its crowd, the bars begin closing, and the city shifts registers with a speed that is disorienting if you have not seen it before.
+It's worth seeing once if you're still upright. Watch from a side street with a clear way home, and when an officer tells you to move, move.
 
-A reasonable approximation: at 11:55pm on Fat Tuesday, Bourbon Street is at its loudest and densest. At 12:15am on Ash Wednesday, Bourbon Street is quiet enough to hear someone talking at normal volume from the middle of the block.
+What ends is the street party. Lent has started, the beads look silly, and a few bars elsewhere will still pour you something. The [Bourbon Street guide](/guides/nola-bourbon-street-guide/) covers the other 364 nights.
 
-For groups that make it to midnight: position yourselves on a side street off Bourbon with visibility to the street itself. Do not be on Bourbon at midnight — you will be moving with the crowd rather than watching it. Be adjacent and watch the transition happen.
-
-This is not a performance. The city is not doing this for your group's benefit. It is doing what it has done since at least the mid-19th century — keeping the carnival in its temporal box. Watching it happen from the outside is a specific experience that is part of understanding what Mardi Gras actually is in New Orleans: not a continuous party but a seasonal ritual with a hard end.
+**The quieter ending** is on television. WYES, the local public station, broadcasts the Rex Ball and the Meeting of the Courts, where Rex and the Mistick Krewe of Comus close the season with a great deal of bowing. The ball itself is by invitation. Your couch isn't.
 
 ---
 
 ## Pro Tips
 
-1. **Costumes are group logistics, not just group aesthetics.** Twenty people in matching or coordinated costumes are findable in a crowd. Twenty people in individual costumes are not. If you are planning a group costume, make it visible from 30 feet away — tall headwear, bright colors, structural elements. Matching t-shirts are better than nothing but are indistinguishable at crowd density. The [costume guide](/guides/nola-group-mardi-gras-costume-guide/) covers sourcing and coordination in more depth.
-
-2. **The Zulu coconut is not thrown randomly.** Float riders select recipients. Making eye contact, being enthusiastic, and being positioned at a visible point on the neutral ground increases your odds. Being in costume increases them further. Reaching for every throw decreases them — float riders tend to reward attention rather than aggression.
-
-3. **Bring a wagon.** Seriously. Groups at Mardi Gras bring wagons for the cooler, the chairs, the extra layers, the child or the person who cannot stand for six hours. A wagon with a rolling cooler is a quality-of-life improvement for a group of 20 that none of them will remember to bring and all of them will appreciate.
-
-4. **Confirm your costume plan includes weather.** Fat Tuesday can be 70 degrees and sunny. It can also be 50 degrees and raining. February in New Orleans has both options available. Layer-capable costumes beat performance-only costumes. Have a rain layer that complements or works over the costume, not a choice between costume and warmth.
-
-5. **Eat a real breakfast before leaving the villa.** The groups that start with a full meal and good hydration last longer and make better decisions in the afternoon. The groups that leave the villa at 8am on a cocktail and a granola bar are running on empty by noon.
-
-6. **The Rex doubloons are the collectibles.** Beads accumulate by the thousands over the parade season. Rex doubloons — official krewe coins that change design each year — are the actual mementos worth keeping. Catch them, keep them.
-
-7. **The quarter on Mardi Gras morning is not the French Quarter of any other day.** The streets that are normally walkable are solid with people from Canal to Esplanade. Navigate by the side streets — Royal, Chartres, Dauphine — rather than Bourbon, which is impassable at peak times in the most literal sense.
+1. **Make Tuesday your last big day, not your first.** Arrive by Friday. Showing up Monday night means doing the hardest day cold.
+2. **Dress for two seasons.** February mornings can be cold and afternoons warm. Put the layer under the costume, since nobody wants to hide the costume under a coat.
+3. **Bring a wagon.** It carries the cooler and the chairs out, and the beads and one tired friend back.
+4. **Eat before you leave the house.** A granola bar and a mimosa is not breakfast. It's a countdown.
+5. **Carry cash.** You'll want it for bathrooms, street food, and brass bands.
+6. **Keep the good throws, donate the rest.** Suitcases have weight limits. The [throws etiquette guide](/guides/nola-group-bead-throwing-etiquette-guide/) has the rules on what to grab.
+7. **Do nothing on Wednesday.** The [morning-after guide](/guides/nola-group-morning-after-strategy-guide/) is short on ambition, by design.
 
 ---
 
-## Large Group Accommodation for Mardi Gras
+## Where a Big Group Should Stay for Mardi Gras Day
 
-For the largest selection, book 6+ months out. The handful of properties built for a group this size fill on roughly the same clock all year, so lead time buys choice — not just availability.
+On this one day, location beats everything. You're walking, your bathroom is the best one for miles, and the route is a wall while parades are rolling.
 
-The villa advantage for Mardi Gras is specific: you have a base, a kitchen, and a private outdoor space on what is otherwise the most logistically demanding day of the year in New Orleans. The walk-around culture of the city means the villa is your support infrastructure — a place to rehydrate, change costumes, drop off throws, rest, and relaunch — rather than just sleeping quarters.
+- **For Uptown:** the Lower Garden District and Central City put you close to the stretch that gets both parades. Ask for the cross streets, and which side of St. Charles the house is on.
+- **For downtown:** the Bywater and Marigny put you on St. Anne's doorstep. The Lookout Inn, in the Bywater, tops out around 12. Bigger crews will want a whole house or two.
+- **For a bit of each:** the CBD and Warehouse District sit between the two, near the end of the route. Hotel Perle has group suites there, with separate bills.
 
-**The Revelry** (Central City) rents apartment-style floors with a saltwater pool, which gives each crew its own space and bill, plus a shared spot to recover. Central City sits close to the St. Charles parade corridor.
-
-**The Mazant** (Bywater) is a single 1880s guesthouse that sleeps 18, with a heated pool and spa. The Bywater and Marigny have their own neighborhood Mardi Gras energy, and a private pool is real recovery infrastructure.
-
-Both fit the day; a hotel room block near St. Charles is the other honest option if the group wants separate keys and doesn't need a shared courtyard to recover in. The [neighborhood comparison guide](/guides/nola-group-neighborhood-comparison-guide/) has more on how the Bywater and Lower Garden District stack up for a trip like this.
+Hotel room blocks work well too, especially for a group that wants its own doors to close by Tuesday. Ask any property about its minimum stay for Carnival. The [neighborhood comparison guide](/guides/nola-group-neighborhood-comparison-guide/) has the wider trade-offs. For the largest selection, book 6+ months out.
 
 [See where to stay for large groups →](/where-to-stay/)
