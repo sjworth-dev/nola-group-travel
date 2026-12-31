@@ -143,7 +143,7 @@ The best Sunday morning in New Orleans requires nothing more than a slow start. 
 
 ## Planning the Full Mardi Gras Trip Instead
 
-If Krewe du Vieux weekend sounds like the right call but you want a full picture of everything the season offers — the superkrewes, the neighborhood parades, Fat Tuesday logistics, accommodation strategy for peak Mardi Gras — the [Mardi Gras group guide](/guides/mardi-gras-group-guide/) covers all of it.
+If Krewe du Vieux weekend sounds like the right call but you want a full picture of everything the season offers — the superkrewes, the neighborhood parades, Fat Tuesday logistics, accommodation strategy for peak Mardi Gras — the [Mardi Gras group guide](/guides/mardi-gras-group-guide/) covers all of it, and the [Mardi Gras Day guide](/guides/nola-group-mardi-gras-day-guide/) handles Fat Tuesday hour by hour.
 
 The two weekends serve different crews. Some groups will want to do both: an early-season Krewe du Vieux trip, then a return for Fat Tuesday. That's a reasonable two-trip strategy if the group can swing it.
 

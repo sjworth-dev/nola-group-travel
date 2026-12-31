@@ -98,7 +98,7 @@ The fix takes ten minutes:
 3. **Keep a person with the cooler.** Unattended ones are prohibited along the route.
 4. **Leave the glass at the house.** That includes the good bourbon and the champagne somebody brought for Rex.
 
-For 2027, the main parade week runs February 3–8, with Mardi Gras Day on February 9. The [parade-watching guide](/guides/nola-group-parade-watching-guide/) covers staking out a spot, and the [Mardi Gras group guide](/guides/mardi-gras-group-guide/) covers everything else you've underestimated.
+For 2027, the main parade week runs February 3–8, with [Mardi Gras Day](/guides/nola-group-mardi-gras-day-guide/) on February 9. The [parade-watching guide](/guides/nola-group-parade-watching-guide/) covers staking out a spot, and the [Mardi Gras group guide](/guides/mardi-gras-group-guide/) covers everything else you've underestimated.
 
 ---
 

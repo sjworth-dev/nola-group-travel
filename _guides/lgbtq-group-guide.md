@@ -110,7 +110,7 @@ Pride here is smaller and more local than Decadence, with a parade and events ar
 
 The Gay Easter Parade rolls through the Quarter on Easter Sunday — carriages, hats, a good excuse for brunch. It's a pleasant add-on to a spring trip rather than a reason to book one.
 
-Carnival is the reverse: a reason to book, with gay Carnival as one layer of it. On Fat Tuesday the Quarter's costume scene peaks around the long-running Bourbon Street Awards costume contest (its location has moved over the years — check the current one). The [Mardi Gras group guide](/guides/mardi-gras-group-guide/) handles parade logistics, and the [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) shows where each of these weekends sits in the year.
+Carnival is the reverse: a reason to book, with gay Carnival as one layer of it. On Fat Tuesday the Quarter's costume scene peaks around the long-running Bourbon Street Awards costume contest (its location has moved over the years — check the current one). The [Mardi Gras Day guide](/guides/nola-group-mardi-gras-day-guide/) has a downtown costume plan built around it, the [Mardi Gras group guide](/guides/mardi-gras-group-guide/) handles parade logistics, and the [best time to visit guide](/guides/nola-group-best-time-to-visit-guide/) shows where each of these weekends sits in the year.
 
 ---
 

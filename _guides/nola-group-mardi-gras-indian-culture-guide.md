@@ -60,7 +60,7 @@ On Mardi Gras Day (Fat Tuesday), Mardi Gras Indians emerge in the neighborhoods 
 
 **Where:** The [Tremé](/neighborhoods/treme/) and [Central City](/neighborhoods/central-city/) are the primary neighborhoods. There is no single route, no announcements, no Jumbotron. You position yourself in a neighborhood and wait.
 
-**The reality for groups:** This is not like waiting for a parade. You're standing on a residential street, often without a crowd (yet), watching someone move through their neighborhood. The Indians may appear around a corner, stop for a ritual encounter with another tribe, and then move on. The encounter can last five minutes or forty. Some years you see three chiefs; some years you see one. It's not predictable and that's the point.
+**The reality for groups:** This is not like waiting for a parade. You're standing on a residential street, often without a crowd (yet), watching someone move through their neighborhood. The Indians may appear around a corner, stop for a ritual encounter with another tribe, and then move on. The encounter can last five minutes or forty. Some years you see three chiefs; some years you see one. It's not predictable and that's the point. If the rest of the group would rather have a schedule, the [Mardi Gras Day guide](/guides/nola-group-mardi-gras-day-guide/) covers the parades that do.
 
 **The right posture:** Give the Indians space. Do not push to the front. Do not stick a camera in someone's face. Observe. Let the experience come to you. You will be close enough to see the suits if you're respectful.
 

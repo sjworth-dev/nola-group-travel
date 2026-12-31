@@ -68,7 +68,7 @@ If you're picking dates for 2027, these are the fixed points to plan around (or 
 |-------------|------|---------------------------|
 | Jan 6 | Twelfth Night — Carnival season opens | King cake appears; the city is still quiet |
 | Jan 16 – Jan 31 | First parades: Chewbacchus, Krewe du Vieux, then the first big St. Charles weekend (Jan 29–31) | Late-January weekends stop being "off-season" |
-| Feb 3 – Feb 9 | Mardi Gras main week, Fat Tuesday Feb 9 | The busiest week of the year — book it on purpose or avoid it entirely ([Mardi Gras group guide](/guides/mardi-gras-group-guide/)) |
+| Feb 3 – Feb 9 | Mardi Gras main week, [Fat Tuesday](/guides/nola-group-mardi-gras-day-guide/) Feb 9 | The busiest week of the year — book it on purpose or avoid it entirely ([Mardi Gras group guide](/guides/mardi-gras-group-guide/)) |
 | Feb 10 onward | Ash Wednesday — the city exhales | Crowds thin; still peak season, but a calmer version of it |
 | Mar 28 | Easter Sunday | Easter parades in the Quarter; brunch tables go fast |
 | April | French Quarter Fest and Jazz Fest | Peak of the peak — confirm exact dates on each festival's official site |
