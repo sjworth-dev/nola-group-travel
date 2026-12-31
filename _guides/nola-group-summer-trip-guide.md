@@ -111,7 +111,7 @@ Some outdoor things in summer are worth doing. Others are not.
 
 ## Fourth of July Weekend: ONYX In, Essence Out
 
-Essence Festival anchored this weekend for three decades. It isn't coming back in 2027: it has moved to Atlanta. New Orleans is launching the ONYX Festival in its place, July 1–4, 2027, produced by the Black Promoters Collective with the city.
+Essence Festival anchored this weekend for three decades. It isn't coming back in 2027: it has moved to Atlanta. (Torn between following it and staying put? [New Orleans vs. Atlanta](/guides/nola-group-new-orleans-vs-atlanta-guide/) compares the two cities.) New Orleans is launching the ONYX Festival in its place, July 1–4, 2027, produced by the Black Promoters Collective with the city.
 
 As of December 2026 there was no lineup, no venue list, and no tickets on sale. Nobody knows yet how big a first-year festival will be, so don't let anyone quote you Essence-sized numbers as fact.
 

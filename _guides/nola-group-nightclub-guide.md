@@ -7,7 +7,7 @@ card_description: "Where to dance, what a VIP table really costs once the fees l
 date: 2026-12-28
 ---
 
-**The short answer:** go dancing, skip the table. New Orleans has a handful of real nightclubs, and a few of them are fun. But this isn't Vegas or Miami, and paying to pretend otherwise is how a crew ends up guarding a bucket of ice while the good party happens down the street.
+**The short answer:** go dancing, skip the table. New Orleans has a handful of real nightclubs, and a few of them are fun. But this isn't Vegas, Miami, or [Atlanta](/guides/nola-group-new-orleans-vs-atlanta-guide/), and paying to pretend otherwise is how a crew ends up guarding a bucket of ice while the good party happens down the street.
 
 The best dance floors here tend to be ticketed DJ nights, the gay clubs on Bourbon Street, and music halls with the chairs pushed back. Most cost less than your share of a bottle.
 

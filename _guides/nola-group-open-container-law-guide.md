@@ -137,6 +137,7 @@ If the go-cup is part of why the city is on your list, here's the competition:
 - **Savannah** has the closest thing to it: one plastic cup, 16 ounces or less, inside a Historic District zone. The [Savannah comparison](/guides/nola-group-new-orleans-vs-savannah-guide/) gets into what you're walking toward.
 - **Memphis** keeps it to Beale Street. Step off the strip and it's over, per the [Memphis comparison](/guides/nola-group-new-orleans-vs-memphis-guide/).
 - **Las Vegas** allows it in the core tourist districts, at Las Vegas prices. The [Vegas comparison](/guides/nola-group-new-orleans-vs-las-vegas-guide/) has the rest.
+- **Atlanta** only started in April 2026, with a pilot zone in South Downtown set to expire January 31, 2027 unless the city extends it. The [Atlanta comparison](/guides/nola-group-new-orleans-vs-atlanta-guide/) covers the rest of the night.
 
 What New Orleans adds is the lack of a citywide last call. The cup is nice. Having somewhere to take it at 3 a.m. is the difference.
 
