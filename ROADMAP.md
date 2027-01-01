@@ -218,6 +218,8 @@ is queue work, not new-page work.
 
 <!-- PROPOSAL (2026-12-25, for human review — not applied): the Castleday/Syd sweep is finished (3 body pages left, one neutral mention each), but the balance goal isn't met. Page counts at the start of this run: The Mazant 327, Heirloom 318, The Revelry 267, versus Hotel Perle 104, The Natchez 52, Roami 41, The Lookout Inn 31, The Mayfair 8. Suggest re-aiming the 3-pages/run sweep at those three names, trimming to property-neutral wording where a mention adds nothing. -->
 
+<!-- PROPOSAL (2027-01-01, for human review — not applied): the Property Reference field list names "Hotel Bennett (formerly Ace)". No hotel by that name could be found; the former Ace Hotel at 600 Carondelet is The Barnett (JdV by Hyatt). Pages were corrected on 2027-01-01; suggest correcting the field list so it doesn't come back. -->
+
 <!-- BLOCKED: nola-group-fqf-vs-jazz-fest-guide.md — on verification, french-quarter-fest.md already has a dedicated "How FQF Differs From Jazz Fest" section (its own comparison table: cost, location, scale, lineup, vibe, food, crowds, logistics, best-for, plus a verdict paragraph) — this covers 70%+ of what a standalone comparison page would say; the Up Next note that flagged this as distinct from jazz-fest-group-guide.md's "vs. Mardi Gras" section didn't check french-quarter-fest.md itself. Revisit only if a genuinely deeper angle emerges (e.g. a doing-both-in-one-trip logistics guide) that isn't just a re-run of the existing table. -->
 
 <!-- BLOCKED: nola-group-guys-weekend-guide.md — 70%+ covered by existing guys-weekend-guide.md (golf, fishing, sports bars, nightlife, itinerary, accommodation) -->
