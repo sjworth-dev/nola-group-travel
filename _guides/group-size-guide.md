@@ -180,7 +180,7 @@ The good news: New Orleans is one of the best cities in the country for this siz
 
 Very few properties in New Orleans accommodate 30 people in a single residence. This is a rare ask, and it narrows the field fast.
 
-At 30 people, you're looking at the very top of single-property capacity, so expect to split across two properties or a floor-by-floor setup like The Revelry's. For a group that wants a hotel-block alternative instead of a single residence, room blocks at properties like The Roosevelt or Hotel Bennett get more competitive at this size — see the [convention group guide](/guides/convention-group-guide/) for how that format works — but you lose the "together" experience of one shared property entirely.
+At 30 people, you're looking at the very top of single-property capacity, so expect to split across two properties or a floor-by-floor setup like The Revelry's. For a group that wants a hotel-block alternative instead of a single residence, room blocks at properties like The Roosevelt or The Barnett get more competitive at this size — see the [convention group guide](/guides/convention-group-guide/) for how that format works — but you lose the "together" experience of one shared property entirely.
 
 ### Restaurants
 

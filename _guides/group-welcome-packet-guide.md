@@ -317,7 +317,7 @@ That said, the packet works for any setup; it just changes shape:
 - **One house.** The Mazant, a Bywater guesthouse that sleeps 18, is one historic house with a heated pool and spa — one address, one set of rules, the full packet as written above.
 - **A floor or unit per crew.** The Revelry, in Central City, gives each crew its own apartment-style floor around a saltwater pool with separate billing; Roami's downtown apartment-hotel units work similarly. The packet needs a who's-in-which-unit list.
 - **Lots of choice.** Heirloom's large-format homes across the Lower Garden District and Central City are worth checking for a specific layout or a short-notice trip.
-- **Hotel room blocks.** The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, and Hotel Saint Vincent suit mixed budgets and people who want their own key and their own bill. Drop the house rules and grocery sections; add a lobby meeting time for everything.
+- **Hotel room blocks.** The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, and Hotel Saint Vincent suit mixed budgets and people who want their own key and their own bill. Drop the house rules and grocery sections; add a lobby meeting time for everything.
 
 Whichever route you pick, confirm the check-in logistics, house rules, and emergency contact before you start writing — that information is what the whole document is built around. For the largest selection, book 6+ months out.
 

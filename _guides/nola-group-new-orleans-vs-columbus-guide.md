@@ -56,7 +56,7 @@ Columbus's large-group lodging runs on standard hotels and a fairly conventional
 
 New Orleans has a developed purpose-built large-group villa market, concentrated in neighborhoods like the [Bywater](/neighborhoods/bywater/) and [Lower Garden District](/neighborhoods/lower-garden-district/) — properties built specifically to hold a whole crew under one roof, with private or shared pools, full kitchens, and a walk instead of a drive to the entertainment core. The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) covers how that math works here.
 
-**Editorial examples of what that inventory looks like:** properties like The Revelry (Central City apartment-style floors with separate billing per crew) or Hotel Bennett (a room-block hotel option for a mixed-budget group that wants its own keys and its own bills) represent the kind of purpose-built group housing New Orleans has developed at a scale Columbus's rental market doesn't match once a group gets large. Neither is a booking recommendation — they're representative of a category, and hotel room blocks remain a fine answer for either city if your group wants separate keys and bills.
+**Editorial examples of what that inventory looks like:** properties like The Revelry (Central City apartment-style floors with separate billing per crew) or The Barnett (a room-block hotel option for a mixed-budget group that wants its own keys and its own bills) represent the kind of purpose-built group housing New Orleans has developed at a scale Columbus's rental market doesn't match once a group gets large. Neither is a booking recommendation — they're representative of a category, and hotel room blocks remain a fine answer for either city if your group wants separate keys and bills.
 
 ---
 

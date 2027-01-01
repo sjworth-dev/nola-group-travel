@@ -79,7 +79,7 @@ The CBD is not a great dining neighborhood by New Orleans standards. Most of the
 The Warehouse District bleeds into the CBD and has a significantly better restaurant and bar scene:
 - Cochon (Southern-influenced, great for large groups)
 - La Boca (Argentine steakhouse)
-- The Ace Hotel bar (Central Grocery has moved, but the Ace neighborhood is excellent)
+- The blocks around The Barnett, the former Ace Hotel, plus several of the city's [rooftop bars](/guides/nola-rooftop-bar-guide/)
 
 ### Walk to French Quarter
 
@@ -93,7 +93,7 @@ Most groups who stay in the CBD end up spending their evenings in the adjacent W
 
 - **Magazine Street** starts here and runs all the way Uptown — for walking, dining, bars
 - **Contemporary Arts Center and NOMA satellite** — the Warehouse District is New Orleans' gallery corridor
-- **The Ace Hotel** and surrounding blocks — best cocktail bars in this part of town
+- **The Barnett** (the former Ace Hotel) and surrounding blocks — best cocktail bars in this part of town
 - **Freret Street** (accessible by Uber) — emerging restaurant row
 
 For a full Warehouse District breakdown, see our [Warehouse District guide](/neighborhoods/warehouse-district).

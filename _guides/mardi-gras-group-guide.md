@@ -136,7 +136,7 @@ Hotel rooms don't work well for large groups during Mardi Gras — you lose the 
 - **Deep-inventory large-format homes** (LGD/Central City): Useful if you're booking later than the 6-month window — this is where short-notice availability tends to survive longest, even during Mardi Gras season.
 - **A single historic guesthouse** (Bywater, sleeps up to 18): Works if your group tops out under 20 and wants one house rather than a villa built for 25-30.
 - **Group suites or a floor of apartments** (CBD/Warehouse District, Central City): Separate bills, walkable to the Quarter — a fit for groups who want rooms, not a shared house.
-- **Room blocks at full-service hotels**: The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, and Hotel Saint Vincent all handle group blocks for mixed-budget crews who want their own key and their own bill.
+- **Room blocks at full-service hotels**: The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, and Hotel Saint Vincent all handle group blocks for mixed-budget crews who want their own key and their own bill.
 
 The market books out for Mardi Gras season well in advance across every one of these categories. Don't wait.
 

@@ -51,7 +51,7 @@ The newest category in town: hotel buildings carved into giant multi-bedroom sui
 
 The classic move, and still the right one for conference add-ons, mixed budgets, and groups who want togetherness with an exit. Everyone gets their own room, key, and bill.
 
-**Best options:** The Roosevelt, Hotel Bennett (the old Ace), Hotel Peter & Paul, The Pontchartrain.
+**Best options:** The Roosevelt, The Barnett (the old Ace), Hotel Peter & Paul, The Pontchartrain.
 
 **Pros:** Concierge handles logistics, no cleaning, walkable locations, everyone pays their own way.
 

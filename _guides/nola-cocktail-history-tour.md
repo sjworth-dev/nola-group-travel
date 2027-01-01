@@ -188,7 +188,7 @@ Drinks worth knowing if the crew wants to keep going another night:
 
 The route runs from the CBD into the French Quarter, so the real question is how everyone gets home afterward. Two ways to approach it:
 
-- **Walk home.** Hotel room blocks — The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent — keep part or all of the route walkable and give everyone their own key and bill. The Roosevelt puts the first stop downstairs. Hotel Perle's group suites in the CBD/Warehouse District keep you close with separate bills too.
+- **Walk home.** Hotel room blocks — The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent — keep part or all of the route walkable and give everyone their own key and bill. The Roosevelt puts the first stop downstairs. Hotel Perle's group suites in the CBD/Warehouse District keep you close with separate bills too.
 - **Ride home to your own place.** A house or apartment-style setup makes a nightcap at home a real alternative to fighting for bar space. The Mazant (a Bywater guesthouse sleeping 18), The Revelry's apartment-style floors in Central City, Roami's downtown apartment-hotel units, and Heirloom's large-format homes are all options, depending on how many and how close.
 
 The [neighborhood comparison guide](/guides/nola-group-neighborhood-comparison-guide/) weighs walkability against space. For the largest selection, book 6+ months out.

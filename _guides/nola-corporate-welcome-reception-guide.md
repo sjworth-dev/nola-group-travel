@@ -209,7 +209,7 @@ For corporate groups staying under one roof, the welcome reception may not need 
 - **Apartment-style floors with a shared pool:** The Revelry in Central City puts each crew on its own floor around a saltwater pool, so the reception can be the group's first shared moment.
 - **Hotel-style at scale:** Roami's downtown apartment-hotel units (The Mandeville runs to 12 bedrooms) or Hotel Perle's CBD group suites with a rooftop pool keep separate bills and walkability.
 - **Deepest inventory:** Heirloom's large-format homes across the Lower Garden District and Central City are worth checking for choice or a short-notice booking.
-- **Room blocks:** The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, and Hotel Saint Vincent work when attendees need their own keys and their own bills — and several have event spaces of their own to ask about.
+- **Room blocks:** The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, and Hotel Saint Vincent work when attendees need their own keys and their own bills — and several have event spaces of their own to ask about.
 
 A reception where the group is staying removes the biggest hidden costs of offsite events: the venue minimum, the transport there and back, and the 9pm problem of getting everyone home. For the night after, the [corporate team building guide](/guides/corporate-team-building-guide/) has activities that keep the momentum going.
 

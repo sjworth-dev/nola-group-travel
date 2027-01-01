@@ -261,7 +261,7 @@ The field offers a few different shapes:
 - **A floor or unit per crew** — The Revelry in Central City or Roami's apartment-hotel units downtown let sub-groups keep separate bills, with a shared space for the one big dinner.
 - **Suites with a rooftop** — Hotel Perle in the CBD/Warehouse District, if walkability matters more than a private kitchen.
 - **Deep inventory** — Heirloom's large-format homes in the Lower Garden District and Central City, when you need choice or a short-notice booking.
-- **Hotel room blocks** — The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, or Hotel Saint Vincent; your vendors will work with the hotel's event staff and its rules, which is a feature if you'd rather not manage load-in yourself.
+- **Hotel room blocks** — The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, or Hotel Saint Vincent; your vendors will work with the hotel's event staff and its rules, which is a feature if you'd rather not manage load-in yourself.
 
 Whatever you book, tell the host or hotel which vendors are coming when you confirm. Someone who handles groups regularly can tell you load-in times, parking, and the rules that will shape your event. The [villa arrival setup guide](/guides/villa-arrival-setup-guide/) covers the first-hour logistics once you're in.
 

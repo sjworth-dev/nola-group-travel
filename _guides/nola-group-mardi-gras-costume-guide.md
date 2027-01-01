@@ -196,7 +196,7 @@ Costume staging needs space nobody else is competing for: a room for the rack, a
 - **A floor per crew:** The Revelry's apartment-style floors in Central City give each subgroup its own staging space with separate billing.
 - **Apartments with a shared pool scene:** The Natchez Vacation Rentals suit a bachelorette-style crew that wants its own units.
 - **Hotel-style booking at scale:** Roami's downtown apartment-hotel units, or Hotel Perle's CBD group suites.
-- **Hotel room blocks:** The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, or Hotel Saint Vincent — own key, own bill, but you'll need to decide whose room becomes the costume room.
+- **Hotel room blocks:** The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, or Hotel Saint Vincent — own key, own bill, but you'll need to decide whose room becomes the costume room.
 
 Carnival is peak season, so for the largest selection, book 6+ months out. The neighborhood trade-offs during parade weeks are in the [Mardi Gras group guide](/guides/mardi-gras-group-guide/).
 

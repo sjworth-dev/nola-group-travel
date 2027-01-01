@@ -33,7 +33,7 @@ For groups, the Warehouse District is the most practical base in the city after 
 
 ### The National WWII Museum
 
-One of the most visited museums in the United States. The full complex takes a half-day. The 4D film in the Solomon Victory Theater is worth the extra cost. There's a restaurant and bar attached — Swig & Sazerac, rooftop — that works for group drinks before or after.
+One of the most visited museums in the United States. The full complex takes a half-day. The 4D film in the Solomon Victory Theater is worth the extra cost. The museum's own hotel, the Higgins, has a rooftop bar called Rosie's on the Roof that works for group drinks after.
 
 **For groups:** Pre-buy tickets. The museum handles groups well but crowded weekends can mean long waits at popular exhibits. Allow 3-4 hours minimum.
 
@@ -93,9 +93,9 @@ This is the main event. The Warehouse District restaurant cluster is the best in
 
 ## Where to Drink
 
-**The Ace Hotel bar** — Depending on when you visit, the lobby bar at ACE Hotel is a solid group gathering point. Accessible, central.
+**The Barnett** — The former Ace Hotel, on Carondelet. Accessible and central, with a seasonal rooftop pool bar called High Five. Check that it's open before you send people up.
 
-**Swig & Sazerac (WWII Museum)** — Rooftop bar attached to the museum. Views of the skyline. Good for a post-museum afternoon drink.
+**Rosie's on the Roof (Higgins Hotel)** — Rooftop bar on the WWII Museum campus, with skyline views. Opens mid-to-late afternoon and doesn't take reservations, so arrive early. The [rooftop bar guide](/guides/nola-rooftop-bar-guide/) covers the ones that do.
 
 **The Rusty Nail** — Neighborhood dive bar, outdoor space, unpretentious. Good for when the group wants to decompress without a scene.
 

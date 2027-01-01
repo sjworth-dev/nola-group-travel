@@ -268,7 +268,7 @@ Check-in friction depends on the shape of the place more than the price. A singl
 | Apartment-hotel units at scale | Roami (The Lola, The Mandeville downtown) | Hotel-style booking, separate units, less of the house-clean burden |
 | Group suites downtown | Hotel Perle (CBD/Warehouse suites of two to seven bedrooms, rooftop pool) | Walkable base, separate bills |
 | Deep inventory of large homes | Heirloom (large-format homes across the Lower Garden District and Central City) | More choice on dates, including short notice |
-| Hotel room blocks | The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent | Front desk, own key, own bill, bell desk holds bags; no group clean at all |
+| Hotel room blocks | The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent | Front desk, own key, own bill, bell desk holds bags; no group clean at all |
 
 If the whole check-in and checkout routine sounds like more management than the group wants, the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) walks through the trade-off. And if you're still picking the city, the dates or the house, start at the [group trip planning hub](/guides/plan-a-group-trip/).
 

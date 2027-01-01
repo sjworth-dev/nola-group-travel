@@ -222,7 +222,7 @@ Designate someone's role as "room check" — they knock on doors or text people 
 
 ## Your Wedding Eve Villa
 
-The villa is the best wedding-eve accommodation model for a wedding party that needs to be in the same place in the morning: one address, one kitchen, one gathering space, and enough room for hair and makeup stations to spread out. The field spans single-villa options like The Mazant and The Lookout Inn, apartment-style operators like Heirloom and The Revelry, and hotel room blocks (The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) for parties who'd rather each have their own key. Pick for the getting-ready space and the morning-of transportation math, not the biggest number on a listing.
+The villa is the best wedding-eve accommodation model for a wedding party that needs to be in the same place in the morning: one address, one kitchen, one gathering space, and enough room for hair and makeup stations to spread out. The field spans single-villa options like The Mazant and The Lookout Inn, apartment-style operators like Heirloom and The Revelry, and hotel room blocks (The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) for parties who'd rather each have their own key. Pick for the getting-ready space and the morning-of transportation math, not the biggest number on a listing.
 
 For the largest selection, book 6+ months out.
 

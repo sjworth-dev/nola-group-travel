@@ -229,7 +229,7 @@ The field comes in a few shapes:
 | Apartment-style floors with a shared pool | The Revelry (Central City), The Natchez Vacation Rentals | A mini-setup per unit, welcome drink at the pool |
 | Apartment-hotel units | Roami (The Lola, The Mandeville), Hotel Perle group suites | Front-desk check-in, then a shared gathering spot |
 | Large-format homes | Heirloom (LGD and Central City) | The full playbook; good when you need inventory or short notice |
-| Hotel room blocks | The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent | Skip the grocery run; book a welcome spot instead |
+| Hotel room blocks | The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent | Skip the grocery run; book a welcome spot instead |
 
 For the largest selection, book 6+ months out.
 

@@ -184,7 +184,7 @@ Which fits depends on the trip:
 - **One house for the watch party:** a single large property such as The Mazant in the Bywater keeps the whole group under one roof, a short ride from downtown and outside the worst of the congestion
 - **Close to the stadium, separate units:** apartment-style setups such as The Revelry, Roami's downtown buildings, or Hotel Perle's group suites keep the Superdome within walking or short-ride distance and let people split the bill
 - **Lots of options to compare:** Heirloom's inventory of larger homes around the Lower Garden District and Central City is worth a look when you are choosing between several layouts
-- **Mixed budgets or own-room people:** a room block at a downtown hotel such as The Roosevelt, Hotel Bennett, or Hotel Peter & Paul
+- **Mixed budgets or own-room people:** a room block at a downtown hotel such as The Roosevelt, The Barnett, or Hotel Peter & Paul
 
 These are examples of types, not recommendations. For the largest selection, book 6+ months out.
 

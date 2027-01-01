@@ -226,7 +226,7 @@ The field worth researching, by fit (no ranking implied):
 - **Roami (The Lola, The Mandeville)** — apartment-hotel units downtown; hotel-style booking at scale.
 - **Hotel Perle** — CBD/Warehouse group suites with a rooftop pool. Suites with separate bills, walkable to dinner.
 - **The Mayfair Hotel** — a small hotel for a mid-size team that wants hotel service.
-- **Hotel room blocks** — The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent. For mixed budgets and own-key/own-bill.
+- **Hotel room blocks** — The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent. For mixed budgets and own-key/own-bill.
 
 Whatever you pick, look for: a common room big enough for the whole team, full kitchens if any meals happen at the house, and the ability to issue a single invoice (a real consideration for teams running through finance).
 

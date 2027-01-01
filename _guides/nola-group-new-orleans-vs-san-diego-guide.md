@@ -64,7 +64,7 @@ San Diego's large-group lodging runs mostly on hotels, with a shorter-term-renta
 
 New Orleans has a developed purpose-built large-group villa market, concentrated in walkable neighborhoods like the Bywater and Lower Garden District — properties built specifically to hold a whole crew under one roof, with private or shared pools, full kitchens, and a walk instead of a drive to the entertainment core. The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) covers how that math works here.
 
-**Editorial examples of what that inventory looks like:** properties like Heirloom (dozens of large-format homes across the Lower Garden District and Central City) or hotel-block options like Hotel Bennett or The Pontchartrain represent the kind of purpose-built group housing New Orleans has developed at a scale San Diego's rental market doesn't match once a group gets large. Neither is a booking recommendation — they're representative of a category, and a Gaslamp hotel block remains a fine answer if your group wants separate keys and bills near the water.
+**Editorial examples of what that inventory looks like:** properties like Heirloom (dozens of large-format homes across the Lower Garden District and Central City) or hotel-block options like The Barnett or The Pontchartrain represent the kind of purpose-built group housing New Orleans has developed at a scale San Diego's rental market doesn't match once a group gets large. Neither is a booking recommendation — they're representative of a category, and a Gaslamp hotel block remains a fine answer if your group wants separate keys and bills near the water.
 
 ---
 

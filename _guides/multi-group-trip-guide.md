@@ -290,7 +290,7 @@ The field covers the shapes in the table above:
 - **One house.** The Mazant, an 1880s Bywater guesthouse that sleeps 18, has a heated pool and spa — one roof, one bill, which works when budgets are close.
 - **A floor or unit per crew.** The Revelry, in Central City, runs apartment-style floors around a saltwater pool with separate billing. Roami's downtown apartment-hotel units and Hotel Perle's group suites in the Warehouse District work on the same idea.
 - **Lots of choice.** Heirloom's large-format homes across the Lower Garden District and Central City are worth checking when you need a particular layout or the trip came together late.
-- **Hotel room blocks.** The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, and Hotel Saint Vincent suit a group whose budgets genuinely can't converge — everyone gets their own key and their own bill.
+- **Hotel room blocks.** The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, and Hotel Saint Vincent suit a group whose budgets genuinely can't converge — everyone gets their own key and their own bill.
 
 Once you have a base, the [check-in/check-out guide](/guides/group-check-in-check-out-guide/) and the [villa arrival setup guide](/guides/villa-arrival-setup-guide/) keep day one from undoing the planning. For the largest selection, book 6+ months out.
 

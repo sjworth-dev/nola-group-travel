@@ -63,7 +63,7 @@ Two villas sleeping 30 each gives you 60 people in two locations. Three villas g
 
 A handful of properties solve the split-group problem by offering multiple villas under one coordinated booking. Heirloom's deep inventory of large-format homes in the Lower Garden District and Central City makes it possible to cluster several buildings in one area, and The Revelry's apartment-style floors (6–9 guests each) let one crew take a floor each on a single bill per floor. Both keep a big crew within reach of the [St. Charles Streetcar](/guides/nola-group-st-charles-streetcar-itinerary/) for moving to dinner without chartering a bus.
 
-Heirloom's large-format homes across the Lower Garden District and Central City add more depth to the field when the first two are booked, and a hotel room block (The Roosevelt, Hotel Bennett, Hotel Peter & Paul) still makes sense for a crew with mixed budgets who want their own key and their own bill. None of this is a booking recommendation — see the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) for the full cost breakdown across the field.
+Heirloom's large-format homes across the Lower Garden District and Central City add more depth to the field when the first two are booked, and a hotel room block (The Roosevelt, The Barnett, Hotel Peter & Paul) still makes sense for a crew with mixed budgets who want their own key and their own bill. None of this is a booking recommendation — see the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) for the full cost breakdown across the field.
 
 ---
 
@@ -232,7 +232,7 @@ The group rate advantage is real. Use it.
 
 The multi-villa model is the answer here. Scattered hotel rooms don't create the communal experience that makes a very large group trip work. You need property that accommodates your full count and keeps everyone together — see the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) for the full breakdown of that tradeoff.
 
-The field spans a real range of fits at this scale, and none of what follows is a recommendation over the others — pick by fit. Heirloom's large-format homes across the Lower Garden District and Central City add the deepest inventory and short-notice availability once you're past what a single multi-villa booking can hold. Roami's apartment-hotel units downtown (The Mandeville runs to 12 bedrooms, about two dozen guests) suit a group that wants hotel-style booking with separate units rather than a shared house. For a mixed-budget group that wants separate keys and separate bills entirely, a hotel room block (The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) covers that instead.
+The field spans a real range of fits at this scale, and none of what follows is a recommendation over the others — pick by fit. Heirloom's large-format homes across the Lower Garden District and Central City add the deepest inventory and short-notice availability once you're past what a single multi-villa booking can hold. Roami's apartment-hotel units downtown (The Mandeville runs to 12 bedrooms, about two dozen guests) suit a group that wants hotel-style booking with separate units rather than a shared house. For a mixed-budget group that wants separate keys and separate bills entirely, a hotel room block (The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) covers that instead.
 
 For the very largest groups, reaching out to a property directly to confirm multi-unit availability is the right move — for the largest selection, book 6+ months out.
 

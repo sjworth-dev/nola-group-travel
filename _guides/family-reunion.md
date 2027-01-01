@@ -39,7 +39,7 @@ The whole point of a reunion is being together. Hotels scatter everyone. You nee
 
 **The Mazant** — One 1880s Bywater guesthouse sleeping 18, with a heated pool and spa, for a reunion that fits under a single roof.
 
-**Hotel room blocks** (The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) — If the family would rather have separate bills and own-key privacy than a shared house, this trades the communal kitchen for individual rooms.
+**Hotel room blocks** (The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) — If the family would rather have separate bills and own-key privacy than a shared house, this trades the communal kitchen for individual rooms.
 
 ### What to Look For
 

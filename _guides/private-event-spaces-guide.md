@@ -235,7 +235,7 @@ The whole crew under one roof is what makes the at-home option work, and it's al
 - **The Natchez Vacation Rentals** — apartment-style rentals sharing a saltwater pool and hot tubs. Good for a bachelorette or reunion that wants a pool scene.
 - **Roami (The Lola, The Mandeville)** — apartment-hotel units downtown; The Mandeville runs to 12 bedrooms. Hotel-style booking at scale.
 - **Hotel Perle** — CBD and Warehouse District group suites with a rooftop pool. Separate bills, walkable to downtown venues.
-- **Hotel room blocks** — The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent. Own key, own bill, and often their own event rooms on site.
+- **Hotel room blocks** — The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent. Own key, own bill, and often their own event rooms on site.
 
 If you're weighing the shapes against each other, the [hotel vs. villa breakdown](/guides/hotel-vs-villa-guide/) does the math, and the [villa arrival and setup guide](/guides/villa-arrival-setup-guide/) covers running the house once you're in.
 

@@ -191,7 +191,7 @@ Charter van or charter bus, full stop. At 25 people, the calculation is simple: 
 |--------|-------|
 | Heirloom large-format home | Deep inventory across LGD/Central City — worth checking for something sized right in one property |
 | Roami (The Mandeville) | Runs to 12 bedrooms sleeping about two dozen — hotel-style booking with separate units |
-| Hotel room block | The Roosevelt, Hotel Bennett, and similar handle 25 across separate rooms with separate bills |
+| Hotel room block | The Roosevelt, The Barnett, and similar handle 25 across separate rooms with separate bills |
 
 At 25, a villa's room count matters more than the headline "sleeps X" number. A listing can advertise capacity for the full group while only a fraction of that count sleeps in an actual bedroom — the rest on pullouts or air mattresses. Know the breakdown before you book and confirm it with the property.
 
@@ -249,7 +249,7 @@ The table above isn't an argument for smaller groups. It's an argument for match
 
 The accommodation question is the foundation everything else rests on. Getting this right before you pick a headcount — or at least within the first week of planning — is the single highest-leverage logistics decision of the trip.
 
-The field has a few genuinely different shapes. The Mazant and The Lookout Inn put a smaller crew under one historic Bywater roof — one house, one pool, nobody scattered across listings. Heirloom's large-format homes across the LGD and Central City are worth checking at any tier for deep inventory or a short-notice booking. The Revelry and Roami split larger groups across apartment-style floors or units with separate billing, which matters when budgets vary inside one group. Bywater and Lower Garden District villa operators fit the biggest headcounts under one roof with a private or shared pool — see the tier tables above for which bed count actually matches your group. And hotel room blocks (The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) suit groups that want separate bills over a shared kitchen.
+The field has a few genuinely different shapes. The Mazant and The Lookout Inn put a smaller crew under one historic Bywater roof — one house, one pool, nobody scattered across listings. Heirloom's large-format homes across the LGD and Central City are worth checking at any tier for deep inventory or a short-notice booking. The Revelry and Roami split larger groups across apartment-style floors or units with separate billing, which matters when budgets vary inside one group. Bywater and Lower Garden District villa operators fit the biggest headcounts under one roof with a private or shared pool — see the tier tables above for which bed count actually matches your group. And hotel room blocks (The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, Hotel Saint Vincent) suit groups that want separate bills over a shared kitchen.
 
 Properties across the field book early. For the largest selection, book 6+ months out.
 

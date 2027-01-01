@@ -226,7 +226,7 @@ The stay shapes how much bill-splitting you do. A whole-house rental with a full
 
 - **One house, one tab:** The Mazant (a Bywater guesthouse sleeping up to 18) or one of Heirloom's large-format homes in the Lower Garden District and Central City.
 - **Separate units, separate bills:** The Revelry (apartment-style floors in Central City), The Natchez Vacation Rentals (apartments sharing a pool), Roami's downtown apartment-hotel units, or Hotel Perle's group suites in the CBD/Warehouse District.
-- **Everyone holds their own key and bill:** a hotel room block at The Roosevelt, Hotel Bennett, Hotel Peter & Paul, The Pontchartrain, or Hotel Saint Vincent.
+- **Everyone holds their own key and bill:** a hotel room block at The Roosevelt, The Barnett, Hotel Peter & Paul, The Pontchartrain, or Hotel Saint Vincent.
 
 None of these is a booking recommendation — pick by how your crew wants to split money. For the largest selection, book 6+ months out. Start with the [plan-a-group-trip hub](/guides/plan-a-group-trip/) if you're still sequencing decisions.
 
