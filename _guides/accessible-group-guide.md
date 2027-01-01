@@ -45,7 +45,7 @@ Everyone wants to see the French Quarter. Here's what you need to know before yo
 
 **Bourbon Street itself** is flat asphalt — not cobblestone. The challenge is the people on it, not the surface.
 
-**The Riverwalk and Moonwalk** are flat, smooth, and accessible. The views of the Mississippi are excellent. It's a manageable walk for almost everyone.
+**The Riverwalk and Moonwalk** are flat, smooth, and accessible. The views of the Mississippi are excellent. It's a manageable walk for almost everyone, and the park now continues downriver to Crescent Park; the [riverfront guide](/guides/nola-riverfront-guide/) lists the stops in order so you can pick a stretch.
 
 **The French Market** has a mix of surfaces but the covered sections are generally passable.
 

@@ -153,7 +153,7 @@ The French Quarter is not off-limits for families, but it requires time and cont
 | Daytime, Jackson Square | Open air, street performers, Mississippi River views; manageable for families |
 | Morning before crowds | The Quarter is quiet and beautiful before 10am |
 | Royal Street | Art galleries, architecture, antique shops — calmer than Bourbon |
-| The Aquarium / riverfront area | Specifically designed for family visits |
+| The Aquarium and [riverfront](/guides/nola-riverfront-guide/) | Made for family visits, with a swamp-themed playground that opened in 2026 at Governor Nicholls |
 
 ### When to Skip
 

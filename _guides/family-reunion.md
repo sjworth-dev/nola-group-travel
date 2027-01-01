@@ -124,6 +124,7 @@ The whole point of a reunion is being together. Hotels scatter everyone. You nee
 | Storyland (City Park) | 2-10 | Fairy tale playground; check current admission |
 | Aquarium of the Americas | All | Touch tanks, penguin exhibit |
 | Steamboat Natchez | All | 2-hour river cruise with live jazz |
+| [Riverfront park and ferry](/guides/nola-riverfront-guide/) | All | Free park with a swamp-themed playground, plus a $2 boat ride |
 | Carousel Gardens | 2-12 | Amusement park in City Park |
 
 ### For Everyone

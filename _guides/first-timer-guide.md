@@ -95,7 +95,7 @@ Not the cheapest. Requires a reservation. Worth doing once with your group. The 
 
 ### 10. Walk the Mississippi Riverfront
 
-The levee along the riverfront is underrated. Walk it at sunset. The scale of the river and the bridge and the city skyline is something.
+The levee along the riverfront is underrated, and since 2026 the park runs all the way to the Bywater. Ride the $2 ferry first, then walk it; the [riverfront guide](/guides/nola-riverfront-guide/) has the order. Go near sunset if you can. The scale of the river and the bridge and the city skyline is something.
 
 ---
 

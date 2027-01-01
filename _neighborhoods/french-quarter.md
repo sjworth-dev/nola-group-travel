@@ -37,7 +37,7 @@ Here's how groups should actually use the French Quarter.
 
 ### Jackson Square and the Riverfront
 
-The center of the Quarter. St. Louis Cathedral faces the square on one side; the river is on the other. Street performers, tarot readers, and artists set up daily. The Moonwalk along the river is a good early-morning or late-afternoon walk.
+The center of the Quarter. St. Louis Cathedral faces the square on one side; the river is on the other. Street performers, tarot readers, and artists set up daily. The Moonwalk along the river is a good early-morning or late-afternoon walk, and the [riverfront guide](/guides/nola-riverfront-guide/) turns it into a half-day with the ferry.
 
 **Good for:** First-morning orientation. Low-key hangout. Coffee and beignets at Café Du Monde, which is right there.
 
