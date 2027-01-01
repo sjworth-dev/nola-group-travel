@@ -86,7 +86,7 @@ For groups staying in the Bywater, the park functions as a practical anchor acro
 
 **Pre-evening:** The walk from the Piety Street wharf toward the Marigny end of the park, arriving at the Frenchmen Street area, is a 20-25 minute walk that functions as a pleasant transition from the neighborhood to the music bar district. Groups that walk this rather than ridesharing often arrive at Frenchmen in better spirits — the movement, the air, the river view, the gradual transition from residential to commercial.
 
-**Sunset:** The levee crown at Crescent Park faces west-northwest across the river. In summer months, sunset is after 8pm. Arriving at the park an hour before sunset — with wine if the group is so inclined, with the insulated coffee if it is a cooler evening — and watching the light change on the river is a zero-cost evening ritual that routinely becomes one of the most-cited memories of the trip.
+**Sunset:** Look upriver, back toward the skyline; that's where the sun goes down. In midsummer, sunset is around 8pm, and most listings have the park closing around 7:30pm, so check the hours before you plan on it. Arriving at the park an hour before sunset — with wine if the group is so inclined, with the insulated coffee if it is a cooler evening — and watching the light change on the river is a zero-cost evening ritual that routinely becomes one of the most-cited memories of the trip.
 
 ---
 
@@ -137,7 +137,7 @@ For groups walking from the Marigny: the upper entrance on Chartres and Elysian 
 | Waterfront Experience | Location | Character | Best For |
 |----------------------|----------|-----------|----------|
 | Crescent Park / Piety wharf | Bywater | Local, no crowds, real river access | Groups wanting the genuine experience |
-| Moonwalk / Woldenberg Park | French Quarter | Tourist, views of Algiers across the river | Groups who want the classic view |
+| [Moonwalk / Woldenberg Park](/guides/nola-riverfront-guide/) | French Quarter | The classic view, connected to Crescent Park since April 2026 | Groups who want one long river walk |
 | Algiers Point ferry crossing | $2 ferry from Canal St. | Short river crossing, working ferry | Groups who want river movement |
 | Steamboat Natchez | French Quarter docks | Ticketed cruise, live jazz | Groups wanting a structured river experience |
 | Rivertown / St. Bernard | East; 25 min from FQ | Suburban, quiet, heritage museum | Day trips; not typical group tourism |

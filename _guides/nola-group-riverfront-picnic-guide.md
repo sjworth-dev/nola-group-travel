@@ -19,7 +19,7 @@ Here's exactly how to run it.
 
 - [ ] Designate 3-4 people to handle the sourcing run — one at the French Market for produce and specialty items, one at Rouses or a nearby grocery for staples, drinks, and ice
 - [ ] Acquire a large cooler (or two medium ones) — either from the villa or buy a disposable styrofoam cooler from any grocery
-- [ ] Pack cups, napkins, and a bottle opener — the group will forget at least one of these
+- [ ] Pack plastic cups, napkins, and a trash bag — and no glass bottles, which the riverfront park bans
 - [ ] Identify the sunset window for the day of your picnic and plan to be at the levee at least 30 minutes before it
 - [ ] Claim your spot early — before 4pm on busy afternoons, the good Moonwalk sections fill up
 - [ ] Designate a blanket or towel situation — some groups bring beach towels, some sit on the levee steps, some stand
@@ -31,9 +31,9 @@ Here's exactly how to run it.
 
 These two spaces are adjacent and people use the names interchangeably. They are technically different.
 
-**Woldenberg Park** is the green space between the French Quarter and the river — roughly from Canal Street down to the French Market end. It's a public park with walking paths, sculptures, and grass. Good for spreading out a large group across blankets. The view of the river is partially obstructed by the levee itself.
+**Woldenberg Park** is the green space between the French Quarter and the river, starting at Canal Street. A newer section opened at Governor Nicholls in April 2026, with shade trees and a playground; the [riverfront guide](/guides/nola-riverfront-guide/) covers the full walk. It's a public park with walking paths, sculptures, and grass. Good for spreading out a large group across blankets. The view of the river is partially obstructed by the levee itself.
 
-**The Moonwalk** is the elevated levee walkway that runs on top of the flood control infrastructure above Woldenberg Park. This is where you want to be for the actual picnic. The levee steps and the top of the levee give you an unobstructed view of the river — you're looking directly across to the Algiers Point neighborhood, watching river traffic, and catching the sunset over the curve of the Mississippi. The Moonwalk is what the name sounds like: a walk on the moon, elevated above everything, with the river dominating the view.
+**The Moonwalk** is the elevated levee walkway that runs on top of the flood control infrastructure above Woldenberg Park. This is where you want to be for the actual picnic. The levee steps and the top of the levee give you an unobstructed view of the river — you're looking directly across to the Algiers Point neighborhood, watching river traffic, and catching the sunset color on the curve of the Mississippi. It's named for Mayor Moon Landrieu, not the dance move.
 
 **For a group picnic:** Use both. Spread blankets on the Woldenberg grass for the food and drinks. When the sunset is approaching, have people climb to the levee top with their drinks and watch.
 
@@ -61,7 +61,7 @@ There is a Rouses on Royal Street (a short walk from the French Market) that is 
 - **Cheese and charcuterie:** Get more than you think. People eat dramatically more cheese at a riverfront picnic than at a table.
 - **Bread and crackers:** Two or three good baguettes plus a box of crackers.
 - **Deli items:** Rouses has a prepared foods counter. Potato salad, pasta salad, and ready-to-eat items mean no cutting or prep on the levee.
-- **Drinks:** This is the bulk of the haul. Beer, canned wine, sparkling water, and juice. Factor 2-3 drinks per person for a 2-hour picnic.
+- **Drinks:** This is the bulk of the haul. Canned beer, canned wine, sparkling water, and juice. Nothing in glass. Factor 2-3 drinks per person for a 2-hour picnic.
 - **Ice:** Two bags per cooler, minimum.
 
 Budget roughly $15-25 per person for a solid spread when you combine the French Market and Rouses. If you're tracking group spending across the whole trip, the [group money management guide](/guides/nola-group-money-management-guide/) has a system for collecting and splitting costs like this one without anyone fronting the whole grocery bill.
@@ -99,9 +99,9 @@ For groups above 20, the picnic still works — you just need to claim a longer 
 
 This is the whole point of timing.
 
-New Orleans is positioned at a bend in the Mississippi where the river actually runs roughly east to west through the city. When you stand on the Moonwalk and look at the river, you're looking roughly north-northwest — which means you're not watching a true sunset over the water, but rather watching the sky change color over Algiers Point and the west bank.
+The river bends here, and the compass bends with it. From the Moonwalk, the view straight across to Algiers Point is roughly southeast, so the sun sets upriver, behind downtown and the bridge. You're not watching it drop into the water. You're watching the sky and the river change color.
 
-The actual visual is: the sky turns orange and pink over the far bank, the river surface picks up the color, and the container ships and riverboats on the water become silhouettes. It lasts about 20-30 minutes.
+The actual visual is: the sky turns orange and pink upriver, the water surface picks up the color, and the container ships and riverboats on the water become silhouettes. It lasts about 20-30 minutes.
 
 **Know the approximate sunset time for your visit and plan to be at the levee at least 30 minutes early.** In summer the window can be as late as 8pm. In winter it can be as early as 5pm. Look it up the morning of, and build the sourcing run backward from the sunset time.
 
@@ -130,7 +130,7 @@ The picnic positions the group perfectly for an evening that starts in the Frenc
 | WWII Museum | $30-35/person | None | Moderate | None |
 | Swamp tour | $40-60/person | Moderate (transport) | High | Low |
 | Cooking class | $40-45/person demo, about $150 hands-on | High (booking) | High | Very low |
-| Paid river cruise | $50-75/person | Low | Moderate | None |
+| Paid river cruise | $45-110/person | Low | Moderate | None |
 
 The picnic wins on cost and flexibility, and the group bonding score is genuinely higher than most paid activities. You're not watching something or being led somewhere — you're just together, in the open air, with food and drinks and the Mississippi in front of you. That's the activity.
 
@@ -142,9 +142,9 @@ The picnic wins on cost and flexibility, and the group bonding score is genuinel
 
 2. **Bring more bread than you think.** A baguette per five people is the right quantity for a picnic spread. Groups that run out of bread spend the last 30 minutes just picking at cheese, which is fine but feels like the party ran low.
 
-3. **The walk-around cup is legal.** New Orleans' open container laws allow you to carry drinks on public streets and in public spaces — the [open container law guide](/guides/nola-group-open-container-law-guide/) covers the actual rules (plastic cup, not the original can or bottle) if anyone in the group wants specifics. Fill a cup at the levee and walk; don't worry about leaving behind the bottles and cans until you're packing up.
+3. **The walk-around cup is legal.** New Orleans' open container laws allow you to carry drinks on public streets and in public spaces — the [open container law guide](/guides/nola-group-open-container-law-guide/) covers the actual rules (plastic cup, not the original can or bottle) if anyone in the group wants specifics. Fill a cup at the levee and walk; keep the cans in the cooler and carry them out with you.
 
-4. **Styrofoam coolers are your friend.** If your villa doesn't have a large cooler or you don't want to carry one, a $6 styrofoam cooler from any Walgreens or CVS holds plenty of drinks for 20 people and gets left behind after. Not ideal on environmental grounds but it works.
+4. **Styrofoam coolers are your friend.** If your villa doesn't have a large cooler or you don't want to carry one, a $6 styrofoam cooler from any Walgreens or CVS holds plenty of drinks for 20 people. Carry it out when you leave; the riverbank isn't a trash can.
 
 5. **Don't skip the fruit.** The Mississippi in the afternoon is hot. A cold watermelon slice or peach is genuinely good in the heat in a way that cheese and crackers sometimes aren't. A group of 20 adults will eat an entire watermelon.
 

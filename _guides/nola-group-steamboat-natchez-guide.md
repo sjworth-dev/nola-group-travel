@@ -7,9 +7,9 @@ card_description: "The Steamboat Natchez for large groups: what the two-hour jaz
 date: 2026-08-31
 ---
 
-The Steamboat Natchez is a real, operating, steam-powered sternwheeler that does two jazz cruises a day on the Mississippi River out of the [French Quarter](/neighborhoods/french-quarter/). It is not a replica and it is not a theme park attraction — it is a working vessel with a steam calliope, a live Dukes of Dixieland jazz band, and approximately 600 passengers on a good day.
+The Steamboat Natchez is a real, operating, steam-powered sternwheeler running daytime and evening jazz cruises on the Mississippi River out of the [French Quarter](/neighborhoods/french-quarter/). It is not a replica and it is not a theme park attraction — it is a working vessel with a steam calliope, a live jazz band, and several hundred passengers on a good day.
 
-That last number is the thing to understand before you book. This is a large commercial cruise operation, and the experience is best when you go in knowing exactly what it is: a two-hour narrated boat ride on the Mississippi River with live jazz in the main cabin, a full bar, and views of the river that you cannot get standing on the levee. For the whole crew, it is a good activity with some specific logistics to handle.
+That crowd is the thing to understand before you book. This is a large commercial cruise operation, and the experience is best when you go in knowing exactly what it is: a two-hour narrated boat ride on the Mississippi River with live jazz in the main cabin, a full bar, and views of the river that you cannot get standing on the levee. For the whole crew, it is a good activity with some specific logistics to handle.
 
 Here's how to do it right. If you're still sequencing the rest of the trip around it, [how to plan a group trip to New Orleans](/guides/plan-a-group-trip/) has the full order of operations.
 
@@ -17,11 +17,11 @@ Here's how to do it right. If you're still sequencing the rest of the trip aroun
 
 ## Quick Checklist
 
-- [ ] Book tickets in advance — group sales (typically 15+ people) require advance coordination and have specific group pricing
-- [ ] Confirm the departure time: two cruises operate daily, typically late morning and early afternoon (confirm current schedule directly with the operator)
+- [ ] Book tickets in advance — group rates start at ten adults booked in advance
+- [ ] Confirm the departure time: daytime boats have been leaving at 11:30am and 2:30pm, the evening boat at 7pm (confirm with the operator)
 - [ ] Decide: standard boarding or the dinner cruise add-on (see comparison below)
 - [ ] Assign one person to hold all tickets and lead the group to the correct boarding area at the correct dock
-- [ ] Allow 30 minutes before departure for boarding — the process for 600 passengers is slow and the boat will not wait
+- [ ] Allow 30 minutes before departure for boarding — the process for a full boat is slow and the boat will not wait
 - [ ] Brief the group: this is a large commercial cruise, the jazz is in the main cabin, the upper deck is open air, there is a full bar
 - [ ] Plan what comes before and after: the Moonwalk, the Algiers Ferry, or a French Quarter afternoon pairs naturally
 - [ ] If your group has mobility concerns, confirm accessibility of the vessel in advance — the Steamboat Natchez has multiple decks with stairs
@@ -40,7 +40,7 @@ The steam calliope is an instrument mounted at the top of the vessel that uses s
 
 The two-hour cruise follows the Mississippi River downriver from the French Quarter docks, turns, and returns. The river is wide here — approaching a mile across in places — and the perspective from a boat on the water is genuinely different from the levee. You see the scale of the industrial port that lines both banks, the bend in the river that makes the city's famous crescent shape, and the Algiers Point bank across the water.
 
-**The jazz band:** The Dukes of Dixieland play live on the boat throughout the cruise. They set up in the main cabin. The music is traditional New Orleans jazz — Dixieland, swing, classic standards. This is not background music; the band is competent and playing full sets. For groups that want to hear live jazz in a context with outdoor views and a drink in hand, the Natchez delivers this.
+**The jazz band:** The Steamboat Stompers are the listed band. They set up in the main cabin. The music is traditional New Orleans jazz — Dixieland, swing, classic standards. This is not background music; the band is competent and playing full sets. For groups that want to hear live jazz in a context with outdoor views and a drink in hand, the Natchez delivers this.
 
 **The narration:** A narrator provides commentary on the river, the city's history, and the vessel itself over the PA system. The narration is informational and fairly continuous. It competes with the jazz in certain parts of the boat. Move to the upper deck if you want the jazz; move to the interior if you want to hear the narration.
 
@@ -52,7 +52,7 @@ The two-hour cruise follows the Mississippi River downriver from the French Quar
 
 | What the brochure implies | What you actually get |
 |--------------------------|----------------------|
-| Intimate jazz experience on the river | 400-600 passengers on a large commercial vessel |
+| Intimate jazz experience on the river | Several hundred passengers on a large commercial vessel |
 | Exclusive riverfront scenery | The same industrial port infrastructure visible from the levee, from a new angle |
 | Premium dining experience (dinner cruise) | A served meal on a boat — serviceable, not fine dining |
 | "The real New Orleans experience" | A well-run tourist attraction with genuine elements — real steam, real jazz, real river |
@@ -66,7 +66,7 @@ This is not a critique of the Natchez. It's a well-run operation and the experie
 
 ### Group Rate Threshold
 
-Most group pricing kicks in at 15+ passengers. Call the box office directly or contact their groups department — the website group form is slower than a phone call for coordinating specifics around payment, pickup time, and boarding procedures.
+Group rates start at ten adults with an advance reservation. Groups that size also need physical tickets, picked up at the Lighthouse Ticket Office before boarding. Call the box office directly or contact their groups department — the website group form is slower than a phone call for coordinating specifics around payment, pickup time, and boarding procedures.
 
 ### Coordinating Arrival
 
@@ -76,12 +76,14 @@ At full headcount, the boarding process is the operational challenge. Everyone n
 
 ### The Right Departure Time
 
-The Natchez operates two cruises per day. The current schedule changes seasonally — confirm directly with the operator. Generally:
+There are two daytime sailings and one in the evening, all about two hours. The schedule changes, so confirm with the operator. Lately:
 
-- **The morning/lunch cruise** is less crowded and pairs with a French Quarter afternoon
-- **The afternoon/dinner cruise** is more theatrical but involves a full sit-down meal that runs longer
+- **The 11:30am and 2:30pm cruises** cost $45 for adults in 2027, or $68 with lunch
+- **The 7pm evening cruise** costs $59.50, or $109.50 with dinner
 
-For most large groups doing this as one of several activities on a given day, the morning/lunch cruise is the cleaner option.
+**Ask which boat is sailing.** The operator also runs the Riverboat City of New Orleans, which one major seller lists for every cruise through January 31, 2027. If the steam engine is the reason you're going, check your date.
+
+For most large groups doing this as one of several activities on a given day, the 11:30am cruise is the cleaner option.
 
 ---
 
@@ -114,7 +116,7 @@ The Natchez doesn't stand alone well as a half-day activity — two hours on a b
 | 2:30pm | Cruise departure |
 | 4:30pm | Return to dock |
 | 5:00pm | Walk to the Algiers Ferry terminal at Canal Street |
-| 5:15pm | Ferry crossing to Algiers Point (15-20 minute trip, $2 each way) |
+| 5:15pm | Ferry crossing to Algiers Point (a 5–10 minute ride, $2 each way) |
 | 5:30pm | Explore Algiers Point — levee park, neighborhood walk, cold beer at a local bar |
 | 6:30pm | Ferry back to the French Quarter |
 | 7:00pm | Evening begins |
@@ -148,7 +150,7 @@ For groups: use it as the assembly point before the cruise and the decompression
 
 ## The Algiers Ferry: The Best $2 in the City
 
-The Algiers Ferry runs between the Canal Street ferry terminal and the Algiers Point neighborhood. The fare is $2 each way, payable in the RTA's Le Pass app. The crossing takes about 15-20 minutes each way.
+The Algiers Ferry runs between the Canal Street ferry terminal and the Algiers Point neighborhood. The fare is $2 each way, payable in the RTA's Le Pass app. The ride takes 5 to 10 minutes each way.
 
 From the ferry deck, you see the entire New Orleans skyline, the curve of the Mississippi, and the port infrastructure that made New Orleans one of the largest ports in North America. The view is better than most viewpoints accessible without a boat.
 
@@ -169,7 +171,7 @@ Algiers Point itself has a walkable riverfront park, a levee path, and a small n
 
 - Your whole group is local-experience-focused and specifically wants to avoid large tourist attractions
 - You've already allocated serious time to the Moonwalk, Algiers Ferry, and levee walks and don't need a ticketed boat component
-- Your group has serious jazz music interest — the Dukes of Dixieland are competent but the real experience is Frenchmen Street or Preservation Hall
+- Your group has serious jazz music interest — the boat's band is competent but the real experience is Frenchmen Street or Preservation Hall
 
 ---
 
@@ -185,7 +187,7 @@ Algiers Point itself has a walkable riverfront park, a levee path, and a small n
 
 5. **The calliope plays before departure.** If you arrive at the right time, you'll hear it from two blocks away. It is extremely loud and extremely specific to this boat. Do not miss this.
 
-6. **Do the Algiers Ferry after the cruise, not before.** Returning from the Natchez cruise and immediately catching the 5:00pm ferry produces a natural river afternoon without any backtracking or rushing.
+6. **Do the Algiers Ferry after the cruise, not before.** Returning from the Natchez cruise and catching the next ferry produces a natural river afternoon without any backtracking or rushing.
 
 7. **Confirm the current schedule before booking.** The Natchez schedule has changed seasonally and has been affected by various operational factors. The schedule you see in a travel article from two years ago may not reflect current departure times. Call or check the official site.
 

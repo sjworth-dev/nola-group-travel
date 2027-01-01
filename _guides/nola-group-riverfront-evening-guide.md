@@ -20,7 +20,7 @@ This is the evening you plan for the day the group has already spent money elsew
 - [ ] Arrive at the Moonwalk levee 60-90 minutes before sunset for the golden hour timing — check sunset time for your specific dates
 - [ ] Walk through Woldenberg Park and down to the river edge before heading to the ferry terminal
 - [ ] Confirm the Algiers Ferry schedule before the trip — the ferry operates on a schedule, not continuously, and the last ferry back from Algiers has a hard cutoff
-- [ ] Have cash or card ready for ferry tickets — group of 20 crossing both ways is a small total but confirm current fare in advance
+- [ ] Load the $2 ferry fare in the RTA's Le Pass app before you reach the terminal — $80 round trip for twenty people
 - [ ] Pre-select one or two bars or restaurants in Algiers Point for the time you're on that side of the river
 - [ ] Plan your ferry return timing so the group doesn't miss the last boat back
 - [ ] Walk the Algiers Point neighborhood streets before the ferry return — the architecture and residential scale are worth seeing
@@ -35,13 +35,13 @@ This is the evening you plan for the day the group has already spent money elsew
 
 The Moonwalk is the pedestrian promenade along the top of the levee on the French Quarter side of the river. It runs roughly from the French Market area down toward the ferry terminal, elevated above street level, with a direct view of the river and the Algiers shore opposite. Benches, a few vendors, barge traffic, and one of the better sunset views available anywhere in the city.
 
-Woldenberg Park is the green space that runs along the riverfront below Jackson Square and the Jax Brewery, connecting the Moonwalk to the ferry landing. It's open, flat, well-maintained, and mostly free of the density that defines the rest of the French Quarter. The art installations along the path are worth pausing at.
+Woldenberg Park is the green space that runs along the riverfront below Jackson Square and the Jax Brewery, connecting the Moonwalk to the ferry landing. It's open, flat, well-maintained, and mostly free of the density that defines the rest of the French Quarter. The art installations along the path are worth pausing at. Since April 2026 the park also picks up again downriver at Governor Nicholls and connects through to Crescent Park; the [riverfront guide](/guides/nola-riverfront-guide/) walks the whole stretch. Glass bottles are banned.
 
 **For a group:** Both spaces are essentially unlimited in capacity. You cannot book out a park, but you also cannot be turned away from one. Bring 20 or 30 people and it doesn't matter.
 
 ### The Sunset Timing
 
-This is the one time-sensitive element of the evening. The Mississippi River sunset from the Moonwalk levee is legitimately spectacular — the wide river, the Crescent City Connection bridge in the distance, barges moving upstream, and the light dropping over the Algiers shore. Get here before sunset and you're in good shape. Arrive after and you've missed the best version of the view.
+This is the one time-sensitive element of the evening. The Mississippi River sunset from the Moonwalk levee is legitimately spectacular — the wide river, the Crescent City Connection bridge in the distance, barges moving upstream, and the color spreading over the water. The sun itself goes down upriver, behind downtown and the bridge, not over Algiers. Get here before sunset and you're in good shape. Arrive after and you've missed the best version of the view.
 
 **Protocol:** Look up the sunset time for your specific dates before the trip. Build in a 15-minute buffer. Groups move slowly; you want to be on the levee before the light starts going, not rushing to get there.
 
@@ -55,7 +55,7 @@ This is the one time-sensitive element of the evening. The Mississippi River sun
 
 The Algiers Ferry is a working commuter ferry that crosses the Mississippi between the foot of Canal Street on the French Quarter side and the Algiers Point landing on the West Bank. It runs on a schedule that serves the locals who live in Algiers and work or shop in the city. It is not a tourist attraction, though tourists do use it.
 
-For a group of 20, the ferry crossing is one of the more memorable 15-minute experiences available in New Orleans. You're on the Mississippi River, at water level, watching the city from the water. The scale of the river becomes apparent in a way that walking along the levee doesn't fully communicate. Barges are enormous. The water moves fast. The current is unmistakable.
+For a group of 20, the ferry crossing is one of the more memorable short rides available in New Orleans. You're on the Mississippi River, at water level, watching the city from the water. The scale of the river becomes apparent in a way that walking along the levee doesn't fully communicate. Barges are enormous. The water moves fast. The current is unmistakable.
 
 **Fare:** $2 per person each way, payable in the RTA's Le Pass app. Round-trip for twenty people is $80.
 
@@ -63,7 +63,7 @@ For a group of 20, the ferry crossing is one of the more memorable 15-minute exp
 
 ### The Crossing Experience
 
-Fifteen minutes each way. Board at the Canal Street landing (walk down from the Moonwalk, through the terminal building), ride across the river, disembark on the Algiers side. The return is the same in reverse.
+The ride is 5 to 10 minutes each way; allow about half an hour with boarding. Board at the Canal Street landing (walk down from the Moonwalk, through the terminal building), ride across the river, disembark on the Algiers side. The return is the same in reverse.
 
 **For a large group:** There's no advance booking on the ferry. You arrive at the terminal before the scheduled departure and board. Twenty people fits easily. The boat is a working public transit vessel with open deck seating and indoor seating. Go outside for the crossing — the interior experience misses the point.
 
@@ -97,19 +97,19 @@ There are bars and restaurants near the ferry landing that work well for group s
 |------|----------|
 | 6:30pm | Arrive at Woldenberg Park — walk the riverfront before the crowd peaks |
 | 7:00pm | Moonwalk sunset position — group settled on the levee, drinks from nearby |
-| 7:30-7:45pm | Ferry boarding at Canal Street landing (check schedule) |
-| 7:45-8:00pm | Ferry crossing — open deck, river views |
+| 7:30pm | Be at the Canal Street terminal |
+| 7:45pm | Ferry crossing — boats leave Canal Street at :15 and :45 |
 | 8:00pm | Arrive in Algiers Point — walk the neighborhood streets |
 | 8:30pm | Drinks at a neighborhood bar in Algiers Point |
-| 9:15pm | Board return ferry |
-| 9:30pm | Back at Canal Street landing |
+| 9:30pm | Return ferry, Friday or Saturday only — boats leave Algiers on the hour and half hour |
+| 9:45pm | Back at Canal Street landing |
 | 10:00pm | Walk to Frenchmen Street or French Quarter bars for the evening |
 
 ### Version B: Afternoon to Evening
 
 | Time | Activity |
 |------|----------|
-| 4:30pm | Algiers Ferry crossing — afternoon light on the river |
+| 4:15pm | Algiers Ferry crossing — afternoon light on the river |
 | 5:00pm | Algiers Point architecture walk — see the neighborhood in daylight |
 | 6:00pm | Ferry return |
 | 6:30pm | Woldenberg Park — early evening walk, watch the light shift |
@@ -136,7 +136,7 @@ The ferry itself imposes a small constraint — the schedule — but that constr
 |---------|----------|------|-----------|
 | Moonwalk levee walk | Elevated promenade, Quarter side | Free | No booking, any size group |
 | Woldenberg Park | Green space, river access, art installations | Free | No booking, any size group |
-| Algiers Ferry one-way | Commuter ferry, 15-minute crossing | $2 per person | Check schedule, no booking |
+| Algiers Ferry one-way | Commuter ferry, 5–10 minute ride | $2 per person | Check schedule, no booking |
 | Algiers Point walk | Residential neighborhood, historic architecture | Free | Self-guided |
 | Neighborhood bar stop, Algiers | 1-2 bars near landing, local atmosphere | Normal bar pricing | No booking needed for most |
 | [Steamboat Natchez cruise](/guides/nola-group-steamboat-natchez-guide/) | Organized river cruise, jazz, narration | Paid per person | Booking required |
