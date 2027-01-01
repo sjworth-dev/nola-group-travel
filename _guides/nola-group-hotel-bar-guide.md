@@ -20,7 +20,7 @@ There's a real case for hotel bars as part of a large-group nightlife itinerary.
 - [ ] Identify 2-3 hotel bar options in neighborhoods where your group is already spending an evening
 - [ ] Call ahead for groups of 15+ to confirm capacity and whether reservations are accepted
 - [ ] Ask about hotel bar happy hour windows — many run 4-7pm and offer significantly reduced pricing
-- [ ] For rooftop bars, confirm whether reservations are required; most rooftop spots in NOLA fill quickly on weekends
+- [ ] For rooftop bars, confirm whether reservations are even offered; some of the best are first come, first served
 - [ ] Ask whether the bar can accommodate your group in a semi-private section vs. mixing with the general hotel crowd
 - [ ] Confirm the dress code if your group is coming straight from a daytime activity
 - [ ] Plan the hotel bar as one stop in a larger evening, not the entire night — 45-90 minutes is the right window
@@ -60,7 +60,7 @@ The CBD has the highest density of hotel bars in New Orleans. Most major hotel b
 
 **Rooftop bars:** Several CBD hotels have rooftop or elevated bar experiences with views of the skyline and the Mississippi. These are destination spots rather than transition stops — worth booking in advance, worth arriving for sunset, and worth treating as an actual activity rather than just a drink before dinner.
 
-For groups of 15-30, rooftop bars require advance planning. Most have a cap on walk-in groups, and the best outdoor areas fill fast on weekend evenings. Call ahead, ask about reservations or the group policy, and plan to arrive 15 minutes before the crowd.
+For groups of 15-30, rooftop bars require advance planning. Most have a cap on walk-in groups, and the best outdoor areas fill fast on weekend evenings. Some take reservations and some flatly don't; the [rooftop bar guide](/guides/nola-rooftop-bar-guide/) sorts them by which is which.
 
 | CBD Hotel Bar Type | Good For Groups? | Reservation Needed? | Best Time |
 |-------------------|-----------------|---------------------|-----------|

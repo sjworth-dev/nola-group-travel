@@ -34,6 +34,8 @@ Dallas's Uptown neighborhood does upscale nightlife as well as any Sun Belt city
 
 New Orleans doesn't organize its nightlife around a nice-neighborhood-plus-music-district split — it has [live music](/guides/live-music-guide/) built into the fabric of an entire neighborhood, a street culture with no last call, and a [day-drinking-vs-nightlife](/guides/nola-group-day-drinking-vs-nightlife-guide/) rhythm that runs from early afternoon straight through.
 
+New Orleans does have rooftops, mostly on top of hotels, and the [rooftop bar guide](/guides/nola-rooftop-bar-guide/) says which ones can take a crowd. They're a nice first stop here, not the scene.
+
 **The real distinction:** Dallas gives your group a genuinely good night out — a rooftop happy hour, a Deep Ellum set, an excellent dinner beforehand. New Orleans gives your group a night that doesn't look like a night out anywhere else in the country. If your group wants polish and a great steak, Dallas delivers reliably. If your group wants a story they're still telling in five years, that's New Orleans' whole reason for existing.
 
 ---

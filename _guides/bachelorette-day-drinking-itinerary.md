@@ -113,7 +113,7 @@ Pick ONE of these:
 |--------|----------------|----------|
 | Frozen daiquiri window | Walk-around cup, NOLA at its purest, cheap | Fun photos, accessible, iconic |
 | Classic cocktail bar | Sazerac or Vieux Carré at a historic bar | Groups who want the craft experience |
-| Rooftop bar | Views of the city, a cocktail, the skyline | Photos, celebration feeling |
+| [Rooftop bar](/guides/nola-rooftop-bar-guide/) | Views of the city, a cocktail, the skyline | Photos, celebration feeling |
 | Rum bar or tiki bar | Punch bowls, big-group drinks, festive | High energy, groups that like themed stops |
 
 The frozen daiquiri window is the most bachelorette-appropriate answer: it's cheap, it's fun, the photo opportunity is obvious, and the walk-around cup means you keep moving.

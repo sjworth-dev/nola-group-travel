@@ -32,7 +32,7 @@ Here's the honest version of the comparison: Uptown-brewery-and-rooftop-bar scen
 
 Charlotte's Uptown and South End neighborhoods have built a real scene around breweries, rooftop bars, and a polished, modern nightlife district. It's a genuinely good format for a group that wants a clean, contemporary night out — good cocktails, good beer, a skyline view, no surprises.
 
-New Orleans doesn't have a rooftop-bar-and-brewery scene as its centerpiece — it has [live music](/guides/live-music-guide/) that starts at dinner and runs past midnight, a street culture with no closing time, and a [day-drinking-vs-nightlife](/guides/nola-group-day-drinking-vs-nightlife-guide/) rhythm that spans the whole day rather than concentrating into a single evening block.
+New Orleans has [a handful of good rooftops](/guides/nola-rooftop-bar-guide/), but it doesn't have a rooftop-bar-and-brewery scene as its centerpiece — it has [live music](/guides/live-music-guide/) that starts at dinner and runs past midnight, a street culture with no closing time, and a [day-drinking-vs-nightlife](/guides/nola-group-day-drinking-vs-nightlife-guide/) rhythm that spans the whole day rather than concentrating into a single evening block.
 
 **The real distinction:** Charlotte gives your group a well-executed modern night out — a brewery flight, a rooftop with a skyline view, a solid dinner. New Orleans gives your group a night that's genuinely different from a night out in any other American city. If your group wants "nice" and "easy," Charlotte delivers reliably. If your group wants "we'll be talking about this trip for years," that's New Orleans' whole business model.
 

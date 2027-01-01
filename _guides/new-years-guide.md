@@ -91,7 +91,7 @@ The best NYE midnight in New Orleans is not at a ticketed event. It's in the str
 
 **Option C: Mississippi Riverfront** — Woldenberg Park and the area near Jax Brewery have views of the fireworks over the river. Calmer crowd, beautiful backdrop. The [riverfront guide](/guides/nola-riverfront-guide/) shows how the parks connect, and glass bottles are banned, so pour the champagne into plastic.
 
-**Option D: A rooftop or event venue** — Many rooftop bars and hotels host ticketed NYE parties with views. These range from $75-250/person. If your group wants a curated event with a view, search for options in the CBD or French Quarter.
+**Option D: A rooftop or event venue** — Many rooftop bars and hotels host ticketed NYE parties with views. These range from $75-250/person. If your group wants a curated event with a view, start with the venues in the [rooftop bar guide](/guides/nola-rooftop-bar-guide/) and ask each what it's ticketing.
 
 For most groups: **Frenchmen Street at midnight wins**. No tickets. No coordination. Just show up and walk in.
 

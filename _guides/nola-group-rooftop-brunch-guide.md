@@ -166,7 +166,7 @@ When booking a rooftop brunch for 15+ people, the most important question you as
 
 3. **Auto-gratuity is automatic for groups this size.** Brunch venues that accommodate parties of 15+ will add 18-20% gratuity automatically. This is correct and appropriate — do not let group members remove it, and do not tip on top of it without intending to. The [group tipping etiquette guide](/guides/group-tipping-etiquette/) covers the rest of the trip's tipping math.
 
-4. **The best rooftop views in the city are from CBD hotels, not French Quarter ones.** French Quarter rooftops look across a relatively low-rise historic district. CBD hotel rooftops look at the river and the city's full geographic situation. If the view is the priority, the CBD is the direction.
+4. **The best rooftop views in the city are from CBD hotels, not French Quarter ones.** French Quarter rooftops look across a relatively low-rise historic district. CBD hotel rooftops look at the river and the city's full geographic situation. If the view is the priority, the CBD is the direction. If it turns out you want the view more than the eggs, the [rooftop bar guide](/guides/nola-rooftop-bar-guide/) covers the afternoon and sunset version.
 
 5. **Late-arriving group members should come directly to the venue.** Do not hold the reservation for stragglers. The venue is holding a table for 20 at a specific time — showing up with 13 people and waiting for 7 more damages the group's standing with the venue and delays everyone. Stragglers join when they get there.
 

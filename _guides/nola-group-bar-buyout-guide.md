@@ -75,7 +75,7 @@ The catch: these spaces are small. Groups above 25 often feel cramped. For a sma
 
 ### Rooftop Bars
 
-A handful of CBD and French Quarter rooftops do private buyouts for evening events. The logistics are more complex — service elevators, noise concerns from adjacent towers, limited kitchen access — but the view is the product. Most rooftop buyouts are minimum-spend structures.
+A handful of CBD and French Quarter rooftops do private buyouts for evening events. The logistics are more complex — service elevators, noise concerns from adjacent towers, limited kitchen access — but the view is the product. Most rooftop buyouts are minimum-spend structures, and some are aimed at parties of 60 or more. The [rooftop bar guide](/guides/nola-rooftop-bar-guide/) has the details by venue.
 
 Book early for summer evenings and avoid any weekend in festival season unless you're prepared to pay a significant premium.
 
