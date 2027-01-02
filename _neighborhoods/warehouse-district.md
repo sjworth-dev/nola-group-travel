@@ -144,7 +144,7 @@ The Warehouse District is about 10-15 minutes by rideshare from most of the city
 
 3. **Julia Street Gallery Night is the first Saturday.** If you can time your trip around it, you get to see this neighborhood as the local arts community does. Bring the group.
 
-4. **The Ogden After Hours on Thursdays.** Live music, reasonable drink prices, one of the better low-key group evenings in the city. No need to coordinate logistics — it's all in one building.
+4. **Ogden After Hours, on select Thursdays.** Live music, reasonable drink prices, one of the better low-key group evenings in the city. No need to coordinate logistics — it's all in one building.
 
 5. **Walk from the Quarter to the Warehouse District.** Don't Uber. It's 10-15 minutes, you'll see the transition between neighborhoods, and you'll understand the city better. Worth it.
 
