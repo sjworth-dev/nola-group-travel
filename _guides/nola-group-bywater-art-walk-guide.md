@@ -105,7 +105,7 @@ For a group doing the art walk as a cultural afternoon, planning it for the Seco
 | Art Walk Format | Best For | Timing |
 |----------------|----------|--------|
 | Self-guided mural walk | Any group; no coordination required | 10am-1pm |
-| St. Claude gallery walk | Groups with cultural interest; call ahead for hours | 11am-4pm |
+| St. Claude gallery walk | Groups with cultural interest; most galleries open weekends only | Sat–Sun, noon–5pm |
 | Second Saturday evening circuit | Groups who want the full scene; plan in advance | 3pm-10pm |
 | Guided Bywater tour | Groups with specific history interest; hire a guide | Flexible |
 

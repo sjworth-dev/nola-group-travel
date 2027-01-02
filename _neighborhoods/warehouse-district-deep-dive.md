@@ -50,7 +50,7 @@ The National WWII Museum is consistently ranked among the best museums in the Un
 
 ## Julia Street: The Gallery District
 
-Julia Street between Camp and Magazine is the anchor of New Orleans's commercial art gallery scene. This is where you find serious contemporary galleries that show national and international artists alongside Louisiana-based work.
+Julia Street, mostly the 300 through 600 blocks, is the anchor of New Orleans's commercial art gallery scene. This is where you find serious contemporary galleries that show national and international artists alongside Louisiana-based work.
 
 **What makes it work for large groups:** Unlike museums, galleries are free to enter, open-ended in terms of time, and allow groups to spread out naturally. Nobody has to stay together the whole time.
 
@@ -64,7 +64,7 @@ Julia Street between Camp and Magazine is the anchor of New Orleans's commercial
 
 **What to expect inside galleries:** These are working commercial galleries with real art for sale. Staff will greet you when you walk in. You are welcome to look at everything and ask questions. You do not need to buy anything. Groups should be respectful of other visitors and the space — talking is fine, volume matters.
 
-**The best times to go:** Thursday evening openings happen throughout the season — the galleries along Julia Street often do openings the first Thursday of the month (this varies, check in advance). For a gallery evening where multiple spaces are open and active, a first Thursday visit is worth planning around.
+**The best time to go:** the first Saturday of the month, 5 to 8pm, when the galleries hold their openings together. It's free and walk-in. January 2027 moved to the 9th for the holiday, so check the date. Most galleries are closed Sunday and Monday.
 
 ---
 
@@ -173,7 +173,7 @@ The Warehouse District is accessible from most neighborhoods in New Orleans.
 
 1. **The WWII Museum requires at least half a day.** Groups that plan to "pop in for an hour" consistently end up staying three. If you have a group with any interest in history, allocate the morning and let the afternoon be flexible.
 
-2. **Julia Street openings are worth checking.** The first Thursday gallery openings are genuine events — multiple galleries open simultaneously, wine is often served, and the social aspect of the gallery walk is part of the experience.
+2. **Julia Street openings are worth checking.** The first Saturday art walk is a genuine event: the galleries open together from 5 to 8pm, and the social side is half the point.
 
 3. **The riverfront is always worth the walk.** Woldenberg Park along the Mississippi River, adjacent to the Warehouse District, is one of the best views in the city. Ten minutes on the Moonwalk watching river traffic is a better scene than most things you'll pay for.
 

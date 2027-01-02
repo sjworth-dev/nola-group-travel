@@ -120,7 +120,7 @@ The murals in the Bywater tend to be larger-scale and more technically sophistic
 
 ### Galleries
 
-The Bywater has a cluster of working galleries that show local and regional artists. Most are open weekends and by appointment during the week. If your trip falls on a first Saturday of the month, the city's arts district has a coordinated gallery opening night—walk-in, free, drinks often included.
+The Bywater has a cluster of working galleries that show local and regional artists. Most are open weekend afternoons only. On the second Saturday of the month, galleries along St. Claude hold their openings together from 6pm, free and walk-in. (First Saturdays are the Warehouse District's night.)
 
 ---
 

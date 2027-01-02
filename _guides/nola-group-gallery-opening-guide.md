@@ -1,9 +1,9 @@
 ---
 title: "How to Crash a New Orleans Gallery Opening with a Large Group"
-description: "How to attend a New Orleans gallery opening with a large group: St. Claude Second Saturdays, Julia Street openings, the etiquette of walking in, what makes a good gallery night for the whole crew, and pairing with dinner and a neighborhood bar."
+description: "How to attend a New Orleans gallery opening with a large group: St. Claude Second Saturdays, Julia Street First Saturdays, the etiquette of walking in, what makes a good gallery night for the whole crew, and pairing with dinner and a neighborhood bar."
 category: "Activities & Day Trips"
 card_title: "Gallery Opening Guide"
-card_description: "How to do a NOLA gallery opening night with a large group: Second Saturdays on St. Claude, Julia Street Fridays, walk-in etiquette, and what to do after."
+card_description: "How to do a NOLA gallery opening night with a large group: Second Saturdays on St. Claude, First Saturdays on Julia Street, walk-in etiquette, and what to do after."
 date: 2026-09-04
 ---
 
@@ -18,7 +18,7 @@ The key is knowing when these events happen, where they cluster, and how to mana
 ## Quick Checklist
 
 - [ ] Plan your gallery night for the second Saturday of the month — this is the most active gallery night on the St. Claude corridor
-- [ ] Alternatively, target a Friday evening on Julia Street in the Warehouse District — the commercial galleries here often hold Friday evening openings
+- [ ] Alternatively, target the first Saturday on Julia Street in the Warehouse District, when the commercial galleries open together from 5 to 8pm
 - [ ] Check gallery social media and the local arts listings the week of your trip to confirm which galleries are holding openings on your dates
 - [ ] Designate a group size awareness person — gallery spaces are small and 20 people need to enter in smaller waves
 - [ ] Brief the group on gallery etiquette before arriving: don't touch the art unless explicitly invited, engage with the work, be respectful of the space
@@ -41,7 +41,7 @@ The most reliable recurring gallery event in New Orleans. On the second Saturday
 - Free wine (or beer, or nothing) at most openings, but this varies
 
 **What to expect:**
-- Opening hours typically run from 6 or 7pm to 9 or 10pm
+- Openings start at 6pm and run to 9 or 10pm, depending on the gallery
 - The energy peaks early — arrive in the first hour for the fullest rooms and most active atmosphere
 - Artists are often present at their own openings, particularly at smaller spaces
 - Some spaces are actual galleries with professional hang; some are informal studio spaces showing current work; some are hybrid retail/gallery environments
@@ -51,9 +51,9 @@ Follow local arts organizations and the St. Claude corridor galleries on Instagr
 
 ---
 
-### Julia Street, Warehouse District — Friday Evenings
+### Julia Street, Warehouse District — First Saturdays
 
-Julia Street in the [Warehouse District](/neighborhoods/warehouse-district/) is New Orleans's commercial gallery row. This is where the more established and higher-price galleries operate, representing regional and national artists alongside local work. Friday evenings — not on a fixed date like Second Saturdays, but throughout the year — bring openings to multiple Julia Street galleries. (If your trip lands on the first Saturday of August, the [White Linen Night guide](/guides/nola-group-white-linen-night-guide/) covers the Julia Street corridor's biggest single gallery night of the year.)
+Julia Street in the [Warehouse District](/neighborhoods/warehouse-district/) is New Orleans's commercial gallery row. This is where the more established and higher-price galleries operate, representing regional and national artists alongside local work. On the first Saturday of each month, the galleries hold their openings together from 5 to 8pm. Holidays can move it; January 2027's is on the 9th. (If your trip lands on the first Saturday of August, the [White Linen Night guide](/guides/nola-group-white-linen-night-guide/) covers the Julia Street corridor's biggest single gallery night of the year.)
 
 **Why it works for large groups:**
 - The Warehouse District has more physical space than the St. Claude corridor — galleries here are larger, some are former industrial spaces, and they can accommodate bigger groups more easily
@@ -124,14 +124,14 @@ If the work moves you — buy it. Art at local gallery openings in New Orleans r
 
 ## Pairing the Gallery Night
 
-Gallery openings run from about 6pm to 10pm, with peak energy in the first two hours. Build the evening around the openings as the main event, with dinner before or drinks after.
+Openings run from 5 to 8pm on Julia Street and from 6pm to 9 or 10pm on St. Claude, with peak energy early. Build the evening around the openings as the main event, with dinner before or drinks after.
 
 ### Option A: Dinner Before, Gallery After
 
 **Why:** You arrive at the gallery not hungry, with a glass of wine behind you, ready to engage. The gallery becomes a social activity rather than a waiting-room-for-food.
 
 **Where to eat first:**
-- **Warehouse District before Julia Street galleries:** Excellent restaurant options in the Fulton/Julia corridor.
+- **Julia Street:** The walk ends at 8pm, so do the galleries first and book dinner in the Warehouse District for after.
 - **Marigny or Bywater before St. Claude Second Saturdays:** The neighborhoods surrounding the St. Claude corridor have good independent restaurant options. Eat in the neighborhood, walk to the galleries.
 
 ### Option B: Gallery Then Bar
@@ -157,13 +157,13 @@ Gallery openings run from about 6pm to 10pm, with peak energy in the first two h
 | 9:00pm | Frenchmen Street — Frenchmen Art Market, then live music venues |
 | 10:00pm-close | Frenchmen Street clubs for the group |
 
-### Julia Street Friday
+### First Saturday on Julia Street
 
 | Time | Activity |
 |------|----------|
-| 6:00pm | Dinner near the Warehouse District |
-| 7:30pm | First Julia Street gallery |
-| 8:00pm | Second gallery or NOMA satellite space if open |
+| 5:00pm | First Julia Street gallery, as the openings start |
+| 5:45pm | Second and third galleries |
+| 7:00pm | Dinner in the Warehouse District, already reserved |
 | 8:45pm | Walk Fulton Street for a bar stop |
 | 9:30pm | Continue evening — Warehouse District or CBD bar crawl |
 
@@ -173,7 +173,7 @@ Gallery openings run from about 6pm to 10pm, with peak energy in the first two h
 
 | Element | St. Claude Corridor | Julia Street |
 |---------|--------------------|--------------| 
-| Schedule | Second Saturday only | Various Fridays, check in advance |
+| Schedule | Second Saturday, from 6pm | First Saturday, 5–8pm |
 | Gallery character | Artist-run, DIY, experimental | Commercial, professional, established |
 | Neighborhood | Marigny / Bywater | Warehouse District |
 | Group size comfort | Better spread — multiple small spaces | Better individual space capacity |
@@ -186,7 +186,7 @@ Gallery openings run from about 6pm to 10pm, with peak energy in the first two h
 
 ## Pro Tips
 
-1. **Show up in the first hour.** Gallery openings peak early. The artists are most present, the wine is freshest, the staff has more time to engage. Arriving at 8:45pm for a 7-10pm opening means you're there for the cleanup.
+1. **Show up in the first hour.** Gallery openings peak early. The artists are most present, the wine is freshest, the staff has more time to engage. Arriving at 7:45pm for a 5-8pm opening means you're there for the cleanup.
 
 2. **Brief the group before entering.** One minute outside the gallery: "We're going to spread out, look at the work, and we'll reconvene on the sidewalk at [time]. Enter in groups of 4-5." This prevents the awkward cluster-at-the-door problem.
 
@@ -194,7 +194,7 @@ Gallery openings run from about 6pm to 10pm, with peak energy in the first two h
 
 4. **Engage with the gallery staff.** They're there because they care about the work and they want people to ask about it. "Can you tell me about this artist?" is an always-welcome question that produces interesting conversation.
 
-5. **Check what's happening the week you're there.** Second Saturdays are reliable; Julia Street openings require checking. Follow the galleries you're interested in on social media before the trip.
+5. **Check what's happening the week you're there.** Both monthly nights are reliable, but holidays can shift them. Follow the galleries you're interested in on social media before the trip.
 
 6. **Have a "this is boring and I want to leave" exit plan.** Not every gallery night lands for every group. If the work doesn't connect, a short visit followed by a bar is still a good evening. Don't force art engagement.
 

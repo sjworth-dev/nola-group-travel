@@ -39,7 +39,7 @@ One of the most visited museums in the United States. The full complex takes a h
 
 ### Ogden Museum of Southern Art
 
-Smaller than the WWII Museum, but one of the best collections of Southern art in the country. The building is beautiful. Thursday nights feature live music in the atrium at Ogden After Hours — a good group evening option.
+Smaller than the WWII Museum, but one of the best collections of Southern art in the country. The building is beautiful. Some Thursdays bring live music from 6 to 8pm at Ogden After Hours, a good group evening option. It isn't weekly, so check the museum's calendar.
 
 **For groups:** Easy to walk through in 90 minutes to 2 hours. Good for groups with any interest in visual art.
 
@@ -108,7 +108,7 @@ This is the main event. The Warehouse District restaurant cluster is the best in
 | National WWII Museum | Magazine Street at Andrew Higgins | Half day |
 | Ogden Museum of Southern Art | Camp Street | 90 min–2 hours |
 | Julia Street Gallery Row | Julia Street | 1-2 hours |
-| Ogden After Hours (live music) | Ogden Museum | Thursday evenings |
+| Ogden After Hours (live music) | Ogden Museum | Select Thursdays, 6–8pm |
 | Contemporary Arts Center | Camp Street | 1-2 hours |
 | Walking tour: architecture | Warehouse District self-guided | 2 hours |
 

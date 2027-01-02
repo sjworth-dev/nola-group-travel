@@ -30,7 +30,7 @@ The Bywater section has the highest density of galleries, studios, and art-adjac
 
 ## The Second Saturday Art Walk
 
-The St. Claude Arts District runs a Second Saturday art walk every month — the second Saturday of each month, typically 6-9pm.
+The St. Claude Arts District runs a Second Saturday art walk every month — the second Saturday of each month, from 6pm until 9 or 10pm depending on the gallery.
 
 This is the main event. Galleries open, studios welcome visitors, new shows debut, and the sidewalk scene on St. Claude comes alive. For a large group visiting during a Second Saturday, you get access to spaces that are otherwise by-appointment or closed, a street energy that doesn't exist on a random Tuesday, and the ability to meet the artists directly.
 
@@ -38,7 +38,7 @@ This is the main event. Galleries open, studios welcome visitors, new shows debu
 - Most spaces are free to enter
 - Most shows serve wine or beer — modest, not a party
 - Artists are usually present and available to talk
-- You're walking between spaces; the concentration means you can hit 8-10 galleries in an evening
+- You're walking between spaces; three or four galleries is a realistic evening, since the spaces are spread along the avenue
 - The sidewalk between spaces is part of the event — people cluster outside, music sometimes, definitely conversations
 
 **Group logistics for Second Saturday:**
@@ -47,7 +47,7 @@ This is the main event. Galleries open, studios welcome visitors, new shows debu
 - Not every space can handle 20 people at once; stagger your entries
 - Plan to be in the neighborhood from 6pm to at least 9pm; earlier arrivals get the most space in popular shows
 
-**If your trip doesn't fall on a Second Saturday:** The galleries are still there and most are open during the week. You lose the street energy and may find some spaces closed, but the neighborhood is walkable and interesting any day.
+**If your trip doesn't fall on a Second Saturday:** Go on a weekend afternoon. Most of the galleries keep Saturday and Sunday hours, roughly noon to 5pm, and are closed most weekdays. The [art gallery guide](/guides/nola-art-gallery-guide/) lists hours and the easiest cluster for a group.
 
 ---
 
@@ -57,7 +57,7 @@ The St. Claude corridor has dozens of active spaces. Here's what you'll find in 
 
 ### The Big Spaces
 
-Large-format galleries that can absorb a group of 20 without crowding:
+The three anchors. None is huge, so go in waves of four to six:
 
 **Antenna Gallery** — Longstanding contemporary art space focused on installation work and emerging artists. Usually has several rooms of work up simultaneously. Staff are knowledgeable and happy to discuss what's on view. One of the anchors of the district.
 
@@ -139,7 +139,7 @@ St. Claude Avenue is not beautiful in a conventional way. It's a two-lane arteri
 |--------|-------|
 | Gallery capacity | Most spaces handle 10-15 people comfortably; 20+ should split |
 | Admission | Almost always free; tip cups common in smaller studios |
-| Hours | Second Saturday: 6-9pm; otherwise varies by gallery — call ahead |
+| Hours | Second Saturday: 6pm to 9 or 10pm; otherwise mostly weekend afternoons |
 | Parking | Difficult on Second Saturday; rideshare is easier |
 | Walking distances | Core area is compact — 6-8 blocks on St. Claude + cross streets |
 | Bar stops | Several small bars on the corridor; Bacchanal's courtyard is the best fit for the whole crew |
@@ -169,7 +169,7 @@ Second Saturdays occur monthly, year-round. The art walk is not affected by weat
 
 4. **Euclid Records is the correct souvenir.** Every group member who buys a Louisiana album at Euclid comes home with something more useful than a French Quarter magnet. Spend time here.
 
-5. **Second Saturday ends at 9pm but the neighborhood doesn't.** The transition from Second Saturday to Frenchmen Street is a well-worn path — artists finish their openings and head to the music. Follow them.
+5. **Second Saturday wraps up by 10pm but the neighborhood doesn't.** The transition from Second Saturday to Frenchmen Street is a well-worn path — artists finish their openings and head to the music. Follow them.
 
 6. **Artists talk to visitors who ask good questions.** If you see work you're genuinely curious about and you ask the artist about it — where the idea came from, what the materials are, why New Orleans — you'll get a real conversation. The pretension level in the St. Claude arts scene is lower than most gallery districts.
 

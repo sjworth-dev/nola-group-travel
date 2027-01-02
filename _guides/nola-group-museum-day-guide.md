@@ -68,11 +68,11 @@ The permanent collection is encyclopedic: French Impressionists, African art, As
 
 Smaller than NOMA, more focused, and in some ways more relevant to understanding New Orleans specifically. The Ogden is dedicated to art of the American South — painting, photography, folk art, sculpture — and the permanent collection is dense with artists whose work is explicitly rooted in Louisiana and the Gulf South.
 
-**For large groups:** The Ogden is a smaller physical footprint than the WWII Museum or NOMA. Groups of 20-30 should call ahead to confirm entry timing — not because capacity is formally capped, but because the gallery spaces work better with awareness of other visitor traffic. Group discounts are available.
+**For large groups:** The Ogden is a smaller physical footprint than the WWII Museum or NOMA. Call ahead with a big crew to confirm entry timing. Ten or more adults buying in advance pay $12 each instead of $15.
 
 **Time required:** 1.5-2 hours for the main collection. The Ogden's scale works in your favor: it's substantive without being exhausting.
 
-**The Thursday evening option:** The Ogden hosts "Ogden After Hours" on Thursday evenings — live music in the museum atrium. For groups visiting on a Thursday, this is a genuinely excellent way to combine a museum visit with NOLA's live music culture in an unexpected setting.
+**The Thursday evening option:** The Ogden hosts "Ogden After Hours" on select Thursdays, with live music from 6 to 8pm. It isn't weekly, so check the museum's calendar. If your dates line up, it's an excellent way to combine a museum visit with NOLA's live music culture in an unexpected setting.
 
 **Location:** Camp Street in the Warehouse District, walking distance from the WWII Museum.
 
@@ -146,7 +146,7 @@ Prices change; confirm directly with each institution. This is a reference frame
 |--------|-------------------|-------------------|-------|
 | WWII Museum | $31–$35/person | Contact group sales | Film experience separate add-on |
 | NOMA | $15–$20/person | Reduced for 10+ | Sculpture Garden free |
-| Ogden Museum | $14/person | Discounts available | Thursday evenings included |
+| Ogden Museum | $15/person | $12 each, bought in advance | Open daily, 10am–5pm |
 | Backstreet Cultural Museum | $10/person (approximate) | Call ahead | Cash preferred |
 
 **Group sale logistics:** For the WWII Museum, designate one person to handle the group booking. Attempting to purchase 25 individual admissions at the front desk on arrival is slower, costs more, and creates entry timing problems. Book as a group at least two weeks out.
