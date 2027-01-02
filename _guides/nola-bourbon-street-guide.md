@@ -1,223 +1,239 @@
 ---
 title: "Bourbon Street Group Guide: What's Worth It and What to Skip"
-description: "The frank guide to Bourbon Street for large groups: what's actually worth your time, what's a tourist trap, when to go, how to use it as one act in a larger night, and what first-timers need to see."
+description: "Give Bourbon Street two hours, start at Canal, and walk one way. Which bars earn the stop, which night the big courtyard is closed, and how to get out."
 category: "Nightlife & Music"
 card_title: "Bourbon Street Guide"
-card_description: "What's worth the detour, what to skip, and how to use Bourbon Street as one act in a bigger night — not the whole thing."
-date: 2026-08-24
+card_description: "Two hours, one direction, three stops. Which bars earn it, what to skip, and where to meet the car afterward."
+date: 2027-01-02
 ---
 
-Every large group that comes to New Orleans ends up on Bourbon Street at some point. That's fine. Go. Do it.
+**The short answer:** yes, go. Give it two hours on an early night of the trip, start at the Canal Street end, walk in one direction, and stop at three places. Then keep walking to Frenchmen Street, where the music is better.
 
-But go with a plan. Bourbon Street rewards groups who treat it as one act in a larger evening — not the main event. It punishes groups who wander in without a destination, lose half their people to random bars, and spend the rest of the night trying to regroup.
+Bourbon Street is loud, sticky, and proud of it. Somebody in your group has been waiting years to see it, and somebody else has already announced they're above it. Both of them will have a good time for about two hours.
 
-Here's the honest assessment: Bourbon Street is not the real New Orleans. It is, however, an experience worth having once — on your terms.
+What goes wrong is rarely the street. It's arriving with no plan, drifting into whichever bar has the loudest doorman, and spending the last hour texting "where are you" to nine people.
+
+---
 
 ## Quick Checklist
 
-- [ ] Plan Bourbon Street as Act 2 of the night, not the finale
-- [ ] Decide in advance which 2-3 spots you actually want to hit
-- [ ] Get walk-around cups immediately so the group has flexibility to keep moving
-- [ ] Hit Lafitte's early — it's atmospheric at 9pm, just a bar at midnight
-- [ ] Set a "we leave Bourbon at X time" agreement before you arrive
-- [ ] Designate one person to handle pour-outs into to-go cups when leaving bars
-- [ ] Have Frenchmen Street as your next destination locked in
-- [ ] Eat before you go — Bourbon Street is not a dining destination
+- [ ] Eat first, or book dinner on the street on purpose
+- [ ] Check which night you're going; Pat O'Brien's is closed Tuesdays
+- [ ] Pick three stops and put them in the group chat, in order
+- [ ] Name a meeting spot that isn't a bar
+- [ ] Carry IDs, including the friend with gray hair
+- [ ] Bring some cash for tips and small rounds
+- [ ] Plastic cups only once you're outside
+- [ ] Set the time you're leaving before anyone has a drink
+- [ ] Pick a pickup corner off Bourbon; cars can't get to you at night
 
 ---
 
-## What Bourbon Street Actually Is
+## How the Street Is Laid Out
 
-Let's be clear-eyed about this. Bourbon Street is a six-block entertainment strip designed for maximum tourist throughput. The drinks are large, strong, and often bad. The music is mostly cover bands playing things everyone knows. The crowd on a Friday night can feel like every weekend trip from every Southern city arrived at the same time.
+Bourbon runs 13 blocks through the French Quarter, from Canal Street to Esplanade Avenue. It changes character as you go, and most of the noise is in the first half.
 
-None of that makes it not worth doing. It makes it worth doing correctly.
+| Stretch | What it's like | Worth stopping for |
+|---|---|---|
+| Canal to about Conti | Hotels, old restaurants, the crowd building | Galatoire's, Old Absinthe House, the Jazz Playhouse |
+| Conti to about St. Peter | The full circus: neon, cover bands, balconies | Karaoke, Hand Grenades, people-watching |
+| St. Peter to St. Ann | Still busy, with better odds of a good bar | Pat O'Brien's around the corner, Fritzel's |
+| St. Ann to St. Philip | The heart of the LGBTQ+ strip, then quieter | Oz, Bourbon Pub, Café Lafitte in Exile, Lafitte's Blacksmith Shop |
+| Past St. Philip | Mostly people's homes | Nothing. Keep your voice down and keep walking |
 
-**What Bourbon Street does well:**
-- Walk-around cup culture that gives your group total freedom of movement
-- Bars designed for large crowds — you will not get turned away or feel like you're imposing
-- The sheer spectacle of it, which first-timers genuinely need to experience
-- Certain specific historic bars that are legitimately excellent
-- A kind of chaotic freedom that doesn't exist anywhere else in the country
-
-**What Bourbon Street does poorly:**
-- Cocktail quality (mostly frozen drinks and house mixed drinks from guns)
-- Music quality (it's there, it's loud, it's generic)
-- Keeping a large group together after midnight when the crowds get thick
-- Feeling like New Orleans rather than a theme park version of it
-
-The solution is to go with a plan, see the things worth seeing, and leave while you're still having fun.
+**Walk it downriver, from Canal toward Esplanade.** The chaos comes first, the candlelight comes last, and you finish about ten minutes' walk from Frenchmen. Do it backward and the night ends at Canal Street, a mile from the good music.
 
 ---
 
-## The Bars Worth Going To
+## The Stops That Earn It
 
-Not every bar on Bourbon Street is the same. There are a handful of spots with genuine history and character. These are the ones worth your time.
+| Stop | Address | Why go | At full headcount |
+|---|---|---|---|
+| Old Absinthe House | 240 Bourbon | A genuinely old building with business cards covering the walls | Fine in waves; private rooms upstairs |
+| Pat O'Brien's | 718 St. Peter | The Hurricane, the flaming fountain, the patio | The easiest place on this list for a crowd |
+| Fritzel's | 733 Bourbon | Traditional jazz in a small room | Split up, or skip it |
+| Tropical Isle | Several on Bourbon | The Hand Grenade, for the photo | Buy and walk |
+| Lafitte's Blacksmith Shop | 941 Bourbon | Candlelight and an 18th-century building | Go early; you'll be spread out |
 
-| Bar | What It Is | Why Go | Group Logistics |
-|-----|-----------|--------|-----------------|
-| Lafitte's Blacksmith Shop | Allegedly the oldest bar in America; candlelit, no TVs, cash only | The atmosphere is genuinely special before the crowds hit | Go early (8-10pm); gets uncomfortably packed after midnight |
-| Pat O'Brien's | The original Hurricane, famous courtyard, full-service bar | Best courtyard for large groups, iconic drink, actual history | Large capacity; outdoor tables; can hold your whole group |
-| Old Absinthe House | Historic building from 1806, absinthe classics | The building is real, the history is real, the cocktails are solid | Long bar, decent service for groups |
-| Tropical Isle | Home of the Hand Grenade | Your group is going to want a Hand Grenade; just know this now | Multiple locations; drinks are to-go by default |
-| Carousel Bar (Hotel Monteleone) | Literally a rotating carousel bar; classic NOLA cocktails | Worth the detour for the experience; best cocktails in the Quarter | One block off Bourbon; smaller, but exceptional |
+### Pat O'Brien's: the anchor
 
-**Skip:** Any bar that has someone standing outside aggressively trying to pull you in. If they need to recruit you, the bar isn't good enough on its own.
+If you make one group stop, make it this one. The patio is about 4,000 square feet with two bars, which means twenty people can all stand in the same place. That's rarer out here than you'd think.
 
-**Skip:** The frozen daiquiri shops, unless someone in your group specifically asks for one. They're fine; they're just not worth a stop.
+Check the calendar first. The hours posted at the end of December 2026 were:
+
+| Day | Main bar | Piano Lounge |
+|---|---|---|
+| Monday | 4pm–midnight | 6pm–midnight |
+| Tuesday | **Closed** | **Closed** |
+| Wednesday and Thursday | Noon–midnight | 4pm–midnight |
+| Friday and Saturday | Noon–2am | 1pm–2am |
+| Sunday | Noon–midnight | 5:30pm–midnight |
+
+The dueling pianos often have a line, and doors open half an hour before the show. If that's the plan, be there for the doors. If not, drink one Hurricane on the patio and respect it. It tastes like punch and behaves like rum.
+
+### Lafitte's Blacksmith Shop: the last stop
+
+Low ceilings, candles, a piano in the back. It's often called the oldest bar in America, a claim nobody can quite prove. The building is usually dated to the 1720s or early 1730s, and the pirate connection is mostly legend. It doesn't matter. It's the best-looking room on the street.
+
+Older guides insist it's cash only. Current listings say cards are accepted, but bring cash anyway and you're covered either way.
+
+### Old Absinthe House: the first stop
+
+The building dates to the early 1800s. Order something with absinthe, read the walls, and move on. If you need a room, this is also where the street gets practical (see the balcony section below).
+
+### Good ideas one block away
+
+- **Erin Rose,** on Conti just off Bourbon, for a frozen Irish coffee. It's small, so send people in shifts.
+- **The Carousel Bar** at the Hotel Monteleone, on Royal. It rotates. It also has 25 seats and takes no reservations, so it's a stop for four of you, not all of you.
+- **Napoleon House,** on Chartres, for a Pimm's Cup and a conversation.
 
 ---
 
-## The Walk-Around Cup Protocol
+## What to Skip
 
-This is the single most useful thing to understand about Bourbon Street. New Orleans allows open containers on public streets — but in plastic cups only. (The allowance is for alcohol. Smoking weed on the street is a different matter entirely — see [is weed legal in New Orleans](/guides/nola-group-marijuana-laws-guide/).)
+- **Any place with someone outside working hard to pull you in.** Ask about the cover and the drink minimum before a single person crosses the door.
+- **Strip clubs as a whole-group plan.** They're everywhere, they're expensive, and half the group will be looking at their phones.
+- **The third bar that sounds like the second bar.** It's the same cover band in spirit.
+- **Anyone who bets they know where you got your shoes.** You got them on your feet, on Bourbon Street. Now you owe them money. The [safety guide](/guides/nola-group-safety-guide/) has the rest of the repertoire.
 
-The way it works: any bar will pour your drink into a plastic to-go cup when you ask. You can then walk out and keep drinking while you move to the next spot. The entire street is essentially one long bar.
+Frozen daiquiris are neither a must nor a crime. Get one if it's hot, and don't build a night around it.
 
-**For large groups, the protocol is:**
-1. One person designates themselves the "pour-out person" for each bar exit
-2. That person orders all the to-go cups at once (faster than 20 people asking individually)
-3. Everyone gets their drink transferred, and you move as a unit
+---
 
-This sounds minor. It saves five minutes per bar exit, and over a three-bar crawl on Bourbon that's fifteen minutes of standing around eliminated.
+## Yes, There's Good Music and Real Food
 
-**One rule:** Do not walk out with glass. The ordinance specifically requires plastic. Bars can cut you off and you can technically be cited. Ask for a plastic cup every time.
+The snobs are wrong about this part. You just have to look for it.
+
+**Music:**
+
+- **The Jazz Playhouse,** inside the Royal Sonesta at 300 Bourbon, sells tickets to seated shows. It's 21 and up, and most 2026 shows were listed from about $31.
+- **Fritzel's** has been doing traditional jazz in a narrow old room for decades. Expect to buy a drink; ask about a cover.
+- **Musical Legends Park,** in the 300 block, has free live music outdoors. The tourism board lists it Thursday through Monday, starting at 10am, so it's the easiest way to hear a band with kids along.
+
+**Food:**
+
+- **Galatoire's,** at 209 Bourbon, is one of the city's grand Creole restaurants, and it's across from a lot of neon. You can book up to eight online; nine or more should call. It seats at most 12 at one table in the regular dining rooms, with private rooms upstairs. Men need a jacket in the main rooms after 5pm and all day Sunday. They'll lend you one.
+- **Clover Grill,** farther down, is a tiny diner for a burger at a bad hour. It's not a group reservation. It's a rescue.
+
+For a table that fits everybody, start with the [restaurant guide](/guides/restaurant-guide/).
 
 ---
 
 ## When to Go
 
-Timing matters more on Bourbon Street than anywhere else in the city.
+| Time | What you get |
+|---|---|
+| Morning | Hoses, delivery trucks, and the smell. Skip it |
+| Afternoon | Walkable, tame, open to cars. Good with teenagers |
+| 7–9pm | The barriers go up and the street fills. Best for staying together |
+| 9–11pm | The full show, still manageable with a plan |
+| After 11pm | Shoulder to shoulder on weekends. This is when groups come apart |
 
-| Time | Crowd Level | Why It Matters |
-|------|------------|----------------|
-| Before 9pm | Light to moderate | Manageable; Lafitte's is at its best; easier to keep group together |
-| 9–11pm | Building fast | Still workable for a large group with a plan; this is the sweet spot |
-| 11pm–1am | Very heavy | Peak tourist density; group cohesion starts breaking down |
-| After 1am | Maximum chaos | Groups fragment here; this is where you want to be on Frenchmen, not Bourbon |
+**Best night for a big crew:** Thursday, or Sunday if people don't fly out. You get the spectacle with room to stand in it. Friday and Saturday are the real thing, crush included.
 
-The move for most groups: Bourbon Street from 9pm to 11pm, then Frenchmen Street. You get the experience, you get the photos, and you leave before it becomes a management problem.
+**Worst night by accident:** Tuesday. The street is open, but the one patio that fits all of you isn't.
 
-**One exception:** If your group is specifically coming to Bourbon Street for the Mardi Gras experience or a major event night, the crowd is part of the point. In that case, go later, not earlier — and accept that group cohesion is going to be loose.
+**With kids:** daytime or early evening only, and expect to explain a few signs. The [family guide](/guides/kids-families-guide/) has better uses for the night.
 
----
-
-## What First-Timers Actually Need to See
-
-If someone in your group has never been to New Orleans, they're going to ask about Bourbon Street. Here's the honest list of things worth actually doing versus things you can skip.
-
-### Worth Doing
-- **Walk the full length once** — from Canal Street to St. Ann at minimum. You need to see the whole picture.
-- **Lafitte's Blacksmith Shop** — Sit with a candle-lit drink and appreciate that you're in one of the oldest bars in the country. Five minutes is enough.
-- **Pat O'Brien's courtyard** — The courtyard with a Hurricane is a genuine New Orleans experience. The dueling piano bar inside is divisive; some groups love it, some don't need it.
-- **Get a walk-around cup and just walk** — The freedom of moving down a public street with a drink in your hand, nowhere to be, no last call coming — that feeling is specific to New Orleans and it's worth experiencing.
-
-### Skip It
-- **The clubs with long lines and cover charges** — Nothing special inside. You're paying for the line.
-- **Strip clubs** — They exist in volume on Bourbon Street. Unless that's what your group came for, the aggressive doormen are just an annoyance.
-- **Frozen daiquiri shops as a planned stop** — Fine if someone wants one in passing. Not worth organizing your night around.
-- **The upper blocks past St. Ann** — This is the gay bar section, which is genuinely fun and welcoming for all groups. But the blocks past that, north toward Esplanade, are increasingly low-key and mostly residential. Unless you have a specific destination, you can turn around at Dumaine.
+**During Mardi Gras,** none of this applies. In 2027 the big weekend leads into Fat Tuesday on February 9, and Bourbon becomes a slow-moving wall of people. The big parades don't roll down it, either. Read the [Mardi Gras group guide](/guides/mardi-gras-group-guide/) before you promise anyone beads from a balcony.
 
 ---
 
-## The Bourbon Street Group Strategy
+## Cars, Barriers, and Getting Out
 
-There are two ways groups go wrong on Bourbon Street.
+Bourbon isn't closed to traffic around the clock. Cars use it by day. Barriers usually go up around 7pm and stay until the early morning, so in the evening the main stretch is for walking.
 
-**Wrong way 1: Making it the whole night.** Groups that spend five hours on Bourbon Street are groups that ran out of ideas. You will hit a point around hour three where the magic is gone and everyone is tired and slightly sticky. Leave before that happens.
+Security has been tighter since the January 2025 attack. The city has ordered permanent swing gates for the blocks between Canal and St. Ann, with installation expected in the second quarter of 2027, so you may walk past some construction this spring. Big event weekends can bring bag searches, cooler bans, and wider street closures. If your trip lands on one, check the city's announcements that week and carry less.
 
-**Wrong way 2: Never going at all.** Some experienced travelers skip Bourbon Street entirely and pride themselves on it. This is fine for repeat visitors. For a first-timer in your group, it's a miss. They will always wonder. Take them; do it right; move on.
+What that means for your group:
 
-**The right way:** One solid two-hour block. A specific plan. Three stops maximum. Walk-around cups. Leave on your terms, not the crowd's terms. End up somewhere with live music that actually sounds like New Orleans.
+1. **No car is coming to you on Bourbon.** Walk a few blocks off first, then request the ride.
+2. **Leave by the Frenchmen end if you can.** Esplanade is easier for a pickup than Canal on a Saturday.
+3. **Going uptown?** The St. Charles streetcar starts at Canal and Carondelet, across from the top of Bourbon. Check late-night frequency before you count on it.
+4. **Hiring a van?** Agree on a corner outside the Quarter's tight streets, and send everyone the pin before the first drink.
 
----
-
-## The Full Night Structure
-
-This is the three-act evening structure that works for most groups.
-
-**Act 1 — 7–9pm: Dinner**
-Eat a real meal. The Quarter has excellent restaurants — the [restaurant guide](/guides/restaurant-guide/) covers group-friendly reservations. You don't need to eat on Bourbon Street.
-
-**Act 2 — 9–11pm: Bourbon Street**
-Hit Lafitte's (early, briefly, it's better when you can actually move). Walk to Pat O'Brien's for the courtyard experience. Walk-around cup down the strip. One more stop if the group wants it. Leave by 11pm.
-
-**Act 3 — 11pm–late: Frenchmen Street**
-Walk up Esplanade (15 minutes, flat, nice walk). Land on [Frenchmen Street](/guides/live-music-guide/). The music is live, the bars are better, the crowd is different. Stay here until you're done.
-
-This structure gives your group the full picture of New Orleans nightlife without spending all night in one zone.
+The [transportation guide](/guides/transportation-guide/) has the fares and the math on splitting rides.
 
 ---
 
-## Bourbon vs. Frenchmen: The Real Comparison
+## The Two-Hour Plan
 
-First-timers always ask. Here's the direct answer.
+This works Wednesday through Sunday. On Monday it works too, as long as you're out of Pat O's by midnight.
+
+| Time | Where | What |
+|---|---|---|
+| 7:00pm | Dinner nearby | Sit down. Drink water. Settle the bill before dessert |
+| 9:00pm | Old Absinthe House | One round, business cards, first group photo |
+| 9:30pm | Walk the middle blocks | Go-cups, balconies, one Hand Grenade for whoever insists |
+| 9:50pm | Pat O'Brien's patio | Regroup, count heads, one Hurricane |
+| 10:30pm | Lafitte's Blacksmith Shop | Candlelight, last drink on Bourbon |
+| 11:00pm | Walk to Frenchmen | Down Bourbon to Esplanade, then right, toward the river |
+
+From there, the [live music crawl guide](/guides/nola-group-live-music-crawl-guide/) takes over. If the crew would rather dance than listen, see the [nightclub guide](/guides/nola-group-nightclub-guide/) instead.
+
+### Keeping everyone together
+
+- **Regroup at Pat O's, not at every door.** One fixed point beats six roll calls.
+- **Use the buddy rule.** Nobody leaves a bar alone. Two lost people are having an adventure; one lost person is a problem.
+- **One tab per five or six people.** One tab for twenty is a hostage situation.
+- **Say the exit time out loud.** Stragglers can meet you on Frenchmen. They usually do.
+
+---
+
+## The Go-Cup Rule
+
+You can carry a drink on the street if it's in plastic. Glass is the thing that gets you a citation. Ask for a go-cup on the way out; every bar here has a stack of them. The [open container guide](/guides/nola-group-open-container-law-guide/) covers the fine print, including why your Uber doesn't count as the street. Smoking weed out there is a separate question with a worse answer; see [is weed legal in New Orleans](/guides/nola-group-marijuana-laws-guide/).
+
+---
+
+## Is a Balcony Worth It?
+
+For a birthday, a bachelor party, or a company night, often yes. You get the view, a bathroom, and a door that isn't open to everybody. That bathroom is worth more than the view.
+
+The Old Absinthe House building rents rooms upstairs. Its third-floor Prohibition Room has a wraparound balcony over Bourbon and is listed for 20 seated or 85 standing. A sister room at 201 Bourbon seats 40, with a balcony over the sidewalk. Pat O'Brien's has private event space too.
+
+Most of these run on a food-and-beverage minimum instead of a flat rental. Ask:
+
+- What's the minimum, and does it include tax and service?
+- Is the balcony ours alone, or shared?
+- How many people are allowed on it at once?
+- Can people come and go?
+
+If the minimum divided by your headcount looks like a normal night's bar spend, book it. If not, compare the [bar buyout guide](/guides/nola-group-bar-buyout-guide/).
+
+---
+
+## Bourbon vs. Frenchmen
 
 | | Bourbon Street | Frenchmen Street |
-|--|---------------|-----------------|
-| Crowd | Mostly tourists from out of town | Mix of locals and out-of-town visitors |
-| Music | Cover bands, DJ sets | Live jazz, brass, funk every night |
-| Drink quality | Large, strong, usually mediocre | Better cocktails, actual bars with programs |
-| Energy | High, chaotic, anonymous | High, but you can actually hear people talk |
-| Keeping the group together | Harder as the night goes on | Easier — three blocks, walkable end to end |
-| Price | Similar | Similar |
-| Right for | The experience of doing it; first-timers; walk-around energy | Actual good night out; better for the group |
+|---|---|---|
+| Music | Mostly cover bands and DJs, with a few exceptions | Live jazz, brass, and funk |
+| Drinks | Sweet, strong, sold by silhouette | Ordinary bar drinks, made normally |
+| Space for a crowd | Better; the rooms are bigger | Tighter; you'll split between clubs |
+| Conversation | No | Between sets |
+| Best for | Spectacle, first-timers, one good story | The night you'll talk about |
 
-**The answer:** Do both. Bourbon Street first, Frenchmen Street second. The contrast is part of the experience.
-
----
-
-## Practical Group Logistics
-
-### Keeping 20 People Together on Bourbon Street
-
-Bourbon Street will fragment your group. This is not a failure of planning — it's physics. The street is wide, the bars are large, and there are a lot of distractions.
-
-Plan for it:
-1. **Set one anchor bar** before you arrive — "We are at Pat O'Brien's at 10:30pm, no exceptions"
-2. **Group chat active and pinned** — everyone's phone unlocked and in hand
-3. **Pair off** — two people never get truly lost
-4. **The wrangler role** — one designated person who doesn't chase their own distractions and keeps approximate headcount
-
-### Getting There and Back
-
-The [French Quarter](/neighborhoods/french-quarter/) is walkable from many hotel areas. From a [Bywater](/neighborhoods/bywater/) or [Marigny](/neighborhoods/marigny/) villa, it's about 20-25 minutes on foot or a short Uber. The [transportation guide](/guides/transportation-guide/) covers streetcar routes and rideshare logistics for the rest of the trip.
-
-Getting back after midnight is the challenge. Twenty people cannot reliably fit into four spontaneous Ubers. Your options:
-- **Party bus or shuttle** booked in advance — eliminates all coordination problems
-- **Streetcar** — the St. Charles line doesn't reach Bourbon directly, but connects to the Lower Garden District
-- **Walk to Frenchmen** then regroup at the end of Frenchmen Street for Ubers — smaller groups, shorter wait times
-
-### Cash Reality
-
-ATMs on Bourbon Street exist at high density and charge fees that add up. Withdraw cash before you go. Lafitte's is cash only. Several other bars prefer it. Having cash means faster service and no one waiting on card swipes at a crowded bar.
+**The verdict:** do both, in that order, on the same night. If you only have time for one, pick [Frenchmen](/guides/live-music-guide/), unless somebody in the group will never forgive you.
 
 ---
 
 ## Pro Tips
 
-1. **Bourbon Street is better in a light rain.** The tourist density drops 40%. The walk-around experience is the same. The photos are better. Bring a poncho and lean into it.
-
-2. **The best moment on Bourbon Street is the first 20 minutes after you arrive.** The spectacle is fresh. Capture it, experience it, and then make a plan — don't let the crowd make the plan for you.
-
-3. **Go to Lafitte's before 10pm.** After that it's too crowded to appreciate the atmosphere. The candlelit room with a cold drink is genuinely one of the best bar experiences in the city — but only when you can actually sit down.
-
-4. **The Hurricane at Pat O'Brien's is strong.** Order it. Drink half. Respect it. Groups that don't respect the Hurricane end up calling it a night earlier than they planned.
-
-5. **One block off Bourbon is a different world.** Chartres, Royal, and Decatur are all one block away and have excellent bars with much lighter crowds. Cane & Table on Decatur, Napoleon House on Chartres, Jewel of the South nearby — these are all better bars than anything on Bourbon itself, in terms of what's in the glass.
-
-6. **Set a "Bourbon Street curfew."** Agree as a group that you're leaving Bourbon by a specific time. Put it in the group chat before you leave the house. Groups that don't have an exit strategy stay too long and run out of night.
-
-7. **The group photo on Bourbon Street is going to happen.** Lean into it. Pick a spot, take the photo, send it to everyone immediately so it doesn't become a 15-minute production.
+1. **Go on night one or two.** It gets the question out of the way and stops the street from eating your last night.
+2. **Take the group photo at the first stop.** By the third, two people are missing and one is holding a grenade.
+3. **Wear shoes you don't love.** The pavement is wet, and it isn't rain.
+4. **Use the bathroom whenever you're a customer somewhere.** Don't wait for a better one.
+5. **Ask the price before ordering a round for everybody.** Souvenir cups add up fast.
+6. **Walk one block to Royal when it gets to be too much.** It's quieter almost immediately.
+7. **Leave while it's still fun.** Nobody has ever said the fourth hour was the good one.
 
 ---
 
-## Where to Stay for the Bourbon Street Experience
+## Where to Stay for a Bourbon Street Trip
 
-The accommodation conversation for large groups on a Bourbon Street trip isn't really about being close to Bourbon. You don't need to be a two-minute walk from the strip. You need a base camp that handles the whole crew comfortably and is an easy Uber or walk from the Quarter.
+Near it, if you like. On it, only if nobody plans to sleep. A balcony room over Bourbon is a great idea until about 1am.
 
-Bywater is about 25 minutes on foot from Bourbon Street, 10 minutes by Uber, and closer still to Frenchmen Street, which is where your group should end up after Bourbon anyway. The Mazant, a Bywater guesthouse that sleeps 18, is one way to do that. Heirloom's large-format homes in the Lower Garden District and Central City give a deeper bench of inventory if you're booking on a shorter runway. Hotel Perle's CBD/Warehouse District suites put you within walking distance of both the Quarter and the Warehouse District bar scene, with separate bills if the group wants that. A downtown hotel room block (The Roosevelt, Hotel Saint Vincent) works for mixed budgets who'd rather split by floor than share a house.
-
-For a first-timer trip where Bourbon Street is on the checklist, pick by proximity and group size rather than name — the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) walks through the tradeoffs.
+For a big group, a better target is a place you can walk home to without hearing it. Hotel Perle's multi-bedroom suites in the CBD and Warehouse District do that, and so do Roami's downtown units. A block of rooms at The Roosevelt puts everyone just across Canal with their own key and their own bill. If you'd rather have one shared house and take cars in, the [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) lays out the trade.
 
 For the largest selection, book 6+ months out.
 
