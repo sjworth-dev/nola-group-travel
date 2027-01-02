@@ -134,7 +134,7 @@ The collection includes elaborate Mardi Gras Indian suits, second line memorabil
 | 2:30pm | Ogden Museum |
 | 4:00pm | Drift into gallery walks on Julia Street |
 
-**Why this works:** Compact geography. Everything is walkable. The afternoon Julia Street gallery walk is free and provides an unexpected capstone.
+**Why this works:** Compact geography. Everything is walkable. The [Julia Street galleries](/guides/nola-art-gallery-guide/) are free and make a good last stop, though most close by 5pm outside the monthly art walk.
 
 ---
 

@@ -49,7 +49,7 @@ Large-scale contemporary art exhibitions in a converted warehouse. Rotating show
 
 ### Julia Street Gallery Row
 
-The first Saturday of every month: galleries all open at once, often with receptions. This is a New Orleans tradition. If your trip overlaps with the first Saturday, don't miss it. Even outside gallery night, Julia Street has excellent permanent gallery spaces.
+The first Saturday of every month: galleries all open at once, often with receptions. This is a New Orleans tradition. If your trip overlaps with the first Saturday, don't miss it. Even outside gallery night, Julia Street is worth a lap. The [art gallery guide](/guides/nola-art-gallery-guide/) has a route, hours, and 2027 dates.
 
 ### The Superdome / Caesars Superdome
 

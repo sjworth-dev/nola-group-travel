@@ -48,7 +48,7 @@ This matters for planning.
 
 **New Orleans Museum of Art (NOMA)** — City Park. Good permanent collection, rotating exhibits. The sculpture garden is usually worth a quick lap even in light rain. Call ahead and ask about group rates for a big crew.
 
-**Ogden Museum of Southern Art** — Warehouse District. One of the best regional art museums in the South. Smaller and easier to navigate in a few hours.
+**Ogden Museum of Southern Art** — Warehouse District. One of the best regional art museums in the South. Smaller and easier to navigate in a few hours. The [Julia Street galleries](/guides/nola-art-gallery-guide/) are around the corner, free, and close enough together to dash between.
 
 **Mardi Gras World** — The float-building warehouse is mostly indoors and open year-round, an easy 60–90 minutes with the whole crew. See the [Mardi Gras World group tour guide](/guides/nola-group-mardi-gras-world-tour-guide/).
 

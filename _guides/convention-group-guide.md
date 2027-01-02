@@ -149,7 +149,7 @@ This is a full night. You experienced the city. Nobody needed to be a logistics 
 
 If your convention gives you a half-day free — or you skip an afternoon of sessions — here's the move:
 
-**For groups:** Warehouse District art gallery walk → lunch at Cochon or Pêche → back to base for pool time before the evening starts.
+**For groups:** Warehouse District [art gallery walk](/guides/nola-art-gallery-guide/) → lunch at Cochon or Pêche → back to base for pool time before the evening starts.
 
 **For the ambitious:** A morning [swamp tour](/guides/nola-swamp-tour-guide/) (most operators sit outside the city, so factor in the drive each way), Convention Center for afternoon sessions, evening out.
 

@@ -64,7 +64,7 @@ Julia Street, mostly the 300 through 600 blocks, is the anchor of New Orleans's 
 
 **What to expect inside galleries:** These are working commercial galleries with real art for sale. Staff will greet you when you walk in. You are welcome to look at everything and ask questions. You do not need to buy anything. Groups should be respectful of other visitors and the space — talking is fine, volume matters.
 
-**The best time to go:** the first Saturday of the month, 5 to 8pm, when the galleries hold their openings together. It's free and walk-in. January 2027 moved to the 9th for the holiday, so check the date. Most galleries are closed Sunday and Monday.
+**The best time to go:** the first Saturday of the month, 5 to 8pm, when the galleries hold their openings together. It's free and walk-in. January 2027 moved to the 9th for the holiday, so check the date. Most galleries are closed Sunday and Monday. The [art gallery guide](/guides/nola-art-gallery-guide/) has the 2027 dates and a stop-by-stop route.
 
 ---
 

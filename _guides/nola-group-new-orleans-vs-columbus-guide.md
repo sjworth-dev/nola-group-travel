@@ -30,7 +30,7 @@ Here's the honest version of the comparison: Short North arts-district-and-brewe
 
 ## Short North Breweries and Galleries vs. Live-Music Nights
 
-Columbus's Short North Arts District has become a legitimate destination in its own right — a walkable strip of galleries, breweries, and restaurants with a genuine creative-class energy, anchored by a monthly gallery hop that draws a real crowd. It's a good night out: craft beer, art, a college-town-meets-growing-city buzz.
+Columbus's Short North Arts District has become a legitimate destination in its own right — a walkable strip of galleries, breweries, and restaurants with a genuine creative-class energy, anchored by a monthly gallery hop that draws a real crowd. (New Orleans has two monthly [gallery nights](/guides/nola-art-gallery-guide/) of its own, if art is the deciding vote.) It's a good night out: craft beer, art, a college-town-meets-growing-city buzz.
 
 New Orleans doesn't have an arts-district-and-brewery strip as its centerpiece — it has [live music](/guides/live-music-guide/) that starts at dinner and runs past midnight, a street culture with no closing time, and a [day-drinking-vs-nightlife](/guides/nola-group-day-drinking-vs-nightlife-guide/) rhythm that spans the whole day instead of concentrating into one evening block. That includes carrying a drink from one spot to the next — the [open container law guide](/guides/nola-group-open-container-law-guide/) covers exactly where a go-cup is fine, a habit the Short North doesn't share.
 

@@ -39,7 +39,7 @@ What's not worth buying: anything in a French Quarter tourist shop that has a la
 
 ### Original Art and Prints
 
-New Orleans has a real art market, and it's accessible to visitors without being intimidating. The Bywater and St. Claude corridor, the Warehouse District galleries, and the Frenchmen Street Art Market on weekend nights all offer original work and prints at a range of price points.
+New Orleans has a real art market, and it's accessible to visitors without being intimidating. The Bywater and St. Claude corridor, the Warehouse District galleries, and the Frenchmen Street Art Market on weekend nights all offer original work and prints at a range of price points. The [art gallery guide](/guides/nola-art-gallery-guide/) sorts out which district fits your budget and when the doors are open.
 
 For groups, prints are the practical format: they travel flat, they're priced accessibly, and they can be purchased without the shipping infrastructure that original large-format paintings require. A print from an artist you actually encountered in the city is a different category of purchase than a mass-produced streetcar print from a souvenir shop.
 
