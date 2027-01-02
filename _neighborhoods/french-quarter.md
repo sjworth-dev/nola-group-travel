@@ -98,9 +98,9 @@ Restaurants in the French Quarter can be challenging for groups of 15+. A few op
 
 ### The Classic Quarter Bars
 
-**Pat O'Brien's** — The home of the Hurricane. A tourist institution. The courtyard is beautiful. Get one Hurricane, see the flaming fountain, move on.
+**Pat O'Brien's** — The home of the Hurricane. A tourist institution. The courtyard is beautiful. Get one Hurricane, see the flaming fountain, move on. Closed Tuesdays.
 
-**Lafitte's Blacksmith Shop** — One of the oldest bars in the country. Candlelit dive bar, ancient building, great vibe. Cash only. Go late.
+**Lafitte's Blacksmith Shop** — One of the oldest bars in the country. Candlelit dive bar, ancient building, great vibe. Go early, before it fills, and bring some cash in case.
 
 **Cane & Table** — Rum-focused cocktail bar on Decatur Street. Probably the best craft cocktail option in the Quarter proper.
 

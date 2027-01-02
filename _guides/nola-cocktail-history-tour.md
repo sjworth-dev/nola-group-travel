@@ -82,7 +82,7 @@ The catch is headcount. These are famous bars, not event spaces, and a crowd tha
 
 **The story:** Pat O'Brien's, 1940s. The usual telling: whiskey was scarce during the war, distributors pushed bars to buy loads of rum to get the good stuff, and the bar needed a way to move all that rum. Rum, passion fruit, citrus, served in a glass shaped like a hurricane lamp.
 
-**Where:** Pat O'Brien's, 718 St. Peter Street, a few steps off Bourbon. The courtyard with its flaming fountain is the big draw.
+**Where:** Pat O'Brien's, 718 St. Peter Street, a few steps off Bourbon. The courtyard with its flaming fountain is the big draw. It's closed Tuesdays, and posted hours start at 4pm on Mondays.
 
 **What to order:** The Hurricane. It is sweet, it is strong, and it is not a craft cocktail. Enjoy it for what it is.
 

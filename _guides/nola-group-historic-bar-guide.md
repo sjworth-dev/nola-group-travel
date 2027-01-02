@@ -22,7 +22,7 @@ Here's what to know about each one, and how to move the whole crew through them.
 - [ ] Choose 2-3 bars maximum for the evening — rushing through five historic bars in a bar crawl is a poor approach; these places deserve 45 minutes to an hour each
 - [ ] Brief the group before leaving the villa: what each bar is, why it matters, what to order, what to look at
 - [ ] Establish the route order before leaving — moving between these bars without a plan produces wasted walking and decision fatigue
-- [ ] Check whether any bar on your list requires cash only (Lafitte's Blacksmith Shop famously does not have electronic cash registers; bring cash)
+- [ ] Bring some cash; current listings say Lafitte's Blacksmith Shop takes cards, but small bills move a big group faster
 - [ ] Know the go-cup rules before you leave any of these bars with a drink in hand — the [open container law guide](/guides/nola-group-open-container-law-guide/) covers exactly where that's fine and where it isn't
 - [ ] Pick an early-ish dinner time so the bar evening can start by 9pm — these historic bars are best experienced with a sober enough group to actually absorb the history
 - [ ] Have a split-and-reconvene system for the smaller venues — the Carousel Bar has 25 seats at the bar; your group of 20 will not all sit at the bar simultaneously
@@ -43,7 +43,7 @@ The bar itself is simple: drinks poured from a standard back bar, no elaborate c
 
 **Group logistics:** Lafitte's is relatively large for a French Quarter bar. A group of 20 can get into the building and find space without it being a crisis, but you'll be split across standing areas and the bar. The front room, the back room, and the side courtyard all work. No reservations; it's a walk-in operation.
 
-**Cash matters here.** Lafitte's is famously resistant to modernity. Come with cash.
+**Cash still helps.** Older guides call Lafitte's cash only. Current listings say cards are accepted, but bring some bills in case, and for the piano player.
 
 ---
 
@@ -122,7 +122,7 @@ This route moves roughly from the river inward, covers three distinct atmosphere
 
 | Stop | Time | Bar | Drink |
 |------|------|-----|-------|
-| 1 | 8:00pm | Lafitte's Blacksmith Shop (Bourbon St) | Anything, cash only |
+| 1 | 8:00pm | Lafitte's Blacksmith Shop (Bourbon St) | Anything simple |
 | 2 | 9:00pm | Old Absinthe House (Bourbon St) | Absinthe Frappe |
 | 3 | 10:00pm | Napoleon House (off Bourbon, Chartres St) | Pimm's Cup |
 | After | 11pm | Continue on Bourbon or cut to Royal St | Your call |
@@ -151,7 +151,7 @@ The groups that try to hit all five historic bars in one evening typically do no
 
 3. **Napoleon House is not a nightlife venue.** It is a contemplative, quiet, classical-music bar. If your group's energy is high after dinner and they want loud fun, save Napoleon House for the afternoon or as an early-evening start before the group finds its energy.
 
-4. **Bring cash for Lafitte's.** This is not a suggestion.
+4. **Bring cash for Lafitte's.** You probably won't need it for the bar. You will for the piano player.
 
 5. **Tujague's is best as the first stop of the evening, not the last.** The small scale and quiet atmosphere set the tone for a history-focused evening. As a late-night stop for a group of 20 who've been out for four hours, it's too small and too quiet to work.
 

@@ -118,7 +118,7 @@ Book this one six to eight weeks out, by phone, and say the words "private room"
 Bourbon is worth exactly one night, in exactly this order, in the 8-to-11 window — after 11 you'll have seen it, and after midnight it's a different, stickier movie. The full route logic lives in the [bar crawl guide](/guides/bar-crawl-guide/), but the short form:
 
 1. **Fritzel's** (733 Bourbon) — the one genuine jazz room on the street. No cover, one drink per set, tip the band.
-2. **Pat O'Brien's** — dueling pianos, flaming fountain, Hurricanes. Land before the piano room fills.
+2. **Pat O'Brien's** — dueling pianos, flaming fountain, Hurricanes. Land before the piano room fills. Closed Tuesdays.
 3. **Tropical Isle** — one Hand Grenade each. One. It's the strongest drink on the street and it is not kidding.
 4. **Cat's Meow** — the best bachelorette stop on Bourbon: karaoke, no cover, and **pre-bookable private balcony packages**. Reserve the balcony days ahead, put the bride on stage, and let the street do the rest.
 5. **Lafitte's Blacksmith Shop** (941 Bourbon) — the nightcap. A 1720s candlelit tavern with a piano singalong in the back and a grape VooDoo Daiquiri that ends arguments. This is also the turnaround point — past the 900 block, Bourbon goes dark and residential.

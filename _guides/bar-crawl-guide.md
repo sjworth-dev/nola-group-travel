@@ -64,8 +64,8 @@ You're going to Bourbon Street. Accept it. The trick is going with a plan instea
 
 | Bar | Known For | Notes |
 |-----|-----------|-------|
-| Pat O'Brien's | Hurricanes, dueling piano courtyard | Big venue with a courtyard, built for crowds |
-| Lafitte's Blacksmith Shop | Oldest bar in New Orleans, candlelit, cash only | Atmospheric; go early before it gets packed. Bring cash |
+| Pat O'Brien's | Hurricanes, dueling piano courtyard | Big venue with a courtyard, built for crowds. Closed Tuesdays |
+| Lafitte's Blacksmith Shop | An 18th-century building, candlelit, often called the city's oldest bar | Atmospheric; go early before it gets packed. Cards are listed as accepted, but bring some cash |
 | Old Absinthe House | Historic, absinthe cocktails, classic bar | Long bar, decent capacity |
 | Tropical Isle | Hand Grenades | Multiple locations on Bourbon, drinks to go |
 

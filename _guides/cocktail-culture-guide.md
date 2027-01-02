@@ -88,8 +88,8 @@ This route focuses on the origin-story bars. All are in or near the French Quart
 | 1 | Sazerac Bar (Roosevelt Hotel) | Sazerac or Vieux Carré | Start here — the room sets the tone |
 | 2 | Arnaud's French 75 Bar | French 75 | Walk 5 minutes down Bourbon |
 | 3 | Carousel Bar (Hotel Monteleone) | Vieux Carré | The rotating bar is the experience |
-| 4 | Pat O'Brien's | Hurricane | Do the courtyard. Get it out of your system. |
-| 5 | Lafitte's Blacksmith Shop | Whatever you want | Oldest bar building in the US, candlelit, cash only |
+| 4 | Pat O'Brien's | Hurricane | Do the courtyard. Get it out of your system. Closed Tuesdays. |
+| 5 | Lafitte's Blacksmith Shop | Whatever you want | One of the country's oldest bar buildings, candlelit |
 
 **Timeline:** Budget about 45 minutes per stop. This is a 4-hour tour minimum, not a 2-hour sprint. For a structured route through the Quarter and beyond, see the [bar crawl guide](/guides/bar-crawl-guide/), or the [historic bar guide](/guides/nola-group-historic-bar-guide/) for the older rooms.
 
@@ -195,7 +195,7 @@ New Orleans' calendar runs backward from most cities' — check it before assumi
 
 3. **Eat before and during.** A cocktail tour on an empty stomach ends at bar two. Eat a real dinner before you start, or build in a food stop midway. Build the food stop in before the second bar, not after the third; confirm any restaurant can seat the whole crew before you commit.
 
-4. **Cash at Lafitte's.** It's cash only. This surprises people every time. ATM nearby, but the fees are rough.
+4. **Carry some cash anyway.** Older guides call Lafitte's cash only; current listings say it takes cards. Small bills still get twenty people served faster, and the ATMs on Bourbon charge rough fees.
 
 5. **The Carousel Bar moves slowly — use it.** People get impatient at the rotating bar. Don't. This is one of the great bar experiences in the country. Sit in it, drink slowly, watch the room go by.
 

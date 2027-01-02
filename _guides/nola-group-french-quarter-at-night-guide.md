@@ -77,7 +77,7 @@ This is the move. After the Bourbon lap, the group transitions to the bars and c
 
 **Carousel Bar at Hotel Monteleone** (214 Royal St) — A rotating bar inside the hotel lobby. Not a bar you settle into for the whole evening, but worth a drink as part of the Act Two sequence. The bar itself only seats about 25, so the group will partially overlap with other patrons — this is fine, it's a mingle format.
 
-**Pat O'Brien's** (718 St. Peter St) — The patio and courtyard are legitimately large. The Hurricane is the house drink and something you try once. Pat O's gets dismissed as a tourist bar, which it is, but the space works for large groups and it's an honest NOLA institution. Use it as a gathering point rather than a two-hour anchor.
+**Pat O'Brien's** (718 St. Peter St) — The patio and courtyard are legitimately large. The Hurricane is the house drink and something you try once. Pat O's gets dismissed as a tourist bar, which it is, but the space works for large groups and it's an honest NOLA institution. Use it as a gathering point rather than a two-hour anchor, and not on a Tuesday, when it's closed. The [Bourbon Street guide](/guides/nola-bourbon-street-guide/) has the nightly hours.
 
 **Brennan's Bar** (417 Royal St) — The bar at Brennan's restaurant, open separately. Elegant, not packed, better for groups who want to have a real conversation over a proper cocktail.
 
