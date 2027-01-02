@@ -157,7 +157,7 @@ The French Quarter is not off-limits for families, but it requires time and cont
 
 ### When to Skip
 
-**Bourbon Street with young children:** The sensory overwhelm is real. Street vendors, loud music, the smell, crowds — it's a lot for young kids. If they're old enough to handle Times Square on New Year's Eve, they can handle Bourbon Street. If not, take Bourbon Street off the kids' itinerary and save it for adult evening time.
+**Bourbon Street with young children:** The sensory overwhelm is real. Street vendors, loud music, the smell, crowds — it's a lot for young kids. If they're old enough to handle Times Square on New Year's Eve, they can handle Bourbon Street. If not, take Bourbon Street off the kids' itinerary and save it for adult evening time. The [Bourbon Street guide](/guides/nola-bourbon-street-guide/) covers the daytime exception, including free outdoor music.
 
 **Late evenings in the Quarter:** After 9pm, the French Quarter is a bar district. It's not appropriate for young children and it's unpleasant for parents managing young kids.
 

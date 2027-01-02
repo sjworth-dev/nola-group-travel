@@ -108,7 +108,7 @@ What makes it work for a girls group specifically: there's no pressure to be any
 
 **Frenchmen Street** is always the right call. Walk the three main blocks — The Spotted Cat, d.b.a., Maison, The Balcony Music Club — until you find the vibe you want that night.
 
-**French Quarter** for context, not for the night. Walk Bourbon Street once if you must. The Carousel Bar at Hotel Monteleone is worth stopping for one drink. Preservation Hall is an excellent 45-minute show if you go early (get tickets ahead). Then leave.
+**French Quarter** for context, not for the night. Walk [Bourbon Street](/guides/nola-bourbon-street-guide/) once if you must. The Carousel Bar at Hotel Monteleone is worth stopping for one drink. Preservation Hall is an excellent 45-minute show if you go early (get tickets ahead). Then leave.
 
 **Late night:** Bars here can run very late. That is both the best and worst thing about it. Plan accordingly.
 

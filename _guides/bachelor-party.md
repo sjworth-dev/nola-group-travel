@@ -147,7 +147,7 @@ Reserve a double-digit table by phone, as soon as the dates are locked. **The ca
 
 ## Nightlife Guide
 
-**Bourbon Street (do it once):** trashy, loud, touristy — and you're going anyway. Pat O'Brien's (Hurricanes, dueling pianos), Lafitte's Blacksmith Shop (one of the oldest buildings used as a bar in the country, lit like it), Cat's Meow (karaoke, unreasonably fun). Get it out of the system night one or as the day-2 lap. If the crew wants Bourbon-adjacent drinking with a point to it, the [cocktail history tour](/guides/nola-cocktail-history-tour/) works Pat O's in as the last of four stops.
+**Bourbon Street (do it once):** trashy, loud, touristy — and you're going anyway. Pat O'Brien's (Hurricanes, dueling pianos), Lafitte's Blacksmith Shop (one of the oldest buildings used as a bar in the country, lit like it), Cat's Meow (karaoke, unreasonably fun). Get it out of the system night one or as the day-2 lap; the [Bourbon Street guide](/guides/nola-bourbon-street-guide/) has the order to do it in, and which night Pat O's is closed. If the crew wants Bourbon-adjacent drinking with a point to it, the [cocktail history tour](/guides/nola-cocktail-history-tour/) works Pat O's in as the last of four stops.
 
 **The quiet round:** if the groom would rather have one very good drink than six bad ones, the [hidden bar and speakeasy guide](/guides/nola-group-hidden-bar-speakeasy-guide/) covers the reservation-required cocktail rooms — and which ones can actually take a big party.
 

@@ -105,7 +105,7 @@ Want more than ten ideas? The [group activities guide](/guides/activities-guide/
 
 ### Staying Too Close to Bourbon Street
 
-Bourbon Street is real, and you should walk it at least once. But staying there the whole trip means missing everything that makes New Orleans actually great.
+Bourbon Street is real, and you should walk it at least once. The [Bourbon Street guide](/guides/nola-bourbon-street-guide/) gets it done in two hours and three stops. But staying there the whole trip means missing everything that makes New Orleans actually great.
 
 ### Not Making Reservations
 

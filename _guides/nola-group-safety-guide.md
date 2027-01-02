@@ -27,7 +27,7 @@ This is the practical version (if you are still sketching the trip, start with t
 
 ## French Quarter Street Sense After Dark
 
-The French Quarter at night is dense, loud, and full of people—which is exactly why it's generally safer than it looks and different from a quiet street at the same hour. Crowds are a deterrent for most opportunistic crime. The risk isn't Bourbon Street itself; it's the edges.
+The French Quarter at night is dense, loud, and full of people—which is exactly why it's generally safer than it looks and different from a quiet street at the same hour. Crowds are a deterrent for most opportunistic crime. The risk isn't [Bourbon Street](/guides/nola-bourbon-street-guide/) itself; it's the edges.
 
 **Stick to lit, populated blocks.** Bourbon, Royal, Decatur, and Frenchmen Street stay busy well past midnight. The moment your group cuts down a dark side street to "save time" between bars, you've left the part of the Quarter that's actually built for foot traffic at 1am.
 

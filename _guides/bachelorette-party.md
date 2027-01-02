@@ -141,7 +141,7 @@ One dinner should be *the* dinner. For a big group that means a private room or 
 
 ## Nightlife Guide
 
-**French Quarter:** Bourbon Street (loud, trashy, fun — and correct in small doses) · Pat O'Brien's (Hurricanes, dueling pianos) · The Carousel Bar (classy; literally rotates)
+**French Quarter:** [Bourbon Street](/guides/nola-bourbon-street-guide/) (loud, trashy, fun — and correct in small doses) · Pat O'Brien's (Hurricanes, dueling pianos) · The Carousel Bar (classy; literally rotates)
 
 **Frenchmen Street (better than Bourbon):** The Spotted Cat (tiny, sweaty, incredible) · d.b.a. (real music room) · Maison (multiple stages, room to dance). Moving a big crew between them? The [bar crawl guide](/guides/bar-crawl-guide/) has routes, tab rules, and wrangler logistics.
 

@@ -49,7 +49,7 @@ One block from Bourbon, completely different energy. Antique shops, art gallerie
 
 ### Bourbon Street
 
-The strip. Every style of bar. Daiquiri shops. Strip clubs. Clubs playing pop, country, and everything else. It goes for about 12 blocks.
+The strip. Every style of bar. Daiquiri shops. Strip clubs. Clubs playing pop, country, and everything else. It runs 13 blocks, from Canal to Esplanade, and the [Bourbon Street guide](/guides/nola-bourbon-street-guide/) sorts out which ones are worth your time.
 
 **Good for:** One night, ideally starting late. Don't do it in the afternoon—the vibe isn't there and it's just hot and crowded.
 
