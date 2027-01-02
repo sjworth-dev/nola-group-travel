@@ -1,184 +1,241 @@
 ---
-title: "New Orleans Art Gallery Guide for Large Groups"
-description: "The NOLA gallery scene for large groups: Warehouse District galleries, St. Claude Arts District, how to structure a group gallery walk without losing half your group to boredom, and what to actually look for."
+title: "New Orleans Art Galleries: Julia Street or St. Claude?"
+description: "Julia Street opens late on first Saturdays, St. Claude on second Saturdays, and both are free. Which one suits your group, with 2027 dates and a route for each."
 category: "Culture & History"
 card_title: "Art Gallery Guide"
-card_description: "Warehouse District, St. Claude Arts District, gallery walk logistics, and what to actually look for. The group gallery guide that doesn't assume everyone is an art person."
-date: 2026-08-24
+card_description: "Julia Street on first Saturdays, St. Claude on second Saturdays. 2027 dates, routes, and how to keep the non-art people happy."
+date: 2027-01-01
 ---
 
-New Orleans has a serious visual art scene. Most visitors never find it. The groups that do tend to come back specifically for it.
+**The short answer:** go on a Saturday night. Julia Street in the Warehouse District holds its art walk on the first Saturday of the month, 5 to 8pm. St. Claude Avenue, out past the Marigny, holds its own on the second Saturday, starting at 6pm. Both are free, neither needs a reservation, and both are a better time than the same galleries on a quiet Tuesday.
 
-There are two distinct gallery zones in the city, each with a different character, different price points, and different ways of engaging with the work. You don't need to be an art person to have a good time in a New Orleans gallery. You do need a plan for keeping the whole group engaged without the back half checking their phones by the second room.
+Pick Julia Street if your crew wants polished rooms, a short walk, and dinner nearby. Pick St. Claude if they'd rather meet the person who made the thing.
 
-This guide covers both districts, the logistics of running a group gallery experience, and what actually makes the galleries in New Orleans worth your time.
+Not everyone in your group is an art person. That's fine. A gallery walk is one of the few plans where people can lose interest at completely different speeds without ruining it for each other.
+
+---
 
 ## Quick Checklist
 
-- [ ] Pick one district per session — Warehouse District OR St. Claude, not both in the same afternoon
-- [ ] First Thursday gallery openings are the best events to plan around
-- [ ] Build in free-roam time — don't try to keep 20 people together inside a gallery
-- [ ] Set a meeting point and time, then split into smaller groups of 4-6
-- [ ] Have one person in the group assigned to ask questions in each gallery — it changes the experience
-- [ ] No reservation needed — galleries are free walk-in
-- [ ] Build the gallery walk into a neighborhood day, not as the standalone activity
-- [ ] Eat before — don't go hungry if the walk is more than two galleries
+- [ ] Check your dates against the first and second Saturdays below
+- [ ] Pick one district per outing, not both
+- [ ] Choose three or four galleries, not fifteen
+- [ ] Book dinner before you go; twenty people won't walk in anywhere on a Saturday
+- [ ] Split into fours and fives before the first door
+- [ ] Name a meeting corner and a time
+- [ ] Name a bar for the people who finish early
+- [ ] Finish your drinks outside, and keep the big bags at home
 
 ---
 
-## The Two Gallery Districts
+## Julia Street vs. St. Claude
 
-New Orleans has two main gallery zones with distinct personalities.
+| | Julia Street | St. Claude |
+|---|---|---|
+| Where | Warehouse District | Marigny, St. Roch, and Bywater |
+| Big night | First Saturday, 5–8pm | Second Saturday, from 6pm until 9 or 10pm |
+| Who runs it | Commercial dealers | Artist co-ops, nonprofits, a university |
+| Look | White walls, good lighting | Anything from a storefront to a studio |
+| Getting around | On foot, a few blocks | On foot in clusters, a ride between them |
+| Ordinary hours | Mostly Tuesday–Saturday, 10am–5pm | Mostly weekends, noon–5pm |
+| Buying something | Serious art budgets | Small works and prints most people can afford |
+| Best for | First-timers, mixed ages, work trips | Repeat visitors, friends, anyone allergic to hushed rooms |
 
-| District | Character | Price Point | Best For |
-|----------|-----------|------------|----------|
-| Warehouse District / Julia Street | Commercial galleries, established artists, national reputation | Higher — serious collecting audience | Groups who want a polished gallery experience |
-| St. Claude Arts District | Independent studios, emerging artists, community-oriented | Accessible — many works under $500 | Groups who want the creative frontier of the city |
-
-You don't have to choose one or the other for your trip. But treat them as separate half-days rather than one combined run. The neighborhoods are different, the energy is different, and doing both in a single day usually results in gallery fatigue before you hit the better work.
-
----
-
-## Warehouse District / Julia Street
-
-Julia Street between Camp and Magazine is the established core of New Orleans's commercial gallery scene, in the [Warehouse District](/neighborhoods/warehouse-district/). This is where you find galleries with national standing, showing established and mid-career artists alongside significant Louisiana work.
-
-**What the galleries here look like:**
-
-The buildings are largely converted 19th-century warehouses — high ceilings, wide plank floors, industrial light. The galleries use these spaces well. Even groups with limited art interest tend to respond to the physical spaces.
-
-The work shown ranges from large-scale paintings and sculpture to photography, mixed media, and works on paper. The Warehouse District galleries compete with galleries in New York, Los Angeles, and Chicago for representation of the same artists. This is not a regional scene producing regional work — it's a real commercial art market.
-
-**What to do as a large group:**
-
-Walk the entire stretch of Julia Street first without going into any gallery. Get a sense of what's showing in the windows. Then pick 2-3 galleries that look most interesting to your group and go back to those.
-
-Inside each gallery: split into smaller groups and let people wander. There's no prescribed route. The work is labeled with titles, artists, and prices. Staff will answer questions if you approach them — and asking questions about the work is genuinely worth doing. "What can you tell me about this piece?" opens a conversation that makes the visit different.
-
-**Contemporary Arts Center (CAC):**
-
-Also in the Warehouse District, a few blocks from Julia Street on Camp. This is a non-commercial institution showing contemporary art in larger exhibitions. No admission fee (or a suggested donation). For groups doing the gallery walk, the CAC is worth adding to the route — it shows the kind of work that's too large or conceptual for commercial gallery spaces.
-
-**Timing:**
-
-The galleries are typically open Tuesday through Saturday, closing Sundays and Mondays. Hours vary — most open at 10am or 11am and close by 5pm or 6pm. First Thursday of each month is when many galleries host openings: evening hours, wine often served, more social atmosphere. This is the best time to visit with a group if you want the full experience.
+**First time in town? Julia Street.** It's compact, the museums are around the corner, and nobody gets lost.
 
 ---
 
-## St. Claude Arts District
+## 2027 Gallery Night Dates
 
-The [St. Claude Arts District](/neighborhoods/st-claude-arts-district/) runs along St. Claude Avenue through the [Marigny](/neighborhoods/marigny/) and into the [Bywater](/neighborhoods/bywater/). This is the working-artist half of the New Orleans art scene.
+| Month | Julia Street | St. Claude |
+|---|---|---|
+| January | **Saturday the 9th** (moved for the holiday) | 9 |
+| February | 6 | 13 |
+| March | 6 | 13 |
+| April | 3 | 10 |
+| May | 1 | 8 |
+| June | 5 | 12 |
+| July | 3 | 10 |
+| August | 7 | 14 |
+| September | 4 | 11 |
+| October | 2 | 9 |
+| November | 6 | 13 |
+| December | 4 | 11 |
 
-Where Julia Street galleries are polished commercial spaces, the St. Claude corridor is studios, artist collectives, independent galleries run out of converted houses, and creative spaces doing things that don't fit the commercial model. The work here is newer, more experimental, less vetted — which means it's also more exciting and more uneven.
+Only January is confirmed on the Arts District's calendar so far. The rest follow the first-and-second-Saturday pattern, so check before you plan a trip around one.
 
-**What makes this district different:**
+A few need a second look:
 
-Many of the spaces are artist-run rather than dealer-run. You're often talking to the person who made the work. The context you get inside these spaces is completely different from a commercial gallery — less sales orientation, more conversation about process and idea.
+- **January 9** puts both walks on the same night. Resist. Do Julia Street at 5pm and one St. Claude cluster after 7pm if you must, or just pick.
+- **February 6** is the Saturday before Mardi Gras. Parades own that day, and so does the traffic. Assume the walk could shift.
+- **April 10** lands in French Quarter Fest and **May 1** in Jazz Fest. Good weekends, but rides are slow and dinner tables are gone.
+- **August 7** is the expected date for White Linen Night, the year's biggest Julia Street party. It gets its own [White Linen Night guide](/guides/nola-group-white-linen-night-guide/).
 
-The neighborhood itself is part of the experience. Walking St. Claude through the Marigny and into the Bywater is a walk through one of the most creatively active parts of the city. Street art, community murals, converted commercial spaces — the art is not confined to the galleries.
-
-**The Second Saturday Art Walk:**
-
-The St. Claude Arts District has a formal art walk event on the second Saturday of each month, when studios and galleries along the corridor open simultaneously with extended hours. For groups planning around this, it's the highest-value gallery experience in the city per hour spent. Multiple spaces open, artists present, social energy.
-
-**What to expect:**
-
-The spaces are smaller and more informal than Warehouse District galleries. Some look like living rooms. Some are genuinely rough around the edges. Go with openness — the quality variance is higher than Julia Street, but the ceiling is just as high.
-
----
-
-## Running a Group Gallery Walk
-
-The challenge with galleries and large groups is obvious: some people are deeply engaged, others are done in four minutes. Here's how to structure the experience so it works for everyone.
-
-**The structure that works:**
-
-1. **Brief everyone before the first gallery** — tell them what you're doing, how long you're staying, and where you're meeting at the end
-2. **Set a time, not a schedule** — "We're leaving from the front in 25 minutes" rather than "we're going to look at this painting together"
-3. **Split into groups of 4-6** — small enough to have real conversation, large enough that nobody's alone
-4. **One person asks questions** — assign someone in each sub-group to ask the gallery staff at least one question per gallery; it changes the dynamic for the whole group
-5. **No herding** — people who want to be done should be allowed to wait outside; don't make the gallery feel like school
-6. **Reconvene with one takeaway** — when the group meets outside, have each sub-group share one thing they saw; it takes 3 minutes and makes the experience feel complete
-
-**The key insight:** Gallery walks for large groups work best when you stop trying to keep everyone engaged with the same thing at the same time. Let the group self-organize, set clear meeting points, and collect back together afterward. The conversation over coffee or drinks after the walk is where the group art experience actually happens.
+October's walk usually doubles as Art for Arts' Sake, the fall season opener, and ran an hour later in 2026.
 
 ---
 
-## What to Actually Look For
+## Julia Street: The Easy One
 
-This section is for groups where not everyone has gallery experience. It's a practical guide to noticing things that make a gallery visit interesting rather than disorienting.
+Most of the galleries sit on Julia between the 300 and 600 blocks, in the [Warehouse District](/neighborhoods/warehouse-district/). You can walk the whole thing in ten minutes, which is why it works with a crowd. Nobody can wander far enough to need a search party.
 
-**In a painting:**
-- How big is it, and how does size affect how you feel standing in front of it?
-- What's the first thing you noticed, and why?
-- Is it trying to represent something or is it abstract — and if abstract, what does it feel like?
+**A route that works:** start at the low numbers and go up.
 
-**In a sculpture:**
-- Walk all the way around it if you can. Most sculptures have a back that's different from the front.
-- What material is it? How does the material choice affect what it means?
+| Stop | Address | Regular hours |
+|---|---|---|
+| LeMieux Galleries | 332 Julia | Mon–Sat, 10am–5pm |
+| Ferrara Showman Gallery | 400A Julia | Tue–Sat, 10am–5pm |
+| Arthur Roger Gallery | 432–434 Julia | Tue–Sat, 10am–5pm |
+| Callan Contemporary | 518 Julia | Tue–Sat, 10am–5pm |
+| Ariodante Gallery | 535 Julia | Mon–Sat, 9:30am–4pm; Sun to 1:30pm |
+| Orleans Gallery | 603 Julia | Daily, from 10 or 11am |
 
-**In photography:**
-- Is it documentary or constructed? Is it recording something that happened or creating something that didn't?
-- What's outside the frame that you're imagining?
+Those are the hours listed in January 2027. You don't need all six. Walk the strip once, look in the windows, and go back to the three that made somebody stop.
 
-**The one question to ask in every gallery:**
-"Is there anything in here right now that you'd especially recommend we look at?"
+Ariodante leans toward craft and jewelry, so it's the one for people who came to shop. A few blocks toward Canal, Stella Jones Gallery at 201 St. Charles focuses on art of the African diaspora and is worth the detour. Its posted hours differ from one listing to the next, so call first.
 
-Gallery staff are not salespeople (at least not primarily). They often have genuine enthusiasm for the work and will point you to things you'd miss. This single question regularly leads to the best thing in the gallery.
+**Sunday and Monday are the weak days.** A few places open, most don't. If Sunday is your only slot, do the museums instead.
 
----
+### The Two Museums Around the Corner
 
-## Pairing the Gallery Walk with the Rest of the Day
+| | Ogden Museum of Southern Art | Contemporary Arts Center |
+|---|---|---|
+| Address | 925 Camp | 900 Camp |
+| Hours | Daily, 10am–5pm | Closed Mon–Tue; Wed–Thu 11am–9pm; Fri–Sun 11am–5pm |
+| Admission | $15, or $12 each for ten or more adults who buy ahead | Confirm with the center |
+| Go for | Southern painting, photography, and folk art | Big, strange, current work |
 
-Gallery walks work best when they're part of a larger neighborhood day rather than the standalone activity. Here's how to build around each district.
+**If you only pay for one thing, make it the Ogden.** It explains the region better than most tours do, and an hour and a half covers it. Some Thursdays it also hosts Ogden After Hours, with live music from 6 to 8pm; the next one listed is January 21, 2027.
 
-**Warehouse District gallery day:**
-Morning at the WWII Museum → lunch near the museum → Julia Street galleries 2-4pm → drinks at a nearby bar → dinner in the neighborhood
+The Contemporary Arts Center's late Wednesday and Thursday hours solve a real problem, which is what to do at 7pm when half the group isn't ready for a bar. Its listed hours have varied between sources, so call first.
 
-**St. Claude Arts District gallery day:**
-Brunch in the Marigny → St. Claude arts walk afternoon → Bacchanal Wine in the Bywater for early evening → Frenchmen Street for the night
-
-**Gallery + art history combination:**
-Louisiana State Museum / Cabildo → Julia Street galleries → dinner in the Quarter → Frenchmen Street
-
-The gallery walk takes about 90 minutes to two hours at a natural pace for most groups. Build the rest of the day around that, not the other way around.
+For a full day of this, see the [museum day guide](/guides/nola-group-museum-day-guide/).
 
 ---
 
-## For Groups Who Think They're Not Art People
+## St. Claude: The Interesting One
 
-A lot of groups write off galleries before they arrive. These are the same groups who end up stopping in front of a painting for twenty minutes without realizing it.
+The [St. Claude Arts District](/neighborhoods/st-claude-arts-district/) isn't a strip. It's eleven spaces scattered over a few miles, from the edge of the Marigny to Arabi, just across the parish line. Anyone who tells you to walk the whole thing hasn't.
 
-New Orleans's galleries have an advantage: the city's cultural context is so rich that almost everything showing here has a story attached. Jazz history, second line culture, Mardi Gras imagery, the geography of the delta, the complexity of race and memory — these themes run through the visual art in ways that connect to things your group already cares about.
+**Do the Bywater cluster and stop there:**
 
-You don't need to know anything about art theory. You need to be willing to stand in front of something for more than thirty seconds.
+| Stop | Address | Second Saturday | Regular hours |
+|---|---|---|---|
+| Antenna | 3718 St. Claude | 6–10pm | Thu noon–7pm, Fri–Sat noon–5pm |
+| Good Children Gallery | 4037 St. Claude | 6–10pm | Sat–Sun, noon–5pm |
+| The Front | 4100 St. Claude | 6–10pm | Sat–Sun, noon–5pm |
 
-The visitors who get the most out of New Orleans galleries are not the ones who know the most about art. They're the ones who slow down.
+The Front is an artist-run collective with four rooms and a new show each month. Good Children is a short walk away and scrappier. Between them you'll see something great and something baffling, and the baffling one will get more airtime at dinner.
+
+**Closer to the Marigny,** the UNO St. Claude Gallery (2429 St. Claude) shows University of New Orleans work, and Second Story Gallery (2372 St. Claude) is a co-op upstairs in the Healing Center. Second Story is the exception to the weekend rule, open daily from 9am to 6pm. Both hold openings from 6 to 9pm on second Saturdays.
+
+**Don't go on a weekday morning.** You'll be looking at locked doors. Hours come from the district's 2026 map and shift, so check each gallery that week.
+
+These are small rooms on a busy avenue. Go in waves, cross at the lights, and take cars between clusters after dark. The [gallery opening guide](/guides/nola-group-gallery-opening-guide/) covers the etiquette, and the [Bywater art walk guide](/guides/nola-group-bywater-art-walk-guide/) covers the murals, which are better in daylight.
+
+### What About StudioBE?
+
+It's the one everyone asks for: a Royal Street warehouse in the Bywater filled with Brandan "BMike" Odums's enormous portraits. **As of January 1, 2027, it's temporarily closed while a new exhibition goes in.** When it's open, it's ticketed and runs guided tours, which makes it the best organized art stop in the city for a big group. Check its site before you build a day around it.
+
+---
+
+## What About Royal Street?
+
+Royal Street has plenty of galleries, and you'll pass them anyway. They keep longer hours, they're open more days, and they see more visitors in an hour than St. Claude does in an afternoon. Treat it as a stroll, not an art outing.
+
+The Historic New Orleans Collection at 520 Royal is the exception. It's free, it's good, and it's open Tuesday through Sunday. You need a ticket, from the desk or online, so reserve ahead for a crowd.
+
+---
+
+## How to Do This With Twenty People
+
+Twenty people can't look at one painting. Don't try.
+
+1. **Split up outside.** Fours and fives, mixed so each has one person who actually wants to be there.
+2. **Stagger the doors.** One group goes left, one goes right, one starts at the far end.
+3. **Set a time, not a route.** "Corner of Julia and Camp at 7:30" is a plan. "Stay together" is a wish.
+4. **Call ahead for a daytime visit.** Galleries are free and walk-in, but a heads-up gets you someone to talk to.
+5. **Let people quit.** One drink around the corner beats twenty minutes of visible suffering.
+
+Ninety minutes is plenty. Two hours is for people who buy art.
+
+**The question that works everywhere:** "What should we not miss in here?" Staff answer it all day and mean it. It's also easier than pretending to have thoughts about negative space.
+
+### If Somebody Wants to Buy
+
+- Ask for the price list. Nobody minds.
+- Ask about shipping before you fall in love. Many dealers do it, and it isn't free.
+- On St. Claude, look for prints and small works. A couple hundred dollars goes a long way.
+- At an opening, decide that night. Small pieces go.
+
+---
+
+## Build the Evening Around It
+
+**First Saturday, Julia Street**
+
+| Time | Plan |
+|---|---|
+| 3:00pm | Ogden Museum, group tickets bought ahead |
+| 5:00pm | Julia Street as the openings start |
+| 6:45pm | Meet at Julia and Camp |
+| 7:00pm | Dinner nearby, already reserved |
+| 9:30pm | Frenchmen Street, or a hotel bar if it's that kind of group |
+
+The [Warehouse District dining guide](/guides/nola-group-warehouse-district-dining-guide/) has the dinner part.
+
+**Second Saturday, St. Claude**
+
+| Time | Plan |
+|---|---|
+| 4:30pm | Early dinner in the Marigny or Bywater |
+| 6:30pm | Cars to Antenna |
+| 7:00pm | Good Children and The Front |
+| 8:15pm | Cars to Frenchmen Street |
+| 8:30pm | [Live music](/guides/live-music-guide/) and the night art market |
+
+That second one is the better night. It's also the one with more cars, more walking, and more chances to lose somebody named Kyle.
+
+---
+
+## When to Go
+
+- **October and February–May** have the best weather and full prices. Gallery nights are at their liveliest.
+- **June–August** is hot, so a free, air-conditioned room is doing you a favor. Call ahead for daytime visits.
+- **Late August to mid-September** is the value window.
+- **January** is the cheapest month, and the galleries are open before the big parades take over.
+- **Raining?** Julia Street still works, since the doors are close together. St. Claude doesn't. The [rainy day guide](/guides/rainy-day-guide/) has more.
+
+**One that won't be here in 2027:** Prospect New Orleans, the citywide contemporary art triennial. Organizers skipped the 2027 edition to work on a 20th anniversary book. Older guides still tell you to plan around it.
 
 ---
 
 ## Pro Tips
 
-1. **First Thursday openings are the best version of the Warehouse District gallery experience.** Wine, artists often present, a social energy that doesn't exist on a random Tuesday afternoon. If you can plan around it, do.
+1. **Ignore "First Thursday."** Plenty of old advice, this page's included, said Thursday. It's Saturday.
 
-2. **The Contemporary Arts Center is always worth the stop.** It's free, it's in the same zone as Julia Street, and the exhibitions are often the most ambitious work you'll see in the city.
+2. **Arrive at the start.** The first hour has the most elbow room and the artists are still fresh.
 
-3. **Second Saturday on St. Claude is a community event, not just a gallery walk.** Food trucks, neighbors hanging out, music sometimes — it's more like a neighborhood festival that also happens to have art. Great for groups who might be resistant to "a gallery night."
+3. **Don't count on the wine.** Some openings pour, some don't. Nobody owes you a cup, and the free-drinks crowd is easy to spot.
 
-4. **Ask about the artist in every gallery.** Where are they from? What else do they make? Are they local? The answers connect the work to the city in ways that make it mean more.
+4. **Ask before photographing the art.** Most places say yes. Some artists say no, and it's their call.
 
-5. **Give the bored people an out.** Not everyone in your group will connect with galleries. Have a plan — a nearby coffee shop, a bar with outdoor seating, a clear meeting point. The people who are engaged will be more engaged if they're not feeling guilty about the people who aren't.
+5. **Mind your bags.** A backpack in a small room is the most expensive thing you'll bring on this trip.
 
-6. **The gallery neighborhood walk is half the experience.** Julia Street and the surrounding Warehouse District blocks are worth seeing as architecture and urban space. The St. Claude corridor through the Marigny is one of the best neighborhood walks in the city. Even if nobody engages with a single piece of art, the walk itself is worth it.
+6. **Send the shoppers to the Frenchmen Art Bazaar.** It's an outdoor night market beside the music clubs, with prints and jewelry you can carry home. Listed hours vary, so check that day.
 
-7. **Don't try to do both districts in the same day.** Gallery fatigue is real. One district per session is the right call.
+7. **Stop while people are still enjoying it.** Three good galleries beat eight. Nobody has ever asked for a ninth.
 
 ---
 
-## Where to Stay for an Arts-Focused Trip
+## Where a Big Group Should Stay for This
 
-The two gallery districts are on opposite ends of the relevant geography — Julia Street in the Warehouse District, St. Claude in the Marigny and Bywater. Pick a base by which district your group cares about more, and don't expect any single property to split the difference perfectly.
+The two districts are on opposite sides of the French Quarter, so sleep near the one you care about.
 
-The Mazant, a Bywater guesthouse that sleeps 18, is in the Bywater, the natural fit if the St. Claude corridor is your primary gallery zone. For the commercial-gallery circuit on Julia Street, a downtown base like Hotel Perle (group suites in the CBD/Warehouse District) keeps you walking distance from the galleries. Heirloom's large-format homes in the Lower Garden District and Central City are worth checking too, especially for a bigger crew or a shorter booking window. A downtown hotel room block (The Roosevelt, Hotel Peter & Paul) works for mixed budgets who want to split by floor.
+- **For Julia Street:** downtown. Hotel Perle has group suites in the CBD/Warehouse District with separate bills, and The Barnett works for a room block. You'd walk to everything.
+- **For St. Claude:** the Bywater or Marigny. The Lookout Inn suits a group of about a dozen, and Hotel Peter & Paul is a good fit for a block of rooms.
+- **For one big house:** you'll be taking cars to at least one district either way. The [hotel vs. villa guide](/guides/hotel-vs-villa-guide/) covers the trade.
 
-For the largest selection, book 6+ months out. [See where to stay for large groups →](/where-to-stay/)
+For the largest selection, book 6+ months out.
+
+[See where to stay for large groups →](/where-to-stay/)
